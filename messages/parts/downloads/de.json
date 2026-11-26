@@ -16,7 +16,8 @@
     "name": "SalonGo Kasa",
     "tag": "Kassensoftware für Nagelstudios, einmal kaufen und behalten, die Daten bleiben auf dem Studio-Computer. Aktivierung mit einem Code von SalonGo.",
     "more": "Mehr über SalonGo Kasa",
-    "buy": "Kasa kaufen"
+    "buy": "Kasa kaufen",
+    "after": "Nach dem Download SalonGo kontaktieren, um den Aktivierungscode zu erhalten."
   },
   "mac": "macOS",
   "win": "Windows",
@@ -24,8 +25,7 @@
   "iosNote": "App Store",
   "macNote": ".dmg · macOS 11+",
   "winNote": ".exe · Windows 10, 11",
-  "macArm": "Mac Apple M1–M4",
-  "macIntel": "Mac Intel",
   "help": "Klappt etwas nicht oder haben Sie eine Frage? Schreiben Sie SalonGo, wir antworten auf Tschechisch, Vietnamesisch oder Englisch.",
-  "contact": "Kontakt"
+  "contact": "Kontakt",
+  "kasaMacNote": ".dmg · Mac mit Apple-Chip (M1–M4) und Intel"
 }

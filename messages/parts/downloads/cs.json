@@ -16,7 +16,8 @@
     "name": "SalonGo Kasa",
     "tag": "Pokladna pro nehtová studia, koupíte jednou a máte napořád, data zůstávají v počítači salonu. Aktivujete ji kódem od SalonGo.",
     "more": "Více o SalonGo Kase",
-    "buy": "Koupit Kasu"
+    "buy": "Koupit Kasu",
+    "after": "Po stažení se ozvěte SalonGo pro aktivační kód."
   },
   "mac": "macOS",
   "win": "Windows",
@@ -24,8 +25,7 @@
   "iosNote": "App Store",
   "macNote": ".dmg · macOS 11+",
   "winNote": ".exe · Windows 10, 11",
-  "macArm": "Mac Apple M1–M4",
-  "macIntel": "Mac Intel",
   "help": "Něco nejde nebo se chcete zeptat? Napište SalonGo, odpovíme česky nebo vietnamsky.",
-  "contact": "Kontakt"
+  "contact": "Kontakt",
+  "kasaMacNote": ".dmg · Mac s čipem Apple (M1–M4) i Intel"
 }

@@ -2508,21 +2508,23 @@
     "download": {
       "title": "Tải SalonGo Kasa",
       "lead": "Tải về miễn phí. Cài xong, liên hệ SalonGo để nhận mã kích hoạt.",
-      "mac": "Mac (Apple M1–M4)",
+      "mac": "Mac",
       "win": "Windows",
-      "macFile": ".dmg · macOS 11 trở lên",
+      "macFile": ".dmg · Mac Apple (M1–M4) và Intel · macOS 11 trở lên",
       "winFile": ".exe · Windows 10 và 11",
-      "steps": "Cài trong 3 bước",
-      "s1": "Chọn bản cài hợp với máy của bạn và mở file vừa tải.",
+      "steps": "Cài trong 4 bước",
+      "s1": "Tải bản cài cho Mac hoặc Windows và mở file vừa tải.",
       "s2": "Mac: kéo Kasa vào thư mục Ứng dụng. Windows: bấm Cài đặt.",
-      "s3": "Liên hệ SalonGo để nhận mã kích hoạt. Mở Kasa, nhập mã và đặt mã PIN. Tên tiệm, IČO điền sau cũng được.",
-      "key": "Mã kích hoạt có dạng KASA-XXXX-XXXX-XXXX-XXXX. Cài xong Kasa, bạn liên hệ SalonGo để nhận mã. Mỗi mã dùng cho 1 máy.",
+      "s3": "Liên hệ SalonGo để nhận mã kích hoạt.",
       "noKey": "Chưa có mã kích hoạt?",
       "buy": "Liên hệ SalonGo",
-      "macIntel": "Mac (Intel)",
-      "macIntelFile": ".dmg · Mac đời trước 2021",
       "soon": "Bản cài đang được cập nhật. Bạn nhắn SalonGo, chúng tôi gửi link tải ngay.",
-      "which": "Không biết Mac của bạn là loại nào? Bấm menu Apple → Giới thiệu về máy Mac: dòng “Chip Apple M…” là Apple, “Intel” là Intel."
+      "s4": "Mở Kasa, nhập mã kích hoạt và đặt mã PIN. Tên tiệm, IČO điền sau cũng được.",
+      "afterTitle": "Tải xong, hãy liên hệ SalonGo để nhận mã kích hoạt",
+      "afterText": "Mã có dạng KASA-XXXX-XXXX-XXXX-XXXX, mỗi mã dùng cho 1 máy. Gọi hoặc nhắn cho chúng tôi, mình gửi mã và giúp bạn cài luôn.",
+      "call": "Gọi",
+      "whatsapp": "WhatsApp",
+      "facebook": "Facebook"
     },
     "thanks": {
       "title": "Cảm ơn bạn!",
@@ -2630,7 +2632,8 @@
       "name": "SalonGo Kasa",
       "tag": "Phần mềm tính tiền cho tiệm nail, mua một lần dùng mãi, dữ liệu nằm ngay trên máy của tiệm. Kích hoạt bằng mã SalonGo gửi cho bạn.",
       "more": "Xem SalonGo Kasa",
-      "buy": "Mua Kasa"
+      "buy": "Mua Kasa",
+      "after": "Tải xong, hãy liên hệ SalonGo để nhận mã kích hoạt."
     },
     "mac": "macOS",
     "win": "Windows",
@@ -2638,9 +2641,8 @@
     "iosNote": "App Store",
     "macNote": ".dmg · macOS 11+",
     "winNote": ".exe · Windows 10, 11",
-    "macArm": "Mac Apple M1–M4",
-    "macIntel": "Mac Intel",
     "help": "Cài không được hay cần hỏi gì? Cứ nhắn SalonGo, chúng tôi trả lời bằng tiếng Việt hoặc tiếng Séc.",
-    "contact": "Liên hệ"
+    "contact": "Liên hệ",
+    "kasaMacNote": ".dmg · Mac Apple (M1–M4) và Intel"
   }
 }

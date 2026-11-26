@@ -12,9 +12,17 @@ export const INSTALLERS: Record<string, string> = { windows: "SalonGo-Setup.exe"
  */
 export const KASA_RELEASE_REPO = "khonghoang2004-debug/salongo-kasa-releases";
 export const KASA_INSTALLERS: Record<string, string> = {
+  /** Universal (Apple silicon + Intel) since 1.3.4. mac-arm64 / mac-x64: old links, same file now. */
+  mac: "SalonGo-Kasa-mac.dmg",
+  "mac-arm64": "SalonGo-Kasa-mac.dmg",
+  "mac-x64": "SalonGo-Kasa-mac.dmg",
+  windows: "SalonGo-Kasa-Setup.exe",
+};
+/** Asset names of releases before the Universal Mac build (≤ 1.3.3), used when no release has the new name yet. */
+export const KASA_LEGACY_INSTALLERS: Record<string, string> = {
+  mac: "SalonGo-Kasa-arm64.dmg",
   "mac-arm64": "SalonGo-Kasa-arm64.dmg",
   "mac-x64": "SalonGo-Kasa-x64.dmg",
-  windows: "SalonGo-Kasa-Setup.exe",
 };
 
 /** "Latest full release" link: always valid, used when the API is unavailable. */

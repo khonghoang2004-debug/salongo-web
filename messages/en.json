@@ -2508,21 +2508,23 @@
     "download": {
       "title": "Download SalonGo Kasa",
       "lead": "Free to download. Once it's installed, contact SalonGo for your activation code.",
-      "mac": "Mac (Apple M1–M4)",
+      "mac": "Mac",
       "win": "Windows",
-      "macFile": ".dmg · macOS 11 or later",
+      "macFile": ".dmg · Apple silicon (M1–M4) and Intel Macs · macOS 11 or later",
       "winFile": ".exe · Windows 10 and 11",
-      "steps": "Install in 3 steps",
-      "s1": "Pick the installer for your computer and open the downloaded file.",
+      "steps": "Install in 4 steps",
+      "s1": "Download the installer for Mac or Windows and open the file.",
       "s2": "Mac: drag Kasa into Applications. Windows: click Install.",
-      "s3": "Contact SalonGo for your activation code. Open Kasa, enter the code and set a PIN. Salon name and IČO can wait.",
-      "key": "Your activation code looks like KASA-XXXX-XXXX-XXXX-XXXX. Once Kasa is installed, contact SalonGo to get it. One code = one computer.",
+      "s3": "Contact SalonGo to get your activation code.",
       "noKey": "No activation code yet?",
       "buy": "Contact SalonGo",
-      "macIntel": "Mac (Intel)",
-      "macIntelFile": ".dmg · Macs before 2021",
       "soon": "The installer is being updated. Message SalonGo and we'll send you the download link right away.",
-      "which": "Not sure which Mac you have? Click the Apple menu → About This Mac: “Chip Apple M…” is Apple, “Intel” is Intel."
+      "s4": "Open Kasa, enter the activation code and set a PIN. Salon name and IČO can wait.",
+      "afterTitle": "After downloading, contact SalonGo to get your activation code",
+      "afterText": "The code looks like KASA-XXXX-XXXX-XXXX-XXXX, one code = one computer. Call or message us and we'll send it and help you install.",
+      "call": "Call",
+      "whatsapp": "WhatsApp",
+      "facebook": "Facebook"
     },
     "thanks": {
       "title": "Thank you!",
@@ -2630,7 +2632,8 @@
       "name": "SalonGo Kasa",
       "tag": "Checkout software for nail salons, buy once and keep it, your data stays on the salon's computer. Activated with a code from SalonGo.",
       "more": "About SalonGo Kasa",
-      "buy": "Buy Kasa"
+      "buy": "Buy Kasa",
+      "after": "After downloading, contact SalonGo to get your activation code."
     },
     "mac": "macOS",
     "win": "Windows",
@@ -2638,9 +2641,8 @@
     "iosNote": "App Store",
     "macNote": ".dmg · macOS 11+",
     "winNote": ".exe · Windows 10, 11",
-    "macArm": "Mac Apple M1–M4",
-    "macIntel": "Mac Intel",
     "help": "Stuck or have a question? Message SalonGo, we answer in Czech, Vietnamese or English.",
-    "contact": "Contact"
+    "contact": "Contact",
+    "kasaMacNote": ".dmg · Apple silicon (M1–M4) and Intel Macs"
   }
 }

@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Download, Info, KeyRound } from "lucide-react";
+import { Download, Info, KeyRound, Phone } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { PageShell } from "@/components/PageShell";
 import { AppleIcon, WindowsIcon } from "@/components/site/BrandIcons";
 import { KASA_DOWNLOAD } from "@/lib/kasa";
+import { CONTACT_FACEBOOK, CONTACT_PHONE, CONTACT_WHATSAPP } from "@/lib/contact";
 import { pageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ locale: string }>; searchParams: Promise<{ soon?: string }> };
@@ -27,7 +28,6 @@ export default async function KasaDownloadPage({ params, searchParams }: Props) 
     "group flex min-h-[76px] items-center gap-4 rounded-2xl border border-line bg-white px-5 text-left transition-colors hover:border-brand-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-700";
   const items = [
     { href: KASA_DOWNLOAD.mac, icon: <AppleIcon className="size-7 shrink-0 text-ink" />, label: t("mac"), file: t("macFile") },
-    { href: KASA_DOWNLOAD.macIntel, icon: <AppleIcon className="size-7 shrink-0 text-ink/60" />, label: t("macIntel"), file: t("macIntelFile") },
     { href: KASA_DOWNLOAD.win, icon: <WindowsIcon className="size-6 shrink-0 text-ink" />, label: t("win"), file: t("winFile") },
   ];
   return (
@@ -63,16 +63,39 @@ export default async function KasaDownloadPage({ params, searchParams }: Props) 
               </li>
             ))}
           </ul>
-          <p className="mt-3 text-[13.5px] text-muted">{t("which")}</p>
 
-          <p className="mt-6 flex items-start gap-2 rounded-2xl bg-[#F8EEF1] px-4 py-3 text-[15px] text-brand-800">
-            <KeyRound className="mt-0.5 size-4 shrink-0" aria-hidden />
-            {t("key")}
-          </p>
+          {/* Owner 2026-11-26: after downloading, the customer contacts SalonGo for the activation code. */}
+          <div className="mt-6 rounded-2xl bg-[#F8EEF1] p-4 sm:p-5">
+            <p className="flex items-start gap-2 text-[16px] font-semibold text-brand-800">
+              <KeyRound className="mt-1 size-4 shrink-0" aria-hidden />
+              {t("afterTitle")}
+            </p>
+            <p className="mt-1.5 pl-6 text-[14.5px] leading-relaxed text-brand-800/80">{t("afterText")}</p>
+            <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
+              <li className="col-span-2 sm:col-span-1">
+                <a href={`tel:${CONTACT_PHONE.replace(/\s/g, "")}`} className="x-btn-primary !min-h-[48px] w-full !justify-center gap-2 text-[15px]">
+                  <Phone className="size-4" aria-hidden />
+                  <span className="truncate">
+                    {t("call")} {CONTACT_PHONE}
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href={CONTACT_WHATSAPP} target="_blank" rel="noopener noreferrer" className="x-btn-light !min-h-[48px] w-full !justify-center text-[15px]">
+                  {t("whatsapp")}
+                </a>
+              </li>
+              <li>
+                <a href={CONTACT_FACEBOOK} target="_blank" rel="noopener noreferrer" className="x-btn-light !min-h-[48px] w-full !justify-center text-[15px]">
+                  {t("facebook")}
+                </a>
+              </li>
+            </ul>
+          </div>
 
           <h2 className="mt-10 text-[1.15rem] font-semibold tracking-[-0.015em] text-ink">{t("steps")}</h2>
           <ol className="mt-3 border-t border-ink/80">
-            {(["s1", "s2", "s3"] as const).map((k, i) => (
+            {(["s1", "s2", "s3", "s4"] as const).map((k, i) => (
               <li key={k} className="grid grid-cols-[2rem_minmax(0,1fr)] gap-x-3 border-b border-line py-4">
                 <span className="text-[1.3rem] font-semibold leading-none tracking-[-0.03em] text-ink/25 tabular-nums" aria-hidden>
                   {i + 1}

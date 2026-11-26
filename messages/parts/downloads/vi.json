@@ -16,7 +16,8 @@
     "name": "SalonGo Kasa",
     "tag": "Phần mềm tính tiền cho tiệm nail, mua một lần dùng mãi, dữ liệu nằm ngay trên máy của tiệm. Kích hoạt bằng mã SalonGo gửi cho bạn.",
     "more": "Xem SalonGo Kasa",
-    "buy": "Mua Kasa"
+    "buy": "Mua Kasa",
+    "after": "Tải xong, hãy liên hệ SalonGo để nhận mã kích hoạt."
   },
   "mac": "macOS",
   "win": "Windows",
@@ -24,8 +25,7 @@
   "iosNote": "App Store",
   "macNote": ".dmg · macOS 11+",
   "winNote": ".exe · Windows 10, 11",
-  "macArm": "Mac Apple M1–M4",
-  "macIntel": "Mac Intel",
   "help": "Cài không được hay cần hỏi gì? Cứ nhắn SalonGo, chúng tôi trả lời bằng tiếng Việt hoặc tiếng Séc.",
-  "contact": "Liên hệ"
+  "contact": "Liên hệ",
+  "kasaMacNote": ".dmg · Mac Apple (M1–M4) và Intel"
 }

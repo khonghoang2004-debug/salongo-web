@@ -2508,21 +2508,23 @@
     "download": {
       "title": "SalonGo Kasa herunterladen",
       "lead": "Kostenloser Download. Nach der Installation SalonGo kontaktieren und den Aktivierungscode erhalten.",
-      "mac": "Mac (Apple M1–M4)",
+      "mac": "Mac",
       "win": "Windows",
-      "macFile": ".dmg · macOS 11 oder neuer",
+      "macFile": ".dmg · Mac mit Apple-Chip (M1–M4) und Intel · macOS 11 oder neuer",
       "winFile": ".exe · Windows 10 und 11",
-      "steps": "In 3 Schritten installiert",
-      "s1": "Installationsprogramm für Ihren Computer wählen und die Datei öffnen.",
+      "steps": "In 4 Schritten installiert",
+      "s1": "Installationsprogramm für Mac oder Windows herunterladen und die Datei öffnen.",
       "s2": "Mac: Kasa in den Ordner Programme ziehen. Windows: auf Installieren klicken.",
-      "s3": "SalonGo für den Aktivierungscode kontaktieren. Kasa öffnen, Code eingeben und eine PIN festlegen. Salonname und IČO können warten.",
-      "key": "Ihr Aktivierungscode sieht so aus: KASA-XXXX-XXXX-XXXX-XXXX. Nach der Installation erhalten Sie ihn von SalonGo. Ein Code = ein Computer.",
+      "s3": "SalonGo kontaktieren und den Aktivierungscode erhalten.",
       "noKey": "Noch keinen Aktivierungscode?",
       "buy": "SalonGo kontaktieren",
-      "macIntel": "Mac (Intel)",
-      "macIntelFile": ".dmg · Macs vor 2021",
       "soon": "Das Installationsprogramm wird gerade aktualisiert. Schreiben Sie SalonGo, wir senden Ihnen den Link sofort.",
-      "which": "Welchen Mac haben Sie? Klicken Sie auf das Apple-Menü → Über diesen Mac: „Chip Apple M…“ = Apple, „Intel“ = Intel."
+      "s4": "Kasa öffnen, Aktivierungscode eingeben und eine PIN festlegen. Salonname und IČO können warten.",
+      "afterTitle": "Nach dem Download SalonGo kontaktieren, um den Aktivierungscode zu erhalten",
+      "afterText": "Der Code sieht so aus: KASA-XXXX-XXXX-XXXX-XXXX, ein Code = ein Computer. Rufen Sie an oder schreiben Sie uns, wir senden den Code und helfen bei der Installation.",
+      "call": "Anrufen",
+      "whatsapp": "WhatsApp",
+      "facebook": "Facebook"
     },
     "thanks": {
       "title": "Danke!",
@@ -2630,7 +2632,8 @@
       "name": "SalonGo Kasa",
       "tag": "Kassensoftware für Nagelstudios, einmal kaufen und behalten, die Daten bleiben auf dem Studio-Computer. Aktivierung mit einem Code von SalonGo.",
       "more": "Mehr über SalonGo Kasa",
-      "buy": "Kasa kaufen"
+      "buy": "Kasa kaufen",
+      "after": "Nach dem Download SalonGo kontaktieren, um den Aktivierungscode zu erhalten."
     },
     "mac": "macOS",
     "win": "Windows",
@@ -2638,9 +2641,8 @@
     "iosNote": "App Store",
     "macNote": ".dmg · macOS 11+",
     "winNote": ".exe · Windows 10, 11",
-    "macArm": "Mac Apple M1–M4",
-    "macIntel": "Mac Intel",
     "help": "Klappt etwas nicht oder haben Sie eine Frage? Schreiben Sie SalonGo, wir antworten auf Tschechisch, Vietnamesisch oder Englisch.",
-    "contact": "Kontakt"
+    "contact": "Kontakt",
+    "kasaMacNote": ".dmg · Mac mit Apple-Chip (M1–M4) und Intel"
   }
 }

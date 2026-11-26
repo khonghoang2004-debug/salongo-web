@@ -20,8 +20,8 @@ export function kasaPrice(locale: string, n = KASA_PRICE_CZK): string {
  * Relative, so the buttons stay on the host serving the page.
  */
 export const KASA_DOWNLOAD = {
+  /** One Universal installer for Apple silicon and Intel Macs (Kasa 1.3.4+). The old /kasa/download/mac-intel link still works. */
   mac: "/kasa/download/mac",
-  macIntel: "/kasa/download/mac-intel",
   win: "/kasa/download/win",
 } as const;
 

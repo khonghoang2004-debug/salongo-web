@@ -91,9 +91,10 @@ test("JSON-LD: không thể đóng thẻ <script>, JSON.parse cho lại đúng d
 
 test("Kasa installers: own repo, stable names, only that repo's downloads accepted", async () => {
   const { KASA_INSTALLERS, KASA_RELEASE_REPO } = await import("../src/lib/release-download.ts");
-  assert.equal(installerFor("mac-arm64", KASA_INSTALLERS), "SalonGo-Kasa-arm64.dmg");
+  assert.equal(installerFor("mac", KASA_INSTALLERS), "SalonGo-Kasa-mac.dmg");
+  assert.equal(installerFor("mac-x64", KASA_INSTALLERS), "SalonGo-Kasa-mac.dmg", "old Intel link → Universal file");
   assert.equal(installerFor("windows", KASA_INSTALLERS), "SalonGo-Kasa-Setup.exe");
-  assert.equal(installerFor("mac", KASA_INSTALLERS), undefined);
+  assert.equal(installerFor("mac-intel", KASA_INSTALLERS), undefined);
   const ok = `https://github.com/${KASA_RELEASE_REPO}/releases/download/v1.3.0/SalonGo-Kasa-arm64.dmg`;
   assert.ok(isReleaseDownloadUrl(ok, "SalonGo-Kasa-arm64.dmg", KASA_RELEASE_REPO));
   assert.ok(!isReleaseDownloadUrl(ok, "SalonGo-Kasa-arm64.dmg"), "SalonGo desktop repo must not accept Kasa assets");

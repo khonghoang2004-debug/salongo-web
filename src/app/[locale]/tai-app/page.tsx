@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { ArrowRight, Download, Globe } from "lucide-react";
+import { ArrowRight, Download, Globe, KeyRound } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { PageShell } from "@/components/PageShell";
 import { AppleIcon, WindowsIcon } from "@/components/site/BrandIcons";
@@ -43,7 +43,7 @@ function DownloadRow({ r }: { r: Row }) {
   );
 }
 
-/** Download hub: SalonGo (Mac, Windows, iPhone/iPad, web) and SalonGo Kasa (Mac Apple/Intel, Windows) on one page. */
+/** Download hub: SalonGo (Mac, Windows, iPhone/iPad, web) and SalonGo Kasa (Mac Universal, Windows) on one page. */
 export default async function DownloadsPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
@@ -59,8 +59,7 @@ export default async function DownloadsPage({ params }: Props) {
     { href: appLink(APP_URL, locale), icon: <Globe className={ico} strokeWidth={1.75} />, label: t("salongo.web"), note: t("salongo.webNote"), external: true },
   ];
   const kasa: Row[] = [
-    { href: KASA_DOWNLOAD.mac, icon: <AppleIcon className={ico} />, label: t("macArm"), note: t("macNote") },
-    { href: KASA_DOWNLOAD.macIntel, icon: <AppleIcon className="size-5 text-ink/60" />, label: t("macIntel"), note: t("macNote") },
+    { href: KASA_DOWNLOAD.mac, icon: <AppleIcon className={ico} />, label: t("mac"), note: t("kasaMacNote") },
     { href: KASA_DOWNLOAD.win, icon: <WindowsIcon className="size-[18px] text-ink" />, label: t("win"), note: t("winNote") },
   ];
 
@@ -138,6 +137,10 @@ export default async function DownloadsPage({ params }: Props) {
                 <DownloadRow key={r.href} r={r} />
               ))}
             </ul>
+            <p className="mt-3 flex items-start gap-2 rounded-2xl bg-[#F8EEF1] px-4 py-3 text-[14.5px] font-medium text-brand-800">
+              <KeyRound className="mt-0.5 size-4 shrink-0" aria-hidden />
+              {t("kasa.after")}
+            </p>
             <div className="mt-auto flex flex-wrap gap-x-6 gap-y-2 pt-6 text-[15px]">
               <Link href="/kasa" className="x-link inline-flex items-center gap-1">
                 {t("kasa.more")} <ArrowRight className="size-4" aria-hidden />

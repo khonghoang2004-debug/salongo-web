@@ -1,8 +1,8 @@
 import { NextResponse } from "next/server";
-import { KASA_INSTALLERS, KASA_RELEASE_REPO, installerFor, pickLatestInstaller } from "@/lib/release-download";
+import { KASA_INSTALLERS, KASA_LEGACY_INSTALLERS, KASA_RELEASE_REPO, installerFor, pickLatestInstaller } from "@/lib/release-download";
 
 /**
- * /api/download/kasa/mac-arm64 | mac-x64 | windows → 302 to the NEWEST SalonGo Kasa installer on the public release
+ * /api/download/kasa/mac (Universal; mac-arm64 / mac-x64 = old links, same file) | windows → 302 to the NEWEST SalonGo Kasa installer on the public release
  * repository (highest x.y.z, full or pre-release; drafts and beta tags skipped). The target is always a github.com
  * download of that repository (no open redirect). No release yet / GitHub unavailable → back to the Kasa download
  * page with ?soon=1 (never a GitHub 404 page). Cached 5 minutes.
@@ -24,7 +24,10 @@ export async function GET(req: Request, { params }: { params: Promise<{ os: stri
       signal: AbortSignal.timeout(5000),
     });
     if (!res.ok) throw new Error(`GitHub ${res.status}`);
-    const url = pickLatestInstaller(await res.json(), name, KASA_RELEASE_REPO);
+    const releases: unknown = await res.json();
+    const legacy = installerFor(os, KASA_LEGACY_INSTALLERS);
+    const url =
+      pickLatestInstaller(releases, name, KASA_RELEASE_REPO) ?? (legacy ? pickLatestInstaller(releases, legacy, KASA_RELEASE_REPO) : null);
     return NextResponse.redirect(url ?? soon, { status: 302, headers: url ? CACHE : { "Cache-Control": "public, max-age=60, s-maxage=60" } });
   } catch {
     return NextResponse.redirect(soon, { status: 302, headers: { "Cache-Control": "public, max-age=60, s-maxage=60" } });

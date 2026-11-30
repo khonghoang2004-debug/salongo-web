@@ -18,8 +18,7 @@
     "helpTitle": "S čím pomůžeme",
     "help1": "Nastavení salonu, služeb a účtů pro personál",
     "help2": "Certifikát EET z DIS+ a zapnutí EET",
-    "help3": "Dotazy k tarifům, fakturám a prodloužení",
-    "company": "Údaje o provozovateli"
+    "help3": "Dotazy k tarifům, fakturám a prodloužení"
   },
   "about": {
     "title": "O SalonGo",
@@ -32,8 +31,6 @@
     "promise1": "Data jsou uložena ve Frankfurtu (Německo), v EU, podle GDPR.",
     "promise2": "Když tarif skončí, vaše data zůstanou.",
     "promise3": "Podpora česky i vietnamsky, odpověď do 24 hodin.",
-    "promise4": "Ceny a obsah každého tarifu jsou jasně na webu.",
-    "who": "Provozovatel",
     "doTitle": "Co SalonGo udělá pro váš salon",
     "do1T": "Kalendář a online rezervace",
     "do1": "Klienti se objednají přes odkaz, personál vidí den v mobilu.",
@@ -56,7 +53,7 @@
     "fact5": "Aplikace má 6 jazyků: vietnamštinu, češtinu, slovenštinu, angličtinu, němčinu a francouzštinu.",
     "fact6": "Funguje v prohlížeči (telefon, iPad), na Macu a Windows.",
     "contactTitle": "Chcete s námi mluvit?",
-    "contactLead": "Zavolejte, napište nebo pošlete e-mail. Odpovíme do 24 hodin.",
+    "contactLead": "Zavolejte, napište nebo pošlete e-mail.",
     "contactCta": "Kontakt",
     "do6T": "SalonGo Kasa",
     "do6": "Jednorázová pokladna nainstalovaná v počítači salonu.",

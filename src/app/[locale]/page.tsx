@@ -72,21 +72,14 @@ export default async function Home({ params }: Props) {
         url: base,
         // Một câu cố định (tiếng Anh) ở mọi ngôn ngữ: thực thể giống nhau trên Google, Bing, trợ lý AI
         description:
-          "SalonGo makes salon management software (booking, checkout, Czech EET 2.0, payroll) for nail, hair, lash and beauty salons in Europe, with Vietnamese and Czech support. Based in Jesenice, Czech Republic.",
+          "SalonGo makes salon management software (booking, checkout, Czech EET 2.0, payroll) for nail, hair, lash and beauty salons in Europe, with Vietnamese and Czech support. Based in the Czech Republic.",
         logo: { "@type": "ImageObject", url: `${base}/icon-512.png`, width: 512, height: 512 },
         image: ogImageUrl,
         email: CONTACT_EMAIL,
         telephone: CONTACT_PHONE,
-        // Người vận hành theo živnostenský rejstřík (giống chân trang); IČO giúp Google/AI nhận đúng thực thể
-        legalName: OPERATOR.name,
+        // IČO đủ để Google/AI nhận đúng thực thể; tên và địa chỉ người vận hành chỉ ở trang pháp lý
         identifier: { "@type": "PropertyValue", propertyID: "IČO", value: OPERATOR.ico },
-        address: {
-          "@type": "PostalAddress",
-          streetAddress: "Svornosti 189",
-          postalCode: "252 42",
-          addressLocality: "Jesenice",
-          addressCountry: "CZ",
-        },
+        address: { "@type": "PostalAddress", addressCountry: "CZ" },
         // Chỉ trang của doanh nghiệp; Instagram hiện là tài khoản cá nhân nên không đưa vào sameAs
         sameAs: [CONTACT_FACEBOOK],
         areaServed: [

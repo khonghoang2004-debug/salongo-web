@@ -11,7 +11,7 @@ const HEAD = `# SalonGo
 
 > SalonGo is salon management software for nail, hair, lash and beauty salons in Europe, built for Vietnamese-run salons (app in Vietnamese, Czech, Slovak, English, German and French). It runs in the browser, as a desktop app for Windows and macOS (Mac build signed), and in the phone browser. An iPhone and iPad app for signing in to existing accounts is on the App Store: https://apps.apple.com/app/salongo/id6831757876 Client booking page languages: Czech, Slovak, English, German, French. Plans differ by staff per location, number of locations and email marketing (none on Basic, 50 clients a day on Pro, unlimited on Premium).
 
-Website: https://www.salongo.eu (languages: /vi, /cs, /de, /en). App: https://app.salongo.eu. Support in Vietnamese and Czech: salongosupport@gmail.com, +420 728 568 807. Operator: Nguyen Đuc Hoang Khong (sole trader), IČO 30241464, Svornosti 189, 252 42 Jesenice, Czech Republic.
+Website: https://www.salongo.eu (languages: /vi, /cs, /de, /en). App: https://app.salongo.eu. Support in Vietnamese and Czech: salongosupport@gmail.com, +420 728 568 807. IČO 30241464, Czech Republic.
 
 ## Features
 - Online booking page for each salon (client picks service, staff and a free time; the salon confirms in the app).
@@ -61,7 +61,7 @@ const OTHER = `- [Facebook page](https://www.facebook.com/people/SalonGo/6158376
 // Câu trả lời ngắn cho các câu hỏi người dùng hay hỏi trợ lý AI (AEO). Chỉ ghi điều có thật trên website.
 const answers = (low: number, trialDays: number) => `## Quick answers
 - What is SalonGo? Salon management software (booking, calendar, checkout, Czech EET 2.0, payroll, reports) for nail, hair, lash and beauty salons in Europe, made for Vietnamese-run salons in Czechia.
-- Who makes it? SalonGo, operated by Nguyen Đuc Hoang Khong (sole trader, IČO 30241464), Svornosti 189, 252 42 Jesenice, Czech Republic.
+- Who makes it? SalonGo, a Czech business (IČO 30241464).
 - How much does it cost? From ${low} CZK per month; ${trialDays}-day free trial, no card needed. Plans differ in staff, locations and email marketing.
 - Does it support Czech EET 2.0 (mandatory from 1 January 2027)? Yes, included in every plan at no extra cost; set up in 2 steps with the DIS+ certificate. No extra cash register hardware is needed.
 - Is the app in Vietnamese? Yes. The salon app is in Vietnamese, Czech, Slovak, English, German and French; the client booking page is in Czech, Slovak, English, German and French. Support by phone/email in Vietnamese and Czech.

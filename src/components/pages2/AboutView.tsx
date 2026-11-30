@@ -1,8 +1,6 @@
-import { getTranslations, getLocale } from "next-intl/server";
-import { ArrowRight, Building2, CalendarDays, Check, Globe, Printer, Receipt, ShieldCheck, Users, Wallet, type LucideIcon } from "lucide-react";
+import { getTranslations } from "next-intl/server";
+import { ArrowRight, CalendarDays, Check, Globe, Printer, Receipt, ShieldCheck, Users, Wallet, type LucideIcon } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import { OPERATOR } from "@/lib/legal";
-import { getLegalPack } from "@/content/legal";
 
 const DOES: { k: "do1" | "do2" | "do3" | "do4" | "do5" | "do6" | "do7"; Icon: LucideIcon; href?: "/eet-2-0" | "/kasa" | "/website" }[] = [
   { k: "do1", Icon: CalendarDays },
@@ -14,13 +12,11 @@ const DOES: { k: "do1" | "do2" | "do3" | "do4" | "do5" | "do6" | "do7"; Icon: Lu
   { k: "do7", Icon: Globe, href: "/website" },
 ];
 const FOR = ["for1", "for2", "for3", "for4", "for5"] as const;
-const FACTS = ["fact5", "fact6", "promise1", "promise2", "promise3", "promise4"] as const;
+const FACTS = ["fact5", "fact6", "promise1", "promise2", "promise3"] as const;
 
 /** Về SalonGo: ngắn, gọn trên điện thoại. Chỉ ghi điều có thật (không số khách, không giải thưởng). */
 export async function AboutView() {
   const t = await getTranslations("pages2.about");
-  const locale = await getLocale();
-  const { ui } = getLegalPack(locale);
   const h2 = "x-title text-ink";
   return (
     <>
@@ -105,8 +101,8 @@ export async function AboutView() {
             ))}
           </ul>
 
-          {/* Liên hệ + người vận hành */}
-          <div className="mt-3 grid gap-3 sm:grid-cols-2">
+          {/* Liên hệ */}
+          <div className="mt-3">
             <div className="flex flex-col justify-between gap-4 rounded-2xl bg-brand-800 p-5 text-white sm:flex-row sm:items-center">
               <div>
                 <p className="text-[16px] font-semibold">{t("contactTitle")}</p>
@@ -115,17 +111,6 @@ export async function AboutView() {
               <Link href="/lien-he" className="x-btn-onDark !min-h-11 shrink-0 !px-5 text-[15px]">
                 {t("contactCta")}
               </Link>
-            </div>
-            <div className="rounded-2xl p-5 ring-1 ring-line">
-              <p className="flex items-center gap-2 text-[14px] text-muted">
-                <Building2 className="size-4 text-brand-700" aria-hidden />
-                {t("who")}
-              </p>
-              <p className="mt-1.5 text-[15px] leading-snug text-ink/85">
-                {OPERATOR.name}
-                {OPERATOR.ico ? ` · ${ui.ico} ${OPERATOR.ico}` : ""}
-                {OPERATOR.address ? <span className="block">{OPERATOR.address}</span> : null}
-              </p>
             </div>
           </div>
         </div>

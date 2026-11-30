@@ -35,7 +35,7 @@ import { DOWNLOAD_LINKS, LOGIN_URL, SIGNUP_URL, appLink, renewLink } from "@/lib
 
 const LocaleSwitcher = dynamic(() => import("../LocaleSwitcher").then((m) => m.LocaleSwitcher), {
   ssr: false,
-  loading: () => <div className="h-11 w-[76px] shrink-0 rounded-[10px] border border-line" />,
+  loading: () => <div className="h-10 w-[60px] shrink-0 rounded-full border border-line xl:h-11 xl:w-[76px]" />,
 });
 
 type Item = { key: string; href: string; icon: LucideIcon };
@@ -116,7 +116,7 @@ export function SiteNav() {
   const [open, setOpen] = useState(false);
   const [mounted, setMounted] = useState(false);
   const [panel, setPanel] = useState<Group["key"] | null>(null);
-  const [mobileGroup, setMobileGroup] = useState<Group["key"] | null>("product");
+  const [mobileGroup, setMobileGroup] = useState<Group["key"] | null>(null);
   const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const navRef = useRef<HTMLDivElement>(null);
 
@@ -209,23 +209,26 @@ export function SiteNav() {
               </ul>
             </nav>
 
-            <div className="ml-auto flex items-center gap-1.5 sm:gap-2">
+            <div className="ml-auto flex items-center gap-0.5 min-[380px]:gap-1.5 sm:gap-2">
               <a href={appLink(LOGIN_URL, locale)} className="hidden h-10 items-center whitespace-nowrap rounded-[10px] px-3 text-[15px] text-ink/70 transition-colors hover:text-ink md:inline-flex">
                 {t("nav.login")}
               </a>
               <div className="hidden xl:block">
                 <LocaleSwitcher compact />
               </div>
-              <a href={signup} className="x-btn-primary !min-h-10 !px-4 text-[14px] sm:!min-h-11 sm:!px-5 sm:text-[15px]">
+              <div className="xl:hidden">
+                <LocaleSwitcher tight />
+              </div>
+              <a href={signup} className="x-btn-primary !min-h-10 !px-2.5 text-[13px] max-[359px]:!hidden min-[380px]:!px-4 min-[380px]:text-[14px] sm:!min-h-11 sm:!px-5 sm:text-[15px]">
                 <span className="sm:hidden">{t("nav.ctaShort")}</span>
                 <span className="hidden sm:inline">{t("nav.cta")}</span>
               </a>
               <button
                 type="button"
-                onClick={() => setOpen(true)}
+                onClick={() => { setMobileGroup(null); setOpen(true); }}
                 aria-expanded={open}
                 aria-controls="site-menu"
-                className="-mr-2 inline-flex size-11 items-center justify-center rounded-[10px] text-ink xl:hidden"
+                className="-mr-1 inline-flex size-11 items-center justify-center rounded-[10px] text-ink min-[380px]:-mr-2 xl:hidden"
               >
                 <Menu className="size-6" strokeWidth={1.75} aria-hidden />
                 <span className="sr-only">{t("nav.menu")}</span>
@@ -289,8 +292,7 @@ export function SiteNav() {
                 <MobileGroup g={GROUPS[3]} />
               </ul>
 
-              <div className="mt-6 flex items-center justify-between gap-3">
-                <LocaleSwitcher tight />
+              <div className="mt-6 flex items-center gap-3">
                 <a href={renewLink(locale)} className="inline-flex h-11 items-center gap-2 rounded-[10px] border border-line px-4 text-[14px] font-medium text-ink">
                   <CalendarSync className="size-4 text-brand-700" aria-hidden />
                   {t("nav.renew")}

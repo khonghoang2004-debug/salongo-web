@@ -280,9 +280,9 @@
     "websiteTitle": "SalonGo Web Studio – Website für Ihren Salon ab {price}",
     "websiteDesc": "SalonGo Web Studio erstellt Websites für Friseur, Nagelstudio, Spa und Barbershop: bis zu {pages} Seiten, mobil optimiert, ab {price} einmalig. 35+ Demos.",
     "deskTitle": "Tarif Stuhl: Kasse und EET für Stuhlmieter",
-    "deskDesc": "Sie mieten einen Stuhl oder Tisch im Salon und haben eine eigene IČO? Tarif Stuhl für {priceDesk} CZK im Monat: Kasse, Belege, Umsatz und EET 2.0 mit Ihrem eigenen Zertifikat, ohne Termine.",
+    "deskDesc": "Sie mieten einen Stuhl im Salon und haben eine eigene IČO? Tarif Stuhl, {priceDesk} CZK im Monat: Kasse, Belege, Umsatz und EET 2.0 mit eigenem Zertifikat.",
     "eetTitle": "EET 2.0 in Tschechien für Salons ab 2027",
-    "eetDesc": "Die EET 2.0 ist in Tschechien ab 1.1.2027 Pflicht: wen sie betrifft, was vorzubereiten ist, wie Sie das DIS+-Zertifikat bekommen und EET in SalonGo in 2 Schritten einschalten."
+    "eetDesc": "EET 2.0 ist in Tschechien ab 1.1.2027 Pflicht: wen sie betrifft, was vorzubereiten ist, wie Sie das DIS+-Zertifikat bekommen und EET in SalonGo einschalten."
   },
   "hero": {
     "trialNote": "{days} Tage kostenlos · Keine Kreditkarte",
@@ -1486,12 +1486,10 @@
       "guide": "Ratgeber Salon-Software",
       "solutions": "Lösungen nach Salontyp",
       "support": "Antwort innerhalb von 24 Stunden, auf Tschechisch, Vietnamesisch oder Englisch.",
-      "operator": "Betreiber",
-      "rights": "Alle Rechte vorbehalten.",
       "studio": "Web Studio",
       "resources": "Ressourcen",
       "account": "Konto",
-      "gdpr": "DSGVO-konform · Support auf Vietnamesisch und Tschechisch"
+      "gdpr": "DSGVO-konform"
     },
     "menu": {
       "groups": {
@@ -1600,8 +1598,7 @@
       "helpTitle": "Wobei wir helfen",
       "help1": "Salon, Leistungen und Konten fürs Team einrichten",
       "help2": "EET-Zertifikat aus DIS+ holen und EET einschalten",
-      "help3": "Fragen zu Tarifen, Rechnungen und Verlängerung",
-      "company": "Angaben zum Betreiber"
+      "help3": "Fragen zu Tarifen, Rechnungen und Verlängerung"
     },
     "about": {
       "title": "Über SalonGo",
@@ -1614,8 +1611,6 @@
       "promise1": "Die Daten liegen in Frankfurt (Deutschland), in der EU, nach DSGVO.",
       "promise2": "Endet der Tarif, bleiben Ihre Daten erhalten.",
       "promise3": "Support auf Tschechisch und Vietnamesisch, Antwort innerhalb von 24 Stunden.",
-      "promise4": "Preise und Leistungen jedes Tarifs stehen auf der Website.",
-      "who": "Betreiber",
       "doTitle": "Was SalonGo für Ihren Salon erledigt",
       "do1T": "Termine & Online-Buchung",
       "do1": "Kunden buchen per Link, das Team sieht den Tag auf dem Handy.",
@@ -1638,7 +1633,7 @@
       "fact5": "Die App spricht 6 Sprachen: Vietnamesisch, Tschechisch, Slowakisch, Englisch, Deutsch, Französisch.",
       "fact6": "Läuft im Browser (Handy, iPad) sowie auf Mac und Windows.",
       "contactTitle": "Lieber direkt sprechen?",
-      "contactLead": "Anrufen, schreiben oder mailen. Antwort innerhalb von 24 Stunden.",
+      "contactLead": "Rufen Sie an, schreiben Sie oder senden Sie eine E-Mail.",
       "contactCta": "Kontakt",
       "do6T": "SalonGo Kasa",
       "do6": "Kassensoftware zum Einmalpreis, installiert auf dem Salon-Computer.",

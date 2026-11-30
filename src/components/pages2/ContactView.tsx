@@ -1,16 +1,12 @@
-import { getTranslations, getLocale } from "next-intl/server";
-import { ArrowUpRight, Building2, Check, Facebook, Mail, MessageCircle, Phone, type LucideIcon } from "lucide-react";
+import { getTranslations } from "next-intl/server";
+import { ArrowUpRight, Check, Facebook, Mail, MessageCircle, Phone, type LucideIcon } from "lucide-react";
 import { CONTACT_EMAIL, CONTACT_FACEBOOK, CONTACT_PHONE, CONTACT_WHATSAPP } from "@/lib/contact";
-import { OPERATOR } from "@/lib/legal";
-import { getLegalPack } from "@/content/legal";
 
 type Row = { label: string; value: string; href: string; action: string; ext: boolean; Icon: LucideIcon };
 
 /** Trang Liên hệ: mỗi cách liên hệ là một thẻ bấm được (icon, nhãn, giá trị), gọn trên điện thoại. */
 export async function ContactView() {
   const t = await getTranslations("pages2.contact");
-  const locale = await getLocale();
-  const { ui } = getLegalPack(locale);
   const rows: Row[] = [
     { label: t("phone"), value: CONTACT_PHONE, href: `tel:${CONTACT_PHONE.replace(/\s/g, "")}`, action: t("call"), ext: false, Icon: Phone },
     { label: t("whatsapp"), value: CONTACT_PHONE, href: CONTACT_WHATSAPP, action: t("write"), ext: true, Icon: MessageCircle },
@@ -28,7 +24,7 @@ export async function ContactView() {
 
       <section className="bg-white pb-10 lg:pb-16">
         <div className="x-wrap grid gap-8 lg:grid-cols-12 lg:gap-12 [&>*]:min-w-0">
-          <ul className="grid gap-3 lg:col-span-7 lg:self-start">
+          <ul className="grid grid-cols-[minmax(0,1fr)] gap-3 lg:col-span-7 lg:self-start">
             {rows.map(({ label, value, href, action, ext, Icon }) => (
               <li key={label}>
                 <a
@@ -50,7 +46,7 @@ export async function ContactView() {
             ))}
           </ul>
 
-          <div className="grid gap-3 sm:grid-cols-2 lg:col-span-5 lg:grid-cols-1">
+          <div className="grid gap-3 lg:col-span-5">
             <div className="rounded-2xl px-4 py-4 ring-1 ring-line sm:px-5">
               <h2 className="text-[16px] font-semibold text-ink">{t("helpTitle")}</h2>
               <ul className="mt-3 space-y-2">
@@ -61,17 +57,6 @@ export async function ContactView() {
                   </li>
                 ))}
               </ul>
-            </div>
-            <div className="rounded-2xl px-4 py-4 ring-1 ring-line sm:px-5">
-              <h2 className="flex items-center gap-2 text-[16px] font-semibold text-ink">
-                <Building2 className="size-4 text-brand-700" aria-hidden />
-                {t("company")}
-              </h2>
-              <dl className="mt-3 space-y-1 text-[15px] leading-snug text-ink/80">
-                <div><dt className="sr-only">{ui.operatorName}</dt><dd>{OPERATOR.name}</dd></div>
-                {OPERATOR.ico && <div className="flex gap-2"><dt className="text-muted">{ui.ico}</dt><dd>{OPERATOR.ico}</dd></div>}
-                {OPERATOR.address && <div><dt className="sr-only">{ui.address}</dt><dd>{OPERATOR.address}</dd></div>}
-              </dl>
             </div>
           </div>
         </div>

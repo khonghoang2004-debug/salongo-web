@@ -104,7 +104,7 @@ export async function SiteFooter() {
             <ShieldCheck className="size-4 shrink-0 text-[#9BD3B4]" aria-hidden />
             {t("footer.gdpr")}
           </p>
-          <DownloadBadges tone="dark" labels={{ mac: t("nav.mac"), win: t("nav.windows"), ios: t("nav.appStoreShort") }} />
+          <DownloadBadges tone="dark" compact labels={{ mac: t("nav.mac"), win: t("nav.windows"), ios: t("nav.appStoreShort") }} />
         </div>
 
         <div className="mt-6 text-[14px] leading-relaxed text-white/45">
@@ -117,12 +117,10 @@ export async function SiteFooter() {
               </li>
             ))}
           </ul>
-          {/* Thông tin người bán bắt buộc (§ 435 OZ), lấy từ src/lib/legal.ts */}
+          {/* Tên + sídlo người bán (§ 435 OZ) nằm ở các trang pháp lý; footer chỉ giữ IČO cho gọn */}
           <p className="mt-3">
-            © {new Date().getFullYear()} {siteConfig.name}. {t("footer.rights")} {t("footer.operator")}: {OPERATOR.name}
-            {OPERATOR.ico ? `, ${legal.ui.ico} ${OPERATOR.ico}` : ""}
-            {OPERATOR.address ? `, ${OPERATOR.address}` : ""}
-            {OPERATOR.vatId ? `, ${legal.ui.vatId} ${OPERATOR.vatId}` : OPERATOR.vatPayer === false ? `. ${legal.ui.notVatPayer}.` : "."}
+            © {new Date().getFullYear()} {siteConfig.name}
+            {OPERATOR.ico ? ` · ${legal.ui.ico} ${OPERATOR.ico}` : ""}
           </p>
         </div>
       </div>

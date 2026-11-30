@@ -1486,12 +1486,10 @@
       "guide": "Cẩm nang phần mềm salon",
       "solutions": "Giải pháp theo loại tiệm",
       "support": "Trả lời trong 24 giờ, bằng tiếng Việt hoặc tiếng Séc.",
-      "operator": "Vận hành bởi",
-      "rights": "Bảo lưu mọi quyền.",
       "studio": "Web Studio",
       "resources": "Tài nguyên",
       "account": "Tài khoản",
-      "gdpr": "Tuân thủ GDPR · Hỗ trợ tiếng Việt và tiếng Séc"
+      "gdpr": "Tuân thủ GDPR"
     },
     "menu": {
       "groups": {
@@ -1600,8 +1598,7 @@
       "helpTitle": "Chúng tôi giúp được gì",
       "help1": "Cài đặt tiệm, dịch vụ và tài khoản thợ",
       "help2": "Lấy chứng chỉ EET từ DIS+ và bật EET",
-      "help3": "Câu hỏi về gói, hoá đơn và gia hạn",
-      "company": "Thông tin doanh nghiệp"
+      "help3": "Câu hỏi về gói, hoá đơn và gia hạn"
     },
     "about": {
       "title": "Về SalonGo",
@@ -1614,8 +1611,6 @@
       "promise1": "Dữ liệu lưu ở Frankfurt (Đức), trong Liên minh châu Âu, theo GDPR.",
       "promise2": "Hết hạn gói, dữ liệu vẫn được giữ nguyên.",
       "promise3": "Hỗ trợ bằng tiếng Việt và tiếng Séc, trả lời trong 24 giờ.",
-      "promise4": "Giá và quyền lợi từng gói ghi rõ trên web.",
-      "who": "Người vận hành",
       "doTitle": "SalonGo làm gì cho tiệm",
       "do1T": "Lịch hẹn & đặt lịch online",
       "do1": "Khách tự đặt qua link, thợ xem lịch trên điện thoại.",
@@ -1638,7 +1633,7 @@
       "fact5": "App có 6 ngôn ngữ: Việt, Séc, Slovakia, Anh, Đức, Pháp.",
       "fact6": "Dùng trên trình duyệt (điện thoại, iPad), Mac và Windows.",
       "contactTitle": "Cần nói chuyện trực tiếp?",
-      "contactLead": "Gọi, nhắn hoặc gửi email, trả lời trong 24 giờ.",
+      "contactLead": "Gọi, nhắn tin hoặc gửi email cho chúng tôi.",
       "contactCta": "Liên hệ",
       "do6T": "SalonGo Kasa",
       "do6": "Phần mềm tính tiền trả một lần, cài trên máy tính của tiệm.",

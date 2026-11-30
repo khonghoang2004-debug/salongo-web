@@ -97,7 +97,7 @@ export function LocaleSwitcher({ compact = false, up = false, tight = false }: {
 
   if (!mounted) {
     return (
-      <div className={`shrink-0 animate-pulse rounded-full border border-line bg-nude ${tight ? "h-10 w-[60px]" : compact ? "h-11 w-[76px]" : "h-11 w-[150px]"}`} />
+      <div className={`shrink-0 animate-pulse rounded-full border border-line bg-nude ${tight ? "h-10 w-[56px] min-[380px]:w-[60px]" : compact ? "h-11 w-[76px]" : "h-11 w-[150px]"}`} />
     );
   }
 
@@ -106,7 +106,7 @@ export function LocaleSwitcher({ compact = false, up = false, tight = false }: {
       <button
         type="button"
         onClick={() => setOpen(!open)}
-        className={`flex items-center rounded-full border border-line bg-white text-sm font-medium text-ink/80 transition-colors hover:border-ink ${tight ? "h-10 gap-1.5 px-2.5" : "h-11 gap-2 px-3.5"}`}
+        className={`flex items-center rounded-full border border-line bg-white text-sm font-medium text-ink/80 transition-colors hover:border-ink ${tight ? "h-10 gap-1 px-2 min-[380px]:gap-1.5 min-[380px]:px-2.5" : "h-11 gap-2 px-3.5"}`}
         aria-expanded={open}
         aria-haspopup="listbox"
         aria-label="Select language"

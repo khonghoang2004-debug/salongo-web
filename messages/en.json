@@ -280,9 +280,9 @@
     "websiteTitle": "SalonGo Web Studio – salon website design from {price}",
     "websiteDesc": "SalonGo Web Studio designs websites for hair, nail, spa and barber salons: up to {pages} pages, mobile-friendly, from {price} one-time. See 35+ demos.",
     "deskTitle": "Chair plan: checkout and EET for chair renters",
-    "deskDesc": "Renting a chair or desk in a salon with your own IČO? The Chair plan for {priceDesk} CZK a month: checkout, receipts, revenue and EET 2.0 with your own certificate, no appointments.",
+    "deskDesc": "Renting a chair in a salon with your own IČO? The Chair plan, {priceDesk} CZK a month: checkout, receipts, revenue and EET 2.0 with your own certificate.",
     "eetTitle": "Czech EET 2.0 for salons: what to do by 1 Jan 2027",
-    "eetDesc": "EET 2.0 is mandatory in Czechia from 1 January 2027: who it applies to, what to prepare, how to get the DIS+ certificate and how to switch EET on in SalonGo in 2 steps."
+    "eetDesc": "EET 2.0 is mandatory in Czechia from 1 January 2027: who it applies to, what to prepare, how to get the DIS+ certificate and switch EET on in SalonGo."
   },
   "hero": {
     "trialNote": "{days} days free · No card required",
@@ -1486,12 +1486,10 @@
       "guide": "Salon software guide",
       "solutions": "Solutions by salon type",
       "support": "We reply within 24 hours, in Czech, Vietnamese or English.",
-      "operator": "Operated by",
-      "rights": "All rights reserved.",
       "studio": "Web Studio",
       "resources": "Resources",
       "account": "Account",
-      "gdpr": "GDPR compliant · Support in Vietnamese and Czech"
+      "gdpr": "GDPR compliant"
     },
     "menu": {
       "groups": {
@@ -1600,8 +1598,7 @@
       "helpTitle": "What we help with",
       "help1": "Setting up your salon, services and staff accounts",
       "help2": "Getting the EET certificate from DIS+ and switching EET on",
-      "help3": "Questions about plans, invoices and renewal",
-      "company": "Company details"
+      "help3": "Questions about plans, invoices and renewal"
     },
     "about": {
       "title": "About SalonGo",
@@ -1614,8 +1611,6 @@
       "promise1": "Data is stored in Frankfurt (Germany), inside the EU, under GDPR.",
       "promise2": "When a plan ends, your data stays.",
       "promise3": "Support in Czech and Vietnamese, replies within 24 hours.",
-      "promise4": "Prices and what each plan includes are on the website.",
-      "who": "Operator",
       "doTitle": "What SalonGo does for your salon",
       "do1T": "Appointments & online booking",
       "do1": "Clients book through a link; staff see the day on their phone.",
@@ -1638,7 +1633,7 @@
       "fact5": "The app speaks 6 languages: Vietnamese, Czech, Slovak, English, German, French.",
       "fact6": "Works in the browser (phone, iPad) and on Mac and Windows.",
       "contactTitle": "Want to talk to us?",
-      "contactLead": "Call, message or e-mail us. We reply within 24 hours.",
+      "contactLead": "Call, message or email us.",
       "contactCta": "Contact",
       "do6T": "SalonGo Kasa",
       "do6": "One-time checkout software installed on the salon's computer.",

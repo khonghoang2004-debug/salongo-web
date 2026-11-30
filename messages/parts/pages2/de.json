@@ -18,8 +18,7 @@
     "helpTitle": "Wobei wir helfen",
     "help1": "Salon, Leistungen und Konten fürs Team einrichten",
     "help2": "EET-Zertifikat aus DIS+ holen und EET einschalten",
-    "help3": "Fragen zu Tarifen, Rechnungen und Verlängerung",
-    "company": "Angaben zum Betreiber"
+    "help3": "Fragen zu Tarifen, Rechnungen und Verlängerung"
   },
   "about": {
     "title": "Über SalonGo",
@@ -32,8 +31,6 @@
     "promise1": "Die Daten liegen in Frankfurt (Deutschland), in der EU, nach DSGVO.",
     "promise2": "Endet der Tarif, bleiben Ihre Daten erhalten.",
     "promise3": "Support auf Tschechisch und Vietnamesisch, Antwort innerhalb von 24 Stunden.",
-    "promise4": "Preise und Leistungen jedes Tarifs stehen auf der Website.",
-    "who": "Betreiber",
     "doTitle": "Was SalonGo für Ihren Salon erledigt",
     "do1T": "Termine & Online-Buchung",
     "do1": "Kunden buchen per Link, das Team sieht den Tag auf dem Handy.",
@@ -56,7 +53,7 @@
     "fact5": "Die App spricht 6 Sprachen: Vietnamesisch, Tschechisch, Slowakisch, Englisch, Deutsch, Französisch.",
     "fact6": "Läuft im Browser (Handy, iPad) sowie auf Mac und Windows.",
     "contactTitle": "Lieber direkt sprechen?",
-    "contactLead": "Anrufen, schreiben oder mailen. Antwort innerhalb von 24 Stunden.",
+    "contactLead": "Rufen Sie an, schreiben Sie oder senden Sie eine E-Mail.",
     "contactCta": "Kontakt",
     "do6T": "SalonGo Kasa",
     "do6": "Kassensoftware zum Einmalpreis, installiert auf dem Salon-Computer.",

@@ -136,7 +136,7 @@
     "soon": "Bản cài đang được cập nhật. Bạn nhắn SalonGo, chúng tôi gửi link tải ngay.",
     "s4": "Mở Kasa, nhập mã kích hoạt và đặt mã PIN. Tên tiệm, IČO điền sau cũng được.",
     "afterTitle": "Tải xong, hãy liên hệ SalonGo để nhận mã kích hoạt",
-    "afterText": "Mã có dạng KASA-XXXX-XXXX-XXXX-XXXX, mỗi mã dùng cho 1 máy. Gọi hoặc nhắn cho chúng tôi, mình gửi mã và giúp bạn cài luôn.",
+    "afterText": "Mã có dạng KASA-XXXX-XXXX-XXXX-XXXX, mỗi mã cho 1 máy. Gọi hoặc nhắn SalonGo, chúng tôi gửi mã và giúp bạn cài.",
     "call": "Gọi",
     "whatsapp": "WhatsApp",
     "facebook": "Facebook"
@@ -157,7 +157,7 @@
   "what": {
     "eyebrow": "Kasa là gì",
     "title": "Một máy tính tiền,|nằm trong máy tính của tiệm.",
-    "lead": "Kasa là phần mềm tính tiền bạn cài vào máy tính Windows hoặc Mac ở quầy. Nó làm việc của một máy POS: tính tiền, in bill, gửi EET và ghi sổ thu chi.",
+    "lead": "Phần mềm tính tiền cài trên máy tính Windows hoặc Mac ở quầy: tính tiền, in bill, gửi EET và ghi thu chi.",
     "c1t": "Mua một lần, dùng lâu dài",
     "c1d": "Trả {price} một lần cho một máy tính. Không có phí tháng, không phải gia hạn.",
     "c2t": "Chạy ngay trên máy của tiệm",
@@ -195,7 +195,7 @@
   "guide": {
     "eyebrow": "Hướng dẫn cài đặt",
     "title": "Cài Kasa từng bước,|không cần biết máy tính.",
-    "lead": "Làm theo 5 bước dưới đây, khoảng 10 phút là tính tiền được. Bị kẹt ở bước nào, gọi SalonGo, chúng tôi làm cùng bạn qua điện thoại.",
+    "lead": "5 bước, khoảng 10 phút. Kẹt ở bước nào, gọi SalonGo, chúng tôi làm cùng bạn.",
     "note": "Hình minh hoạ, màn hình thật có thể khác một chút.",
     "s1t": "Tải bản cài",
     "s1d": "Vào trang Tải Kasa và chọn Windows hoặc Mac. Bản Mac dùng chung cho mọi máy Mac (Apple M1–M4 và Intel).",
@@ -230,7 +230,7 @@
   },
   "pricing": {
     "title": "Trả một lần,|không phí tháng.",
-    "lead": "Một máy tính cho một tiệm. Mã kích hoạt đã gồm 1 IČO. Tiệm có thợ tự đứng IČO riêng thì mở thêm IČO trên cùng máy, mỗi IČO có hoá đơn, EET và sổ sách riêng.",
+    "lead": "Một mã cho một máy tính, đã gồm 1 IČO. Thợ có IČO riêng thì thêm IČO trên cùng máy.",
     "mainLabel": "Mã kích hoạt Kasa",
     "once": "Trả một lần, dùng mãi",
     "m1": "1 máy tính, 1 IČO",
@@ -239,7 +239,7 @@
     "m4": "Chạy cả khi mất mạng",
     "extraLabel": "Thêm IČO trên cùng máy",
     "perIco": "/ IČO",
-    "extraText": "Cho thợ tự đứng IČO hoặc người thuê chỗ trong tiệm. Mỗi người đăng nhập bằng PIN riêng, hoá đơn in tên tiệm và tên người giữ IČO. Mở thêm bất cứ lúc nào.",
+    "extraText": "Cho thợ hoặc người thuê chỗ có IČO riêng. Mỗi người một mã PIN, hoá đơn và sổ sách riêng.",
     "packsTitle": "Gói cho tiệm nhiều thợ",
     "packsLead": "Giá trọn gói gồm mã kích hoạt và các IČO thêm. Càng nhiều IČO, giá mỗi IČO càng rẻ.",
     "pack": "Tiệm {count} IČO",

@@ -157,7 +157,7 @@
   "what": {
     "eyebrow": "What is Kasa",
     "title": "A till that lives|on the salon's computer.",
-    "lead": "Kasa is checkout software you install on the Windows PC or Mac at your front desk. It does the job of a POS terminal: takes payments, prints receipts, sends EET and keeps your income and expenses.",
+    "lead": "Checkout software for the Windows PC or Mac at your front desk: takes payments, prints receipts, sends EET and keeps income and expenses.",
     "c1t": "Buy once, keep it",
     "c1d": "Pay {price} once per computer. No monthly fee and nothing to renew.",
     "c2t": "Runs on your own computer",
@@ -195,7 +195,7 @@
   "guide": {
     "eyebrow": "Install guide",
     "title": "Install Kasa step by step,|no tech skills needed.",
-    "lead": "Follow these 5 steps and you can take payments in about 10 minutes. Stuck anywhere? Call SalonGo and we'll do it with you on the phone.",
+    "lead": "5 steps, about 10 minutes. Stuck? Call SalonGo and we'll do it with you.",
     "note": "Illustrations. The real screens may look slightly different.",
     "s1t": "Download the installer",
     "s1d": "On the Download Kasa page, pick Windows or Mac. The Mac version works on every Mac (Apple M1–M4 and Intel).",
@@ -230,7 +230,7 @@
   },
   "pricing": {
     "title": "Pay once,|no monthly fee.",
-    "lead": "One computer for one shop. The activation code includes 1 IČO. If people in your shop work under their own IČO, add more IČO on the same computer, each with its own receipts, EET and books.",
+    "lead": "One code for one computer, including 1 IČO. People working under their own IČO can be added on the same computer.",
     "mainLabel": "Kasa activation code",
     "once": "One-time, yours for good",
     "m1": "1 computer, 1 IČO",
@@ -239,7 +239,7 @@
     "m4": "Works offline",
     "extraLabel": "Extra IČO on the same computer",
     "perIco": "/ IČO",
-    "extraText": "For self-employed technicians or desk renters in your shop. Everyone signs in with their own PIN; receipts show the shop name and the IČO holder. Add more any time.",
+    "extraText": "For technicians or desk renters with their own IČO. Each gets their own PIN, receipts and books.",
     "packsTitle": "Bundles for shops with many technicians",
     "packsLead": "Bundle prices include the activation code and the extra IČO. The more IČO, the lower the price per IČO.",
     "pack": "Shop with {count} IČO",

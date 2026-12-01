@@ -157,7 +157,7 @@
   "what": {
     "eyebrow": "Was ist Kasa",
     "title": "Eine Kasse, die auf dem|Salon-Computer läuft.",
-    "lead": "Kasa ist Kassensoftware, die Sie auf dem Windows-PC oder Mac am Empfang installieren. Sie erledigt die Arbeit eines Kassenterminals: kassieren, Belege drucken, EET senden und Einnahmen und Ausgaben führen.",
+    "lead": "Kassensoftware für den Windows-PC oder Mac am Empfang: kassieren, Belege drucken, EET senden, Einnahmen und Ausgaben führen.",
     "c1t": "Einmal kaufen, behalten",
     "c1d": "Sie zahlen einmalig {price} pro Computer. Keine Monatsgebühr, nichts zu verlängern.",
     "c2t": "Läuft auf Ihrem Computer",
@@ -195,7 +195,7 @@
   "guide": {
     "eyebrow": "Installationsanleitung",
     "title": "Kasa Schritt für Schritt installieren,|ganz ohne Technikwissen.",
-    "lead": "Mit diesen 5 Schritten kassieren Sie nach etwa 10 Minuten. Hängen Sie irgendwo fest? Rufen Sie SalonGo an, wir machen es gemeinsam am Telefon.",
+    "lead": "5 Schritte, etwa 10 Minuten. Hängen Sie fest? Rufen Sie SalonGo an, wir machen es gemeinsam.",
     "note": "Illustrationen. Die echten Bildschirme können leicht abweichen.",
     "s1t": "Installationsprogramm laden",
     "s1d": "Auf der Seite Kasa herunterladen wählen Sie Windows oder Mac. Die Mac-Version läuft auf jedem Mac (Apple M1–M4 und Intel).",
@@ -230,7 +230,7 @@
   },
   "pricing": {
     "title": "Einmal zahlen,|keine Monatsgebühr.",
-    "lead": "Ein Computer für ein Geschäft. Der Aktivierungscode enthält 1 IČO. Arbeiten bei Ihnen Selbstständige mit eigener IČO, fügen Sie weitere IČO auf demselben Computer hinzu – jede mit eigenen Belegen, EET und Büchern.",
+    "lead": "Ein Code für einen Computer, inklusive 1 IČO. Selbstständige mit eigener IČO fügen Sie auf demselben Computer hinzu.",
     "mainLabel": "Kasa Aktivierungscode",
     "once": "Einmalig, dauerhaft",
     "m1": "1 Computer, 1 IČO",
@@ -239,7 +239,7 @@
     "m4": "Funktioniert auch offline",
     "extraLabel": "Weitere IČO auf demselben Computer",
     "perIco": "/ IČO",
-    "extraText": "Für selbstständige Nageldesignerinnen oder Platzmieter im Salon. Jede Person meldet sich mit eigener PIN an; auf dem Beleg stehen Geschäftsname und IČO-Inhaber. Jederzeit erweiterbar.",
+    "extraText": "Für Selbstständige oder Platzmieter mit eigener IČO. Jede Person hat eigene PIN, Belege und Bücher.",
     "packsTitle": "Pakete für Salons mit vielen Mitarbeitern",
     "packsLead": "Paketpreise enthalten Aktivierungscode und weitere IČO. Je mehr IČO, desto günstiger pro IČO.",
     "pack": "Salon mit {count} IČO",

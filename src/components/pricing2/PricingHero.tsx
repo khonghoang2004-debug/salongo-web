@@ -18,7 +18,7 @@ export async function PricingHero() {
   return (
     <section className="relative isolate overflow-hidden bg-[#0B0B0C] pb-2 pt-10 text-white lg:pt-16" aria-labelledby="pricing-title">
       {/* Đen + vàng gold như thẻ Premium; chảy liền xuống bảng gói (cùng nền đen) */}
-      <HeroFx theme="black" corners={["right"]} />
+      <HeroFx theme="black" motif="pricing" corners={["right"]} />
       <div className="x-wrap">
         <h1 id="pricing-title" className="x-display x-hero-title max-w-[48rem] text-white lg:!text-[clamp(2.9rem,1rem+3vw,4.4rem)]">
           {splitTitle(t("title"))}

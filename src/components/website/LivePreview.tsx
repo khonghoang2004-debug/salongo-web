@@ -57,7 +57,7 @@ export function LivePreview({
             </button>
           ))}
         </div>
-        <Link href={`/website/mau/${cur.slug}`} className="inline-flex min-h-11 items-center gap-1.5 text-[15px] font-medium text-[#c4b5fd] hover:text-white">
+        <Link href={`/website/mau/${cur.slug}`} className="inline-flex min-h-11 items-center gap-1.5 text-[15px] font-medium text-[#e8c766] hover:text-white">
           {demoLabel} · {cur.type}
           <ArrowUpRight className="size-4" aria-hidden />
         </Link>

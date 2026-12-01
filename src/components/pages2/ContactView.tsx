@@ -18,7 +18,7 @@ export async function ContactView() {
   return (
     <>
       <header className="relative isolate mb-8 overflow-hidden bg-[#0d070a] pb-12 pt-12 text-white sm:pt-16 lg:mb-12 lg:pt-20">
-        <HeroFx theme="plum" corners={["right"]} strands={false} />
+        <HeroFx theme="plum" motif="contact" corners={["right"]} strands={false} />
         <div className="x-wrap">
           <h1 className="x-display x-hero-title max-w-[52rem] text-white lg:!text-[clamp(3rem,1.6rem+3vw,4.5rem)]">{splitTitle(t("title"))}</h1>
           <p className="x-lead mt-5 max-w-[38rem] !text-white/70">{t("lead")}</p>

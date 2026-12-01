@@ -15,7 +15,7 @@ export async function KasaHero() {
   return (
     <section className="relative isolate overflow-hidden bg-[#0d070a] pb-14 pt-12 text-white lg:pb-20 lg:pt-16" aria-labelledby="kasa-hero-title">
       {/* Mận đen + vàng: máy tính tiền của tiệm. Tổ ong góc trái, vệt sáng chạy qua */}
-      <HeroFx theme="plum" corners={["left"]} />
+      <HeroFx theme="plum" motif="kasa" corners={["left"]} />
       <div className="x-wrap grid items-center gap-12 lg:grid-cols-12 lg:gap-8 [&>*]:min-w-0">
         <div className="lg:col-span-6 xl:col-span-5">
           <Link

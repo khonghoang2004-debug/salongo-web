@@ -64,7 +64,7 @@ export default async function EetPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }} />
       {/* Xanh lục đậm + bạc hà: màu "đã gửi" của hoá đơn EET. Hoá đơn in nhiệt là hình chính của trang. */}
       <header className="relative isolate overflow-hidden bg-[#04120c] pb-14 pt-10 text-white sm:pt-14 lg:pb-20 lg:pt-16">
-        <HeroFx theme="emerald" corners={["right"]} />
+        <HeroFx theme="emerald" motif="eet" corners={["right"]} />
         <div className="x-wrap grid gap-10 lg:grid-cols-12 lg:items-center [&>*]:min-w-0">
           <div className="lg:col-span-7">
             <nav aria-label="Breadcrumb" className="text-sm text-white/50">

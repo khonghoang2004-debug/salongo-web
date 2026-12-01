@@ -15,7 +15,7 @@ export async function DeskHero({ desk }: { desk: DeskPlan }) {
   return (
     <section className="relative isolate overflow-hidden bg-[#051716] pb-12 pt-12 text-white lg:pb-20 lg:pt-16" aria-labelledby="desk-hero-title">
       {/* Xanh teal như thẻ IČO riêng trong app; tổ ong góc trái, nhường chỗ phải cho hoá đơn */}
-      <HeroFx theme="teal" corners={["left"]} />
+      <HeroFx theme="teal" motif="desk" corners={["left"]} />
       <div className="x-wrap grid items-center gap-14 lg:grid-cols-12 lg:gap-8 [&>*]:min-w-0">
         <div className="lg:col-span-6">
           <p className="x-kicker !text-[#99f6e4]">

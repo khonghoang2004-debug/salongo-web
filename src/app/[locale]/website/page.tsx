@@ -106,29 +106,29 @@ export default async function WebsitePage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
 
       {/* 1. Đầu trang: chữ + giá bên trái, mẫu thật trong khung máy tính + iPhone bên phải */}
-      <section className="relative isolate overflow-hidden bg-[#07050c] pb-14 pt-10 text-white sm:pt-12 lg:pb-20 lg:pt-14">
-        {/* Đen + tím platinum: Web Studio là dịch vụ thiết kế, tách màu khỏi phần mềm */}
-        <HeroFx theme="platinum" corners={["left"]} />
+      <section className="relative isolate overflow-hidden bg-[#03110b] pb-14 pt-10 text-white sm:pt-12 lg:pb-20 lg:pt-14">
+        {/* Xanh lục rừng + vàng gold: Web Studio là dịch vụ thiết kế, tách màu khỏi phần mềm */}
+        <HeroFx theme="forest" motif="studio" corners={["left"]} />
         <div className="x-wrap grid items-center gap-10 lg:grid-cols-12 lg:gap-12 [&>*]:min-w-0">
           <div className="lg:col-span-5">
             <p className="inline-flex max-w-full items-center gap-2 rounded-full border border-white/15 bg-white/[0.05] py-1.5 pl-1.5 pr-4 text-[14px] text-white/80">
-              <span className="shrink-0 whitespace-nowrap metal-platinum-fill rounded-full px-2.5 py-0.5 text-[13px] font-semibold text-[#1e0a3c]">{t("studio")}</span>
+              <span className="shrink-0 whitespace-nowrap metal-gold-fill rounded-full px-2.5 py-0.5 text-[13px] font-semibold text-[#2a1f05]">{t("studio")}</span>
               <span className="truncate">{t("heroLead")}</span>
             </p>
-            <h1 className="x-display x-hero-title accent-platinum mt-6 text-white lg:!text-[clamp(2.8rem,1rem+2.8vw,4.2rem)]">
+            <h1 className="x-display x-hero-title mt-6 text-white lg:!text-[clamp(2.8rem,1rem+2.8vw,4.2rem)]">
               {h1a} {h1b && <em className="lg:block">{h1b}</em>}
             </h1>
             <p className="x-lead mt-5 max-w-[32rem] !text-white/70">{t("lead")}</p>
             <div className="mt-7 flex flex-wrap items-end gap-x-4 gap-y-1">
               <p className="text-[15px] font-medium text-white/55">{t("priceLabel")}</p>
-              <p className="whitespace-nowrap text-[2.6rem] font-semibold leading-none tracking-[-0.04em] metal-platinum-text sm:text-[3rem]">{v.price}</p>
+              <p className="whitespace-nowrap text-[2.6rem] font-semibold leading-none tracking-[-0.04em] metal-gold-text sm:text-[3rem]">{v.price}</p>
               <p className="basis-full text-[15px] leading-snug text-white/55 sm:basis-auto sm:pb-1">
                 {pl1}
                 {pl2 && <span className="block text-white/80">{pl2}</span>}
               </p>
             </div>
             <div data-cta className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-              <a href="#mau" className="x-btn metal-platinum-fill metal-sheen !min-h-[52px] !px-7 text-base text-[#1e0a3c] hover:brightness-105" data-shine="on">
+              <a href="#mau" className="x-btn metal-gold-fill metal-sheen !min-h-[52px] !px-7 text-base text-[#2a1f05] hover:brightness-105" data-shine="on">
                 {t("ctaTemplates")}
                 <ArrowDown className="size-[18px]" aria-hidden />
               </a>

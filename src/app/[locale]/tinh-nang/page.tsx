@@ -56,7 +56,7 @@ export default async function FeaturesPage({ params }: Props) {
     calendar: <ResponsiveShot shot={SHOTS.calendar} alt={t("items.calendar.alt")} />,
     checkout: (
       <div>
-        <Phone shot={SHOTS.checkout} alt={t("items.checkout.alt")} className="w-[64%] max-w-[270px] md:hidden" />
+        <Phone shot={SHOTS.checkout} alt={t("items.checkout.alt")} className="mx-auto w-[64%] max-w-[270px] md:hidden" />
         <div className="relative hidden pb-[14%] pr-[12%] md:block">
           <Window shot={SHOTS.checkout} alt={t("items.checkout.alt")} />
           <div className="absolute bottom-0 right-0 origin-bottom-right scale-[0.8] xl:scale-90">

@@ -1,7 +1,7 @@
 import { ArrowDown } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { SIGNUP_URL, appLink } from "@/lib/app-links";
-import { HeroFx, type HeroTheme } from "@/components/landing/HeroFx";
+import { HeroFx, type HeroMotif, type HeroTheme } from "@/components/landing/HeroFx";
 import { splitTitle } from "@/components/landing/SectionHead";
 
 export type IndexItem = { id: string; label: string };
@@ -22,6 +22,7 @@ export function FeaturesHero({
   eyebrow,
   theme = "wine",
   corners = ["right"],
+  motif = "features",
 }: {
   locale: string;
   title: string;
@@ -34,11 +35,12 @@ export function FeaturesHero({
   eyebrow?: string;
   /** Nền tối riêng của trang (Tính năng: rượu vang, Giải pháp: đỏ đô) */
   theme?: HeroTheme;
+  motif?: HeroMotif;
   corners?: ("left" | "right")[];
 }) {
   return (
     <section className="relative isolate overflow-hidden bg-[#140409] pb-10 pt-12 text-white lg:pb-16 lg:pt-20">
-      <HeroFx theme={theme} corners={corners} />
+      <HeroFx theme={theme} motif={motif} corners={corners} />
       <div className="x-wrap grid gap-12 lg:grid-cols-12 lg:gap-10 [&>*]:min-w-0">
         <div className="lg:col-span-6">
           {eyebrow && <p className="x-eyebrow !text-[#e8c766]">{eyebrow}</p>}

@@ -8,7 +8,7 @@ import { DevicePhone } from "@/components/landing/Shots";
 export function ResponsiveShot({ shot, alt, phoneAlt, className = "" }: { shot: Shot; alt: string; phoneAlt?: string; className?: string }) {
   return (
     <div className={className}>
-      <div className="w-[64%] max-w-[270px] md:hidden">
+      <div className="mx-auto w-[64%] max-w-[270px] md:hidden">
         <DevicePhone shot={shot} alt={phoneAlt ?? alt} />
       </div>
       <Window shot={shot} alt={alt} className="hidden md:block" />
@@ -46,7 +46,7 @@ export function Phone({ shot, alt, className = "" }: { shot: Shot; alt: string; 
 export function PairShot({ desktop, phone, alt, phoneAlt }: { desktop: Shot; phone: Shot; alt: string; phoneAlt: string }) {
   return (
     <div>
-      <Phone shot={phone} alt={phoneAlt} className="w-[64%] max-w-[270px] md:hidden" />
+      <Phone shot={phone} alt={phoneAlt} className="mx-auto w-[64%] max-w-[270px] md:hidden" />
       <div className="relative hidden pb-[9%] pl-[15%] md:block">
         <Window shot={desktop} alt={alt} />
         <Phone shot={phone} alt={phoneAlt} className="absolute bottom-0 left-0 w-[20%] max-w-[210px]" />

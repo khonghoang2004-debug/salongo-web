@@ -24,7 +24,7 @@ export async function AboutView() {
     <>
       {/* Đầu trang */}
       <header className="relative isolate mb-10 overflow-hidden bg-[#22000a] pb-12 pt-12 text-white sm:pt-16 lg:mb-14 lg:pb-16 lg:pt-20">
-        <HeroFx theme="burgundy" corners={["right", "left"]} />
+        <HeroFx theme="burgundy" motif="about" corners={["right", "left"]} />
         <div className="x-wrap">
           <h1 className="x-display x-hero-title max-w-[52rem] text-white lg:!text-[clamp(3rem,1.6rem+3vw,4.5rem)]">{splitTitle(t("title"))}</h1>
           <p className="x-lead mt-5 max-w-[40rem] !text-white/70">{t("lead")}</p>

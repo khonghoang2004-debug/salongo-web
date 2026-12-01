@@ -986,6 +986,17 @@ button {
   opacity: 0;
   animation: hx-streak 2.8s cubic-bezier(.45,0,.25,1) 1 both;
 }
+.hx-star {
+  opacity: 0;
+  transform-origin: center;
+  filter: drop-shadow(0 0 6px rgba(245,230,168,.6));
+  animation: hx-star 1.8s ease-out 1 both;
+}
+@keyframes hx-star {
+  0% { opacity: 0; transform: scale(.2) rotate(-30deg); }
+  45% { opacity: 1; transform: scale(1.15) rotate(0deg); }
+  100% { opacity: .45; transform: scale(1) rotate(0deg); }
+}
 @keyframes hx-streak {
   0% { stroke-dashoffset: 90; opacity: 0; }
   10% { opacity: .9; }
@@ -994,6 +1005,7 @@ button {
 }
 @media (prefers-reduced-motion: reduce) {
   .hx-sweep, .hx-streak { animation: none; opacity: 0; }
+  .hx-star { animation: none; opacity: .45; }
 }
 /* Chữ nghiêng trong tiêu đề hero tối: vàng gold ánh kim */
 .x-hero-title em {

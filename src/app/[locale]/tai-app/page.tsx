@@ -100,7 +100,7 @@ export default async function DownloadsPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }} />
       {/* Đỏ đô gọn: trang tải app chỉ cần tiêu đề, các nút tải nằm ngay bên dưới */}
       <section className="relative isolate overflow-hidden bg-[#22000a] pb-12 pt-10 text-white sm:pt-14">
-        <HeroFx theme="burgundy" corners={["right"]} strands={false} />
+        <HeroFx theme="burgundy" motif="downloads" corners={["right"]} strands={false} />
         <div className="x-wrap">
           <h1 className="x-display x-hero-title text-white max-sm:!text-[2.4rem]">{splitTitle(t("title"))}</h1>
           <p className="x-lead mt-4 max-w-[40rem] !text-white/70">{t("lead")}</p>

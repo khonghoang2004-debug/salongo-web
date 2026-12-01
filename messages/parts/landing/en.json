@@ -74,7 +74,7 @@
         "desc": "Your salon's booking page on a client's phone."
       },
       "desk": {
-        "title": "Chair plan",
+        "title": "Own IČO plan",
         "desc": "A chair renter rings up a sale and checks their own income and expenses."
       }
     },
@@ -84,7 +84,7 @@
     "title": "EET 2.0 is mandatory from 1 Jan 2027. No extra till needed.",
     "lead": "Switch EET on once in the app. From then on every receipt is reported to the tax office and printed with its FIK code.",
     "p1": "Upload the certificate from DIS+, enter its password and the outlet number. Done.",
-    "p2": "Included in every plan, Chair too. No extra fee.",
+    "p2": "Included in every plan, Own IČO too. No extra fee.",
     "p3": "Need help getting the certificate? Our support team does it with you.",
     "countdown": "{n} days to go",
     "live": "Now in force",
@@ -95,11 +95,12 @@
     "title": "Clear prices, paid monthly",
     "lead": "Plans differ in staff, locations and email marketing. Change or renew your plan on the web any time and the app updates straight away.",
     "month": "Kč/month",
+    "year": "Kč/year",
     "staff": "up to {n} staff per location",
     "staffAll": "unlimited staff",
     "branches": "{n} locations",
     "branchesAll": "unlimited locations",
-    "desk": "Chair",
+    "desk": "Own IČO",
     "deskLine": "1 person, own IČO",
     "popular": "Most chosen",
     "trial": "New salons try it free for {days} days, no card needed.",
@@ -135,10 +136,10 @@
     },
     "desk": {
       "tag": "Monthly · 1 person",
-      "title": "Chair plan (own IČO)",
+      "title": "Own IČO plan (own IČO)",
       "desc": "For chair renters with their own IČO: checkout, receipts and EET with your own certificate. The salon owner can't see your revenue.",
-      "price": "{priceDesk} Kč/month",
-      "cta": "See the Chair plan"
+      "price": "{priceDesk} Kč/year",
+      "cta": "See the Own IČO plan"
     },
     "kasa": {
       "tag": "One-time · Windows, macOS",

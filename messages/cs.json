@@ -18,7 +18,7 @@
     "renew": "Prodloužit tarif",
     "renewShort": "Prodloužit",
     "website": "Weby",
-    "desk": "Tarif Křeslo"
+    "desk": "Tarif Vlastní IČO"
   },
   "howItWorks": {
     "eyebrow": "Začínáme",
@@ -91,7 +91,7 @@
     "q16": "Podporuje SalonGo EET 2.0?",
     "a16": "Ano. EET 2.0 je v Česku povinná od 1. 1. 2027. V SalonGo nahrajete certifikát z DIS+, zadáte heslo a označení evidenční jednotky; každou platbu pak aplikace odešle sama. EET je v každém tarifu bez příplatku.",
     "q17": "Pronajímám si místo v salonu a mám vlastní IČO. Co mám použít?",
-    "a17": "Tarif Křeslo za {priceDesk} Kč měsíčně: jen pokladna, účtenky, tržby a EET s vaším vlastním certifikátem. Majitel salonu vaše tržby nevidí."
+    "a17": "Tarif Vlastní IČO za {priceDesk} Kč ročně: jen pokladna, účtenky, tržby a EET s vaším vlastním certifikátem. Majitel salonu vaše tržby nevidí."
   },
   "about": {
     "title": "O SalonGo",
@@ -159,9 +159,9 @@
     "ctaSubtext": "Bez složitého nastavení."
   },
   "pricingPage": {
-    "heroBadge": "Salon {days} dní zdarma · Křeslo 1 měsíc",
-    "heroTitle": "Ceník SalonGo: tarify pro salon a tarif Křeslo",
-    "heroSubtext": "Jsou dva druhy tarifů. Majitel salonu volí Basic, Pro nebo Premium podle počtu zaměstnanců. Kdo si v salonu pronajímá místo a má vlastní IČO, volí tarif Křeslo.[[discount: Při ročním placení sleva {discount} %.]]",
+    "heroBadge": "Salon {days} dní zdarma · Vlastní IČO 7 dní",
+    "heroTitle": "Ceník SalonGo: tarify pro salon a tarif Vlastní IČO",
+    "heroSubtext": "Jsou dva druhy tarifů. Majitel salonu volí Basic, Pro nebo Premium podle počtu zaměstnanců. Kdo si v salonu pronajímá místo a má vlastní IČO, volí tarif Vlastní IČO.[[discount: Při ročním placení sleva {discount} %.]]",
     "toggleMonth": "Měsíčně",
     "toggleYear": "Ročně",
     "popularMost": "Nejoblíbenější",
@@ -208,7 +208,7 @@
     "allFeature2": "Online rezervace, pokladna, mzdy",
     "allFeature3": "Neomezeně klientů a rezervací",
     "allFeature4": "Podpora vietnamsky a česky",
-    "plansNote": "Ceny odpovídají obrazovce tarifů v aplikaci.[[discount: Při ročním placení sleva {discount} %.]] Nový salon má {days} dní zdarma, bez karty. Tarif Křeslo má 1 měsíc zdarma. Při platbě aplikace vždy použije aktuální cenu tarifu.",
+    "plansNote": "Ceny odpovídají obrazovce tarifů v aplikaci.[[discount: Při ročním placení sleva {discount} %.]] Nový salon má {days} dní zdarma, bez karty. Tarif Vlastní IČO má 7 dní zdarma. Při platbě aplikace vždy použije aktuální cenu tarifu.",
     "compareLead": "Tarify se liší počtem zaměstnanců na pobočku, poboček a marketingovými e-maily za měsíc (Basic žádné, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}). Vše ostatní je stejné.",
     "compareRowStaff": "Zaměstnanci na pobočku",
     "staffUnlimited": "Neomezeně zaměstnanců",
@@ -226,7 +226,7 @@
     "faqA10": "Ne. Data zůstanou. Aplikace vás upozorní 2 dny předem; po vypršení jsou některé funkce zamčené do prodloužení, pokladna a doklady fungují dál.",
     "compareRowMarketing": "E-mailový marketing a narozeniny",
     "faqQ11": "Pronajímám si místo v salonu a mám vlastní IČO. Jaký tarif zvolit?",
-    "faqA11": "Tarif Křeslo za {priceDesk} Kč měsíčně. Obsahuje jen pokladnu, účtenky, tržby a EET s vaším vlastním certifikátem, bez rezervací. Majitel salonu vaše tržby nevidí. Pokud budete chtít rezervace a online objednávky, můžete kdykoli přejít na Basic.",
+    "faqA11": "Tarif Vlastní IČO za {priceDesk} Kč ročně. Obsahuje jen pokladnu, účtenky, tržby a EET s vaším vlastním certifikátem, bez rezervací. Majitel salonu vaše tržby nevidí. Pokud budete chtít rezervace a online objednávky, můžete kdykoli přejít na Basic.",
     "compareRowEet": "EET 2.0 (povinná od 2027)",
     "pickTitle": "Kdo jste?",
     "pickSalonTag": "Basic · Pro · Premium",
@@ -241,7 +241,7 @@
     "salonTitle": "Basic, Pro, Premium",
     "salonLead": "Vybíráte podle počtu zaměstnanců na pobočku, počtu poboček a e-mailového marketingu.",
     "deskKicker": "Pro nájemce místa s vlastním IČO",
-    "vsTitle": "Čím se Křeslo liší od tarifů pro salon?",
+    "vsTitle": "Čím se Vlastní IČO liší od tarifů pro salon?",
     "vsSalonCol": "Salon",
     "vsYes": "Ano",
     "vsNo": "Ne",
@@ -279,8 +279,8 @@
     "contactDesc": "Kontaktujte SalonGo telefonem, e-mailem, přes Facebook nebo WhatsApp. Podpora česky a vietnamsky, odpověď do 24 hodin.",
     "websiteTitle": "SalonGo Web Studio – tvorba webu pro salon od {price}",
     "websiteDesc": "SalonGo Web Studio – tvorba webu pro kadeřnictví, nehtové studio, kosmetiku i barbershop: až {pages} stránek, skvělý v mobilu, od {price} jednorázově. 35+ ukázek šablon.",
-    "deskTitle": "Tarif Křeslo: pokladna a EET pro nájemce křesla",
-    "deskDesc": "Křeslo v salonu a vlastní IČO? Tarif Křeslo za {priceDesk} Kč měsíčně: pokladna, účtenky, tržby a EET 2.0 s vaším vlastním certifikátem.",
+    "deskTitle": "Tarif Vlastní IČO: pokladna a EET pro nájemce křesla",
+    "deskDesc": "Vlastní IČO v salonu a vlastní IČO? Tarif Vlastní IČO za {priceDesk} Kč ročně: pokladna, účtenky, tržby a EET 2.0 s vaším vlastním certifikátem.",
     "eetTitle": "EET 2.0 pro nehtová studia a kadeřnictví od 2027",
     "eetDesc": "EET 2.0 je povinná od 1. 1. 2027: koho se týká, co připravit, jak získat certifikát v DIS+ a jak EET zapnout v SalonGo ve 2 krocích."
   },
@@ -890,7 +890,7 @@
     "notifNow": "teď",
     "notifAssigned": "Automaticky přiděleno: Linh",
     "mkShotBirthday": "Narozeninová sleva",
-    "deskLine": "Pronajímáte si křeslo v salonu a máte IČO? Tarif Křeslo jen za {priceDesk} Kč měsíčně"
+    "deskLine": "Pronajímáte si křeslo v salonu a máte IČO? Tarif Vlastní IČO jen za {priceDesk} Kč ročně"
   },
   "renew": {
     "eyebrow": "Prodloužení tarifu",
@@ -1203,7 +1203,7 @@
     }
   },
   "desk": {
-    "name": "Křeslo",
+    "name": "Vlastní IČO",
     "soon": "Již brzy",
     "subtitle": "Pro nájemce křesla nebo stolu v salonu s vlastním IČO",
     "perMonth": "Kč / měsíc",
@@ -1214,40 +1214,40 @@
     "f3": "Vlastní tržby, export pro účetní",
     "f4": "Vlastní ceník, v telefonu i počítači",
     "notIncluded": "Bez rezervací a mezd. Kdykoli můžete přejít na Basic.",
-    "cta": "Založit účet Křeslo",
-    "buy": "Koupit / prodloužit tarif Křeslo",
+    "cta": "Založit účet Vlastní IČO",
+    "buy": "Koupit / prodloužit tarif Vlastní IČO",
     "notify": "Dejte mi vědět při spuštění",
-    "more": "Více o tarifu Křeslo",
+    "more": "Více o tarifu Vlastní IČO",
     "bandTitle": "Pronajímáte si místo v salonu a máte IČO?",
-    "bandLead": "Tarif Křeslo obsahuje jen pokladnu, účtenky, tržby a EET na vaše jméno.",
-    "heroTitle": "Tarif Křeslo pro nájemce: {priceDesk} Kč měsíčně",
+    "bandLead": "Tarif Vlastní IČO obsahuje jen pokladnu, účtenky, tržby a EET na vaše jméno.",
+    "heroTitle": "Tarif Vlastní IČO pro nájemce: {priceDesk} Kč ročně",
     "heroLead": "Pronajímáte si křeslo nebo stůl v salonu a máte vlastní IČO? Pokladna, účtenky a EET na vaše jméno, tržby vidíte jen vy.",
     "whatTitle": "Co obsahuje a co ne",
     "stepsTitle": "Začnete ve 3 krocích",
-    "s1t": "Založte účet Křeslo",
+    "s1t": "Založte účet Vlastní IČO",
     "s1d": "Registrace e-mailem, zadáte IČO.",
     "s2t": "Připojte certifikát EET",
     "s2d": "Nahrajete certifikát z DIS+, zadáte heslo a označení evidenční jednotky.",
     "s3t": "Markujte",
     "s3d": "Každá platba má účtenku a odešle se do EET sama.",
     "faqTitle": "Rychlé otázky",
-    "q1": "Pro koho je tarif Křeslo?",
-    "a1": "Pro nehtové designérky, kadeřníky a lash stylisty, kteří si v salonu pronajímají křeslo nebo stůl a podnikají na vlastní IČO. Zaměstnanec salonu ho nepotřebuje: salon ho přidá do svého účtu. Účet zaměstnance nemarkuje ani neposílá EET. Kdo chce účtovat na vlastní IČO, založí si tarif Křeslo a platí ho jako každý jiný.",
+    "q1": "Pro koho je tarif Vlastní IČO?",
+    "a1": "Pro nehtové designérky, kadeřníky a lash stylisty, kteří si v salonu pronajímají křeslo nebo stůl a podnikají na vlastní IČO. Zaměstnanec salonu ho nepotřebuje: salon ho přidá do svého účtu. Účet zaměstnance nemarkuje ani neposílá EET. Kdo chce účtovat na vlastní IČO, založí si tarif Vlastní IČO a platí ho jako každý jiný.",
     "q2": "Proč potřebuji vlastní EET?",
     "a2": "Od 1. 1. 2027 platí v Česku EET 2.0. S vlastním IČO jste samostatný poplatník, takže tržby evidujete svým certifikátem, ne společně se salonem. Zda máte výjimku (např. paušální daň v 1. pásmu), ověřte u účetní.",
     "q3": "Uvidí majitel salonu moje tržby?",
-    "a3": "Ne. Účet Křeslo je jen váš: účtenky, tržby i klienty vidíte jen vy.",
+    "a3": "Ne. Účet Vlastní IČO je jen váš: účtenky, tržby i klienty vidíte jen vy.",
     "q4": "Jak tarif platím?",
-    "a4": "Měsíčně nebo ročně, kartou nebo převodem, v aplikaci. Bez dlouhodobé smlouvy. Nový účet Křeslo má 1 měsíc zdarma.",
+    "a4": "Měsíčně nebo ročně, kartou nebo převodem, v aplikaci. Bez dlouhodobé smlouvy. Nový účet Vlastní IČO má 7 dní zdarma.",
     "ctaTitle": "Pokladna, účtenky, EET. Pro nájemce přesně tak akorát.",
-    "ctaLead": "Tarif Křeslo za {priceDesk} Kč měsíčně. Bez rezervací, nic navíc. 1 měsíc zdarma na vyzkoušení.",
-    "soonNote": "Tarif Křeslo v aplikaci dokončujeme. Nechte nám kontakt a dáme vám vědět hned při spuštění.",
+    "ctaLead": "Tarif Vlastní IČO za {priceDesk} Kč ročně. Bez rezervací, nic navíc. 7 dní zdarma na vyzkoušení.",
+    "soonNote": "Tarif Vlastní IČO v aplikaci dokončujeme. Nechte nám kontakt a dáme vám vědět hned při spuštění.",
     "shotAlt": "Pokladna SalonGo v telefonu",
     "badgeNew": "Novinka",
     "audience": "Pro nájemce",
-    "videoTitle": "Tarif Křeslo za 35 vteřin",
+    "videoTitle": "Tarif Vlastní IČO za 35 vteřin",
     "videoNote": "Vietnamsky, české titulky",
-    "yesTitle": "V tarifu Křeslo",
+    "yesTitle": "V tarifu Vlastní IČO",
     "noTitle": "Není, protože to nepotřebujete",
     "y1": "Pokladna: hotovost, karta, QR, spropitné",
     "y2": "Účtenky s vaším jménem a IČO",
@@ -1273,13 +1273,13 @@
     "p2t": "Odesílá se při každém markování",
     "p2d": "Markujete jako obvykle. Aplikace účtenku hned odešle finanční správě, nic dalšího neřešíte.",
     "p3t": "V každém tarifu",
-    "p3d": "EET je součástí tarifů Basic, Pro, Premium i Křeslo. Bez příplatku.",
+    "p3d": "EET je součástí tarifů Basic, Pro, Premium i Vlastní IČO. Bez příplatku.",
     "p4t": "Pomoc česky i vietnamsky",
     "p4d": "S certifikátem i nastavením vám pomůže naše podpora, česky nebo vietnamsky.",
     "cta": "Vyzkoušet a zapnout EET",
     "more": "Zeptat se na EET",
     "compareRow": "EET 2.0 (povinná od 2027)",
-    "deskNote": "Pronajímáte si místo v salonu a máte vlastní IČO? Tarif Křeslo za {priceDesk} Kč měsíčně."
+    "deskNote": "Pronajímáte si místo v salonu a máte vlastní IČO? Tarif Vlastní IČO za {priceDesk} Kč ročně."
   },
   "homeFaq": {
     "title": "Časté otázky",
@@ -1293,7 +1293,7 @@
     "q4": "V jakém jazyce se klienti objednávají?",
     "a4": "Rezervační stránka salonu je česky, slovensky, německy, anglicky a francouzsky. Aplikace pro majitele a personál je i ve vietnamštině.",
     "q5": "Pronajímám si místo v salonu a mám vlastní IČO. Co mám použít?",
-    "a5": "Tarif Křeslo za {priceDesk} Kč měsíčně: jen pokladna, účtenky, tržby a EET s vaším vlastním certifikátem. Majitel salonu vaše tržby nevidí.",
+    "a5": "Tarif Vlastní IČO za {priceDesk} Kč ročně: jen pokladna, účtenky, tržby a EET s vaším vlastním certifikátem. Majitel salonu vaše tržby nevidí.",
     "q6": "Kde jsou data salonu uložená?",
     "a6": "Na serverech ve Frankfurtu (Německo), v Evropské unii, v souladu s GDPR. Když tarif vyprší, data zůstanou zachovaná."
   },
@@ -1373,7 +1373,7 @@
           "desc": "Rezervační stránka salonu v telefonu klienta."
         },
         "desk": {
-          "title": "Tarif Křeslo",
+          "title": "Tarif Vlastní IČO",
           "desc": "Nájemkyně křesla rychle namarkuje a vidí své vlastní příjmy a výdaje."
         }
       },
@@ -1383,7 +1383,7 @@
       "title": "EET 2.0 je povinná od 1. 1. 2027. Žádnou pokladnu navíc nekupujete.",
       "lead": "EET zapnete v aplikaci jednou. Pak se každá účtenka sama odešle finanční správě a vytiskne se s kódem FIK.",
       "p1": "Nahrajete certifikát z DIS+, zadáte heslo a číslo provozovny. Hotovo.",
-      "p2": "Je v každém tarifu včetně Křesla. Bez příplatku.",
+      "p2": "Je v každém tarifu včetně Vlastní IČO. Bez příplatku.",
       "p3": "Potřebujete pomoct s certifikátem? Podpora to udělá s vámi.",
       "countdown": "Zbývá {n} dní",
       "live": "Platí",
@@ -1394,11 +1394,12 @@
       "title": "Jasné ceny, platba měsíčně",
       "lead": "Tarify se liší počtem personálu, poboček a e-mailovým marketingem. Tarif změníte nebo prodloužíte na webu kdykoli a aplikace se hned aktualizuje.",
       "month": "Kč/měsíc",
+      "year": "Kč/rok",
       "staff": "až {n} osob na pobočku",
       "staffAll": "neomezený personál",
       "branches": "pobočky: {n}",
       "branchesAll": "neomezené pobočky",
-      "desk": "Křeslo",
+      "desk": "Vlastní IČO",
       "deskLine": "1 osoba, vlastní IČO",
       "popular": "Nejčastější volba",
       "trial": "Nový salon zkouší zdarma {days} dní, bez karty.",
@@ -1434,10 +1435,10 @@
       },
       "desk": {
         "tag": "Měsíčně · 1 osoba",
-        "title": "Tarif Křeslo (vlastní IČO)",
+        "title": "Tarif Vlastní IČO (vlastní IČO)",
         "desc": "Pro nájemce křesla s vlastním IČO: pokladna, účtenky a EET s vlastním certifikátem. Majitel salonu vaše tržby nevidí.",
-        "price": "{priceDesk} Kč/měsíc",
-        "cta": "Tarif Křeslo"
+        "price": "{priceDesk} Kč/rok",
+        "cta": "Tarif Vlastní IČO"
       },
       "kasa": {
         "tag": "Jednorázově · Windows, macOS",
@@ -1458,7 +1459,7 @@
     "nav": {
       "features": "Funkce",
       "pricing": "Ceník",
-      "desk": "Tarif Křeslo",
+      "desk": "Tarif Vlastní IČO",
       "kasa": "Kasa",
       "website": "Web pro salon",
       "faq": "Dotazy",
@@ -1506,7 +1507,7 @@
           "desc": "Rezervace, online objednávky, pokladna, mzdy"
         },
         "desk": {
-          "title": "Tarif Křeslo",
+          "title": "Tarif Vlastní IČO",
           "desc": "Pro nájemce křesla: pokladna a EET na vaše IČO"
         },
         "kasa": {
@@ -1629,7 +1630,7 @@
       "for3": "Řasy a obočí",
       "for4": "Spa a kosmetika",
       "for5": "Barbershopy",
-      "for6": "Nájemci křesla (tarif Křeslo)",
+      "for6": "Nájemci křesla (tarif Vlastní IČO)",
       "factsTitle": "Na co se můžete spolehnout",
       "fact5": "Aplikace má 6 jazyků: vietnamštinu, češtinu, slovenštinu, angličtinu, němčinu a francouzštinu.",
       "fact6": "Funguje v prohlížeči (telefon, iPad), na Macu a Windows.",
@@ -1664,7 +1665,7 @@
     "k4": "V SalonGo",
     "v4": "Certifikát nahrajete jednou. Při každé platbě se účtenka sama odešle a vytiskne s kódem FIK.",
     "k5": "Cena",
-    "v5": "Je v každém tarifu SalonGo včetně Křesla. Bez příplatku.",
+    "v5": "Je v každém tarifu SalonGo včetně Vlastní IČO. Bez příplatku.",
     "stepsTitle": "Jak zapnout EET v SalonGo",
     "s1t": "Získejte certifikát v DIS+",
     "s1d": "Přihlaste se do portálu DIS+, vytvořte certifikát EET pro svou provozovnu a stáhněte soubor.",
@@ -1674,9 +1675,9 @@
     "s3d": "Každá účtenka se odešle finanční správě hned při platbě. Vytištěná účtenka obsahuje kód FIK.",
     "faqTitle": "Otázky k EET 2.0",
     "q1": "Platí se v SalonGo za EET zvlášť?",
-    "a1": "Ne. EET je v každém tarifu: Basic, Pro, Premium, Platinum i Křeslo.",
+    "a1": "Ne. EET je v každém tarifu: Basic, Pro, Premium, Platinum i Vlastní IČO.",
     "q2": "Pronajímám si křeslo v salonu a mám vlastní IČO. Jak posílám EET?",
-    "a2": "S tarifem Křeslo a vaším vlastním certifikátem EET. Účtenky jsou na vaše jméno a majitel salonu vaše tržby nevidí.",
+    "a2": "S tarifem Vlastní IČO a vaším vlastním certifikátem EET. Účtenky jsou na vaše jméno a majitel salonu vaše tržby nevidí.",
     "q3": "Co když si certifikát nezvládnu získat sám?",
     "a3": "Podpora SalonGo to udělá s vámi po telefonu nebo přes WhatsApp, česky nebo vietnamsky.",
     "q4": "Musím kupovat pokladnu nebo zvláštní tiskárnu?",
@@ -1687,14 +1688,14 @@
   },
   "desk2": {
     "hero": {
-      "kicker": "Tarif Křeslo, pro nájemce s vlastním IČO",
+      "kicker": "Tarif Vlastní IČO, pro nájemce s vlastním IČO",
       "soon": "Již brzy",
       "title": "Pokladna, účtenky a EET pro nájemce křesla v salonu",
       "lead": "Účtenky na vaše jméno, EET s vaším certifikátem. Tržby vidíte jen vy.",
-      "price": "{priceDesk} Kč/měsíc",
-      "trial": "1 měsíc zdarma",
+      "price": "{priceDesk} Kč/rok",
+      "trial": "7 dní zdarma",
       "expected": "Předpokládaná cena při spuštění",
-      "cta": "Založit účet Křeslo",
+      "cta": "Založit účet Vlastní IČO",
       "notify": "Dejte mi vědět při spuštění",
       "pricing": "Zobrazit ceník",
       "phoneAlt": "Pokladna SalonGo v telefonu: služby, celková částka a tlačítko platby",
@@ -1702,7 +1703,7 @@
       "receiptCaption": "Ukázková účtenka: vaše jméno a IČO, ne salonu."
     },
     "what": {
-      "title": "Co obsahuje tarif Křeslo?",
+      "title": "Co obsahuje tarif Vlastní IČO?",
       "yesTitle": "Obsahuje",
       "y1": "Pokladna: hotovost, karta, QR, spropitné",
       "y2": "Účtenky s vaším jménem a IČO",
@@ -1716,17 +1717,19 @@
       "noNote": "Rezervace budete potřebovat později? Přejděte na Basic, data zůstanou."
     },
     "price": {
-      "title": "Kolik stojí tarif Křeslo?",
+      "title": "Kolik stojí tarif Vlastní IČO?",
       "lead": "Jedna cena pro jednoho člověka. EET v ceně, bez příplatku.",
       "perMonth": "Kč/měsíc",
+      "perYear": "Kč/rok",
+      "approxMonthly": "asi {price} Kč měsíčně, platí se jednou ročně",
       "orYearly": "nebo {total} Kč/rok",
-      "trial": "1 měsíc zdarma",
+      "trial": "7 dní zdarma",
       "expected": "Předpokládaná cena při spuštění",
-      "soonNote": "Tarif Křeslo spouštíme brzy. Nechte nám kontakt a dáme vám vědět.",
-      "buy": "Koupit / prodloužit tarif Křeslo",
+      "soonNote": "Tarif Vlastní IČO spouštíme brzy. Nechte nám kontakt a dáme vám vědět.",
+      "buy": "Koupit / prodloužit tarif Vlastní IČO",
       "buyNote": "Tarif koupíte a prodloužíte na webu, aplikace se hned aktualizuje. Aplikace pro iPhone tarify neprodává.",
       "stepsTitle": "Začněte ve 3 krocích",
-      "s1t": "Založte účet Křeslo",
+      "s1t": "Založte účet Vlastní IČO",
       "s1d": "Registrace e-mailem, zadáte IČO.",
       "s2t": "Připojte certifikát EET",
       "s2d": "Nahrajete certifikát z DIS+, zadáte heslo a označení evidenční jednotky.",
@@ -1734,23 +1737,23 @@
       "s3d": "Každé markování vytvoří účtenku a odešle EET."
     },
     "video": {
-      "title": "Tarif Křeslo za 15 vteřin"
+      "title": "Tarif Vlastní IČO za 15 vteřin"
     },
     "faq": {
-      "title": "Otázky k tarifu Křeslo",
+      "title": "Otázky k tarifu Vlastní IČO",
       "all": "Všechny otázky",
-      "q1": "Pro koho je tarif Křeslo?",
+      "q1": "Pro koho je tarif Vlastní IČO?",
       "a1": "Pro nehtové designérky, kadeřníky a lash stylisty, kteří si v salonu pronajímají křeslo nebo stůl a podnikají na vlastní IČO. Zaměstnanec salonu ho nepotřebuje: salon ho přidá do svého účtu.",
       "q2": "Proč potřebuji vlastní EET?",
       "a2": "Od 1. 1. 2027 platí v Česku EET 2.0. S vlastním IČO jste samostatný poplatník, takže tržby evidujete svým certifikátem. Na výjimky se zeptejte účetní.",
       "q3": "Vidí majitel salonu moje tržby?",
-      "a3": "Ne. Účtenky, tržby i klienty v účtu Křeslo vidíte jen vy.",
-      "q4": "Jak tarif Křeslo zaplatím?",
-      "a4": "Kartou nebo převodem, na webu na stránce Prodloužit tarif. Bez dlouhodobé smlouvy. Nový účet Křeslo má 1 měsíc zdarma.",
+      "a3": "Ne. Účtenky, tržby i klienty v účtu Vlastní IČO vidíte jen vy.",
+      "q4": "Jak tarif Vlastní IČO zaplatím?",
+      "a4": "Kartou nebo převodem, na webu na stránce Prodloužit tarif. Bez dlouhodobé smlouvy. Nový účet Vlastní IČO má 7 dní zdarma.",
       "q5": "Co když budu později potřebovat rezervace?",
       "a5": "Kdykoli přejděte na Basic. Data zůstanou.",
       "q6": "Stojí EET něco navíc?",
-      "a6": "Ne. EET 2.0 je v tarifu Křeslo v ceně."
+      "a6": "Ne. EET 2.0 je v tarifu Vlastní IČO v ceně."
     }
   },
   "pricing2": {
@@ -1761,7 +1764,7 @@
       "salon": "Mám salon",
       "salonPrice": "od {from} Kč/měsíc",
       "desk": "Pronajímám si křeslo, mám vlastní IČO",
-      "deskPrice": "{priceDesk} Kč/měsíc",
+      "deskPrice": "{priceDesk} Kč/rok",
       "staffHint": "Jste zaměstnanec salonu? Tarif nepotřebujete: majitel vás přidá jako zaměstnance.",
       "renewTitle": "Už SalonGo používáte?",
       "renewLead": "Tarif prodloužíte na webu. Po zaplacení se aplikace hned aktualizuje.",
@@ -1811,22 +1814,24 @@
     },
     "desk": {
       "title": "Kolik platí nájemce křesla s vlastním IČO?",
-      "lead": "Tarif Křeslo: pokladna, účtenky a EET na vaše IČO. Majitel salonu vaše tržby nevidí.",
-      "name": "Tarif Křeslo",
+      "lead": "Tarif Vlastní IČO: pokladna, účtenky a EET na vaše IČO. Majitel salonu vaše tržby nevidí.",
+      "name": "Tarif Vlastní IČO",
       "perMonth": "Kč/měsíc",
+      "perYear": "Kč/rok",
+      "approxMonthly": "asi {price} Kč měsíčně, platí se jednou ročně",
       "orYearly": "nebo {total} Kč/rok",
-      "trial": "1 měsíc zdarma",
+      "trial": "7 dní zdarma",
       "expected": "Předpokládaná cena",
       "soon": "Již brzy",
-      "soonNote": "Tarif Křeslo spouštíme brzy. Nechte nám kontakt a dáme vám vědět.",
+      "soonNote": "Tarif Vlastní IČO spouštíme brzy. Nechte nám kontakt a dáme vám vědět.",
       "notify": "Dejte mi vědět při spuštění",
-      "signup": "Založit účet Křeslo",
-      "buy": "Koupit / prodloužit tarif Křeslo",
-      "more": "Více o tarifu Křeslo",
-      "caption": "Tarif Křeslo ve srovnání s tarify pro salon",
+      "signup": "Založit účet Vlastní IČO",
+      "buy": "Koupit / prodloužit tarif Vlastní IČO",
+      "more": "Více o tarifu Vlastní IČO",
+      "caption": "Tarif Vlastní IČO ve srovnání s tarify pro salon",
       "colFeature": "Funkce",
       "colSalon": "Tarify pro salon",
-      "colDesk": "Tarif Křeslo",
+      "colDesk": "Tarif Vlastní IČO",
       "yes": "Ano",
       "no": "Ne",
       "rowCheckout": "Pokladna a účtenky",
@@ -1840,7 +1845,7 @@
       "title": "Jak prodloužit tarif SalonGo?",
       "lead": "Na webu. Po zaplacení se aplikace hned aktualizuje.",
       "s1": "Klikněte na Prodloužit tarif",
-      "s2": "Přihlaste se účtem majitele salonu nebo účtem Křeslo",
+      "s2": "Přihlaste se účtem majitele salonu nebo účtem Vlastní IČO",
       "s3": "Zkontrolujte pobočku, vyberte tarif a období",
       "s4": "Zaplaťte kartou nebo převodem",
       "note": "Aplikace pro iPhone tarify neprodává. Prodlužte v prohlížeči nebo v aplikaci pro počítač.",
@@ -1865,9 +1870,9 @@
       "q7": "Může jeden majitel vést více poboček?",
       "a7": "Ano. Jeden účet majitele spravuje všechny pobočky. Pobočka je salon přidaný přes „Přidat salon“, s vlastními klienty, službami a zaměstnanci, a sdílí váš jeden tarif v jeho limitu (Pro {branchesPro}, Premium {branchesPremium}, Platinum {branchesPlatinum} poboček) bez příplatku.",
       "q8": "Stojí EET něco navíc?",
-      "a8": "Ne. EET 2.0 je v každém tarifu, i v tarifu Křeslo.",
+      "a8": "Ne. EET 2.0 je v každém tarifu, i v tarifu Vlastní IČO.",
       "q9": "Pronajímám si křeslo v salonu a mám vlastní IČO. Jaký tarif?",
-      "a9": "Tarif Křeslo, {priceDesk} Kč/měsíc: pokladna, účtenky a EET s vaším certifikátem, bez kalendáře. Potřebujete rezervace? Kdykoli přejděte na Basic.",
+      "a9": "Tarif Vlastní IČO, {priceDesk} Kč/rok: pokladna, účtenky a EET s vaším certifikátem, bez kalendáře. Potřebujete rezervace? Kdykoli přejděte na Basic.",
       "q10": "Jsem zaměstnanec salonu. Potřebuji tarif?",
       "a10": "Ne. Majitel vás přidá jako zaměstnance do účtu salonu."
     },
@@ -2013,9 +2018,9 @@
         "text": "Jeden účet na všech zařízeních, vždy stejná data. Aplikace umí 6 jazyků: vietnamsky, česky, slovensky, anglicky, německy, francouzsky."
       },
       "desk": {
-        "title": "Tarif Křeslo pro nájemce",
-        "text": "Máte vlastní IČO? Pokladna, účtenky a EET na vaše jméno za {priceDesk} Kč měsíčně.",
-        "link": "Tarif Křeslo"
+        "title": "Tarif Vlastní IČO pro nájemce",
+        "text": "Máte vlastní IČO? Pokladna, účtenky a EET na vaše jméno za {priceDesk} Kč ročně.",
+        "link": "Tarif Vlastní IČO"
       }
     },
     "closing": {
@@ -2093,7 +2098,7 @@
         "h": "EET 2.0 v salonu: co je potřeba od 1. 1. 2027",
         "body": [
           "Od 1. 1. 2027 se každá platba hotově nebo kartou musí evidovat u finanční správy. Se SalonGo nepotřebujete pokladnu ani další software.",
-          "V aplikaci nahrajete certifikát z portálu DIS+, zadáte heslo a označení evidenční jednotky. Pak se každá účtenka odešle do EET a vytiskne s kódem FIK. EET je v každém tarifu včetně tarifu Křeslo, bez příplatku."
+          "V aplikaci nahrajete certifikát z portálu DIS+, zadáte heslo a označení evidenční jednotky. Pak se každá účtenka odešle do EET a vytiskne s kódem FIK. EET je v každém tarifu včetně tarifu Vlastní IČO, bez příplatku."
         ],
         "link": {
           "href": "/eet-2-0",
@@ -2150,7 +2155,7 @@
         "h": "Kolik stojí rezervační systém pro salon",
         "body": [
           "Tarify se liší počtem personálu na pobočku, počtem poboček a marketingovými e-maily za měsíc: Basic {priceBasic} Kč/měsíc ({staffBasic} zaměstnanci, 1 pobočka, bez marketingových e-mailů), Pro {pricePro} Kč/měsíc ({staffPro} na pobočku, až {branchesPro} pobočky, {mailsPro} e-mailů měsíčně), Premium {pricePremium} Kč/měsíc ({staffPremium} na pobočku, až {branchesPremium} pobočky, {mailsPremium} e-mailů měsíčně) a Platinum {pricePlatinum} Kč/měsíc ({staffPlatinum} na pobočku, až {branchesPlatinum} poboček, {mailsPlatinum} e-mailů měsíčně). Všechny pobočky sdílejí jeden tarif.[[discount: Při roční platbě sleva {discount} %.]] Nový salon má {days} dní zdarma, bez karty.",
-          "Nájemci křesla s vlastním IČO mají tarif Křeslo za {priceDesk} Kč měsíčně. Tarify se kupují a prodlužují v prohlížeči; aplikace pro iPhone tarify neprodává."
+          "Nájemci křesla s vlastním IČO mají tarif Vlastní IČO za {priceDesk} Kč ročně. Tarify se kupují a prodlužují v prohlížeči; aplikace pro iPhone tarify neprodává."
         ],
         "link": {
           "href": "/bang-gia",
@@ -2304,11 +2309,11 @@
     "desk": {
       "nav": "Nájemce křesla, IČO",
       "title": "Pokladna pro nájemce křesla s vlastním IČO",
-      "lead": "Tarif Křeslo má jen pokladnu, účtenky, příjmy a výdaje a EET na vaše jméno. Majitel salonu vaše tržby nevidí.",
-      "price": "{priceDesk} Kč měsíčně",
+      "lead": "Tarif Vlastní IČO má jen pokladnu, účtenky, příjmy a výdaje a EET na vaše jméno. Majitel salonu vaše tržby nevidí.",
+      "price": "{priceDesk} Kč ročně",
       "note": "Bez rezervací a mezd. Kdykoli můžete přejít na Basic.",
-      "cta": "Tarif Křeslo",
-      "alt": "Pokladna tarifu Křeslo v telefonu"
+      "cta": "Tarif Vlastní IČO",
+      "alt": "Pokladna tarifu Vlastní IČO v telefonu"
     },
     "faq": {
       "title": "Rychlé odpovědi",
@@ -2327,7 +2332,7 @@
         },
         {
           "q": "Jaký tarif potřebuje nájemce křesla?",
-          "a": "Nájemce s vlastním IČO používá tarif Křeslo za {priceDesk} Kč měsíčně, s EET na vlastní certifikát. Zaměstnanec salonu ho nepotřebuje: majitel ho přidá do účtu salonu."
+          "a": "Nájemce s vlastním IČO používá tarif Vlastní IČO za {priceDesk} Kč ročně, s EET na vlastní certifikát. Zaměstnanec salonu ho nepotřebuje: majitel ho přidá do účtu salonu."
         }
       ]
     },

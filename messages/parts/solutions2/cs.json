@@ -96,11 +96,11 @@
   "desk": {
     "nav": "Nájemce křesla, IČO",
     "title": "Pokladna pro nájemce křesla s vlastním IČO",
-    "lead": "Tarif Křeslo má jen pokladnu, účtenky, příjmy a výdaje a EET na vaše jméno. Majitel salonu vaše tržby nevidí.",
-    "price": "{priceDesk} Kč měsíčně",
+    "lead": "Tarif Vlastní IČO má jen pokladnu, účtenky, příjmy a výdaje a EET na vaše jméno. Majitel salonu vaše tržby nevidí.",
+    "price": "{priceDesk} Kč ročně",
     "note": "Bez rezervací a mezd. Kdykoli můžete přejít na Basic.",
-    "cta": "Tarif Křeslo",
-    "alt": "Pokladna tarifu Křeslo v telefonu"
+    "cta": "Tarif Vlastní IČO",
+    "alt": "Pokladna tarifu Vlastní IČO v telefonu"
   },
   "faq": {
     "title": "Rychlé odpovědi",
@@ -119,7 +119,7 @@
       },
       {
         "q": "Jaký tarif potřebuje nájemce křesla?",
-        "a": "Nájemce s vlastním IČO používá tarif Křeslo za {priceDesk} Kč měsíčně, s EET na vlastní certifikát. Zaměstnanec salonu ho nepotřebuje: majitel ho přidá do účtu salonu."
+        "a": "Nájemce s vlastním IČO používá tarif Vlastní IČO za {priceDesk} Kč ročně, s EET na vlastní certifikát. Zaměstnanec salonu ho nepotřebuje: majitel ho přidá do účtu salonu."
       }
     ]
   },

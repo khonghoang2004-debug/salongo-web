@@ -2,7 +2,7 @@
   "nav": {
     "features": "Funktionen",
     "pricing": "Preise",
-    "desk": "Tarif Stuhl",
+    "desk": "Tarif Eigene IČO",
     "kasa": "Kasa",
     "website": "Salon-Website",
     "faq": "Fragen",
@@ -50,7 +50,7 @@
         "desc": "Termine, Online-Buchung, Kasse, Lohn"
       },
       "desk": {
-        "title": "Tarif Stuhl",
+        "title": "Tarif Eigene IČO",
         "desc": "Für Stuhlmieter: Kasse und EET mit eigener IČO"
       },
       "kasa": {

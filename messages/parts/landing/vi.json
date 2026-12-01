@@ -95,6 +95,7 @@
     "title": "Giá rõ ràng, trả theo tháng",
     "lead": "Các gói khác nhau ở số thợ, chi nhánh và email marketing. Đổi gói hoặc gia hạn trên web bất cứ lúc nào, app cập nhật ngay.",
     "month": "Kč/tháng",
+    "year": "Kč/năm",
     "staff": "đến {n} thợ mỗi chi nhánh",
     "staffAll": "không giới hạn thợ",
     "branches": "{n} chi nhánh",
@@ -137,7 +138,7 @@
       "tag": "Thuê bao tháng · 1 người",
       "title": "Gói IČO riêng",
       "desc": "Cho thợ thuê bàn có IČO riêng: tính tiền, hoá đơn và EET bằng chứng chỉ của chính mình. Chủ tiệm không xem được doanh thu của bạn.",
-      "price": "{priceDesk} Kč/tháng",
+      "price": "{priceDesk} Kč/năm",
       "cta": "Xem gói IČO riêng"
     },
     "kasa": {

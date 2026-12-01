@@ -74,7 +74,7 @@
         "desc": "Die Buchungsseite Ihres Salons auf dem Handy des Kunden."
       },
       "desk": {
-        "title": "Tarif Stuhl",
+        "title": "Tarif Eigene IČO",
         "desc": "Eine Stuhlmieterin kassiert schnell und sieht ihre eigenen Einnahmen und Ausgaben."
       }
     },
@@ -84,7 +84,7 @@
     "title": "EET 2.0 ist ab 1.1.2027 Pflicht. Eine extra Kasse brauchen Sie nicht.",
     "lead": "EET einmal in der App einschalten. Danach wird jeder Beleg ans Finanzamt gemeldet und mit FIK-Code gedruckt.",
     "p1": "Zertifikat aus DIS+ hochladen, Passwort und Betriebsstättennummer eingeben. Fertig.",
-    "p2": "In jedem Tarif enthalten, auch im Tarif Stuhl. Ohne Aufpreis.",
+    "p2": "In jedem Tarif enthalten, auch im Tarif Eigene IČO. Ohne Aufpreis.",
     "p3": "Hilfe beim Zertifikat? Unser Support macht es mit Ihnen zusammen.",
     "countdown": "Noch {n} Tage",
     "live": "In Kraft",
@@ -95,6 +95,7 @@
     "title": "Klare Preise, monatlich bezahlt",
     "lead": "Die Tarife unterscheiden sich bei Mitarbeitern, Filialen und E-Mail-Marketing. Tarif jederzeit im Web wechseln oder verlängern, die App aktualisiert sich sofort.",
     "month": "Kč/Monat",
+    "year": "Kč/Jahr",
     "staff": "bis {n} Mitarbeiter pro Filiale",
     "staffAll": "unbegrenzt Mitarbeiter",
     "branches": "{n} Filialen",
@@ -135,10 +136,10 @@
     },
     "desk": {
       "tag": "Monatlich · 1 Person",
-      "title": "Tarif Stuhl (eigene IČO)",
+      "title": "Tarif Eigene IČO (eigene IČO)",
       "desc": "Für Stuhlmieter mit eigener IČO: Kasse, Belege und EET mit eigenem Zertifikat. Die Salonbesitzerin sieht Ihren Umsatz nicht.",
-      "price": "{priceDesk} Kč/Monat",
-      "cta": "Tarif Stuhl"
+      "price": "{priceDesk} Kč/Jahr",
+      "cta": "Tarif Eigene IČO"
     },
     "kasa": {
       "tag": "Einmalig · Windows, macOS",

@@ -1,7 +1,7 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { ArrowRight } from "lucide-react";
-import { getPlans, maxYearlyDiscount } from "@/lib/plans";
+import { deskHeadline, getPlans, maxYearlyDiscount } from "@/lib/plans";
 
 const NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
 
@@ -30,8 +30,9 @@ export async function PriceBoard() {
       price: pl.monthly,
       list: pl.listMonthly,
       hot: pl.highlighted,
+      unit: t("month"),
     })),
-    { key: "DESK", name: t("desk"), line: t("deskLine"), price: p.desk.monthly, list: p.desk.listMonthly, hot: false },
+    { key: "DESK", name: t("desk"), line: t("deskLine"), price: deskHeadline(p.desk), list: p.desk.yearlyOnly ? null : p.desk.listMonthly, hot: false, unit: p.desk.yearlyOnly ? t("year") : t("month") },
   ];
 
   return (
@@ -58,7 +59,7 @@ export async function PriceBoard() {
                   <span className="ml-auto whitespace-nowrap text-right sm:ml-0">
                     {r.list !== null && r.list > r.price && <s className="mr-2 text-[15px] tabular-nums text-muted">{num(r.list)}</s>}
                     <span className="text-[1.6rem] font-semibold tabular-nums tracking-[-0.03em] text-ink">{num(r.price)}</span>
-                    <span className="ml-1 text-[14px] text-muted">{t("month")}</span>
+                    <span className="ml-1 text-[14px] text-muted">{r.unit}</span>
                   </span>
                 </div>
                 <p className="mt-1 text-[14.5px] text-muted">{r.line}</p>

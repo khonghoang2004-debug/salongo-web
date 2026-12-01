@@ -1,6 +1,8 @@
 import { getTranslations } from "next-intl/server";
 import { ArrowRight, CalendarDays, Check, Globe, Printer, Receipt, ShieldCheck, Users, Wallet, type LucideIcon } from "lucide-react";
 import { Link } from "@/i18n/navigation";
+import { HeroFx } from "@/components/landing/HeroFx";
+import { splitTitle } from "@/components/landing/SectionHead";
 
 const DOES: { k: "do1" | "do2" | "do3" | "do4" | "do5" | "do6" | "do7"; Icon: LucideIcon; href?: "/eet-2-0" | "/kasa" | "/website" }[] = [
   { k: "do1", Icon: CalendarDays },
@@ -21,16 +23,17 @@ export async function AboutView() {
   return (
     <>
       {/* Đầu trang */}
-      <header className="relative overflow-hidden bg-white pb-8 pt-12 sm:pb-12 sm:pt-16 lg:pt-20">
+      <header className="relative isolate mb-10 overflow-hidden bg-[#22000a] pb-12 pt-12 text-white sm:pt-16 lg:mb-14 lg:pb-16 lg:pt-20">
+        <HeroFx theme="burgundy" corners={["right", "left"]} />
         <div className="x-wrap">
-          <h1 className="x-display max-w-[52rem] text-ink lg:!text-[clamp(3rem,1.6rem+3vw,4.5rem)]">{t("title")}</h1>
-          <p className="x-lead mt-5 max-w-[40rem]">{t("lead")}</p>
+          <h1 className="x-display x-hero-title max-w-[52rem] text-white lg:!text-[clamp(3rem,1.6rem+3vw,4.5rem)]">{splitTitle(t("title"))}</h1>
+          <p className="x-lead mt-5 max-w-[40rem] !text-white/70">{t("lead")}</p>
           <ul className="mt-5 flex flex-wrap gap-2" aria-label={t("forTitle")}>
             {FOR.map((k) => (
-              <li key={k} className="rounded-full bg-porcelain px-3 py-1.5 text-[14px] text-ink/80 ring-1 ring-black/[0.05]">{t(k)}</li>
+              <li key={k} className="rounded-full bg-white/[0.06] px-3 py-1.5 text-[14px] text-white/80 ring-1 ring-white/10">{t(k)}</li>
             ))}
             <li>
-              <Link href="/goi-ban" className="inline-flex rounded-full bg-blush px-3 py-1.5 text-[14px] font-medium text-brand-800 ring-1 ring-brand-700/10 hover:bg-porcelain">
+              <Link href="/goi-ban" className="inline-flex rounded-full border border-[#d4af37]/50 px-3 py-1.5 text-[14px] font-medium text-[#e8c766] hover:bg-white/[0.06]">
                 {t("for6")}
               </Link>
             </li>

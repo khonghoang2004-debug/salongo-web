@@ -1077,13 +1077,13 @@
   },
   "webOffer": {
     "eyebrow": "SalonGo Web Studio",
-    "lead": "Navrženo pro salony, skvěle vypadá v mobilu i na počítači.",
+    "lead": "Vyberete šablonu, SalonGo připraví texty, fotky i doménu.",
     "hosting": "Návrh webu platíte jednorázově. Hosting vám poradíme a naceníme zvlášť.",
     "ctaTemplates": "Prohlédnout šablony",
     "ctaContact": "Mám zájem o web",
     "previewLabel": "Náhled šablony {name}",
     "allTemplates": "Všechny šablony ({count})",
-    "heroTitle": "Web pro salon,|který vypadá jako velká značka.",
+    "heroTitle": "Web pro salon,|přesně ve vašem stylu.",
     "heroLead": "Navrženo pro salony",
     "galleryKicker": "Šablony",
     "galleryTitle": "Šablony webů pro nehty, vlasy, spa, řasy a barbershopy",
@@ -1451,7 +1451,7 @@
     },
     "studio": {
       "eyebrow": "SalonGo Web Studio",
-      "title": "Web pro váš salon,|navržený jako velká značka.",
+      "title": "Web pro váš salon,|ve vašem stylu.",
       "lead": "Vyberte si z {count} šablon pro salony. Texty, fotky i doménu připravíme za vás.",
       "scroll": "Posuňte do strany pro další šablony"
     }
@@ -1583,12 +1583,12 @@
   },
   "pages2": {
     "faq": {
-      "title": "Časté dotazy",
+      "title": "Časté dotazy,|krátké odpovědi.",
       "lead": "Nenašli jste odpověď? Napište nám, odpovíme do 24 hodin.",
       "contact": "Zeptat se"
     },
     "contact": {
-      "title": "Kontakt SalonGo",
+      "title": "Kontakt SalonGo,|odpovíme do 24 hodin.",
       "lead": "Zavolejte, napište nebo pošlete e-mail. Odpovíme do 24 hodin, česky nebo vietnamsky.",
       "phone": "Telefon",
       "whatsapp": "WhatsApp",
@@ -1604,7 +1604,7 @@
       "help3": "Dotazy k tarifům, fakturám a prodloužení"
     },
     "about": {
-      "title": "O SalonGo",
+      "title": "O SalonGo,|software pro salony v Evropě.",
       "lead": "SalonGo vyvíjí software pro nehtová, kadeřnická, řasová a kosmetická studia v Evropě. Začali jsme u vietnamských salonů v Česku.",
       "whyTitle": "Proč SalonGo vzniklo",
       "why1": "Mnoho salonů dosud píše rezervace do sešitu, mzdy počítá ručně a zisk zná až na konci měsíce.",
@@ -1652,8 +1652,8 @@
   },
   "eet2": {
     "crumb": "EET 2.0",
-    "title": "EET 2.0 pro nehtová studia a salony: co udělat do 1. 1. 2027",
-    "lead": "Od 1. 1. 2027 musí provozovny v Česku posílat každou účtenku finanční správě. Se SalonGo nekupujete pokladnu: EET zapnete jednou a aplikace posílá sama.",
+    "title": "EET 2.0 od 1. 1. 2027,|zapnete jednou a hotovo.",
+    "lead": "Od 1. 1. 2027 se každá účtenka posílá finanční správě. Se SalonGo nekupujete pokladnu: EET zapnete jednou a aplikace posílá sama.",
     "countdown": "Zbývá {n} dní",
     "live": "Platí",
     "summaryTitle": "Ve zkratce",
@@ -1691,8 +1691,8 @@
     "hero": {
       "kicker": "Tarif Vlastní IČO, pro nájemce s vlastním IČO",
       "soon": "Již brzy",
-      "title": "Pokladna, účtenky a EET pro nájemce křesla v salonu",
-      "lead": "Účtenky na vaše jméno, EET s vaším certifikátem. Tržby vidíte jen vy.",
+      "title": "Účtenky na vaše jméno,|tržby vidíte jen vy.",
+      "lead": "Pokladna, účtenky a EET pro nájemce křesla s vlastním IČO, s vaším vlastním certifikátem.",
       "price": "{priceDesk} Kč/rok",
       "trial": "7 dní zdarma",
       "expected": "Předpokládaná cena při spuštění",
@@ -1759,8 +1759,8 @@
   },
   "pricing2": {
     "hero": {
-      "title": "Ceník SalonGo: od {from} Kč měsíčně, EET 2.0 v ceně",
-      "lead": "Vybíráte podle počtu zaměstnanců na pobočku, počtu poboček a marketingových e-mailů za měsíc.",
+      "title": "Ceník SalonGo,|jasně u každého tarifu.",
+      "lead": "EET 2.0 je v každém tarifu. Vybíráte podle personálu, poboček a e-mailového marketingu.",
       "jump": "Rychlá volba",
       "salon": "Mám salon",
       "salonPrice": "od {from} Kč/měsíc",
@@ -1894,8 +1894,8 @@
   },
   "features2": {
     "crumb": "Funkce",
-    "h1": "Funkce rezervačního systému a pokladny pro salon",
-    "lead": "Rezervace, pokladna s EET, příjmy a výdaje, klienti a mzdy v jedné aplikaci.",
+    "h1": "Celý chod salonu|hladce v jedné aplikaci.",
+    "lead": "Rezervace, pokladna s EET 2.0, příjmy a výdaje, klienti a mzdy. Klepněte na položku a podívejte se blíž.",
     "cta": "{days} dní zdarma",
     "pricing": "Ceník",
     "indexLabel": "Na této stránce",
@@ -2029,7 +2029,8 @@
       "lead": "Bez platební karty.",
       "cta": "Vyzkoušet zdarma",
       "link": "Ceník"
-    }
+    },
+    "eyebrow": "Funkce SalonGo"
   },
   "guide2": {
     "crumb": "Software pro salon",
@@ -2214,8 +2215,8 @@
   },
   "solutions2": {
     "crumb": "Řešení podle typu salonu",
-    "h1": "Software pro nehtová studia, kadeřnictví a řasy",
-    "lead": "Každý salon funguje jinak. Tady je, co SalonGo dělá pro každý typ, i když si jen pronajímáte křeslo.",
+    "h1": "Každý salon je jiný,|SalonGo se přizpůsobí tomu vašemu.",
+    "lead": "Od rušného nehtového studia po pronájem jednoho křesla: takhle SalonGo pracuje pro každý typ.",
     "cta": "{days} dní zdarma",
     "features": "Funkce",
     "indexLabel": "Vyberte typ salonu",
@@ -2342,7 +2343,8 @@
       "lead": "Bez platební karty. Podpora česky i vietnamsky.",
       "cta": "Vyzkoušet zdarma",
       "link": "Ceník"
-    }
+    },
+    "eyebrow": "Řešení pro nehty, vlasy, řasy, kosmetiku"
   },
   "webHosting": {
     "eyebrow": "Hosting a správa",
@@ -2404,8 +2406,8 @@
     },
     "hero": {
       "pill": "Připraveno na EET 2.0 od 1. 1. 2027",
-      "title": "SalonGo Kasa",
-      "lead": "Pokladna pro nehtová studia, kterou koupíte jednou a máte napořád. Běží přímo v počítači salonu, prodává i bez internetu.",
+      "title": "SalonGo Kasa,|koupíte jednou, máte napořád.",
+      "lead": "Pokladna přímo v počítači salonu. Prodává i bez internetu.",
       "once": "jednorázově, bez měsíčních poplatků",
       "platforms": "Windows · macOS",
       "buy": "Koupit Kasu",
@@ -2651,8 +2653,8 @@
       "title": "Stáhnout SalonGo pro Mac, Windows, iPhone a iPad",
       "desc": "Stáhněte si SalonGo pro Mac, Windows, iPhone a iPad a SalonGo Kasu (pokladna s jednorázovou platbou) pro Mac a Windows. Ke stažení zdarma."
     },
-    "title": "Stáhnout aplikaci",
-    "lead": "Vyberte aplikaci a zařízení. Stažení je zdarma.",
+    "title": "Stáhněte SalonGo|do všech zařízení salonu.",
+    "lead": "SalonGo a Kasa pro iPhone, iPad, Mac i Windows. Ke stažení zdarma.",
     "salongo": {
       "name": "SalonGo",
       "tag": "Rezervace, pokladna, EET, příjmy a výdaje, mzdy. Jeden účet na všech zařízeních.",

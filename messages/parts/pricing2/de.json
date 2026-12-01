@@ -1,7 +1,7 @@
 {
   "hero": {
-    "title": "SalonGo Preise: ab {from} CZK im Monat, EET 2.0 inklusive",
-    "lead": "Sie wählen nach Mitarbeitern pro Filiale, Anzahl der Filialen und Marketing-E-Mails im Monat.",
+    "title": "SalonGo Preise,|klar für jeden Tarif.",
+    "lead": "EET 2.0 ist in jedem Tarif enthalten. Sie wählen nach Mitarbeitern, Filialen und E-Mail-Marketing.",
     "jump": "Schnellwahl",
     "salon": "Ich habe einen Salon",
     "salonPrice": "ab {from} CZK/Monat",

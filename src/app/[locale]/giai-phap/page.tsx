@@ -59,6 +59,9 @@ export default async function SolutionsPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }} />
       <FeaturesHero
         locale={locale}
+        eyebrow={t("eyebrow")}
+        theme="burgundy"
+        corners={["left"]}
         title={t("h1")}
         lead={t("lead")}
         cta={t("cta")}

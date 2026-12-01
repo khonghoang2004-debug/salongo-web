@@ -1,11 +1,11 @@
 {
   "faq": {
-    "title": "Häufige Fragen",
+    "title": "Häufige Fragen,|kurze Antworten.",
     "lead": "Antwort nicht gefunden? Schreiben Sie uns, wir antworten innerhalb von 24 Stunden.",
     "contact": "Frage stellen"
   },
   "contact": {
-    "title": "Kontakt zu SalonGo",
+    "title": "Kontakt zu SalonGo,|Antwort in 24 Stunden.",
     "lead": "Anrufen, schreiben oder mailen. Wir antworten innerhalb von 24 Stunden, auf Tschechisch, Vietnamesisch oder Englisch.",
     "phone": "Telefon",
     "whatsapp": "WhatsApp",
@@ -21,7 +21,7 @@
     "help3": "Fragen zu Tarifen, Rechnungen und Verlängerung"
   },
   "about": {
-    "title": "Über SalonGo",
+    "title": "Über SalonGo,|Software für Salons in Europa.",
     "lead": "SalonGo entwickelt Software für Nagel-, Friseur-, Wimpern- und Kosmetikstudios in Europa, angefangen bei vietnamesischen Salons in Tschechien.",
     "whyTitle": "Warum es SalonGo gibt",
     "why1": "Viele Salons schreiben Termine noch ins Heft, rechnen Löhne von Hand und sehen den Gewinn erst am Monatsende.",

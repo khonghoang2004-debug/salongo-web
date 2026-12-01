@@ -1003,3 +1003,7 @@ button {
   background-image: linear-gradient(100deg,#b8912f 0%,#d4af37 30%,#f5e6a8 52%,#d4af37 74%,#b8912f 100%);
   padding-right: .08em;
 }
+/* Chữ nghiêng tiêu đề hero tối theo màu nhấn của trang */
+.x-hero-title.accent-platinum em { background-image: linear-gradient(100deg,#8b5cf6 0%,#c4b5fd 30%,#f5f3ff 52%,#c4b5fd 72%,#7c3aed 100%); }
+.x-hero-title.accent-teal em { background-image: linear-gradient(100deg,#2dd4bf 0%,#99f6e4 40%,#f0fdfa 55%,#5eead4 80%,#14b8a6 100%); }
+.x-hero-title.accent-mint em { background-image: linear-gradient(100deg,#6fbf95 0%,#9bd3b4 35%,#e6f7ee 55%,#9bd3b4 78%,#5aa882 100%); }

@@ -2,8 +2,8 @@
   "hero": {
     "kicker": "Tarif Vlastní IČO, pro nájemce s vlastním IČO",
     "soon": "Již brzy",
-    "title": "Pokladna, účtenky a EET pro nájemce křesla v salonu",
-    "lead": "Účtenky na vaše jméno, EET s vaším certifikátem. Tržby vidíte jen vy.",
+    "title": "Účtenky na vaše jméno,|tržby vidíte jen vy.",
+    "lead": "Pokladna, účtenky a EET pro nájemce křesla s vlastním IČO, s vaším vlastním certifikátem.",
     "price": "{priceDesk} Kč/rok",
     "trial": "7 dní zdarma",
     "expected": "Předpokládaná cena při spuštění",

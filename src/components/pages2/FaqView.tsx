@@ -18,7 +18,7 @@ export async function FaqView() {
   return (
     <>
       <PageHead title={p("title")} lead={p("lead")}>
-        <Link href="/lien-he" className="x-btn-light mt-8">{p("contact")}</Link>
+        <Link href="/lien-he" className="x-btn-onDark mt-8">{p("contact")}</Link>
       </PageHead>
       <section className="bg-white pb-16 lg:pb-32">
         <div className="x-wrap space-y-16">

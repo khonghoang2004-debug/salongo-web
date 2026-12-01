@@ -1,7 +1,7 @@
 {
   "crumb": "Solutions by salon type",
-  "h1": "Solutions for every salon type: nail, hair, lash, spa",
-  "lead": "Every kind of salon works differently. Here is what SalonGo does for each, even if you only rent a chair.",
+  "h1": "Every salon is different,|SalonGo fits yours.",
+  "lead": "From a busy nail studio to a single rented chair: here is how SalonGo works for each kind of salon.",
   "cta": "Try free for {days} days",
   "features": "See features",
   "indexLabel": "Choose your salon type",
@@ -128,5 +128,6 @@
     "lead": "No card needed. Support in Vietnamese and Czech.",
     "cta": "Start free trial",
     "link": "See pricing"
-  }
+  },
+  "eyebrow": "Solutions for nail, hair, lash and spa"
 }

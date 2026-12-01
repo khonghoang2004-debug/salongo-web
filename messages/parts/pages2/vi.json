@@ -1,12 +1,12 @@
 {
   "faq": {
-    "title": "Câu hỏi thường gặp",
-    "lead": "Không thấy câu bạn cần? Nhắn cho chúng tôi, trả lời trong 24 giờ.",
+    "title": "Câu hỏi thường gặp,|trả lời ngắn gọn.",
+    "lead": "Không thấy câu bạn cần? Nhắn cho chúng tôi.",
     "contact": "Hỏi chúng tôi"
   },
   "contact": {
-    "title": "Liên hệ SalonGo",
-    "lead": "Gọi, nhắn hoặc gửi email. Chúng tôi trả lời trong 24 giờ, bằng tiếng Việt hoặc tiếng Séc.",
+    "title": "Liên hệ SalonGo,|trả lời trong 24 giờ.",
+    "lead": "Gọi, nhắn hoặc gửi email, bằng tiếng Việt hoặc tiếng Séc.",
     "phone": "Điện thoại",
     "whatsapp": "WhatsApp",
     "email": "Email",
@@ -21,8 +21,8 @@
     "help3": "Câu hỏi về gói, hoá đơn và gia hạn"
   },
   "about": {
-    "title": "Về SalonGo",
-    "lead": "SalonGo làm phần mềm cho tiệm nail, tóc, mi và spa ở châu Âu, bắt đầu từ các tiệm của người Việt ở Séc.",
+    "title": "Về SalonGo,|bắt đầu từ các tiệm Việt ở Séc.",
+    "lead": "Phần mềm cho tiệm nail, tóc, mi và spa ở châu Âu.",
     "whyTitle": "Vì sao có SalonGo",
     "why1": "Nhiều tiệm vẫn ghi lịch vào sổ, tính lương bằng tay và cuối tháng mới biết lời lỗ.",
     "why2": "Phần mềm có sẵn thường không có tiếng Việt và không làm theo cách tiệm người Việt vận hành.",

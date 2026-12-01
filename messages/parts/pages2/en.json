@@ -1,11 +1,11 @@
 {
   "faq": {
-    "title": "Frequently asked questions",
+    "title": "Frequently asked questions,|short answers.",
     "lead": "Can't find your answer? Message us, we reply within 24 hours.",
     "contact": "Ask us"
   },
   "contact": {
-    "title": "Contact SalonGo",
+    "title": "Contact SalonGo,|we reply within 24 hours.",
     "lead": "Call, message or email. We reply within 24 hours, in Czech, Vietnamese or English.",
     "phone": "Phone",
     "whatsapp": "WhatsApp",
@@ -21,7 +21,7 @@
     "help3": "Questions about plans, invoices and renewal"
   },
   "about": {
-    "title": "About SalonGo",
+    "title": "About SalonGo,|software for salons in Europe.",
     "lead": "SalonGo builds software for nail, hair, lash and beauty studios in Europe, starting with Vietnamese-run salons in Czechia.",
     "whyTitle": "Why SalonGo exists",
     "why1": "Many salons still write bookings in a notebook, work out wages by hand and only see their profit at the end of the month.",

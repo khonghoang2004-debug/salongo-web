@@ -9,6 +9,8 @@ import { jsonLdString } from "@/lib/json-ld";
 import { daysUntilEet } from "@/lib/eet";
 import { SIGNUP_URL, appLink } from "@/lib/app-links";
 import { siteConfig } from "@/lib/metadata";
+import { HeroFx } from "@/components/landing/HeroFx";
+import { splitTitle } from "@/components/landing/SectionHead";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -60,44 +62,50 @@ export default async function EetPage({ params }: Props) {
   return (
     <PageShell>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }} />
-      <header className="bg-white pb-12 pt-12 sm:pt-16 lg:pb-16 lg:pt-20">
-        <div className="x-wrap">
-          <nav aria-label="Breadcrumb" className="text-sm text-muted">
-            <Link href="/" className="hover:text-ink">{siteConfig.name}</Link>
-            <span className="mx-2" aria-hidden>/</span>
-            <span aria-current="page">{t("crumb")}</span>
-          </nav>
-          <p className="mt-8 inline-flex items-center gap-2 rounded-full bg-[#E8F1EC] px-3 py-1 text-[14px] font-medium tabular-nums text-[#2F5E47]">
-            <span className="size-1.5 rounded-full bg-[#2F5E47]" aria-hidden />
-            {days > 0 ? t("countdown", { n: days }) : t("live")}
-          </p>
-          <h1 className="x-display mt-5 max-w-[56rem] text-ink lg:!text-[clamp(2.8rem,1.4rem+2.8vw,4.3rem)]">{t("title")}</h1>
-          <p className="x-lead mt-6 max-w-[42rem]">{t("lead")}</p>
-        </div>
-      </header>
-
-      <section className="bg-white pb-12 lg:pb-28" aria-labelledby="eet-summary">
-        <div className="x-wrap grid gap-12 lg:grid-cols-12 [&>*]:min-w-0">
+      {/* Xanh lục đậm + bạc hà: màu "đã gửi" của hoá đơn EET. Hoá đơn in nhiệt là hình chính của trang. */}
+      <header className="relative isolate overflow-hidden bg-[#04120c] pb-14 pt-10 text-white sm:pt-14 lg:pb-20 lg:pt-16">
+        <HeroFx theme="emerald" corners={["right"]} />
+        <div className="x-wrap grid gap-10 lg:grid-cols-12 lg:items-center [&>*]:min-w-0">
           <div className="lg:col-span-7">
-            <h2 id="eet-summary" className="x-h3 text-ink">{t("summaryTitle")}</h2>
-            <dl className="mt-6 border-t border-line">
-              {SUMMARY.map((n) => (
-                <div key={n} className="grid gap-1 border-b border-line py-5 sm:grid-cols-[11rem_1fr] sm:gap-6">
-                  <dt className="text-[15px] text-muted">{t(`k${n}`)}</dt>
-                  <dd className="text-[1.0625rem] leading-relaxed text-ink">{t(`v${n}`)}</dd>
-                </div>
-              ))}
-            </dl>
+            <nav aria-label="Breadcrumb" className="text-sm text-white/50">
+              <Link href="/" className="hover:text-white">{siteConfig.name}</Link>
+              <span className="mx-2" aria-hidden>/</span>
+              <span aria-current="page">{t("crumb")}</span>
+            </nav>
+            <p className="mt-8 inline-flex items-center gap-2 rounded-full border border-[#9bd3b4]/40 px-3 py-1 text-[14px] font-medium tabular-nums text-[#9bd3b4]">
+              <span className="size-1.5 rounded-full bg-[#9bd3b4]" aria-hidden />
+              {days > 0 ? t("countdown", { n: days }) : t("live")}
+            </p>
+            <h1 className="x-display x-hero-title accent-mint mt-5 max-w-[46rem] text-white lg:!text-[clamp(2.9rem,1.4rem+3vw,4.5rem)]">{splitTitle(t("title"))}</h1>
+            <p className="x-lead mt-6 max-w-[38rem] !text-white/70">{t("lead")}</p>
+            <div data-cta className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <a href={appLink(SIGNUP_URL, lc)} className="x-btn-onDark !min-h-[52px] !px-7 text-base !text-[#0b2a1e]">{t("cta")}</a>
+              <a href="#eet-steps" className="x-btn-ghostDark !min-h-[52px] !px-7 text-base">{t("stepsTitle")}</a>
+            </div>
           </div>
-          <div className="x-panel flex items-start justify-center overflow-hidden bg-porcelain px-6 pt-12 lg:col-span-5">
+          <div className="flex justify-center lg:col-span-5">
             <Receipt className="rotate-[1.5deg]" />
           </div>
         </div>
+      </header>
+
+      <section className="bg-white py-12 lg:py-20" aria-labelledby="eet-summary">
+        <div className="x-wrap">
+          <h2 id="eet-summary" className="x-h3 text-ink">{t("summaryTitle")}</h2>
+          <dl className="mt-6 grid border-t border-line sm:grid-cols-2 sm:gap-x-10">
+            {SUMMARY.map((n) => (
+              <div key={n} className="grid gap-1 border-b border-line py-5">
+                <dt className="text-[14px] text-muted">{t(`k${n}`)}</dt>
+                <dd className="text-[1.0625rem] leading-relaxed text-ink">{t(`v${n}`)}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
       </section>
 
-      <section className="bg-porcelain py-12 lg:py-28" aria-labelledby="eet-steps">
+      <section id="eet-steps" className="scroll-mt-20 bg-porcelain py-12 lg:py-20" aria-labelledby="eet-steps-title">
         <div className="x-wrap">
-          <h2 id="eet-steps" className="x-h2 max-w-[36rem] text-ink">{t("stepsTitle")}</h2>
+          <h2 id="eet-steps-title" className="x-h2 max-w-[36rem] text-ink">{t("stepsTitle")}</h2>
           <ol className="mt-12 grid gap-10 md:grid-cols-3 md:gap-8">
             {STEPS.map((n) => (
               <li key={n} className="border-t border-ink/15 pt-6">
@@ -110,7 +118,7 @@ export default async function EetPage({ params }: Props) {
         </div>
       </section>
 
-      <section className="bg-white py-12 lg:py-28" aria-labelledby="eet-faq">
+      <section className="bg-white py-12 lg:py-20" aria-labelledby="eet-faq">
         <div className="x-wrap grid gap-10 lg:grid-cols-12 [&>*]:min-w-0">
           <h2 id="eet-faq" className="x-h2 text-ink lg:col-span-4">{t("faqTitle")}</h2>
           <div className="border-t border-line lg:col-span-8">

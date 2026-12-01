@@ -49,15 +49,15 @@ export function LivePreview({
               type="button"
               aria-pressed={n === i}
               onClick={() => setI(n)}
-              className={`inline-flex min-h-11 shrink-0 items-center whitespace-nowrap rounded-full px-4 text-[15px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-700 ${
-                n === i ? "bg-white text-ink shadow-[0_1px_2px_rgba(42,15,23,0.08)] ring-1 ring-black/[0.06]" : "text-muted hover:text-ink"
+              className={`inline-flex min-h-11 shrink-0 items-center whitespace-nowrap rounded-full px-4 text-[15px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white ${
+                n === i ? "bg-white text-ink shadow-[0_1px_2px_rgba(42,15,23,0.08)]" : "text-white/60 hover:text-white"
               }`}
             >
               {it.name}
             </button>
           ))}
         </div>
-        <Link href={`/website/mau/${cur.slug}`} className="x-link min-h-11 text-[15px]">
+        <Link href={`/website/mau/${cur.slug}`} className="inline-flex min-h-11 items-center gap-1.5 text-[15px] font-medium text-[#c4b5fd] hover:text-white">
           {demoLabel} · {cur.type}
           <ArrowUpRight className="size-4" aria-hidden />
         </Link>

@@ -1,6 +1,8 @@
 import { getTranslations } from "next-intl/server";
 import { ArrowUpRight, Check, Facebook, Mail, MessageCircle, Phone, type LucideIcon } from "lucide-react";
 import { CONTACT_EMAIL, CONTACT_FACEBOOK, CONTACT_PHONE, CONTACT_WHATSAPP } from "@/lib/contact";
+import { HeroFx } from "@/components/landing/HeroFx";
+import { splitTitle } from "@/components/landing/SectionHead";
 
 type Row = { label: string; value: string; href: string; action: string; ext: boolean; Icon: LucideIcon };
 
@@ -15,10 +17,11 @@ export async function ContactView() {
   ];
   return (
     <>
-      <header className="relative overflow-hidden bg-white pb-6 pt-12 sm:pb-10 sm:pt-16 lg:pt-20">
+      <header className="relative isolate mb-8 overflow-hidden bg-[#0d070a] pb-12 pt-12 text-white sm:pt-16 lg:mb-12 lg:pt-20">
+        <HeroFx theme="plum" corners={["right"]} strands={false} />
         <div className="x-wrap">
-          <h1 className="x-display max-w-[52rem] text-ink lg:!text-[clamp(3rem,1.6rem+3vw,4.5rem)]">{t("title")}</h1>
-          <p className="x-lead mt-5 max-w-[38rem]">{t("lead")}</p>
+          <h1 className="x-display x-hero-title max-w-[52rem] text-white lg:!text-[clamp(3rem,1.6rem+3vw,4.5rem)]">{splitTitle(t("title"))}</h1>
+          <p className="x-lead mt-5 max-w-[38rem] !text-white/70">{t("lead")}</p>
         </div>
       </header>
 

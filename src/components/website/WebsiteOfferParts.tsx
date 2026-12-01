@@ -17,8 +17,10 @@ const CAT_KEY = { nail: "catNail", hair: "catHair", spa: "catSpa", lash: "catLas
  * Thư viện mẫu (trang /website): bộ lọc theo loại salon + thẻ có khung máy tính và iPhone thật.
  * Bấm ảnh hoặc "Xem demo" → /website/mau/<slug>; "Chọn mẫu này" mở hộp liên hệ có sẵn tên mẫu.
  */
-export async function TemplateGallery() {
+/** `later`: mẫu đã hiện ở đầu trang → xếp xuống cuối lưới, để không thấy cùng một mẫu hai lần liền nhau. */
+export async function TemplateGallery({ later = [] }: { later?: string[] } = {}) {
   const t = await getTranslations("webOffer");
+  const ordered = [...TEMPLATES.filter((x) => !later.includes(x.slug)), ...TEMPLATES.filter((x) => later.includes(x.slug))];
   const locale = await getLocale();
   const count = (c: string) => TEMPLATES.filter((x) => CATEGORY[x.slug] === c).length;
   return (
@@ -28,7 +30,7 @@ export async function TemplateGallery() {
         { value: "all", label: t("filterAll"), count: TEMPLATES.length },
         ...CATS.filter((c) => count(c) > 0).map((c) => ({ value: c, label: t(CAT_KEY[c]), count: count(c) })),
       ]}
-      items={TEMPLATES.map((tpl) => ({
+      items={ordered.map((tpl) => ({
         key: tpl.slug,
         cat: CATEGORY[tpl.slug],
         node: (

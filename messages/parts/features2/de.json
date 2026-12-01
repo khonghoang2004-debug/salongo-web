@@ -1,7 +1,7 @@
 {
   "crumb": "Funktionen",
-  "h1": "SalonGo-Funktionen: Terminbuchung, Kasse, EET 2.0, Lohn",
-  "lead": "Termine, Kasse mit EET, Einnahmen und Ausgaben, Kunden und Löhne in einer App.",
+  "h1": "Der ganze Salonalltag,|ruhig in einer App.",
+  "lead": "Termine, Kasse mit EET 2.0, Einnahmen und Ausgaben, Kunden und Löhne. Tippen Sie auf einen Punkt für Details.",
   "cta": "{days} Tage kostenlos testen",
   "pricing": "Preise ansehen",
   "indexLabel": "Auf dieser Seite",
@@ -135,5 +135,6 @@
     "lead": "Ohne Kreditkarte.",
     "cta": "Kostenlos testen",
     "link": "Preise ansehen"
-  }
+  },
+  "eyebrow": "SalonGo Funktionen"
 }

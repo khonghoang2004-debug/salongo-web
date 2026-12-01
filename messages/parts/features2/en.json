@@ -1,7 +1,7 @@
 {
   "crumb": "Features",
-  "h1": "SalonGo features: online booking, checkout, EET 2.0, payroll",
-  "lead": "Bookings, checkout with EET, income and expenses, clients and staff pay in one app.",
+  "h1": "Everything your salon does,|running smoothly in one app.",
+  "lead": "Bookings, EET 2.0 checkout, income and expenses, clients and staff pay. Tap an item for a closer look.",
   "cta": "Try free for {days} days",
   "pricing": "See pricing",
   "indexLabel": "On this page",
@@ -135,5 +135,6 @@
     "lead": "No card needed.",
     "cta": "Start free trial",
     "link": "See pricing"
-  }
+  },
+  "eyebrow": "SalonGo features"
 }

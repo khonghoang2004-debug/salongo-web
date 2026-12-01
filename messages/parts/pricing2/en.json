@@ -1,7 +1,7 @@
 {
   "hero": {
-    "title": "SalonGo pricing: from {from} CZK a month, EET 2.0 included",
-    "lead": "You choose by staff per location, number of locations and marketing e-mails a month.",
+    "title": "SalonGo pricing,|clear for every plan.",
+    "lead": "Every plan includes EET 2.0. Choose by staff, locations and email marketing.",
     "jump": "Jump to",
     "salon": "I own a salon",
     "salonPrice": "from {from} CZK/month",

@@ -964,3 +964,42 @@ button {
 @media (prefers-reduced-motion: reduce) {
   .metal-sheen[data-shine="on"]::after { animation: none; }
 }
+
+/* Hero trang chủ (HeroFx): vệt sáng lướt qua tổ ong và chạy dọc đường cong, mỗi cái 1 lần */
+.hx-sweep {
+  background-image: linear-gradient(105deg, rgba(245,230,168,0) 38%, rgba(245,230,168,.95) 50%, rgba(245,230,168,0) 62%);
+  background-size: 300% 100%;
+  background-repeat: no-repeat;
+  background-position: 110% 0;
+  opacity: 0;
+  animation: hx-sweep 2.6s cubic-bezier(.4,0,.2,1) 1 both;
+}
+@keyframes hx-sweep {
+  0% { opacity: 0; background-position: 110% 0; }
+  12% { opacity: 1; }
+  85% { opacity: 1; }
+  100% { opacity: 0; background-position: -10% 0; }
+}
+.hx-streak {
+  stroke-dasharray: 90 1000;
+  stroke-dashoffset: 90;
+  opacity: 0;
+  animation: hx-streak 2.8s cubic-bezier(.45,0,.25,1) 1 both;
+}
+@keyframes hx-streak {
+  0% { stroke-dashoffset: 90; opacity: 0; }
+  10% { opacity: .9; }
+  85% { opacity: .9; }
+  100% { stroke-dashoffset: -1000; opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hx-sweep, .hx-streak { animation: none; opacity: 0; }
+}
+/* Chữ nghiêng trong tiêu đề hero tối: vàng gold ánh kim */
+.x-hero-title em {
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  background-image: linear-gradient(100deg,#b8912f 0%,#d4af37 30%,#f5e6a8 52%,#d4af37 74%,#b8912f 100%);
+  padding-right: .08em;
+}

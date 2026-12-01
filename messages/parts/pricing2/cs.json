@@ -27,7 +27,7 @@
     "popular": "Nejoblíbenější",
     "staff": "{n, plural, one {# zaměstnanec} few {# zaměstnanci} other {# zaměstnanců}} na pobočku",
     "staffAll": "Neomezeně zaměstnanců",
-    "branches": "{n, plural, one {# pobočka} few {# pobočky, jeden společný tarif} other {# poboček, jeden společný tarif}}",
+    "branches": "Max. {n, plural, one {# pobočka} few {# pobočky} other {# poboček}}",
     "branchesAll": "Neomezeně poboček",
     "fitBASIC": "Menší salon, začátky",
     "fitPRO": "Rostoucí salon, až 2 pobočky",

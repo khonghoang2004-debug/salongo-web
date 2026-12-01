@@ -150,7 +150,7 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
           const shown = yearOn ? r.yearly! / 12 : r.monthly;
           const effectiveCycle: BillingCycle = yearOn ? "year" : "month";
           return (
-            <li key={r.code} data-tier={r.code.toLowerCase()} {...(tier.metal ? { "data-metal": "" } : {})} className={`flex min-w-0 flex-col overflow-hidden rounded-[20px] bg-white ${tier.frame}`}>
+            <li key={r.code} id={`plan-${r.code.toLowerCase()}`} data-tier={r.code.toLowerCase()} {...(tier.metal ? { "data-metal": "" } : {})} className={`flex min-w-0 scroll-mt-24 flex-col overflow-hidden rounded-[20px] bg-white transition-shadow target:shadow-[0_0_0_3px_#e8c766,0_24px_60px_-20px_rgba(212,175,55,0.55)] ${tier.frame}`}>
               <div className={`relative px-6 pb-6 pt-6 ${tier.band} ${tier.metal ? "metal-sheen" : ""}`}>
                 <div className="flex items-start justify-between gap-3">
                   <h3 className={`text-[1.55rem] font-semibold leading-tight tracking-[-0.02em] ${tier.title}`}>{r.name}</h3>
@@ -181,12 +181,13 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
                     </li>
                   ))}
                 </ul>
+                {/* Gia hạn là nút chính (khách đang dùng); Dùng thử nhỏ hơn bên dưới */}
                 <div className="mt-auto flex flex-col gap-2 pt-6">
-                  <a href={signupHref} aria-label={r.trialAria} className={`${tier.cta} w-full`}>
-                    {labels.trial}
-                  </a>
-                  <a href={r.renewHref[effectiveCycle]} aria-label={r.renewAria} className="inline-flex min-h-11 items-center justify-center text-[14.5px] font-medium text-ink/70 underline-offset-4 hover:text-ink hover:underline">
+                  <a href={r.renewHref[effectiveCycle]} aria-label={r.renewAria} className={`${tier.cta} w-full`}>
                     {labels.renew}
+                  </a>
+                  <a href={signupHref} aria-label={r.trialAria} className="inline-flex min-h-10 items-center justify-center rounded-full border border-line px-4 text-[14px] font-medium text-ink/75 transition-colors hover:border-ink/30 hover:text-ink">
+                    {labels.trial}
                   </a>
                 </div>
               </div>

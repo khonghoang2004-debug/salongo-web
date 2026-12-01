@@ -1,8 +1,8 @@
 {
   "hero": {
-    "eet": "SalonGo je připraveno na EET 2.0",
-    "title": "Celý váš salon|v jedné aplikaci.",
-    "lead": "Rezervace, online objednávky, pokladna s EET 2.0, příjmy a výdaje i mzdy. Pro nehtová studia, kadeřnictví, řasy a kosmetiku.",
+    "eet": "Připraveno na 1. 1. 2027",
+    "title": "Prémiový salon|začíná dobrou správou.",
+    "lead": "Rezervace, online objednávky, pokladna s EET 2.0 a mzdy v jedné elegantní aplikaci. Pro nehty, vlasy, řasy i kosmetiku.",
     "cta": "Vyzkoušet {days} dní zdarma",
     "secondary": "Ceník",
     "note": "Bez platební karty. Podpora česky i vietnamsky.",
@@ -11,7 +11,7 @@
     "chipToday": "Dnes",
     "chipBookings": "rezervací",
     "chipIncome": "Tržba dnes",
-    "eyebrow": "Software pro salony · Česko a Evropa"
+    "eyebrow": "Software pro salony"
   },
   "platforms": {
     "label": "Jeden účet, funguje na",
@@ -96,17 +96,18 @@
     "lead": "Tarify se liší počtem personálu, poboček a e-mailovým marketingem.",
     "month": "Kč/měsíc",
     "year": "Kč/rok",
-    "staff": "až {n} osob na pobočku",
-    "staffAll": "neomezený personál",
-    "branches": "pobočky: {n}",
-    "branchesAll": "neomezené pobočky",
+    "staff": "{n} osob na pobočku",
+    "staffAll": "Neomezený personál",
+    "branches": "Max. {n, plural, one {# pobočka} few {# pobočky} other {# poboček}}",
+    "branchesAll": "Neomezené pobočky",
     "desk": "Vlastní IČO",
     "deskLine": "1 osoba, vlastní IČO",
     "popular": "Nejčastější volba",
     "trial": "Nový salon zkouší zdarma {days} dní, bez karty.",
     "yearly": "Při roční platbě ušetříte až {discount} %.",
     "all": "Celý ceník",
-    "mails": "{n} marketingových e-mailů měsíčně"
+    "mails": "{n} marketingových e-mailů měsíčně",
+    "renew": "Prodloužit tarif"
   },
   "website": {
     "title": "Potřebujete web pro salon?",

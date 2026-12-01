@@ -27,7 +27,7 @@
     "popular": "Am beliebtesten",
     "staff": "{n} Mitarbeiter pro Filiale",
     "staffAll": "Unbegrenzt Mitarbeiter",
-    "branches": "{n, plural, =1 {1 Filiale} other {# Filialen, ein gemeinsamer Tarif}}",
+    "branches": "Bis zu {n, plural, =1 {1 Filiale} other {# Filialen}}",
     "branchesAll": "Unbegrenzt Filialen",
     "fitBASIC": "Kleiner Salon, am Anfang",
     "fitPRO": "Wachsender Salon, bis zu 2 Filialen",

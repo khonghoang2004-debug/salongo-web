@@ -49,7 +49,8 @@ export async function Products() {
                   </Link>
                 </div>
               </div>
-              <div className={`h-[150px] overflow-hidden pl-6 sm:h-[180px] sm:pl-8`} aria-hidden>
+              {/* Ảnh hiện trọn vẹn, không cắt */}
+              <div className={`mt-auto px-6 pb-6 sm:px-8 sm:pb-8 ${it.key === "desk" ? "flex justify-center" : ""}`} aria-hidden>
                 <img
                   src={it.img}
                   alt=""
@@ -57,7 +58,7 @@ export async function Products() {
                   height={it.key === "desk" ? 1688 : 1800}
                   loading="lazy"
                   decoding="async"
-                  className={`block h-auto max-w-none rounded-tl-[12px] ${it.key === "desk" ? "w-[56%] rounded-tr-[12px]" : "w-[150%] lg:w-[170%]"} ${it.dark ? "opacity-95" : "ring-1 ring-black/[0.07]"}`}
+                  className={`block h-auto ${it.key === "desk" ? "w-[46%] max-w-[180px] rounded-[16px]" : "w-full rounded-[12px]"} ${it.dark ? "opacity-95" : "ring-1 ring-black/[0.07]"}`}
                 />
               </div>
             </article>

@@ -1,8 +1,8 @@
 {
   "hero": {
-    "eet": "SalonGo is ready for EET 2.0",
-    "title": "Your whole salon,|in one app.",
-    "lead": "Appointments, online booking, checkout with EET 2.0, income and expenses, and staff pay. Built for nail, hair, lash and beauty salons.",
+    "eet": "Ready for 1 January 2027",
+    "title": "A refined salon|starts with how it's run.",
+    "lead": "Appointments, online booking, EET 2.0 checkout and staff pay in one elegant app. For nail, hair, lash and beauty salons.",
     "cta": "Try free for {days} days",
     "secondary": "See pricing",
     "note": "No card needed. Support in Czech, Vietnamese and English.",
@@ -11,7 +11,7 @@
     "chipToday": "Today",
     "chipBookings": "bookings",
     "chipIncome": "Income today",
-    "eyebrow": "Salon software · Czechia and Europe"
+    "eyebrow": "Salon management software"
   },
   "platforms": {
     "label": "One account, works on",
@@ -96,17 +96,18 @@
     "lead": "Plans differ in staff, locations and email marketing.",
     "month": "Kč/month",
     "year": "Kč/year",
-    "staff": "up to {n} staff per location",
-    "staffAll": "unlimited staff",
-    "branches": "{n} locations",
-    "branchesAll": "unlimited locations",
+    "staff": "{n} staff per location",
+    "staffAll": "Unlimited staff",
+    "branches": "Up to {n, plural, =1 {1 location} other {# locations}}",
+    "branchesAll": "Unlimited locations",
     "desk": "Own IČO",
     "deskLine": "1 person, own IČO",
     "popular": "Most chosen",
     "trial": "New salons try it free for {days} days, no card needed.",
     "yearly": "Pay yearly and save up to {discount}%.",
     "all": "See full pricing",
-    "mails": "{n} marketing e-mails a month"
+    "mails": "{n} marketing e-mails a month",
+    "renew": "Renew your plan"
   },
   "website": {
     "title": "Need a website for your salon?",

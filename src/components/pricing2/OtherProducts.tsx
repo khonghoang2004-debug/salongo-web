@@ -48,8 +48,8 @@ export async function OtherProducts() {
                   </Link>
                 </div>
               </div>
-              <div className="h-[150px] overflow-hidden pl-6 sm:h-[190px] sm:pl-8" aria-hidden>
-                <img src={c.img} alt="" width={2880} height={1800} loading="lazy" decoding="async" className="block h-auto w-[140%] max-w-none rounded-tl-[12px] ring-1 ring-black/[0.07] lg:w-[120%]" />
+              <div className="mt-auto px-6 pb-6 sm:px-8 sm:pb-8" aria-hidden>
+                <img src={c.img} alt="" width={2880} height={1800} loading="lazy" decoding="async" className="block h-auto w-full rounded-[12px] ring-1 ring-black/[0.07]" />
               </div>
             </article>
           ))}

@@ -27,7 +27,7 @@
     "popular": "Most popular",
     "staff": "{n} staff per location",
     "staffAll": "Unlimited staff",
-    "branches": "{n, plural, =1 {1 location} other {# locations, one shared plan}}",
+    "branches": "Up to {n, plural, =1 {1 location} other {# locations}}",
     "branchesAll": "Unlimited locations",
     "fitBASIC": "Small salon, just starting",
     "fitPRO": "Growing salon, up to 2 locations",

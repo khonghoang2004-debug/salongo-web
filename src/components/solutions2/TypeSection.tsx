@@ -59,11 +59,11 @@ export function TypeSection({
             </dl>
           </div>
 
-          {/* Lát cắt ảnh app: điện thoại nhô lên từ đường kẻ trên điện thoại, cửa sổ máy tính cắt ngang từ md */}
-          <div className="mt-8 border-b border-line lg:mt-16">
-            <DevicePhone shot={shot} alt={alt} crop className="h-[300px] w-[230px] md:hidden" />
-            <div className="hidden aspect-[16/6] overflow-hidden rounded-t-[14px] ring-1 ring-black/[0.07] md:block">
-              <img src={shot.desktop} alt={alt} width={shot.dw} height={shot.dh} loading="lazy" decoding="async" className="block h-full w-full object-cover object-left-top" />
+          {/* Ảnh app hiện trọn vẹn: điện thoại trên di động, cửa sổ máy tính từ md */}
+          <div className="mt-8 lg:mt-12">
+            <DevicePhone shot={shot} alt={alt} className="mx-auto w-[210px] md:hidden" />
+            <div className="hidden overflow-hidden rounded-[14px] ring-1 ring-black/[0.07] md:block">
+              <img src={shot.desktop} alt={alt} width={shot.dw} height={shot.dh} loading="lazy" decoding="async" className="block h-auto w-full" />
             </div>
           </div>
         </div>

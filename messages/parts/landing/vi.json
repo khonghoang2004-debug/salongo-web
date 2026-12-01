@@ -1,8 +1,8 @@
 {
   "hero": {
-    "eet": "SalonGo đã sẵn sàng cho EET 2.0",
-    "title": "Cả tiệm của bạn,|gọn trong một app.",
-    "lead": "Lịch hẹn, khách tự đặt lịch, tính tiền có EET 2.0, thu chi và lương thợ. Dành cho tiệm nail, tóc, mi và spa.",
+    "eet": "Sẵn sàng cho ngày 1.1.2027",
+    "title": "Salon sang trọng|bắt đầu từ cách quản lý.",
+    "lead": "Lịch hẹn, đặt lịch online, tính tiền có EET 2.0 và lương thợ trong một app tinh gọn. Cho tiệm nail, tóc, mi và spa.",
     "cta": "Dùng thử {days} ngày miễn phí",
     "secondary": "Xem bảng giá",
     "note": "Không cần thẻ thanh toán. Hỗ trợ bằng tiếng Việt và tiếng Séc.",
@@ -11,7 +11,7 @@
     "chipToday": "Hôm nay",
     "chipBookings": "lịch hẹn",
     "chipIncome": "Thu hôm nay",
-    "eyebrow": "Phần mềm quản lý salon · Séc và châu Âu"
+    "eyebrow": "Phần mềm quản lý salon"
   },
   "platforms": {
     "label": "Một tài khoản, dùng trên",
@@ -96,17 +96,18 @@
     "lead": "Các gói khác nhau ở số thợ, chi nhánh và email marketing.",
     "month": "Kč/tháng",
     "year": "Kč/năm",
-    "staff": "đến {n} thợ mỗi chi nhánh",
-    "staffAll": "không giới hạn thợ",
-    "branches": "{n} chi nhánh",
-    "branchesAll": "không giới hạn chi nhánh",
+    "staff": "{n} thợ mỗi chi nhánh",
+    "staffAll": "Không giới hạn thợ",
+    "branches": "Tối đa {n} chi nhánh",
+    "branchesAll": "Không giới hạn chi nhánh",
     "desk": "IČO riêng",
     "deskLine": "1 người, IČO riêng",
     "popular": "Chọn nhiều nhất",
     "trial": "Tiệm mới dùng thử {days} ngày, không cần thẻ.",
     "yearly": "Trả theo năm rẻ hơn đến {discount}%.",
     "all": "Xem bảng giá đầy đủ",
-    "mails": "{n} email marketing/tháng"
+    "mails": "{n} email marketing/tháng",
+    "renew": "Gia hạn gói"
   },
   "website": {
     "title": "Cần website cho tiệm?",

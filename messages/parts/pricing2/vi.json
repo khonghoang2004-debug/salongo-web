@@ -27,7 +27,7 @@
     "popular": "Chọn nhiều nhất",
     "staff": "{n} thợ mỗi chi nhánh",
     "staffAll": "Không giới hạn thợ",
-    "branches": "{n, plural, =1 {1 chi nhánh} other {# chi nhánh, dùng chung 1 gói}}",
+    "branches": "Tối đa {n} chi nhánh",
     "branchesAll": "Không giới hạn chi nhánh",
     "fitBASIC": "Tiệm nhỏ, mới bắt đầu",
     "fitPRO": "Tiệm đang lớn, tới 2 chi nhánh",

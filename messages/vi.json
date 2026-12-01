@@ -2465,7 +2465,9 @@
       "q4": "Đổi máy tính mới thì sao?",
       "a4": "Không sao cả. Bạn gọi hoặc nhắn SalonGo, chúng tôi chuyển mã sang máy mới và dữ liệu vẫn giữ nguyên.",
       "q5": "Có phí hằng tháng không?",
-      "a5": "Không có. Bạn trả một lần {price} cho một máy và dùng luôn."
+      "a5": "Không có. Bạn trả một lần {price} cho một máy và dùng luôn.",
+      "q6": "Một máy dùng được cho nhiều IČO không?",
+      "a6": "Được. Mã kích hoạt gồm 1 IČO, mỗi IČO thêm trên cùng máy là {extra} trả một lần (có gói 5, 10, 15 IČO rẻ hơn). Mỗi IČO có hoá đơn, EET, bảng giá và sổ sách riêng, người giữ IČO đăng nhập bằng PIN của mình."
     },
     "buy": {
       "title": "Mua SalonGo Kasa",
@@ -2503,7 +2505,9 @@
       "contactCall": "Gọi",
       "contactWhatsapp": "WhatsApp",
       "contactFacebook": "Facebook",
-      "contactEmail": "E-mail"
+      "contactEmail": "E-mail",
+      "icoNote": "Cần nhiều IČO trên cùng máy? Mỗi IČO thêm {extra}, có gói 5 / 10 / 15 IČO.",
+      "icoNoteLink": "Xem bảng giá"
     },
     "download": {
       "title": "Tải SalonGo Kasa",
@@ -2536,7 +2540,8 @@
       "what": "Kasa là gì",
       "compare": "Kasa hay SalonGo",
       "buy": "Cách mua",
-      "guide": "Hướng dẫn cài"
+      "guide": "Hướng dẫn cài",
+      "price": "Giá"
     },
     "what": {
       "eyebrow": "Kasa là gì",
@@ -2612,6 +2617,26 @@
         "s2": "Vẽ móng"
       },
       "step": "Bước"
+    },
+    "pricing": {
+      "title": "Giá Kasa: trả một lần, không phí tháng",
+      "lead": "Một máy tính cho một tiệm. Mã kích hoạt đã gồm 1 IČO. Tiệm có thợ tự đứng IČO riêng thì mở thêm IČO trên cùng máy, mỗi IČO có hoá đơn, EET và sổ sách riêng.",
+      "mainLabel": "Mã kích hoạt Kasa",
+      "once": "Trả một lần, dùng mãi",
+      "m1": "1 máy tính, 1 IČO",
+      "m2": "EET 2.0, in bill, Thu & Chi, doanh thu thợ",
+      "m3": "Cập nhật miễn phí, không phí EET",
+      "m4": "Chạy cả khi mất mạng",
+      "extraLabel": "Thêm IČO trên cùng máy",
+      "perIco": "/ IČO",
+      "extraText": "Cho thợ tự đứng IČO hoặc người thuê chỗ trong tiệm. Mỗi người đăng nhập bằng PIN riêng, hoá đơn in tên tiệm và tên người giữ IČO. Mở thêm bất cứ lúc nào.",
+      "packsTitle": "Gói cho tiệm nhiều thợ",
+      "packsLead": "Giá trọn gói gồm mã kích hoạt và các IČO thêm. Càng nhiều IČO, giá mỗi IČO càng rẻ.",
+      "pack": "Tiệm {count} IČO",
+      "packNote": "≈ {price} cho mỗi IČO thêm",
+      "note": "Giá cuối cùng, không cộng thêm VAT. Đổi máy tính: SalonGo chuyển mã sang máy mới, dữ liệu giữ nguyên.",
+      "buy": "Liên hệ mua",
+      "download": "Tải về miễn phí"
     }
   },
   "downloads": {

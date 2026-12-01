@@ -8,6 +8,18 @@
  */
 export const KASA_PRICE_CZK = 5999;
 
+/**
+ * Kasa 1.4 (owner 2026-12-01): one computer = one shop; the main code includes 1 IČO, each further IČO on the same
+ * computer is a one-time add-on (SalonGo Admin raises the code's IČO number after payment). Bundles for shops with
+ * many self-employed nail technicians: `extra` is the price of the extra IČO on top of the main code.
+ */
+export const KASA_EXTRA_ICO_CZK = 1490;
+export const KASA_ICO_PACKS = [
+  { icos: 5, extra: 4990 },
+  { icos: 10, extra: 7990 },
+  { icos: 15, extra: 9990 },
+] as const;
+
 /** "5 999 Kč" (vi / cs) or "5 999 CZK" (en / de), as /website/thanh-toan formats prices. Non-breaking space. */
 export function kasaPrice(locale: string, n = KASA_PRICE_CZK): string {
   const num = n.toLocaleString("cs-CZ").replace(/\s/g, " ");

@@ -3,7 +3,7 @@ import { ArrowRight, Check, Download, PiggyBank, Printer, ReceiptText, Scissors,
 import { Link } from "@/i18n/navigation";
 import { DesktopShot } from "@/components/landing/Shots";
 import { Receipt } from "@/components/landing/Receipt";
-import { kasaBankReady, kasaCardReady, kasaPrice } from "@/lib/kasa";
+import { KASA_EXTRA_ICO_CZK, KASA_ICO_PACKS, KASA_PRICE_CZK, kasaBankReady, kasaCardReady, kasaPrice } from "@/lib/kasa";
 
 /** /kasa hero: EET 2.0 pill, name, one line, one-time price, Buy + Download, three short facts; POS screenshot. */
 export async function KasaHero() {
@@ -156,6 +156,77 @@ export async function KasaCompare() {
               ))}
             </tbody>
           </table>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/**
+ * /kasa price section (owner 2026-12-01): one-time main code (1 IČO), extra IČO on the same computer one-time,
+ * bundles for shops with many self-employed nail technicians. No monthly fee, no EET fee; prices are final
+ * (SalonGo is not a VAT payer).
+ */
+export async function KasaPricing() {
+  const t = await getTranslations("kasa.pricing");
+  const locale = await getLocale();
+  const packs = KASA_ICO_PACKS.map((p) => ({
+    icos: p.icos,
+    total: kasaPrice(locale, KASA_PRICE_CZK + p.extra),
+    perIco: kasaPrice(locale, Math.round(p.extra / (p.icos - 1) / 10) * 10),
+  }));
+  return (
+    <section id="gia" className="x-section-tight scroll-mt-20 bg-white" aria-labelledby="kasa-pricing-title">
+      <div className="x-wrap max-w-[60rem]">
+        <h2 id="kasa-pricing-title" className="x-h2 text-ink">{t("title")}</h2>
+        <p className="x-lead mt-3 max-w-[44rem]">{t("lead")}</p>
+
+        <div className="mt-8 grid gap-4 md:grid-cols-2">
+          <div className="flex flex-col rounded-[24px] bg-[#F8EEF1] p-6 ring-1 ring-brand-700/15">
+            <p className="text-[14px] font-semibold uppercase tracking-[0.06em] text-brand-800">{t("mainLabel")}</p>
+            <p className="mt-2 text-[2.4rem] font-semibold leading-none tracking-[-0.03em] text-ink tabular-nums">{kasaPrice(locale)}</p>
+            <p className="mt-1 text-[14px] text-muted">{t("once")}</p>
+            <ul className="mt-5 grid gap-2 text-[15px] text-ink">
+              {(["m1", "m2", "m3", "m4"] as const).map((k) => (
+                <li key={k} className="flex items-start gap-2">
+                  <Check className="mt-0.5 size-4 shrink-0 text-emerald-700" strokeWidth={2.5} aria-hidden />
+                  {t(k)}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="flex flex-col rounded-[24px] bg-white p-6 ring-1 ring-line">
+            <p className="text-[14px] font-semibold uppercase tracking-[0.06em] text-ink/70">{t("extraLabel")}</p>
+            <p className="mt-2 text-[2.4rem] font-semibold leading-none tracking-[-0.03em] text-ink tabular-nums">
+              {kasaPrice(locale, KASA_EXTRA_ICO_CZK)}
+              <span className="ml-1 text-[1rem] font-medium tracking-normal text-muted">{t("perIco")}</span>
+            </p>
+            <p className="mt-1 text-[14px] text-muted">{t("once")}</p>
+            <p className="mt-5 text-[15px] leading-relaxed text-ink/85">{t("extraText")}</p>
+          </div>
+        </div>
+
+        <h3 className="mt-10 text-[1.2rem] font-semibold tracking-[-0.015em] text-ink">{t("packsTitle")}</h3>
+        <p className="mt-1 text-[15px] text-muted">{t("packsLead")}</p>
+        <ul className="mt-4 grid gap-3 sm:grid-cols-3">
+          {packs.map((p) => (
+            <li key={p.icos} className="rounded-2xl bg-white p-5 ring-1 ring-line">
+              <p className="text-[15px] font-semibold text-ink">{t("pack", { count: p.icos })}</p>
+              <p className="mt-2 text-[1.7rem] font-semibold leading-none tracking-[-0.02em] text-ink tabular-nums">{p.total}</p>
+              <p className="mt-1.5 text-[13.5px] text-muted">{t("packNote", { price: p.perIco })}</p>
+            </li>
+          ))}
+        </ul>
+
+        <p className="mt-6 text-[14px] text-muted">{t("note")}</p>
+        <div className="mt-6 flex flex-wrap gap-3">
+          <Link href="/kasa/thanh-toan" className="x-btn-primary !min-h-[52px] !px-7 text-base">
+            {t("buy")}
+          </Link>
+          <Link href="/kasa/download" className="x-btn-light !min-h-[52px] !px-7 text-base">
+            <Download className="size-4" aria-hidden />
+            {t("download")}
+          </Link>
         </div>
       </div>
     </section>

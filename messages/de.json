@@ -2465,7 +2465,9 @@
       "q4": "Und wenn ich den Computer wechsle?",
       "a4": "Kein Problem. Rufen Sie SalonGo an oder schreiben Sie uns, wir übertragen den Code auf den neuen Computer und Ihre Daten bleiben.",
       "q5": "Gibt es eine Monatsgebühr?",
-      "a5": "Nein. Sie zahlen einmal {price} pro Computer und das war's."
+      "a5": "Nein. Sie zahlen einmal {price} pro Computer und das war's.",
+      "q6": "Kann ein Computer mehrere IČO haben?",
+      "a6": "Ja. Der Aktivierungscode enthält 1 IČO; jede weitere IČO auf demselben Computer kostet einmalig {extra} (Pakete mit 5, 10 und 15 IČO sind günstiger). Jede IČO hat eigene Belege, EET, Preisliste und Bücher; der Inhaber meldet sich mit eigener PIN an."
     },
     "buy": {
       "title": "SalonGo Kasa kaufen",
@@ -2503,7 +2505,9 @@
       "contactCall": "Anrufen",
       "contactWhatsapp": "WhatsApp",
       "contactFacebook": "Facebook",
-      "contactEmail": "E-Mail"
+      "contactEmail": "E-Mail",
+      "icoNote": "Mehrere IČO auf demselben Computer? Jede weitere IČO {extra}, Pakete mit 5 / 10 / 15 IČO.",
+      "icoNoteLink": "Preise ansehen"
     },
     "download": {
       "title": "SalonGo Kasa herunterladen",
@@ -2536,7 +2540,8 @@
       "what": "Was ist Kasa",
       "compare": "Kasa oder SalonGo",
       "buy": "So kaufen Sie",
-      "guide": "Installationsanleitung"
+      "guide": "Installationsanleitung",
+      "price": "Preise"
     },
     "what": {
       "eyebrow": "Was ist Kasa",
@@ -2612,6 +2617,26 @@
         "s2": "Nail Art"
       },
       "step": "Schritt"
+    },
+    "pricing": {
+      "title": "Kasa-Preise: einmal zahlen, keine Monatsgebühr",
+      "lead": "Ein Computer für ein Geschäft. Der Aktivierungscode enthält 1 IČO. Arbeiten bei Ihnen Selbstständige mit eigener IČO, fügen Sie weitere IČO auf demselben Computer hinzu – jede mit eigenen Belegen, EET und Büchern.",
+      "mainLabel": "Kasa Aktivierungscode",
+      "once": "Einmalig, dauerhaft",
+      "m1": "1 Computer, 1 IČO",
+      "m2": "EET 2.0, Belegdruck, Einnahmen & Ausgaben, Mitarbeiterumsatz",
+      "m3": "Kostenlose Updates, keine EET-Gebühr",
+      "m4": "Funktioniert auch offline",
+      "extraLabel": "Weitere IČO auf demselben Computer",
+      "perIco": "/ IČO",
+      "extraText": "Für selbstständige Nageldesignerinnen oder Platzmieter im Salon. Jede Person meldet sich mit eigener PIN an; auf dem Beleg stehen Geschäftsname und IČO-Inhaber. Jederzeit erweiterbar.",
+      "packsTitle": "Pakete für Salons mit vielen Mitarbeitern",
+      "packsLead": "Paketpreise enthalten Aktivierungscode und weitere IČO. Je mehr IČO, desto günstiger pro IČO.",
+      "pack": "Salon mit {count} IČO",
+      "packNote": "≈ {price} pro weiterer IČO",
+      "note": "Endpreise, keine zusätzliche MwSt. (SalonGo ist nicht umsatzsteuerpflichtig). Neuer Computer: SalonGo überträgt den Code, Ihre Daten bleiben.",
+      "buy": "Kontakt zum Kauf",
+      "download": "Kostenlos herunterladen"
     }
   },
   "downloads": {

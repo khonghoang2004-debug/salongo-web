@@ -17,6 +17,7 @@ export async function KasaAnchorNav() {
   const items = [
     ["#kasa-la-gi", t("what")],
     ["#so-sanh", t("compare")],
+    ["#gia", t("price")],
     ["#cach-mua", t("buy")],
     ["#huong-dan", t("guide")],
   ] as const;

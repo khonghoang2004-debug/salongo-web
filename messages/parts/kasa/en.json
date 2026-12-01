@@ -76,7 +76,9 @@
     "q4": "What if I change computers?",
     "a4": "No problem. Call or message SalonGo, we move your code to the new computer and your data stays.",
     "q5": "Is there a monthly fee?",
-    "a5": "No. You pay {price} once per computer and that's it."
+    "a5": "No. You pay {price} once per computer and that's it.",
+    "q6": "Can one computer hold several IČO?",
+    "a6": "Yes. The activation code includes 1 IČO; each extra IČO on the same computer is {extra} one-time (bundles of 5, 10 and 15 IČO cost less). Each IČO has its own receipts, EET, price list and books, and its holder signs in with their own PIN."
   },
   "buy": {
     "title": "Buy SalonGo Kasa",
@@ -114,7 +116,9 @@
     "contactCall": "Call",
     "contactWhatsapp": "WhatsApp",
     "contactFacebook": "Facebook",
-    "contactEmail": "E-mail"
+    "contactEmail": "E-mail",
+    "icoNote": "Several IČO on the same computer? Each extra IČO {extra}, bundles of 5 / 10 / 15 IČO.",
+    "icoNoteLink": "See pricing"
   },
   "download": {
     "title": "Download SalonGo Kasa",
@@ -147,7 +151,8 @@
     "what": "What is Kasa",
     "compare": "Kasa or SalonGo",
     "buy": "How to buy",
-    "guide": "Install guide"
+    "guide": "Install guide",
+    "price": "Pricing"
   },
   "what": {
     "eyebrow": "What is Kasa",
@@ -223,5 +228,25 @@
       "s2": "Nail art"
     },
     "step": "Step"
+  },
+  "pricing": {
+    "title": "Kasa pricing: pay once, no monthly fee",
+    "lead": "One computer for one shop. The activation code includes 1 IČO. If people in your shop work under their own IČO, add more IČO on the same computer, each with its own receipts, EET and books.",
+    "mainLabel": "Kasa activation code",
+    "once": "One-time, yours for good",
+    "m1": "1 computer, 1 IČO",
+    "m2": "EET 2.0, receipt printing, income & expenses, staff revenue",
+    "m3": "Free updates, no EET fee",
+    "m4": "Works offline",
+    "extraLabel": "Extra IČO on the same computer",
+    "perIco": "/ IČO",
+    "extraText": "For self-employed technicians or desk renters in your shop. Everyone signs in with their own PIN; receipts show the shop name and the IČO holder. Add more any time.",
+    "packsTitle": "Bundles for shops with many technicians",
+    "packsLead": "Bundle prices include the activation code and the extra IČO. The more IČO, the lower the price per IČO.",
+    "pack": "Shop with {count} IČO",
+    "packNote": "≈ {price} per extra IČO",
+    "note": "Final prices, no VAT on top (SalonGo is not a VAT payer). New computer: SalonGo moves the code, your data stays.",
+    "buy": "Get in touch to buy",
+    "download": "Download for free"
   }
 }

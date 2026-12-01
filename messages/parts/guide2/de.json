@@ -53,7 +53,7 @@
       "h": "EET 2.0 ab 1. 1. 2027: was Salons in Tschechien brauchen",
       "body": [
         "Ab 1. 1. 2027 muss in Tschechien jede Bar- oder Kartenzahlung an das Finanzamt gemeldet werden. Mit SalonGo brauchen Sie keine Registrierkasse und keine Zusatzsoftware.",
-        "Laden Sie das Zertifikat aus dem DIS+-Portal hoch und geben Sie Passwort und Kennung der Verkaufsstelle ein. Danach geht jeder Beleg an EET und wird mit FIK-Code gedruckt. EET ist in jedem Tarif enthalten, auch im Tarif Stuhl, ohne Aufpreis."
+        "Laden Sie das Zertifikat aus dem DIS+-Portal hoch und geben Sie Passwort und Kennung der Verkaufsstelle ein. Danach geht jeder Beleg an EET und wird mit FIK-Code gedruckt. EET ist in jedem Tarif enthalten, auch im Tarif Eigene IČO, ohne Aufpreis."
       ],
       "link": { "href": "/eet-2-0", "label": "Alles zu EET 2.0" }
     },
@@ -87,7 +87,7 @@
       "h": "Was kostet die Salonsoftware?",
       "body": [
         "Die Tarife unterscheiden sich nach Mitarbeitern pro Filiale, Anzahl der Filialen und E-Mail-Marketing (Basic ohne, Pro 50 Kunden pro Tag, Premium unbegrenzt): Basic {priceBasic} CZK/Monat ({staffBasic} Mitarbeiter, 1 Filiale), Pro {pricePro} CZK/Monat ({staffPro} pro Filiale, bis zu {branchesPro} Filialen) und Premium {pricePremium} CZK/Monat ({premiumLimits}).[[discount: Jährlich {discount} % günstiger.]] Neue Salons testen {days} Tage gratis, ohne Karte.",
-        "Stuhlmieter mit eigener IČO nutzen den Tarif Stuhl für {priceDesk} CZK im Monat. Tarife werden im Browser gekauft und verlängert; die iPhone-App verkauft keine Tarife."
+        "Stuhlmieter mit eigener IČO nutzen den Tarif Eigene IČO für {priceDesk} CZK im Jahr. Tarife werden im Browser gekauft und verlängert; die iPhone-App verkauft keine Tarife."
       ],
       "link": { "href": "/bang-gia", "label": "Preise ansehen" }
     },

@@ -41,7 +41,17 @@ export type DeskPlan = {
    * không có nút dẫn vào màn mua gói không tồn tại.
    */
   live: boolean;
+  /**
+   * true = gói chỉ bán theo năm (app gửi yearlyOnly; chủ chốt 01/12/2026: gói IČO riêng 899 Kč/năm vì phí thẻ ăn
+   * 13–14 Kč mỗi lần trả 99 Kč/tháng). Khi đó giá chính là `yearly`; `monthly` chỉ để hiện "khoảng … Kč/tháng".
+   */
+  yearlyOnly: boolean;
 };
+
+/** Giá chính của gói IČO riêng: giá năm nếu chỉ bán theo năm, không thì giá tháng. */
+export function deskHeadline(desk: DeskPlan): number {
+  return desk.yearlyOnly && desk.yearly !== null ? desk.yearly : desk.monthly;
+}
 
 export type SitePlans = {
   trialDays: number;
@@ -55,14 +65,15 @@ const CODES: readonly PlanCode[] = ["BASIC", "PRO", "PREMIUM"];
 /** Mã gói Bàn trong app (SubscriptionPlan.code). */
 export const DESK_CODE = "DESK";
 
-/** Giá dự kiến khi app chưa trả gói Bàn (đã chốt 19/11/2026: 149 Kč/tháng). */
+/** Giá dự kiến khi app chưa trả gói IČO riêng (chốt 01/12/2026: chỉ bán theo năm, 899 Kč/năm; trước là 149 Kč/tháng). */
 export const FALLBACK_DESK: DeskPlan = {
-  monthly: 149,
+  monthly: 74.92,
   listMonthly: null,
   monthlyDiscountPct: null,
-  yearly: null,
+  yearly: 899,
   yearlyDiscountPct: null,
   live: false,
+  yearlyOnly: true,
 };
 
 // Khớp với các gói đang bán trong app (SubscriptionPlan, đối chiếu 29/10/2026). Trả theo năm giảm 10%.
@@ -94,7 +105,7 @@ const limit = (v: unknown): number | null | undefined => (v === null ? null : po
  * Đọc JSON của /api/public/plans. Trả null khi sai hợp đồng (người gọi dùng FALLBACK_PLANS).
  * yearlyPriceCents dùng nguyên giá app gửi (không tự làm tròn).
  */
-type Price = Omit<DeskPlan, "live">;
+type Price = Omit<DeskPlan, "live" | "yearlyOnly">;
 
 /** Giá của một gói trong JSON của app (cents → CZK). null = sai hợp đồng. */
 function mapPrice(raw: Record<string, unknown>): Price | null {
@@ -135,7 +146,7 @@ export function mapPlansResponse(json: unknown): SitePlans | null {
     const price = mapPrice(raw);
     if (isDesk) {
       // Gói Bàn sai dữ liệu không được làm hỏng cả bảng giá: bỏ qua, web hiện "Sắp ra mắt"
-      if (price) desk = { ...price, live: true };
+      if (price) desk = { ...price, live: true, yearlyOnly: raw.yearlyOnly === true && price.yearly !== null };
       continue;
     }
     if (!price) return null;
@@ -206,7 +217,7 @@ export async function loadPlans(fetcher: PlansFetcher, state: PlansLoaderState, 
 
 // ---------------------------------------------------------------------------------------------
 // Số liệu trong văn bản (messages/*.json): {days}, {from}, {discount}, {priceBasic|Pro|Premium},
-// {staffBasic|Pro}, {branchesBasic|Pro}, {priceDesk} (gói Bàn), {premiumLimits} / {premiumLimitsCap} (giới hạn gói Premium thành chữ). Đoạn "[[discount:…]]" chỉ hiện khi có giảm giá theo năm.
+// {staffBasic|Pro}, {branchesBasic|Pro}, {priceDesk} (gói IČO riêng: giá năm nếu chỉ bán theo năm), {premiumLimits} / {premiumLimitsCap} (giới hạn gói Premium thành chữ). Đoạn "[[discount:…]]" chỉ hiện khi có giảm giá theo năm.
 
 const NUMBER_LOCALE: Record<string, string> = { vi: "vi-VN", cs: "cs-CZ", en: "en-GB", de: "de-DE" };
 
@@ -236,7 +247,7 @@ export function planTokens(p: SitePlans, locale: string): Record<string, string>
     branchesPro: lim(by("PRO").branches),
     premiumLimits: limitsPhrase(by("PREMIUM"), locale, num),
     premiumLimitsCap: capitalize(limitsPhrase(by("PREMIUM"), locale, num)),
-    priceDesk: num(p.desk.monthly),
+    priceDesk: num(deskHeadline(p.desk)),
   };
 }
 

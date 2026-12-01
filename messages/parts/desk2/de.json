@@ -1,13 +1,13 @@
 {
   "hero": {
-    "kicker": "Tarif Stuhl, für Stuhlmieter mit eigener IČO",
+    "kicker": "Tarif Eigene IČO, für Stuhlmieter mit eigener IČO",
     "soon": "Bald verfügbar",
     "title": "Kasse, Belege und EET für Stuhlmieter im Salon",
     "lead": "Belege auf Ihren Namen, EET mit Ihrem Zertifikat. Ihren Umsatz sehen nur Sie.",
-    "price": "{priceDesk} CZK/Monat",
+    "price": "{priceDesk} CZK/Jahr",
     "trial": "1 Monat kostenlos testen",
     "expected": "Voraussichtlicher Preis zum Start",
-    "cta": "Stuhl-Konto erstellen",
+    "cta": "Eigene-IČO-Konto erstellen",
     "notify": "Zum Start benachrichtigen",
     "pricing": "Preise ansehen",
     "phoneAlt": "SalonGo-Kasse auf dem Handy: Leistungen, Summe und Bezahlen-Button",
@@ -15,7 +15,7 @@
     "receiptCaption": "Musterbeleg: Ihr Name und Ihre IČO, nicht die des Salons."
   },
   "what": {
-    "title": "Was enthält der Tarif Stuhl?",
+    "title": "Was enthält der Tarif Eigene IČO?",
     "yesTitle": "Enthalten",
     "y1": "Kasse: bar, Karte, QR, Trinkgeld",
     "y2": "Belege mit Ihrem Namen und Ihrer IČO",
@@ -29,17 +29,19 @@
     "noNote": "Später Termine nötig? Wechseln Sie zu Basic, Ihre Daten bleiben."
   },
   "price": {
-    "title": "Was kostet der Tarif Stuhl?",
+    "title": "Was kostet der Tarif Eigene IČO?",
     "lead": "Ein Preis für eine Person. EET inklusive, ohne Aufpreis.",
     "perMonth": "CZK/Monat",
+    "perYear": "CZK/Jahr",
+    "approxMonthly": "etwa {price} CZK im Monat, einmal jährlich bezahlt",
     "orYearly": "oder {total} CZK/Jahr",
     "trial": "1 Monat kostenlos testen",
     "expected": "Voraussichtlicher Preis zum Start",
-    "soonNote": "Der Tarif Stuhl startet bald. Hinterlassen Sie Ihren Kontakt, wir melden uns.",
-    "buy": "Tarif Stuhl kaufen / verlängern",
+    "soonNote": "Der Tarif Eigene IČO startet bald. Hinterlassen Sie Ihren Kontakt, wir melden uns.",
+    "buy": "Tarif Eigene IČO kaufen / verlängern",
     "buyNote": "Kaufen und verlängern im Web, die App ist sofort aktuell. Die iPhone-App verkauft keine Tarife.",
     "stepsTitle": "In 3 Schritten starten",
-    "s1t": "Stuhl-Konto erstellen",
+    "s1t": "Eigene-IČO-Konto erstellen",
     "s1d": "Mit E-Mail registrieren, IČO eingeben.",
     "s2t": "EET-Zertifikat hinzufügen",
     "s2d": "Aus DIS+ hochladen, Passwort und Kennung der Verkaufsstelle eingeben.",
@@ -47,22 +49,22 @@
     "s3d": "Jeder Bezahlvorgang erstellt einen Beleg und sendet EET."
   },
   "video": {
-    "title": "Der Tarif Stuhl in 15 Sekunden"
+    "title": "Der Tarif Eigene IČO in 15 Sekunden"
   },
   "faq": {
-    "title": "Fragen zum Tarif Stuhl",
+    "title": "Fragen zum Tarif Eigene IČO",
     "all": "Alle Fragen",
-    "q1": "Für wen ist der Tarif Stuhl?",
+    "q1": "Für wen ist der Tarif Eigene IČO?",
     "a1": "Für Nageldesigner, Friseure und Lash-Stylisten, die im Salon einen Stuhl oder Tisch mieten und mit eigener IČO arbeiten. Angestellte brauchen ihn nicht: Der Salon fügt sie seinem Konto hinzu.",
     "q2": "Warum brauche ich eine eigene EET?",
     "a2": "Ab 1. Januar 2027 gilt in Tschechien die EET 2.0. Mit eigener IČO sind Sie eigener Steuerpflichtiger, Ihre Umsätze gehen mit Ihrem Zertifikat raus. Zu Ausnahmen fragen Sie Ihre Buchhaltung.",
     "q3": "Sieht der Salonbesitzer meinen Umsatz?",
-    "a3": "Nein. Belege, Umsatz und Kunden im Stuhl-Konto sehen nur Sie.",
-    "q4": "Wie bezahle ich den Tarif Stuhl?",
-    "a4": "Per Karte oder Überweisung, im Web auf der Seite Tarif verlängern. Kein langfristiger Vertrag. Neue Stuhl-Konten testen 1 Monat kostenlos.",
+    "a3": "Nein. Belege, Umsatz und Kunden im Eigene-IČO-Konto sehen nur Sie.",
+    "q4": "Wie bezahle ich den Tarif Eigene IČO?",
+    "a4": "Per Karte oder Überweisung, im Web auf der Seite Tarif verlängern. Kein langfristiger Vertrag. Neue Eigene-IČO-Konten testen 1 Monat kostenlos.",
     "q5": "Und wenn ich später Termine brauche?",
     "a5": "Wechseln Sie jederzeit zu Basic. Ihre Daten bleiben.",
     "q6": "Kostet EET extra?",
-    "a6": "Nein. EET 2.0 ist im Tarif Stuhl enthalten."
+    "a6": "Nein. EET 2.0 ist im Tarif Eigene IČO enthalten."
   }
 }

@@ -96,11 +96,11 @@
   "desk": {
     "nav": "Stuhlmieter, eigene IČO",
     "title": "Kassensoftware für Stuhlmieter mit eigener IČO",
-    "lead": "Der Tarif Stuhl hat nur Kasse, Belege, Einnahmen und Ausgaben und EET auf Ihren Namen. Der Salonbesitzer sieht Ihren Umsatz nicht.",
-    "price": "{priceDesk} CZK im Monat",
+    "lead": "Der Tarif Eigene IČO hat nur Kasse, Belege, Einnahmen und Ausgaben und EET auf Ihren Namen. Der Salonbesitzer sieht Ihren Umsatz nicht.",
+    "price": "{priceDesk} CZK im Jahr",
     "note": "Ohne Termine und Lohnabrechnung. Wechsel zu Basic jederzeit möglich.",
-    "cta": "Zum Tarif Stuhl",
-    "alt": "Kasse im Tarif Stuhl auf dem Handy"
+    "cta": "Zum Tarif Eigene IČO",
+    "alt": "Kasse im Tarif Eigene IČO auf dem Handy"
   },
   "faq": {
     "title": "Kurz gefragt",
@@ -119,7 +119,7 @@
       },
       {
         "q": "Welchen Tarif braucht ein Stuhlmieter?",
-        "a": "Mieter mit eigener IČO nutzen den Tarif Stuhl für {priceDesk} CZK im Monat, mit EET über das eigene Zertifikat. Angestellte des Salons brauchen ihn nicht: der Inhaber fügt sie dem Salonkonto hinzu."
+        "a": "Mieter mit eigener IČO nutzen den Tarif Eigene IČO für {priceDesk} CZK im Jahr, mit EET über das eigene Zertifikat. Angestellte des Salons brauchen ihn nicht: der Inhaber fügt sie dem Salonkonto hinzu."
       }
     ]
   },

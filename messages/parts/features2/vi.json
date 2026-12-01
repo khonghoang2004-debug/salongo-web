@@ -126,7 +126,7 @@
     },
     "desk": {
       "title": "Gói IČO riêng cho thợ thuê bàn",
-      "text": "Có IČO riêng? Tính tiền, hoá đơn và EET đứng tên bạn, {priceDesk} Kč/tháng.",
+      "text": "Có IČO riêng? Tính tiền, hoá đơn và EET đứng tên bạn, {priceDesk} Kč/năm.",
       "link": "Xem gói IČO riêng"
     }
   },

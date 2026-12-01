@@ -53,7 +53,7 @@
       "h": "EET 2.0 from 1 January 2027: what salons need",
       "body": [
         "From 1 January 2027, every cash or card payment in Czechia must be reported to the tax office. With SalonGo you don't need a separate till or extra software.",
-        "Upload the certificate from the DIS+ portal and enter the password and the shop ID in the app. From then on every receipt is sent to EET and printed with its FIK code. EET is in every plan, including the Chair plan, at no extra cost."
+        "Upload the certificate from the DIS+ portal and enter the password and the shop ID in the app. From then on every receipt is sent to EET and printed with its FIK code. EET is in every plan, including the Own IČO plan, at no extra cost."
       ],
       "link": { "href": "/eet-2-0", "label": "All about EET 2.0" }
     },
@@ -87,7 +87,7 @@
       "h": "Salon software pricing",
       "body": [
         "Plans differ by staff per location, number of locations and email marketing (none on Basic, 50 clients a day on Pro, unlimited on Premium): Basic {priceBasic} CZK/month ({staffBasic} staff, 1 location), Pro {pricePro} CZK/month ({staffPro} staff per location, up to {branchesPro} locations) and Premium {pricePremium} CZK/month ({premiumLimits}).[[discount: Paying yearly saves {discount}%.]] New salons get a free {days}-day trial, no card needed.",
-        "Chair renters with their own IČO use the Chair plan, {priceDesk} CZK/month. Plans are bought and renewed in the browser; the iPhone app does not sell plans."
+        "Own IČO renters with their own IČO use the Own IČO plan, {priceDesk} CZK/year. Plans are bought and renewed in the browser; the iPhone app does not sell plans."
       ],
       "link": { "href": "/bang-gia", "label": "See pricing" }
     },

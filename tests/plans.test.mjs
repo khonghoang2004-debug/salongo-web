@@ -127,17 +127,29 @@ test("gói Bàn (DESK): tách khỏi các gói salon, live khi app trả về", 
   const desk = { code: "DESK", name: "Bàn", isPopular: false, monthlyPriceCents: 14900, yearlyPriceCents: 160920, yearlyDiscountPct: 10, maxStaff: 1, maxLocations: 1 };
   const r = mapPlansResponse({ ...ok, plans: [desk, ...ok.plans] });
   assert.deepEqual(r.plans.map((p) => p.code), ["BASIC", "PRO", "PREMIUM"]);
-  assert.deepEqual(r.desk, { monthly: 149, listMonthly: null, monthlyDiscountPct: null, yearly: 1609.2, yearlyDiscountPct: 10, live: true });
+  assert.deepEqual(r.desk, { monthly: 149, listMonthly: null, monthlyDiscountPct: null, yearly: 1609.2, yearlyDiscountPct: 10, live: true, yearlyOnly: false });
   // "giá từ …" của salon không đổi vì gói Bàn
   assert.equal(priceRange(r).low, 199);
   assert.equal(planTokens(r, "cs").priceDesk, "149");
   assert.equal(fillPlanText("Bàn {priceDesk} Kč", planTokens(r, "vi")), "Bàn 149 Kč");
 });
 
+test("gói IČO riêng chỉ bán theo năm (01/12/2026): giá chính 899 Kč/năm", () => {
+  const desk = { code: "DESK", name: "IČO riêng", isPopular: false, monthlyPriceCents: 7400, yearlyPriceCents: 89900, yearlyDiscountPct: null, maxStaff: 1, maxLocations: 1, yearlyOnly: true, kind: "desk" };
+  const r = mapPlansResponse({ ...ok, plans: [...ok.plans, desk] });
+  assert.equal(r.desk.yearlyOnly, true);
+  assert.equal(r.desk.yearly, 899);
+  assert.equal(planTokens(r, "vi").priceDesk, "899");
+  // yearlyOnly mà không có giá năm → coi như bán theo tháng
+  const noYear = mapPlansResponse({ ...ok, plans: [...ok.plans, { ...desk, yearlyPriceCents: null }] });
+  assert.equal(noYear.desk.yearlyOnly, false);
+});
+
 test("gói Bàn: app chưa có / dữ liệu sai → giá dự kiến, live=false, không làm hỏng bảng giá", () => {
   const none = mapPlansResponse(ok);
   assert.equal(none.desk.live, false);
-  assert.equal(none.desk.monthly, 149);
+  assert.equal(none.desk.yearly, 899);
+  assert.equal(none.desk.yearlyOnly, true);
   const bad = mapPlansResponse({ ...ok, plans: [...ok.plans, { code: "DESK", monthlyPriceCents: "149" }] });
   assert.equal(bad.plans.length, 3);
   assert.equal(bad.desk.live, false);

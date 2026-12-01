@@ -8,7 +8,7 @@ import { DeskIncluded } from "@/components/desk2/DeskIncluded";
 import { DeskPrice } from "@/components/desk2/DeskPrice";
 import { FaqList } from "@/components/pricing2/FaqList";
 import { DESK_VIDEO, videoSrc } from "@/lib/videos";
-import { getPlans } from "@/lib/plans";
+import { deskHeadline, getPlans } from "@/lib/plans";
 import { pageMetadata, pageUrl } from "@/lib/seo";
 import { siteConfig } from "@/lib/metadata";
 import { jsonLdString } from "@/lib/json-ld";
@@ -65,7 +65,7 @@ export default async function DeskPlanPage({ params }: Props) {
               brand: { "@type": "Brand", name: siteConfig.name },
               offers: {
                 "@type": "Offer",
-                price: desk.monthly,
+                price: deskHeadline(desk),
                 priceCurrency: "CZK",
                 url,
                 availability: "https://schema.org/InStock",

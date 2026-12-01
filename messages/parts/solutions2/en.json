@@ -94,13 +94,13 @@
     }
   },
   "desk": {
-    "nav": "Chair renter, own IČO",
+    "nav": "Own IČO renter, own IČO",
     "title": "Checkout software for chair renters with their own IČO",
-    "lead": "The Chair plan has only checkout, receipts, income and expenses, and EET in your name. The salon owner cannot see your revenue.",
-    "price": "{priceDesk} CZK a month",
+    "lead": "The Own IČO plan has only checkout, receipts, income and expenses, and EET in your name. The salon owner cannot see your revenue.",
+    "price": "{priceDesk} CZK a year",
     "note": "No calendar or payroll. Switch to Basic any time you need them.",
-    "cta": "See the Chair plan",
-    "alt": "Chair plan checkout on a phone"
+    "cta": "See the Own IČO plan",
+    "alt": "Own IČO plan checkout on a phone"
   },
   "faq": {
     "title": "Quick answers",
@@ -119,7 +119,7 @@
       },
       {
         "q": "Which plan does a chair renter need?",
-        "a": "Renters with their own IČO use the Chair plan, {priceDesk} CZK a month, with EET on their own certificate. Salon employees don't need it: the owner adds them to the salon's account."
+        "a": "Renters with their own IČO use the Own IČO plan, {priceDesk} CZK a year, with EET on their own certificate. Salon employees don't need it: the owner adds them to the salon's account."
       }
     ]
   },

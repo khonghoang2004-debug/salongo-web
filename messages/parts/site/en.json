@@ -2,7 +2,7 @@
   "nav": {
     "features": "Features",
     "pricing": "Pricing",
-    "desk": "Chair plan",
+    "desk": "Own IČO plan",
     "kasa": "Kasa",
     "website": "Salon website",
     "faq": "FAQ",
@@ -50,7 +50,7 @@
         "desc": "Bookings, online booking, checkout, payroll"
       },
       "desk": {
-        "title": "Chair plan",
+        "title": "Own IČO plan",
         "desc": "For chair renters: checkout and EET under your own IČO"
       },
       "kasa": {

@@ -53,7 +53,7 @@
       "h": "EET 2.0 v salonu: co je potřeba od 1. 1. 2027",
       "body": [
         "Od 1. 1. 2027 se každá platba hotově nebo kartou musí evidovat u finanční správy. Se SalonGo nepotřebujete pokladnu ani další software.",
-        "V aplikaci nahrajete certifikát z portálu DIS+, zadáte heslo a označení evidenční jednotky. Pak se každá účtenka odešle do EET a vytiskne s kódem FIK. EET je v každém tarifu včetně tarifu Křeslo, bez příplatku."
+        "V aplikaci nahrajete certifikát z portálu DIS+, zadáte heslo a označení evidenční jednotky. Pak se každá účtenka odešle do EET a vytiskne s kódem FIK. EET je v každém tarifu včetně tarifu Vlastní IČO, bez příplatku."
       ],
       "link": { "href": "/eet-2-0", "label": "Vše o EET 2.0" }
     },
@@ -87,7 +87,7 @@
       "h": "Kolik stojí rezervační systém pro salon",
       "body": [
         "Tarify se liší počtem personálu na pobočku, počtem poboček a e-mailovým marketingem (Basic bez něj, Pro 50 klientů denně, Premium bez omezení): Basic {priceBasic} Kč/měsíc ({staffBasic} zaměstnanci, 1 pobočka), Pro {pricePro} Kč/měsíc ({staffPro} na pobočku, až {branchesPro} pobočky) a Premium {pricePremium} Kč/měsíc ({premiumLimits}).[[discount: Při roční platbě sleva {discount} %.]] Nový salon má {days} dní zdarma, bez karty.",
-        "Nájemci křesla s vlastním IČO mají tarif Křeslo za {priceDesk} Kč měsíčně. Tarify se kupují a prodlužují v prohlížeči; aplikace pro iPhone tarify neprodává."
+        "Nájemci křesla s vlastním IČO mají tarif Vlastní IČO za {priceDesk} Kč ročně. Tarify se kupují a prodlužují v prohlížeči; aplikace pro iPhone tarify neprodává."
       ],
       "link": { "href": "/bang-gia", "label": "Ceník" }
     },

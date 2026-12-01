@@ -2,7 +2,7 @@
   "nav": {
     "features": "Funkce",
     "pricing": "Ceník",
-    "desk": "Tarif Křeslo",
+    "desk": "Tarif Vlastní IČO",
     "kasa": "Kasa",
     "website": "Web pro salon",
     "faq": "Dotazy",
@@ -50,7 +50,7 @@
         "desc": "Rezervace, online objednávky, pokladna, mzdy"
       },
       "desk": {
-        "title": "Tarif Křeslo",
+        "title": "Tarif Vlastní IČO",
         "desc": "Pro nájemce křesla: pokladna a EET na vaše IČO"
       },
       "kasa": {

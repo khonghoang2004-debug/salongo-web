@@ -2,7 +2,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { ArrowRight, Check, Minus } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { deskSignupLink, renewLink } from "@/lib/app-links";
-import type { DeskPlan } from "@/lib/plans";
+import { deskHeadline, type DeskPlan } from "@/lib/plans";
 import { money, withTotal } from "./format";
 
 const ROWS = [
@@ -45,11 +45,13 @@ export async function DeskBand({ desk }: { desk: DeskPlan }) {
 
           <p className="mt-9 flex flex-wrap items-baseline gap-x-2">
             {desk.listMonthly !== null && <s className="text-[1.05rem] tabular-nums text-muted">{money(locale, desk.listMonthly)}</s>}
-            <span className="text-[3rem] font-semibold leading-none tracking-[-0.045em] text-brand-800 tabular-nums">{money(locale, desk.monthly)}</span>
-            <span className="text-[15px] text-muted">{t("perMonth")}</span>
+            <span className="text-[3rem] font-semibold leading-none tracking-[-0.045em] text-brand-800 tabular-nums">{money(locale, deskHeadline(desk))}</span>
+            <span className="text-[15px] text-muted">{desk.yearlyOnly ? t("perYear") : t("perMonth")}</span>
           </p>
           <p className="mt-2 text-[14.5px] tabular-nums text-muted">
-            {!desk.live
+            {desk.yearlyOnly
+              ? `${t("approxMonthly", { price: money(locale, Math.round(deskHeadline(desk) / 12)) })} · ${desk.live ? t("trial") : t("expected")}`
+              : !desk.live
               ? t("expected")
               : desk.yearly !== null
                 ? `${withTotal(t.raw("orYearly") as string, money(locale, desk.yearly))} · ${t("trial")}`
@@ -61,7 +63,7 @@ export async function DeskBand({ desk }: { desk: DeskPlan }) {
               <a href={deskSignupLink(locale)} className="x-btn-dark">
                 {t("signup")}
               </a>
-              <a href={renewLink(locale, "DESK", "month")} className="x-link min-h-11">
+              <a href={renewLink(locale, "DESK", desk.yearlyOnly ? "year" : "month")} className="x-link min-h-11">
                 {t("buy")}
               </a>
             </div>

@@ -74,7 +74,7 @@
         "desc": "Rezervační stránka salonu v telefonu klienta."
       },
       "desk": {
-        "title": "Tarif Křeslo",
+        "title": "Tarif Vlastní IČO",
         "desc": "Nájemkyně křesla rychle namarkuje a vidí své vlastní příjmy a výdaje."
       }
     },
@@ -84,7 +84,7 @@
     "title": "EET 2.0 je povinná od 1. 1. 2027. Žádnou pokladnu navíc nekupujete.",
     "lead": "EET zapnete v aplikaci jednou. Pak se každá účtenka sama odešle finanční správě a vytiskne se s kódem FIK.",
     "p1": "Nahrajete certifikát z DIS+, zadáte heslo a číslo provozovny. Hotovo.",
-    "p2": "Je v každém tarifu včetně Křesla. Bez příplatku.",
+    "p2": "Je v každém tarifu včetně Vlastní IČO. Bez příplatku.",
     "p3": "Potřebujete pomoct s certifikátem? Podpora to udělá s vámi.",
     "countdown": "Zbývá {n} dní",
     "live": "Platí",
@@ -95,11 +95,12 @@
     "title": "Jasné ceny, platba měsíčně",
     "lead": "Tarify se liší počtem personálu, poboček a e-mailovým marketingem. Tarif změníte nebo prodloužíte na webu kdykoli a aplikace se hned aktualizuje.",
     "month": "Kč/měsíc",
+    "year": "Kč/rok",
     "staff": "až {n} osob na pobočku",
     "staffAll": "neomezený personál",
     "branches": "pobočky: {n}",
     "branchesAll": "neomezené pobočky",
-    "desk": "Křeslo",
+    "desk": "Vlastní IČO",
     "deskLine": "1 osoba, vlastní IČO",
     "popular": "Nejčastější volba",
     "trial": "Nový salon zkouší zdarma {days} dní, bez karty.",
@@ -134,10 +135,10 @@
     },
     "desk": {
       "tag": "Měsíčně · 1 osoba",
-      "title": "Tarif Křeslo (vlastní IČO)",
+      "title": "Tarif Vlastní IČO (vlastní IČO)",
       "desc": "Pro nájemce křesla s vlastním IČO: pokladna, účtenky a EET s vlastním certifikátem. Majitel salonu vaše tržby nevidí.",
-      "price": "{priceDesk} Kč/měsíc",
-      "cta": "Tarif Křeslo"
+      "price": "{priceDesk} Kč/rok",
+      "cta": "Tarif Vlastní IČO"
     },
     "kasa": {
       "tag": "Jednorázově · Windows, macOS",

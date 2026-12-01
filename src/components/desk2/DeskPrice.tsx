@@ -1,7 +1,7 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { deskSignupLink, renewLink } from "@/lib/app-links";
-import type { DeskPlan } from "@/lib/plans";
+import { deskHeadline, type DeskPlan } from "@/lib/plans";
 import { money, withTotal } from "@/components/pricing2/format";
 
 const STEPS = [
@@ -23,11 +23,13 @@ export async function DeskPrice({ desk }: { desk: DeskPlan }) {
           <p className="x-lead mt-5 max-w-[28rem]">{t("lead")}</p>
           <p className="mt-9 flex flex-wrap items-baseline gap-x-2">
             {desk.listMonthly !== null && <s className="text-[1.1rem] tabular-nums text-muted">{money(locale, desk.listMonthly)}</s>}
-            <span className="text-[clamp(3.5rem,2.5rem+3vw,5rem)] font-semibold leading-none tracking-[-0.05em] text-brand-800 tabular-nums">{money(locale, desk.monthly)}</span>
-            <span className="text-[16px] text-muted">{t("perMonth")}</span>
+            <span className="text-[clamp(3.5rem,2.5rem+3vw,5rem)] font-semibold leading-none tracking-[-0.05em] text-brand-800 tabular-nums">{money(locale, deskHeadline(desk))}</span>
+            <span className="text-[16px] text-muted">{desk.yearlyOnly ? t("perYear") : t("perMonth")}</span>
           </p>
           <p className="mt-3 text-[15px] tabular-nums text-muted">
-            {!desk.live
+            {desk.yearlyOnly
+              ? `${t("approxMonthly", { price: money(locale, Math.round(deskHeadline(desk) / 12)) })} · ${desk.live ? t("trial") : t("expected")}`
+              : !desk.live
               ? t("expected")
               : desk.yearly !== null
                 ? `${withTotal(t.raw("orYearly") as string, money(locale, desk.yearly))} · ${t("trial")}`
@@ -39,7 +41,7 @@ export async function DeskPrice({ desk }: { desk: DeskPlan }) {
                 <a href={deskSignupLink(locale)} className="x-btn-dark">
                   {tHero("cta")}
                 </a>
-                <a href={renewLink(locale, "DESK", "month")} className="x-link min-h-11">
+                <a href={renewLink(locale, "DESK", desk.yearlyOnly ? "year" : "month")} className="x-link min-h-11">
                   {t("buy")}
                 </a>
               </div>

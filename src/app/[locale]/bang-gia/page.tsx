@@ -8,7 +8,7 @@ import { DeskBand } from "@/components/pricing2/DeskBand";
 import { RenewPanel } from "@/components/pricing2/RenewPanel";
 import { FaqList } from "@/components/pricing2/FaqList";
 import { SIGNUP_URL, appLink } from "@/lib/app-links";
-import { getPlans } from "@/lib/plans";
+import { deskHeadline, getPlans } from "@/lib/plans";
 import { pageMetadata, pageUrl } from "@/lib/seo";
 import { siteConfig } from "@/lib/metadata";
 import { jsonLdString } from "@/lib/json-ld";
@@ -62,7 +62,7 @@ export default async function PricingPage({ params }: Props) {
         brand: { "@type": "Brand", name: siteConfig.name },
         offers: [
           ...data.plans.map((p) => offer(`${siteConfig.name} ${PLAN_NAMES[p.code]}`, p.monthly)),
-          ...(data.desk.live ? [offer(`${siteConfig.name} – ${t("desk.name")}`, data.desk.monthly)] : []),
+          ...(data.desk.live ? [offer(`${siteConfig.name} – ${t("desk.name")}`, deskHeadline(data.desk))] : []),
         ],
       },
     ],

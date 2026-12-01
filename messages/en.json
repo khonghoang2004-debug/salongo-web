@@ -18,7 +18,7 @@
     "renew": "Renew plan",
     "renewShort": "Renew",
     "website": "Websites",
-    "desk": "Chair plan"
+    "desk": "Own IČO plan"
   },
   "howItWorks": {
     "eyebrow": "Getting started",
@@ -91,7 +91,7 @@
     "q16": "Does SalonGo support EET 2.0?",
     "a16": "Yes. EET 2.0 is mandatory in Czechia from 1 January 2027. In SalonGo you upload your certificate from DIS+, enter its password and the sales unit ID; after that every payment is reported automatically. EET is included in every plan.",
     "q17": "I rent a chair in a salon and have my own IČO. What should I use?",
-    "a17": "The Chair plan, {priceDesk} CZK a month: only checkout, receipts, revenue and EET with your own certificate. The salon owner cannot see your revenue."
+    "a17": "The Own IČO plan, {priceDesk} CZK a year: only checkout, receipts, revenue and EET with your own certificate. The salon owner cannot see your revenue."
   },
   "about": {
     "title": "About SalonGo",
@@ -159,9 +159,9 @@
     "ctaSubtext": "No complex setup required."
   },
   "pricingPage": {
-    "heroBadge": "Salons: {days}-day trial · Chair: 1 month",
-    "heroTitle": "SalonGo pricing: salon plans and the Chair plan",
-    "heroSubtext": "There are two kinds of plans. Salon owners pick Basic, Pro or Premium by team size. People who rent a chair in a salon and have their own IČO pick the Chair plan.[[discount: Paying yearly saves {discount}%.]]",
+    "heroBadge": "Salons: {days}-day trial · Own IČO: 1 month",
+    "heroTitle": "SalonGo pricing: salon plans and the Own IČO plan",
+    "heroSubtext": "There are two kinds of plans. Salon owners pick Basic, Pro or Premium by team size. People who rent a chair in a salon and have their own IČO pick the Own IČO plan.[[discount: Paying yearly saves {discount}%.]]",
     "toggleMonth": "Monthly",
     "toggleYear": "Yearly",
     "popularMost": "Most popular",
@@ -208,7 +208,7 @@
     "allFeature2": "Online booking, checkout, payroll",
     "allFeature3": "Unlimited clients and appointments",
     "allFeature4": "Support in Vietnamese and Czech",
-    "plansNote": "Prices as shown on the plan screen in the app.[[discount: Paying yearly saves {discount}%.]] New salons get a {days}-day trial, no card. The Chair plan has a 1-month trial. At checkout the app always uses the current plan price.",
+    "plansNote": "Prices as shown on the plan screen in the app.[[discount: Paying yearly saves {discount}%.]] New salons get a {days}-day trial, no card. The Own IČO plan has a 1-month trial. At checkout the app always uses the current plan price.",
     "compareLead": "Plans differ in staff, number of locations and email marketing (none on Basic, 50 clients a day on Pro, unlimited on Premium). Every other feature is the same.",
     "compareRowStaff": "Staff per location",
     "staffUnlimited": "Unlimited staff",
@@ -226,7 +226,7 @@
     "faqA10": "No. Your data stays. The app reminds you 2 days before; after expiry some features are locked until you renew, while checkout and invoices keep working.",
     "compareRowMarketing": "Email marketing & birthday reminders",
     "faqQ11": "I rent a chair in a salon and have my own IČO. Which plan should I pick?",
-    "faqA11": "The Chair plan, {priceDesk} CZK a month. It has only checkout, receipts, revenue and EET with your own certificate, no appointments. The salon owner cannot see your revenue. If you later want appointments and online booking, switch to Basic at any time.",
+    "faqA11": "The Own IČO plan, {priceDesk} CZK a year. It has only checkout, receipts, revenue and EET with your own certificate, no appointments. The salon owner cannot see your revenue. If you later want appointments and online booking, switch to Basic at any time.",
     "compareRowEet": "EET 2.0 (mandatory in Czechia from 2027)",
     "pickTitle": "Which one are you?",
     "pickSalonTag": "Basic · Pro · Premium",
@@ -241,7 +241,7 @@
     "salonTitle": "Basic, Pro, Premium",
     "salonLead": "Choose by staff per location, number of locations and email marketing.",
     "deskKicker": "For chair renters with their own IČO",
-    "vsTitle": "How is Chair different from the salon plans?",
+    "vsTitle": "How is Own IČO different from the salon plans?",
     "vsSalonCol": "Salon",
     "vsYes": "Yes",
     "vsNo": "No",
@@ -252,7 +252,7 @@
     "vsTeam": "Staff and payroll",
     "vsMarketing": "Email marketing, birthdays",
     "vsNote": "Need appointments or staff later? Switch to Basic in the app, your data stays.",
-    "whoDesk": "Chair renter with own IČO",
+    "whoDesk": "Own IČO renter with own IČO",
     "whoDeskDesc": "One person who checks out and sends EET on their own IČO right in the salon where they rent a chair.",
     "pickDeskTag": "Own IČO in a salon"
   },
@@ -279,8 +279,8 @@
     "contactDesc": "Contact SalonGo by phone, email, Facebook or WhatsApp. Support in Vietnamese and Czech, with a reply within 24 hours.",
     "websiteTitle": "SalonGo Web Studio – salon website design from {price}",
     "websiteDesc": "SalonGo Web Studio designs websites for hair, nail, spa and barber salons: up to {pages} pages, mobile-friendly, from {price} one-time. See 35+ demos.",
-    "deskTitle": "Chair plan: checkout and EET for chair renters",
-    "deskDesc": "Renting a chair in a salon with your own IČO? The Chair plan, {priceDesk} CZK a month: checkout, receipts, revenue and EET 2.0 with your own certificate.",
+    "deskTitle": "Own IČO plan: checkout and EET for chair renters",
+    "deskDesc": "Renting a chair in a salon with your own IČO? The Own IČO plan, {priceDesk} CZK a year: checkout, receipts, revenue and EET 2.0 with your own certificate.",
     "eetTitle": "Czech EET 2.0 for salons: what to do by 1 Jan 2027",
     "eetDesc": "EET 2.0 is mandatory in Czechia from 1 January 2027: who it applies to, what to prepare, how to get the DIS+ certificate and switch EET on in SalonGo."
   },
@@ -890,7 +890,7 @@
     "notifNow": "now",
     "notifAssigned": "Auto-assigned to Linh",
     "mkShotBirthday": "Birthday offer",
-    "deskLine": "Renting a chair in a salon with your own IČO? The Chair plan is just {priceDesk} CZK a month"
+    "deskLine": "Renting a chair in a salon with your own IČO? The Own IČO plan is just {priceDesk} CZK a year"
   },
   "renew": {
     "eyebrow": "Renew plan",
@@ -1203,7 +1203,7 @@
     }
   },
   "desk": {
-    "name": "Chair",
+    "name": "Own IČO",
     "soon": "Coming soon",
     "subtitle": "For chair and desk renters in a salon with their own IČO",
     "perMonth": "CZK / month",
@@ -1214,40 +1214,40 @@
     "f3": "Your own revenue, accountant export",
     "f4": "Your own price list, on phone and computer",
     "notIncluded": "No appointments or payroll. Switch to Basic any time.",
-    "cta": "Create a Chair account",
-    "buy": "Buy / renew the Chair plan",
+    "cta": "Create a Own IČO account",
+    "buy": "Buy / renew the Own IČO plan",
     "notify": "Tell me when it launches",
-    "more": "About the Chair plan",
+    "more": "About the Own IČO plan",
     "bandTitle": "Renting a place in a salon with your own IČO?",
-    "bandLead": "The Chair plan has only checkout, receipts, revenue and EET in your own name.",
-    "heroTitle": "The Chair plan for renters: {priceDesk} CZK a month",
+    "bandLead": "The Own IČO plan has only checkout, receipts, revenue and EET in your own name.",
+    "heroTitle": "The Own IČO plan for renters: {priceDesk} CZK a year",
     "heroLead": "Renting a chair or desk in a salon with your own IČO? Checkout, receipts and EET in your name, and only you see your revenue.",
     "whatTitle": "What's in, what's out",
     "stepsTitle": "Start in 3 steps",
-    "s1t": "Create a Chair account",
+    "s1t": "Create a Own IČO account",
     "s1d": "Sign up by email, enter your IČO.",
     "s2t": "Add your EET certificate",
     "s2d": "Upload it from DIS+, enter the password and sales unit ID.",
     "s3t": "Check out",
     "s3d": "Every payment gets a receipt and goes to EET automatically.",
     "faqTitle": "Quick answers",
-    "q1": "Who is the Chair plan for?",
-    "a1": "Nail techs, hairdressers and lash artists who rent a chair or desk in a salon and work on their own IČO. Salon employees don't need it: the salon adds them to its account. An employee account cannot check out or send EET. To do that under your own IČO, open the Chair plan and pay for it like any Chair account.",
+    "q1": "Who is the Own IČO plan for?",
+    "a1": "Nail techs, hairdressers and lash artists who rent a chair or desk in a salon and work on their own IČO. Salon employees don't need it: the salon adds them to its account. An employee account cannot check out or send EET. To do that under your own IČO, open the Own IČO plan and pay for it like any Own IČO account.",
     "q2": "Why do I need my own EET?",
     "a2": "From 1 January 2027 EET 2.0 applies in Czechia. With your own IČO you are a separate taxpayer, so your sales go out with your own certificate, not the salon's. Ask your accountant whether an exemption applies (for example the flat-rate tax, band 1).",
     "q3": "Can the salon owner see my revenue?",
-    "a3": "No. The Chair account is yours alone: only you see your receipts, revenue and clients.",
+    "a3": "No. The Own IČO account is yours alone: only you see your receipts, revenue and clients.",
     "q4": "How do I pay for the plan?",
-    "a4": "Monthly or yearly, by card or bank transfer, in the app. No long-term contract. A new Chair account gets a 1-month free trial.",
+    "a4": "Monthly or yearly, by card or bank transfer, in the app. No long-term contract. A new Own IČO account gets a 1-month free trial.",
     "ctaTitle": "Checkout, receipts, EET. Just right for renters.",
-    "ctaLead": "The Chair plan, {priceDesk} CZK a month. No appointments, nothing extra. 1-month free trial.",
-    "soonNote": "We are finishing the Chair plan in the app. Leave us your contact and we will tell you as soon as it launches.",
+    "ctaLead": "The Own IČO plan, {priceDesk} CZK a year. No appointments, nothing extra. 1-month free trial.",
+    "soonNote": "We are finishing the Own IČO plan in the app. Leave us your contact and we will tell you as soon as it launches.",
     "shotAlt": "SalonGo checkout on a phone",
     "badgeNew": "New",
     "audience": "For chair renters",
-    "videoTitle": "The Chair plan in 35 seconds",
+    "videoTitle": "The Own IČO plan in 35 seconds",
     "videoNote": "Vietnamese, Czech subtitles",
-    "yesTitle": "In the Chair plan",
+    "yesTitle": "In the Own IČO plan",
     "noTitle": "Not included, because you don't need it",
     "y1": "Checkout: cash, card, QR, tips",
     "y2": "Receipts with your name and IČO",
@@ -1273,13 +1273,13 @@
     "p2t": "Sent with every checkout",
     "p2d": "Check out as usual. The app sends the receipt to the tax office right away, nothing extra to do.",
     "p3t": "Included in every plan",
-    "p3d": "EET is part of Basic, Pro, Premium and the Chair plan. No surcharge.",
+    "p3d": "EET is part of Basic, Pro, Premium and the Own IČO plan. No surcharge.",
     "p4t": "Help in Vietnamese and Czech",
     "p4d": "Our support team helps you get the certificate and set it up, in Vietnamese or Czech.",
     "cta": "Try it and switch on EET",
     "more": "Ask about EET",
     "compareRow": "EET 2.0 (mandatory in Czechia from 2027)",
-    "deskNote": "Renting a chair in a salon with your own IČO? See the Chair plan, {priceDesk} CZK a month."
+    "deskNote": "Renting a chair in a salon with your own IČO? See the Own IČO plan, {priceDesk} CZK a year."
   },
   "homeFaq": {
     "title": "Frequently asked questions",
@@ -1293,7 +1293,7 @@
     "q4": "Which languages can clients book in?",
     "a4": "The salon's booking page is in Czech, Slovak, German, English and French. Owners and staff can use the app in Vietnamese too.",
     "q5": "I rent a chair in a salon and have my own IČO. What should I use?",
-    "a5": "The Chair plan, {priceDesk} CZK a month: only checkout, receipts, revenue and EET with your own certificate. The salon owner cannot see your revenue.",
+    "a5": "The Own IČO plan, {priceDesk} CZK a year: only checkout, receipts, revenue and EET with your own certificate. The salon owner cannot see your revenue.",
     "q6": "Where is salon data stored?",
     "a6": "On servers in Frankfurt, Germany, inside the EU, in line with GDPR. If a plan expires, the data is kept."
   },
@@ -1373,7 +1373,7 @@
           "desc": "Your salon's booking page on a client's phone."
         },
         "desk": {
-          "title": "Chair plan",
+          "title": "Own IČO plan",
           "desc": "A chair renter rings up a sale and checks their own income and expenses."
         }
       },
@@ -1383,7 +1383,7 @@
       "title": "EET 2.0 is mandatory from 1 Jan 2027. No extra till needed.",
       "lead": "Switch EET on once in the app. From then on every receipt is reported to the tax office and printed with its FIK code.",
       "p1": "Upload the certificate from DIS+, enter its password and the outlet number. Done.",
-      "p2": "Included in every plan, Chair too. No extra fee.",
+      "p2": "Included in every plan, Own IČO too. No extra fee.",
       "p3": "Need help getting the certificate? Our support team does it with you.",
       "countdown": "{n} days to go",
       "live": "Now in force",
@@ -1394,11 +1394,12 @@
       "title": "Clear prices, paid monthly",
       "lead": "Plans differ in staff, locations and email marketing. Change or renew your plan on the web any time and the app updates straight away.",
       "month": "Kč/month",
+      "year": "Kč/year",
       "staff": "up to {n} staff per location",
       "staffAll": "unlimited staff",
       "branches": "{n} locations",
       "branchesAll": "unlimited locations",
-      "desk": "Chair",
+      "desk": "Own IČO",
       "deskLine": "1 person, own IČO",
       "popular": "Most chosen",
       "trial": "New salons try it free for {days} days, no card needed.",
@@ -1433,10 +1434,10 @@
       },
       "desk": {
         "tag": "Monthly · 1 person",
-        "title": "Chair plan (own IČO)",
+        "title": "Own IČO plan (own IČO)",
         "desc": "For chair renters with their own IČO: checkout, receipts and EET with your own certificate. The salon owner can't see your revenue.",
-        "price": "{priceDesk} Kč/month",
-        "cta": "See the Chair plan"
+        "price": "{priceDesk} Kč/year",
+        "cta": "See the Own IČO plan"
       },
       "kasa": {
         "tag": "One-time · Windows, macOS",
@@ -1457,7 +1458,7 @@
     "nav": {
       "features": "Features",
       "pricing": "Pricing",
-      "desk": "Chair plan",
+      "desk": "Own IČO plan",
       "kasa": "Kasa",
       "website": "Salon website",
       "faq": "FAQ",
@@ -1505,7 +1506,7 @@
           "desc": "Bookings, online booking, checkout, payroll"
         },
         "desk": {
-          "title": "Chair plan",
+          "title": "Own IČO plan",
           "desc": "For chair renters: checkout and EET under your own IČO"
         },
         "kasa": {
@@ -1628,7 +1629,7 @@
       "for3": "Lash & brow",
       "for4": "Spa & beauty",
       "for5": "Barbers",
-      "for6": "Chair renters (Chair plan)",
+      "for6": "Own IČO renters (Own IČO plan)",
       "factsTitle": "What you can count on",
       "fact5": "The app speaks 6 languages: Vietnamese, Czech, Slovak, English, German, French.",
       "fact6": "Works in the browser (phone, iPad) and on Mac and Windows.",
@@ -1663,7 +1664,7 @@
     "k4": "In SalonGo",
     "v4": "Upload the certificate once. Every sale is then reported and the receipt prints with its FIK code.",
     "k5": "Cost",
-    "v5": "Included in every SalonGo plan, the Chair plan too. No extra fee.",
+    "v5": "Included in every SalonGo plan, the Own IČO plan too. No extra fee.",
     "stepsTitle": "Switch EET on in SalonGo",
     "s1t": "Get the certificate in DIS+",
     "s1d": "Log in to the DIS+ tax portal, create an EET certificate for your outlet and download the file.",
@@ -1673,9 +1674,9 @@
     "s3d": "Each receipt is reported the moment you take payment. The printed receipt carries the FIK code.",
     "faqTitle": "EET 2.0 questions",
     "q1": "Does SalonGo charge extra for EET?",
-    "a1": "No. EET is included in every plan: Basic, Pro, Premium and Chair.",
+    "a1": "No. EET is included in every plan: Basic, Pro, Premium and Own IČO.",
     "q2": "I rent a chair in a salon and have my own IČO. How do I report EET?",
-    "a2": "Use the Chair plan with your own EET certificate. Receipts are in your name and the salon owner can't see your revenue.",
+    "a2": "Use the Own IČO plan with your own EET certificate. Receipts are in your name and the salon owner can't see your revenue.",
     "q3": "What if I can't get the certificate myself?",
     "a3": "SalonGo support does it with you by phone or WhatsApp, in Czech or Vietnamese.",
     "q4": "Do I need a till or a special printer?",
@@ -1686,14 +1687,14 @@
   },
   "desk2": {
     "hero": {
-      "kicker": "Chair plan, for chair renters with their own IČO",
+      "kicker": "Own IČO plan, for chair renters with their own IČO",
       "soon": "Coming soon",
       "title": "Checkout, receipts and EET for chair renters in a salon",
       "lead": "Receipts carry your name, EET goes out with your certificate. Only you see your revenue.",
-      "price": "{priceDesk} CZK/month",
+      "price": "{priceDesk} CZK/year",
       "trial": "1-month free trial",
       "expected": "Expected price at launch",
-      "cta": "Create a Chair account",
+      "cta": "Create a Own IČO account",
       "notify": "Tell me when it launches",
       "pricing": "See pricing",
       "phoneAlt": "SalonGo checkout on a phone: services, total and the pay button",
@@ -1701,7 +1702,7 @@
       "receiptCaption": "Sample receipt: your name and IČO, not the salon's."
     },
     "what": {
-      "title": "What's in the Chair plan?",
+      "title": "What's in the Own IČO plan?",
       "yesTitle": "Included",
       "y1": "Checkout: cash, card, QR, tips",
       "y2": "Receipts with your name and IČO",
@@ -1715,17 +1716,19 @@
       "noNote": "Need appointments later? Switch to Basic, your data stays."
     },
     "price": {
-      "title": "How much is the Chair plan?",
+      "title": "How much is the Own IČO plan?",
       "lead": "One price for one person. EET included at no extra cost.",
       "perMonth": "CZK/month",
+      "perYear": "CZK/year",
+      "approxMonthly": "about {price} CZK a month, paid once a year",
       "orYearly": "or {total} CZK/year",
       "trial": "1-month free trial",
       "expected": "Expected price at launch",
-      "soonNote": "The Chair plan launches soon. Leave your contact and we'll tell you.",
-      "buy": "Buy / renew the Chair plan",
+      "soonNote": "The Own IČO plan launches soon. Leave your contact and we'll tell you.",
+      "buy": "Buy / renew the Own IČO plan",
       "buyNote": "Buy and renew on the web, the app updates right away. The iPhone app doesn't sell plans.",
       "stepsTitle": "Start in 3 steps",
-      "s1t": "Create a Chair account",
+      "s1t": "Create a Own IČO account",
       "s1d": "Sign up by email, enter your IČO.",
       "s2t": "Add your EET certificate",
       "s2d": "Upload it from DIS+, enter the password and sales unit ID.",
@@ -1733,23 +1736,23 @@
       "s3d": "Every checkout makes a receipt and sends EET."
     },
     "video": {
-      "title": "The Chair plan in 15 seconds"
+      "title": "The Own IČO plan in 15 seconds"
     },
     "faq": {
-      "title": "Questions about the Chair plan",
+      "title": "Questions about the Own IČO plan",
       "all": "All questions",
-      "q1": "Who is the Chair plan for?",
+      "q1": "Who is the Own IČO plan for?",
       "a1": "Nail techs, hairdressers and lash artists who rent a chair or desk in a salon and work on their own IČO. Salon employees don't need it: the salon adds them to its account.",
       "q2": "Why do I need my own EET?",
       "a2": "From 1 January 2027 EET 2.0 applies in Czechia. With your own IČO you are a separate taxpayer, so your sales go out with your own certificate. Ask your accountant about exemptions.",
       "q3": "Can the salon owner see my revenue?",
-      "a3": "No. Receipts, revenue and clients in a Chair account are visible only to you.",
-      "q4": "How do I pay for the Chair plan?",
-      "a4": "By card or bank transfer, on the web on the Renew page. No long-term contract. New Chair accounts get 1 month free.",
+      "a3": "No. Receipts, revenue and clients in a Own IČO account are visible only to you.",
+      "q4": "How do I pay for the Own IČO plan?",
+      "a4": "By card or bank transfer, on the web on the Renew page. No long-term contract. New Own IČO accounts get 1 month free.",
       "q5": "What if I need appointments later?",
       "a5": "Switch to Basic at any time. Your data stays.",
       "q6": "Does EET cost extra?",
-      "a6": "No. EET 2.0 is included in the Chair plan."
+      "a6": "No. EET 2.0 is included in the Own IČO plan."
     }
   },
   "pricing2": {
@@ -1760,7 +1763,7 @@
       "salon": "I own a salon",
       "salonPrice": "from {from} CZK/month",
       "desk": "I rent a chair, with my own IČO",
-      "deskPrice": "{priceDesk} CZK/month",
+      "deskPrice": "{priceDesk} CZK/year",
       "staffHint": "Employed by a salon? You don't need a plan: the owner adds you as staff.",
       "renewTitle": "Already on SalonGo?",
       "renewLead": "Renew on the web. Once you pay, the app updates right away.",
@@ -1810,22 +1813,24 @@
     },
     "desk": {
       "title": "What does a chair renter with their own IČO pay?",
-      "lead": "The Chair plan: checkout, receipts and EET under your IČO. The salon owner can't see your revenue.",
-      "name": "Chair plan",
+      "lead": "The Own IČO plan: checkout, receipts and EET under your IČO. The salon owner can't see your revenue.",
+      "name": "Own IČO plan",
       "perMonth": "CZK/month",
+      "perYear": "CZK/year",
+      "approxMonthly": "about {price} CZK a month, paid once a year",
       "orYearly": "or {total} CZK/year",
       "trial": "1-month free trial",
       "expected": "Expected price",
       "soon": "Coming soon",
-      "soonNote": "The Chair plan launches soon. Leave your contact and we'll tell you.",
+      "soonNote": "The Own IČO plan launches soon. Leave your contact and we'll tell you.",
       "notify": "Tell me when it launches",
-      "signup": "Create a Chair account",
-      "buy": "Buy / renew the Chair plan",
-      "more": "About the Chair plan",
-      "caption": "Chair plan compared with salon plans",
+      "signup": "Create a Own IČO account",
+      "buy": "Buy / renew the Own IČO plan",
+      "more": "About the Own IČO plan",
+      "caption": "Own IČO plan compared with salon plans",
       "colFeature": "Feature",
       "colSalon": "Salon plans",
-      "colDesk": "Chair plan",
+      "colDesk": "Own IČO plan",
       "yes": "Yes",
       "no": "No",
       "rowCheckout": "Checkout and receipts",
@@ -1839,7 +1844,7 @@
       "title": "How do I renew my SalonGo plan?",
       "lead": "On the web. Once you pay, the app updates right away.",
       "s1": "Click Renew plan",
-      "s2": "Sign in with the salon owner or Chair account",
+      "s2": "Sign in with the salon owner or Own IČO account",
       "s3": "Check the location, pick a plan and period",
       "s4": "Pay by card or bank transfer",
       "note": "The iPhone app doesn't sell plans. Renew in a browser or the desktop app.",
@@ -1864,9 +1869,9 @@
       "q7": "Can one owner run several locations?",
       "a7": "Yes. One owner account runs every location. Each location has its own plan and end date.",
       "q8": "Does EET cost extra?",
-      "a8": "No. EET 2.0 is in every plan, including Chair.",
+      "a8": "No. EET 2.0 is in every plan, including Own IČO.",
       "q9": "I rent a chair in a salon and have my own IČO. Which plan?",
-      "a9": "The Chair plan, {priceDesk} CZK/month: checkout, receipts and EET with your own certificate, no calendar. Need appointments? Switch to Basic at any time.",
+      "a9": "The Own IČO plan, {priceDesk} CZK/year: checkout, receipts and EET with your own certificate, no calendar. Need appointments? Switch to Basic at any time.",
       "q10": "I'm employed by a salon. Do I need a plan?",
       "a10": "No. The owner adds you as staff in the salon's account."
     },
@@ -2012,9 +2017,9 @@
         "text": "One account on every device, always the same data. The app speaks 6 languages: Vietnamese, Czech, Slovak, English, German, French."
       },
       "desk": {
-        "title": "Chair plan for renters",
-        "text": "Your own IČO? Checkout, receipts and EET in your name for {priceDesk} CZK a month.",
-        "link": "See the Chair plan"
+        "title": "Own IČO plan for renters",
+        "text": "Your own IČO? Checkout, receipts and EET in your name for {priceDesk} CZK a year.",
+        "link": "See the Own IČO plan"
       }
     },
     "closing": {
@@ -2092,7 +2097,7 @@
         "h": "EET 2.0 from 1 January 2027: what salons need",
         "body": [
           "From 1 January 2027, every cash or card payment in Czechia must be reported to the tax office. With SalonGo you don't need a separate till or extra software.",
-          "Upload the certificate from the DIS+ portal and enter the password and the shop ID in the app. From then on every receipt is sent to EET and printed with its FIK code. EET is in every plan, including the Chair plan, at no extra cost."
+          "Upload the certificate from the DIS+ portal and enter the password and the shop ID in the app. From then on every receipt is sent to EET and printed with its FIK code. EET is in every plan, including the Own IČO plan, at no extra cost."
         ],
         "link": {
           "href": "/eet-2-0",
@@ -2149,7 +2154,7 @@
         "h": "Salon software pricing",
         "body": [
           "Plans differ by staff per location, number of locations and email marketing (none on Basic, 50 clients a day on Pro, unlimited on Premium): Basic {priceBasic} CZK/month ({staffBasic} staff, 1 location), Pro {pricePro} CZK/month ({staffPro} staff per location, up to {branchesPro} locations) and Premium {pricePremium} CZK/month ({premiumLimits}).[[discount: Paying yearly saves {discount}%.]] New salons get a free {days}-day trial, no card needed.",
-          "Chair renters with their own IČO use the Chair plan, {priceDesk} CZK/month. Plans are bought and renewed in the browser; the iPhone app does not sell plans."
+          "Own IČO renters with their own IČO use the Own IČO plan, {priceDesk} CZK/year. Plans are bought and renewed in the browser; the iPhone app does not sell plans."
         ],
         "link": {
           "href": "/bang-gia",
@@ -2301,13 +2306,13 @@
       }
     },
     "desk": {
-      "nav": "Chair renter, own IČO",
+      "nav": "Own IČO renter, own IČO",
       "title": "Checkout software for chair renters with their own IČO",
-      "lead": "The Chair plan has only checkout, receipts, income and expenses, and EET in your name. The salon owner cannot see your revenue.",
-      "price": "{priceDesk} CZK a month",
+      "lead": "The Own IČO plan has only checkout, receipts, income and expenses, and EET in your name. The salon owner cannot see your revenue.",
+      "price": "{priceDesk} CZK a year",
       "note": "No calendar or payroll. Switch to Basic any time you need them.",
-      "cta": "See the Chair plan",
-      "alt": "Chair plan checkout on a phone"
+      "cta": "See the Own IČO plan",
+      "alt": "Own IČO plan checkout on a phone"
     },
     "faq": {
       "title": "Quick answers",
@@ -2326,7 +2331,7 @@
         },
         {
           "q": "Which plan does a chair renter need?",
-          "a": "Renters with their own IČO use the Chair plan, {priceDesk} CZK a month, with EET on their own certificate. Salon employees don't need it: the owner adds them to the salon's account."
+          "a": "Renters with their own IČO use the Own IČO plan, {priceDesk} CZK a year, with EET on their own certificate. Salon employees don't need it: the owner adds them to the salon's account."
         }
       ]
     },

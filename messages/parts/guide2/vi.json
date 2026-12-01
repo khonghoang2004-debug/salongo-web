@@ -122,7 +122,7 @@
       "id": "gia",
       "h": "Giá phần mềm quản lý salon",
       "body": [
-        "Các gói khác nhau ở số thợ mỗi chi nhánh, số chi nhánh và email marketing (Basic không có, Pro 50 khách/ngày, Premium không giới hạn): Basic {priceBasic} CZK/tháng ({staffBasic} thợ, 1 chi nhánh), Pro {pricePro} CZK/tháng ({staffPro} thợ mỗi chi nhánh, tối đa {branchesPro} chi nhánh) và Premium {pricePremium} CZK/tháng ({premiumLimits}).[[discount: Trả theo năm giảm {discount}%.]] Salon mới được dùng thử miễn phí {days} ngày, không cần thẻ.",
+        "Các gói khác nhau ở số thợ mỗi chi nhánh, số chi nhánh và email marketing mỗi tháng: Basic {priceBasic} CZK/tháng ({staffBasic} thợ, 1 chi nhánh, không có email marketing), Pro {pricePro} CZK/tháng ({staffPro} thợ mỗi chi nhánh, tối đa {branchesPro} chi nhánh, {mailsPro} email/tháng), Premium {pricePremium} CZK/tháng ({staffPremium} thợ mỗi chi nhánh, tối đa {branchesPremium} chi nhánh, {mailsPremium} email/tháng) và Platinum {pricePlatinum} CZK/tháng ({staffPlatinum} thợ mỗi chi nhánh, tối đa {branchesPlatinum} chi nhánh, {mailsPlatinum} email/tháng). Mọi chi nhánh dùng chung 1 gói.[[discount: Trả theo năm giảm {discount}%.]] Salon mới được dùng thử miễn phí {days} ngày, không cần thẻ.",
         "Thợ thuê bàn dùng gói IČO riêng, {priceDesk} Kč/tháng. Mua và gia hạn gói trên trình duyệt; app trên iPhone không bán gói."
       ],
       "link": {

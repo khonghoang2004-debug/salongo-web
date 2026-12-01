@@ -83,7 +83,7 @@
     "q12": "Was passiert, wenn mein Tarif abläuft?",
     "a12": "Ihre Daten bleiben. Die App erinnert 2 Tage vorher. Nach Ablauf sind einige Funktionen bis zur Verlängerung gesperrt, Kasse und Belege funktionieren weiter.",
     "q13": "Ich habe mehrere Filialen. Geht das?",
-    "a13": "Ja. Ein Inhaberkonto führt alle Filialen und wechselt im Menü. Jede Filiale hat eigenen Tarif und eigenes Enddatum.",
+    "a13": "Ja. Ein Inhaberkonto führt alle Filialen und wechselt im Menü. Alle Filialen im Limit des Tarifs teilen einen Tarif ohne Aufpreis.",
     "q14": "In welchen Sprachen gibt es die App?",
     "a14": "Die Salon-App gibt es auf Vietnamesisch, Tschechisch, Slowakisch, Englisch, Deutsch und Französisch, die Buchungsseite für Kunden auf Tschechisch, Slowakisch, Englisch, Deutsch und Französisch.",
     "q15": "Wie sende ich Kunden eine Marketing-E-Mail?",
@@ -191,11 +191,11 @@
     "faqQ1": "Langfristiger Vertrag nötig?",
     "faqA1": "Nein. Zahlen Sie monatlich oder jährlich. Ein Kartentarif lässt sich jederzeit nicht mehr verlängern und läuft bis zum Ende des bezahlten Zeitraums.",
     "faqQ2": "Kundenlimit?",
-    "faqA2": "Nein. Kunden, Termine und Rechnungen sind unbegrenzt. Der Tarif begrenzt Mitarbeiter, Filialen und wie viele Kunden täglich Ihre Marketing-E-Mail erhalten (Basic keine, Pro 50, Premium unbegrenzt).",
+    "faqA2": "Nein. Kunden, Termine und Rechnungen sind unbegrenzt. Der Tarif begrenzt Mitarbeiter pro Filiale, Filialen und Marketing-E-Mails im Monat (Basic keine, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}).",
     "faqQ3": "Auf dem Handy nutzbar?",
     "faqA3": "Ja. Öffnen Sie die App im Browser des Handys oder nutzen Sie die Desktop-App für Windows und Mac.",
     "faqQ5": "Kann ein Inhaber mehrere Filialen führen?",
-    "faqA5": "Ja. Ein Inhaberkonto führt alle Filialen und wechselt im Menü. Jede Filiale hat eigenen Tarif und eigenes Enddatum.",
+    "faqA5": "Ja. Ein Inhaberkonto führt alle Filialen und wechselt im Menü. Alle Filialen im Limit des Tarifs teilen einen Tarif ohne Aufpreis.",
     "faqQ7": "Hilfe bei Einrichtung?",
     "faqA7": "Ja — wir unterstützen Sie per Telefon, Facebook, Instagram und WhatsApp.",
     "faqQ8": "Upgrade/Downgrade?",
@@ -209,7 +209,7 @@
     "allFeature3": "Unbegrenzt Kunden und Termine",
     "allFeature4": "Support auf Vietnamesisch und Tschechisch",
     "plansNote": "Preise wie auf der Tarifseite in der App.[[discount: Jährlich {discount} % günstiger.]] Neue Salons testen {days} Tage ohne Karte. Tarif Stuhl: 1 Monat kostenlos testen. Beim Bezahlen nutzt die App immer den aktuellen Tarifpreis.",
-    "compareLead": "Die Tarife unterscheiden sich bei Mitarbeitern, Filialen und E-Mail-Marketing (Basic ohne, Pro 50 Kunden pro Tag, Premium unbegrenzt). Alle anderen Funktionen sind gleich.",
+    "compareLead": "Die Tarife unterscheiden sich bei Mitarbeitern pro Filiale, Filialen und Marketing-E-Mails im Monat (Basic keine, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}). Alles andere ist gleich.",
     "compareRowStaff": "Mitarbeiter pro Filiale",
     "staffUnlimited": "Unbegrenzt Mitarbeiter",
     "branchLimit": "{n, plural, =1 {1 Filiale} other {Bis zu # Filialen}}",
@@ -270,7 +270,7 @@
     "solutionsTitle": "Lösungen für Nagelstudios und Salons",
     "solutionsDesc": "Keine Doppelbuchungen, falschen Löhne oder Kassenverluste: wie SalonGo Nagelstudios und Salons in Europa den Alltag erleichtert.",
     "pricingTitle": "Preise der Salon-App und Salonsoftware",
-    "pricingDesc": "Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium} CZK/Monat[[discount:, jährlich {discount} % günstiger]]. Unterschiede bei Mitarbeitern, Filialen und E-Mail-Marketing. {days} Tage testen, im Web verlängern.",
+    "pricingDesc": "Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium}, Platinum {pricePlatinum} CZK/Monat[[discount:, jährlich {discount} % günstiger]]. Unterschiede bei Mitarbeitern, Filialen und E-Mail-Marketing. {days} Tage testen, im Web verlängern.",
     "aboutTitle": "Über SalonGo: Salonsoftware aus Tschechien",
     "aboutDesc": "SalonGo entwickelt Software für Nagel-, Friseur-, Wimpern- und Kosmetikstudios in Europa. Daten in der EU, Support auf Tschechisch und Vietnamesisch.",
     "faqTitle": "FAQ: Salonsoftware, EET 2.0, Preise",
@@ -993,7 +993,7 @@
       },
       {
         "h": "Was kostet die Salonsoftware?",
-        "p": "Die Tarife unterscheiden sich nach Mitarbeitern pro Filiale, Anzahl der Filialen und E-Mail-Marketing (Basic ohne, Pro 50 Kunden pro Tag, Premium unbegrenzt): Basic {priceBasic} CZK/Monat ({staffBasic} Mitarbeiter, 1 Filiale), Pro {pricePro} CZK/Monat ({staffPro} pro Filiale, bis zu {branchesPro} Filialen) und Premium {pricePremium} CZK/Monat ({premiumLimits}).[[discount: Jährlich {discount} % günstiger.]] Neue Salons testen {days} Tage gratis, ohne Karte.",
+        "p": "Die Tarife unterscheiden sich nach Mitarbeitern pro Filiale, Anzahl der Filialen und Marketing-E-Mails im Monat: Basic {priceBasic} CZK/Monat ({staffBasic} Mitarbeiter, 1 Filiale, keine Marketing-E-Mails), Pro {pricePro} CZK/Monat ({staffPro} pro Filiale, bis zu {branchesPro} Filialen, {mailsPro} E-Mails im Monat), Premium {pricePremium} CZK/Monat ({staffPremium} pro Filiale, bis zu {branchesPremium} Filialen, {mailsPremium} E-Mails im Monat) und Platinum {pricePlatinum} CZK/Monat ({staffPlatinum} pro Filiale, bis zu {branchesPlatinum} Filialen, {mailsPlatinum} E-Mails im Monat). Alle Filialen teilen einen Tarif.[[discount: Jährlich {discount} % günstiger.]] Neue Salons testen {days} Tage gratis, ohne Karte.",
         "link": {
           "href": "/bang-gia",
           "label": "Preise"
@@ -1287,7 +1287,7 @@
     "q1": "Was ist SalonGo?",
     "a1": "SalonGo ist eine Software für Nagel-, Friseur-, Lash- und Beauty-Salons: Termine, Online-Buchung für Kunden, Kasse, Belege, tschechische EET 2.0, Lohnabrechnung, E-Mails an Kunden und Berichte. Sie läuft im Browser, auf Windows und Mac und auf dem Handy.",
     "q2": "Was kostet SalonGo?",
-    "a2": "Salontarife ab {from} CZK im Monat (Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium} CZK), mit Unterschieden bei Mitarbeitern, Filialen und E-Mail-Marketing.[[discount: Bei jährlicher Zahlung {discount} % günstiger.]] Neue Salons testen {days} Tage kostenlos, ohne Karte.",
+    "a2": "Salontarife ab {from} CZK im Monat (Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium}, Platinum {pricePlatinum} CZK), mit Unterschieden bei Mitarbeitern, Filialen und E-Mail-Marketing.[[discount: Bei jährlicher Zahlung {discount} % günstiger.]] Neue Salons testen {days} Tage kostenlos, ohne Karte.",
     "q3": "Unterstützt SalonGo die EET 2.0?",
     "a3": "Ja. Die EET 2.0 ist in Tschechien ab 1. Januar 2027 Pflicht. In SalonGo laden Sie Ihr Zertifikat aus DIS+ hoch und geben Passwort und Kennung der Verkaufsstelle ein; danach meldet die App jede Zahlung automatisch. EET ist in jedem Tarif enthalten.",
     "q4": "In welchen Sprachen buchen Kunden?",
@@ -1403,7 +1403,8 @@
       "popular": "Am häufigsten gewählt",
       "trial": "Neue Salons testen {days} Tage kostenlos, ohne Karte.",
       "yearly": "Bei jährlicher Zahlung bis zu {discount} % sparen.",
-      "all": "Alle Preise"
+      "all": "Alle Preise",
+      "mails": "{n} Marketing-E-Mails im Monat"
     },
     "website": {
       "title": "Brauchen Sie eine Website für Ihren Salon?",
@@ -1673,7 +1674,7 @@
     "s3d": "Jeder Beleg wird beim Kassieren sofort gemeldet. Der gedruckte Beleg trägt den FIK-Code.",
     "faqTitle": "Fragen zur EET 2.0",
     "q1": "Kostet EET bei SalonGo extra?",
-    "a1": "Nein. EET ist in jedem Tarif enthalten: Basic, Pro, Premium und Stuhl.",
+    "a1": "Nein. EET ist in jedem Tarif enthalten: Basic, Pro, Premium, Platinum und Stuhl.",
     "q2": "Ich miete einen Stuhl im Salon und habe eine eigene IČO. Wie melde ich EET?",
     "a2": "Mit dem Tarif Stuhl und Ihrem eigenen EET-Zertifikat. Die Belege laufen auf Ihren Namen, die Salonbesitzerin sieht Ihren Umsatz nicht.",
     "q3": "Was, wenn ich das Zertifikat nicht selbst bekomme?",
@@ -1755,7 +1756,7 @@
   "pricing2": {
     "hero": {
       "title": "SalonGo Preise: ab {from} CZK im Monat, EET 2.0 inklusive",
-      "lead": "Sie wählen nach Mitarbeitern, Filialen und der Zahl der Kunden, die täglich Marketing-E-Mails erhalten.",
+      "lead": "Sie wählen nach Mitarbeitern pro Filiale, Anzahl der Filialen und Marketing-E-Mails im Monat.",
       "jump": "Schnellwahl",
       "salon": "Ich habe einen Salon",
       "salonPrice": "ab {from} CZK/Monat",
@@ -1781,11 +1782,11 @@
       "popular": "Am beliebtesten",
       "staff": "{n} Mitarbeiter pro Filiale",
       "staffAll": "Unbegrenzt Mitarbeiter",
-      "branches": "{n, plural, =1 {1 Filiale} other {# Filialen}}",
+      "branches": "{n, plural, =1 {1 Filiale} other {# Filialen, ein gemeinsamer Tarif}}",
       "branchesAll": "Unbegrenzt Filialen",
       "fitBASIC": "Kleiner Salon, am Anfang",
-      "fitPRO": "Wachsender Salon, mehr Filialen",
-      "fitPREMIUM": "Salonketten",
+      "fitPRO": "Wachsender Salon, bis zu 2 Filialen",
+      "fitPREMIUM": "Größerer Salon, bis zu 3 Filialen",
       "trial": "Testen",
       "trialAria": "Testen, Tarif {plan}, kostenlos",
       "renew": "Verlängern",
@@ -1804,9 +1805,9 @@
       ],
       "note": "Keine versteckten Gebühren.[[discount: Jährlich {discount} % günstiger.]] Beim Bezahlen nutzt die App immer den aktuellen Preis.",
       "terms": "Nutzungsbedingungen",
-      "marketingBASIC": "Ohne E-Mail-Marketing",
-      "marketingPRO": "E-Mail-Marketing: 50 Kunden pro Tag",
-      "marketingPREMIUM": "E-Mail-Marketing unbegrenzt"
+      "fitPLATINUM": "Salonketten, bis zu 5 Filialen",
+      "marketingPerMonth": "{n} Marketing-E-Mails im Monat",
+      "marketingNone": "Keine Marketing-E-Mails"
     },
     "desk": {
       "title": "Was zahlen Stuhlmieter mit eigener IČO?",
@@ -1860,9 +1861,9 @@
       "q5": "Kann ich den Tarif wechseln?",
       "a5": "Ja, auf der Seite Tarif verlängern. Ein Upgrade gilt sofort, ein Downgrade ab dem nächsten Zeitraum.",
       "q6": "Gibt es ein Limit für Kunden oder Termine?",
-      "a6": "Nein. Kunden, Termine und Rechnungen sind unbegrenzt. Der Tarif begrenzt Mitarbeiter, Filialen und wie viele Kunden täglich Ihre Marketing-E-Mail erhalten (Basic keine, Pro 50, Premium unbegrenzt).",
+      "a6": "Nein. Kunden, Termine und Rechnungen sind unbegrenzt. Der Tarif begrenzt Mitarbeiter pro Filiale, Filialen und Marketing-E-Mails im Monat (Basic keine, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}). Buchungs-E-Mails, Erinnerungen und automatische Geburtstagsgrüße zählen nicht.",
       "q7": "Kann ein Inhaber mehrere Filialen führen?",
-      "a7": "Ja. Ein Inhaberkonto führt alle Filialen. Jede Filiale hat eigenen Tarif und eigenes Enddatum.",
+      "a7": "Ja. Ein Inhaberkonto führt alle Filialen. Eine Filiale ist ein Salon, der mit „Salon hinzufügen“ angelegt wird, mit eigenen Kunden, Leistungen und Mitarbeitern, und teilt Ihren einen Tarif im Limit des Tarifs (Pro {branchesPro}, Premium {branchesPremium}, Platinum {branchesPlatinum} Filialen) ohne Aufpreis.",
       "q8": "Kostet EET extra?",
       "a8": "Nein. EET 2.0 ist in jedem Tarif enthalten, auch im Tarif Stuhl.",
       "q9": "Ich miete einen Stuhl im Salon und habe eine eigene IČO. Welcher Tarif?",
@@ -2148,7 +2149,7 @@
         "id": "gia",
         "h": "Was kostet die Salonsoftware?",
         "body": [
-          "Die Tarife unterscheiden sich nach Mitarbeitern pro Filiale, Anzahl der Filialen und E-Mail-Marketing (Basic ohne, Pro 50 Kunden pro Tag, Premium unbegrenzt): Basic {priceBasic} CZK/Monat ({staffBasic} Mitarbeiter, 1 Filiale), Pro {pricePro} CZK/Monat ({staffPro} pro Filiale, bis zu {branchesPro} Filialen) und Premium {pricePremium} CZK/Monat ({premiumLimits}).[[discount: Jährlich {discount} % günstiger.]] Neue Salons testen {days} Tage gratis, ohne Karte.",
+          "Die Tarife unterscheiden sich nach Mitarbeitern pro Filiale, Anzahl der Filialen und Marketing-E-Mails im Monat: Basic {priceBasic} CZK/Monat ({staffBasic} Mitarbeiter, 1 Filiale, keine Marketing-E-Mails), Pro {pricePro} CZK/Monat ({staffPro} pro Filiale, bis zu {branchesPro} Filialen, {mailsPro} E-Mails im Monat), Premium {pricePremium} CZK/Monat ({staffPremium} pro Filiale, bis zu {branchesPremium} Filialen, {mailsPremium} E-Mails im Monat) und Platinum {pricePlatinum} CZK/Monat ({staffPlatinum} pro Filiale, bis zu {branchesPlatinum} Filialen, {mailsPlatinum} E-Mails im Monat). Alle Filialen teilen einen Tarif.[[discount: Jährlich {discount} % günstiger.]] Neue Salons testen {days} Tage gratis, ohne Karte.",
           "Stuhlmieter mit eigener IČO nutzen den Tarif Stuhl für {priceDesk} CZK im Monat. Tarife werden im Browser gekauft und verlängert; die iPhone-App verkauft keine Tarife."
         ],
         "link": {
@@ -2318,7 +2319,7 @@
         },
         {
           "q": "Worin unterscheiden sich die Tarife?",
-          "a": "Basic, Pro und Premium haben dieselben Salon-Werkzeuge und unterscheiden sich nach Mitarbeitern pro Filiale, Anzahl der Filialen und E-Mail-Marketing: Basic ohne, Pro 50 Kunden pro Tag, Premium unbegrenzt."
+          "a": "Basic, Pro, Premium und Platinum haben dieselben Salon-Werkzeuge und unterscheiden sich nach Mitarbeitern pro Filiale, Anzahl der Filialen und Marketing-E-Mails im Monat: Basic keine, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}. Alle Filialen teilen einen Tarif."
         },
         {
           "q": "In welchen Sprachen buchen Kunden?",

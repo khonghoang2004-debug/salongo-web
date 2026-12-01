@@ -3,7 +3,7 @@ import { Link } from "@/i18n/navigation";
 import { ArrowRight } from "lucide-react";
 import { getPlans, maxYearlyDiscount } from "@/lib/plans";
 
-const NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium" } as const;
+const NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
 
 /**
  * Bảng giá kiểu bảng giá dịch vụ treo ở tiệm: tên gói, giới hạn, đường chấm, giá. Giá lấy từ app (GET /api/public/plans),
@@ -21,7 +21,12 @@ export async function PriceBoard() {
     ...p.plans.map((pl) => ({
       key: pl.code,
       name: NAMES[pl.code],
-      line: [pl.staff === null ? t("staffAll") : t("staff", { n: pl.staff }), pl.branches === null ? t("branchesAll") : t("branches", { n: pl.branches })].join(", "),
+      line: [
+        pl.staff === null ? t("staffAll") : t("staff", { n: pl.staff }),
+        pl.branches === null ? t("branchesAll") : t("branches", { n: pl.branches }),
+        // Gói 2026-12: email marketing / tháng của cả gói (Basic không có → không ghi).
+        ...(pl.marketing > 0 ? [t("mails", { n: num(pl.marketing) })] : []),
+      ].join(", "),
       price: pl.monthly,
       list: pl.listMonthly,
       hot: pl.highlighted,

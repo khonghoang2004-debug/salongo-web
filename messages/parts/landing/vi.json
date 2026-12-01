@@ -104,7 +104,8 @@
     "popular": "Chọn nhiều nhất",
     "trial": "Tiệm mới dùng thử {days} ngày, không cần thẻ.",
     "yearly": "Trả theo năm rẻ hơn đến {discount}%.",
-    "all": "Xem bảng giá đầy đủ"
+    "all": "Xem bảng giá đầy đủ",
+    "mails": "{n} email marketing/tháng"
   },
   "website": {
     "title": "Cần website cho tiệm?",

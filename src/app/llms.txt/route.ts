@@ -75,10 +75,11 @@ const answers = (low: number, trialDays: number) => `## Quick answers
 const limits = (p: SitePlan) => {
   const staff = p.staff === null ? "unlimited staff" : `up to ${p.staff} staff per location`;
   const branches = p.branches === null ? "unlimited locations" : p.branches === 1 ? "1 location" : `up to ${p.branches} locations`;
-  return `${staff}, ${branches}`;
+  const mails = p.marketing > 0 ? `${p.marketing} marketing e-mails a month (shared by all locations)` : "no marketing e-mails";
+  return `${staff}, ${branches} on one shared plan, ${mails}`;
 };
 
-const NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium" } as const;
+const NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
 
 // Gói Bàn (DESK): cho người thuê bàn / ghế có IČO riêng; "planned" khi app chưa bán
 const desk = (p: DeskPlan) =>

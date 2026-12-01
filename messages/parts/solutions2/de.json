@@ -111,7 +111,7 @@
       },
       {
         "q": "Worin unterscheiden sich die Tarife?",
-        "a": "Basic, Pro und Premium haben dieselben Salon-Werkzeuge und unterscheiden sich nach Mitarbeitern pro Filiale, Anzahl der Filialen und E-Mail-Marketing: Basic ohne, Pro 50 Kunden pro Tag, Premium unbegrenzt."
+        "a": "Basic, Pro, Premium und Platinum haben dieselben Salon-Werkzeuge und unterscheiden sich nach Mitarbeitern pro Filiale, Anzahl der Filialen und Marketing-E-Mails im Monat: Basic keine, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}. Alle Filialen teilen einen Tarif."
       },
       {
         "q": "In welchen Sprachen buchen Kunden?",

@@ -104,7 +104,8 @@
     "popular": "Most chosen",
     "trial": "New salons try it free for {days} days, no card needed.",
     "yearly": "Pay yearly and save up to {discount}%.",
-    "all": "See full pricing"
+    "all": "See full pricing",
+    "mails": "{n} marketing e-mails a month"
   },
   "website": {
     "title": "Need a website for your salon?",

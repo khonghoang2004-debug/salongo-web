@@ -19,11 +19,11 @@ export const RENEW_URL = `${APP_URL}/renew`;
 
 /**
  * Giá trị hợp lệ trong hợp đồng link với app (không đổi): lang ∈ 4 ngôn ngữ của web (giống src/i18n/routing.ts),
- * plan ∈ BASIC|PRO|PREMIUM|DESK, cycle ∈ month|year. Giá trị khác không bao giờ được đưa vào URL:
+ * plan ∈ BASIC|PRO|PREMIUM|PLATINUM|DESK, cycle ∈ month|year. Giá trị khác không bao giờ được đưa vào URL:
  * lang lạ → ngôn ngữ mặc định "vi", plan / cycle lạ → bỏ tham số (app mở màn chọn gói bình thường).
  */
 export const APP_LOCALES = ["vi", "en", "cs", "de"] as const;
-export const APP_PLANS = ["BASIC", "PRO", "PREMIUM", "DESK"] as const;
+export const APP_PLANS = ["BASIC", "PRO", "PREMIUM", "PLATINUM", "DESK"] as const;
 export const BILLING_CYCLES = ["month", "year"] as const;
 
 const oneOf = <T extends string>(list: readonly T[], v: unknown): v is T => typeof v === "string" && (list as readonly string[]).includes(v);

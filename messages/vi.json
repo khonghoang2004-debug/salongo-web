@@ -1876,7 +1876,7 @@
       "kasaTag": "Trả một lần · Windows, macOS",
       "kasaTitle": "SalonGo Kasa",
       "kasaDesc": "Phần mềm tính tiền cài trên máy tính của tiệm: tính tiền, in bill, EET 2.0, thu chi. Không có phí tháng.",
-      "kasaPrice": "{kasa} một lần cho 1 máy",
+      "kasaPrice": "{kasa} một lần cho 1 máy · thêm IČO {extra} / IČO",
       "kasaCta": "Kasa là gì?",
       "studioTag": "Trả một lần · Web Studio",
       "studioTitle": "Website cho salon",

@@ -2,7 +2,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { SectionHead } from "@/components/landing/SectionHead";
-import { kasaPrice } from "@/lib/kasa";
+import { KASA_EXTRA_ICO_CZK, kasaPrice } from "@/lib/kasa";
 import { TEMPLATE_COUNT_LABEL } from "@/lib/website-offer";
 import { offerVars } from "@/components/website/WebsiteOfferParts";
 import { previewSrc } from "@/components/website/TemplatePreview";
@@ -18,7 +18,7 @@ export async function OtherProducts() {
       key: "kasa",
       href: "/kasa",
       img: SHOTS.checkout.desktop,
-      price: t("kasaPrice", { kasa: kasaPrice(locale) }),
+      price: t("kasaPrice", { kasa: kasaPrice(locale), extra: kasaPrice(locale, KASA_EXTRA_ICO_CZK) }),
       desc: t("kasaDesc"),
     },
     {

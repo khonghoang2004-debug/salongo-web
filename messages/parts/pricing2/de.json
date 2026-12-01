@@ -122,7 +122,7 @@
     "kasaTag": "Einmalig · Windows, macOS",
     "kasaTitle": "SalonGo Kasa",
     "kasaDesc": "Kassensoftware auf dem Salon-Computer: kassieren, Belege, EET 2.0, Einnahmen und Ausgaben. Keine Monatsgebühr.",
-    "kasaPrice": "{kasa} einmalig pro Computer",
+    "kasaPrice": "{kasa} einmalig pro Computer · weitere IČO je {extra}",
     "kasaCta": "Was ist Kasa?",
     "studioTag": "Einmalig · Web Studio",
     "studioTitle": "Eine Website für Ihren Salon",

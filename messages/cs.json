@@ -1876,7 +1876,7 @@
       "kasaTag": "Jednorázově · Windows, macOS",
       "kasaTitle": "SalonGo Kasa",
       "kasaDesc": "Pokladní software v počítači salonu: účtování, účtenky, EET 2.0, příjmy a výdaje. Bez měsíčního poplatku.",
-      "kasaPrice": "{kasa} jednorázově za 1 počítač",
+      "kasaPrice": "{kasa} jednorázově za 1 počítač · další IČO {extra}",
       "kasaCta": "Co je Kasa?",
       "studioTag": "Jednorázově · Web Studio",
       "studioTitle": "Web pro váš salon",

@@ -122,7 +122,7 @@
     "kasaTag": "One-time · Windows, macOS",
     "kasaTitle": "SalonGo Kasa",
     "kasaDesc": "Checkout software installed on the salon's computer: payments, receipts, EET 2.0, income and expenses. No monthly fee.",
-    "kasaPrice": "{kasa} one-time per computer",
+    "kasaPrice": "{kasa} one-time per computer · extra IČO {extra} each",
     "kasaCta": "What is Kasa?",
     "studioTag": "One-time · Web Studio",
     "studioTitle": "A website for your salon",

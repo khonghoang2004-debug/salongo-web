@@ -137,7 +137,7 @@ export default async function DownloadsPage({ params }: Props) {
                 <DownloadRow key={r.href} r={r} />
               ))}
             </ul>
-            <p className="mt-3 flex items-start gap-2 rounded-2xl bg-[#F8EEF1] px-4 py-3 text-[14.5px] font-medium text-brand-800">
+            <p className="mt-3 flex items-start gap-2 rounded-2xl bg-porcelain px-4 py-3 text-[14.5px] font-medium text-brand-800">
               <KeyRound className="mt-0.5 size-4 shrink-0" aria-hidden />
               {t("kasa.after")}
             </p>

@@ -12,11 +12,11 @@ import { SectionHead } from "./SectionHead";
 type Tile = { key: string; shot: ShotId; kind: "desktop" | "phone"; span: string; tint: string };
 const TILES: Tile[] = [
   { key: "calendar", shot: "calendar", kind: "desktop", span: "col-span-2 lg:col-span-4", tint: "bg-porcelain" },
-  { key: "online", shot: "booking", kind: "phone", span: "col-span-1 lg:col-span-2", tint: "bg-[#F3EEF7]" },
+  { key: "online", shot: "booking", kind: "phone", span: "col-span-1 lg:col-span-2", tint: "bg-porcelain" },
   { key: "checkout", shot: "checkout", kind: "phone", span: "col-span-1 lg:col-span-2", tint: "bg-blush/70" },
   { key: "thuchi", shot: "thuchi", kind: "phone", span: "col-span-1 lg:col-span-2", tint: "bg-[#EDF4EF]" },
-  { key: "customers", shot: "customers", kind: "phone", span: "col-span-1 lg:col-span-2", tint: "bg-[#F6F1E8]" },
-  { key: "payroll", shot: "payroll", kind: "desktop", span: "col-span-2 lg:col-span-3", tint: "bg-[#F6F1E8]" },
+  { key: "customers", shot: "customers", kind: "phone", span: "col-span-1 lg:col-span-2", tint: "bg-porcelain" },
+  { key: "payroll", shot: "payroll", kind: "desktop", span: "col-span-2 lg:col-span-3", tint: "bg-porcelain" },
   { key: "branches", shot: "branches", kind: "desktop", span: "col-span-2 lg:col-span-3", tint: "bg-porcelain" },
 ];
 

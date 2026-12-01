@@ -31,7 +31,7 @@ export async function WebStudioSection() {
       <div className="x-wrap">
         <div className="relative overflow-hidden rounded-[28px] bg-plum text-white">
           <div
-            className="pointer-events-none absolute inset-0 bg-[radial-gradient(70%_60%_at_85%_10%,rgba(241,201,211,0.16)_0%,rgba(42,15,23,0)_60%)]"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(70%_60%_at_85%_10%,rgba(212,175,55,0.16)_0%,rgba(42,15,23,0)_60%)]"
             aria-hidden
           />
           <div className="relative grid gap-10 p-6 pt-9 sm:p-10 lg:grid-cols-12 lg:items-center lg:gap-12 lg:p-16 [&>*]:min-w-0">

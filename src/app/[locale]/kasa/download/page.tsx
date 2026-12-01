@@ -65,7 +65,7 @@ export default async function KasaDownloadPage({ params, searchParams }: Props) 
           </ul>
 
           {/* Owner 2026-11-26: after downloading, the customer contacts SalonGo for the activation code. */}
-          <div className="mt-6 rounded-2xl bg-[#F8EEF1] p-4 sm:p-5">
+          <div className="mt-6 rounded-2xl bg-porcelain p-4 sm:p-5">
             <p className="flex items-start gap-2 text-[16px] font-semibold text-brand-800">
               <KeyRound className="mt-1 size-4 shrink-0" aria-hidden />
               {t("afterTitle")}

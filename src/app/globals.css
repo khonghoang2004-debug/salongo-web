@@ -8,9 +8,9 @@
     --primary: #800020; /* Đỏ đô: nút, trạng thái đang chọn, viền focus */
     --primary-hover: #66001a;
     --primary-deep: #4d0014; /* Nền tối: chân trang */
-    --primary-soft: #f8eef1; /* Nền nhạt khi chọn */
-    --nude: #f7f1ef; /* Nền phụ (màu sơn nude rất nhạt) */
-    --nude-deep: #ede2df;
+    --primary-soft: #f5f5f4; /* Nền nhạt khi chọn */
+    --nude: #fafaf9; /* Nền phụ (màu sơn nude rất nhạt) */
+    --nude-deep: #efeeec;
     --background: #ffffff;
     --foreground: #22161a;
 
@@ -20,11 +20,11 @@
     --sg-gradient-text: linear-gradient(var(--primary), var(--primary));
     --sg-on-gradient-shadow: none;
     --sg-shadow-btn: none;
-    --sg-line: #e6e1e0;
+    --sg-line: #e7e5e4;
     --sg-accent: var(--primary);
     --sg-accent-strong: var(--primary);
     --sg-ink: #22161a;
-    --sg-muted: #6b5f62;
+    --sg-muted: #5f5b57;
   }
 
   html {
@@ -338,8 +338,8 @@
     display: flex;
     align-items: center;
     gap: 0.375rem;
-    border-bottom: 1px solid #ece7e6;
-    background: #faf8f8;
+    border-bottom: 1px solid #e7e5e4;
+    background: #fafaf9;
     padding: 0.625rem 0.875rem;
   }
 
@@ -738,7 +738,7 @@ button {
   }
   .x-display em.on-dark,
   .x-h2 em.on-dark {
-    color: #f1c9d3;
+    color: #e8c766;
   }
   /* Tiêu đề phần trong trang (cỡ vừa), cùng serif với x-h2 */
   .x-title {

@@ -20,10 +20,10 @@ export function ResponsiveShot({ shot, alt, phoneAlt, className = "" }: { shot: 
 export function Window({ shot, alt, className = "" }: { shot: Shot; alt: string; className?: string }) {
   return (
     <figure className={`x-shot ${className}`}>
-      <div className="flex h-7 items-center gap-1.5 border-b border-black/[0.06] bg-[#FCFAFA] px-3" aria-hidden>
-        <span className="size-2.5 rounded-full bg-[#E9E1E3]" />
-        <span className="size-2.5 rounded-full bg-[#E9E1E3]" />
-        <span className="size-2.5 rounded-full bg-[#E9E1E3]" />
+      <div className="flex h-7 items-center gap-1.5 border-b border-black/[0.06] bg-porcelain px-3" aria-hidden>
+        <span className="size-2.5 rounded-full bg-[#E7E5E4]" />
+        <span className="size-2.5 rounded-full bg-[#E7E5E4]" />
+        <span className="size-2.5 rounded-full bg-[#E7E5E4]" />
       </div>
       <div className="aspect-[16/10] overflow-hidden">
         <img src={shot.desktop} alt={alt} width={shot.dw} height={shot.dh} loading="lazy" decoding="async" className="block h-full w-full object-cover object-left-top" />

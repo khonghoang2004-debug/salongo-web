@@ -63,7 +63,7 @@ export async function KasaHero() {
 }
 
 const TILES = [
-  { key: "checkout", icon: Printer, tone: "bg-[#F8EEF1] text-brand-700" },
+  { key: "checkout", icon: Printer, tone: "bg-porcelain text-brand-700" },
   { key: "eet", icon: ReceiptText, tone: "bg-[#E8F1EC] text-[#2F5E47]" },
   { key: "thuchi", icon: PiggyBank, tone: "bg-emerald-50 text-emerald-700" },
   { key: "services", icon: Scissors, tone: "bg-violet-50 text-violet-700" },
@@ -143,7 +143,7 @@ export async function KasaCompare() {
             <thead>
               <tr className="border-b border-line">
                 <td className="p-3 sm:p-4" />
-                <th scope="col" className="bg-[#F8EEF1] p-3 text-center text-[15px] font-semibold text-brand-800 sm:p-4">Kasa</th>
+                <th scope="col" className="bg-porcelain p-3 text-center text-[15px] font-semibold text-brand-800 sm:p-4">Kasa</th>
                 <th scope="col" className="p-3 text-center text-[15px] font-semibold text-ink sm:p-4">SalonGo</th>
               </tr>
             </thead>
@@ -151,7 +151,7 @@ export async function KasaCompare() {
               {rows.map(([label, k, g]) => (
                 <tr key={label} className="border-b border-line last:border-b-0">
                   <th scope="row" className="p-3 text-[14.5px] font-normal text-ink/80 sm:p-4 sm:text-[15px]">{label}</th>
-                  <td className="bg-[#F8EEF1]/45 p-3 text-center sm:p-4">{cell(k)}</td>
+                  <td className="bg-porcelain p-3 text-center sm:p-4">{cell(k)}</td>
                   <td className="p-3 text-center sm:p-4">{cell(g)}</td>
                 </tr>
               ))}
@@ -182,7 +182,7 @@ export async function KasaPricing() {
         <SectionHead id="kasa-pricing-title" eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} className="max-w-[46rem]" />
 
         <div className="mt-8 grid gap-4 md:grid-cols-2">
-          <div className="flex flex-col rounded-[24px] bg-[#F8EEF1] p-6 ring-1 ring-brand-700/15">
+          <div className="flex flex-col rounded-[24px] bg-porcelain p-6 ring-1 ring-brand-700/15">
             <p className="text-[14px] font-semibold uppercase tracking-[0.06em] text-brand-800">{t("mainLabel")}</p>
             <p className="mt-2 text-[2.4rem] font-semibold leading-none tracking-[-0.03em] text-ink tabular-nums">{kasaPrice(locale)}</p>
             <p className="mt-1 text-[14px] text-muted">{t("once")}</p>

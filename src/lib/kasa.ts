@@ -13,11 +13,11 @@ export const KASA_PRICE_CZK = 5999;
  * computer is a one-time add-on (SalonGo Admin raises the code's IČO number after payment). Bundles for shops with
  * many self-employed nail technicians: `extra` is the price of the extra IČO on top of the main code.
  */
-export const KASA_EXTRA_ICO_CZK = 1490;
+export const KASA_EXTRA_ICO_CZK = 999;
 export const KASA_ICO_PACKS = [
-  { icos: 5, extra: 4990 },
-  { icos: 10, extra: 7990 },
-  { icos: 15, extra: 9990 },
+  { icos: 5, extra: 3490 },
+  { icos: 10, extra: 5990 },
+  { icos: 15, extra: 7490 },
 ] as const;
 
 /** "5 999 Kč" (vi / cs) or "5 999 CZK" (en / de), as /website/thanh-toan formats prices. Non-breaking space. */

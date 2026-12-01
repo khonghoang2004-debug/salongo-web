@@ -33,7 +33,7 @@ export function TypeSection({
   return (
     <section id={id} aria-labelledby={`${id}-title`} className="scroll-mt-20 lg:scroll-mt-24">
       <div className="x-wrap">
-        <div className="border-t border-line pt-14 sm:pt-16 lg:pt-24">
+        <div className="border-t border-line pt-10 sm:pt-12 lg:pt-16">
           <div className="grid gap-10 lg:grid-cols-12 lg:gap-12 [&>*]:min-w-0">
             <div className="lg:col-span-5">
               <h2 id={`${id}-title`} className="x-title text-ink">

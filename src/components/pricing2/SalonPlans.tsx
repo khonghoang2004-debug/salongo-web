@@ -5,6 +5,7 @@ import { SIGNUP_URL, appLink, renewLink } from "@/lib/app-links";
 import { maxYearlyDiscount, type SitePlans } from "@/lib/plans";
 import { PlanTable, type PlanRow } from "./PlanTable";
 import { money } from "./format";
+import { Honeycomb } from "@/components/site/Decor";
 
 export const PLAN_NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
 
@@ -36,7 +37,8 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
   });
 
   return (
-    <section id="salon" className="x-section scroll-mt-20 bg-[#0B0B0C] text-white" aria-labelledby="salon-title">
+    <section id="salon" className="x-section scroll-mt-20 relative isolate overflow-hidden bg-[#0B0B0C] text-white" aria-labelledby="salon-title">
+      <Honeycomb id="salon-hex" corner="tr" tone="gold" opacity={0.2} />
       <div className="x-wrap">
         <h2 id="salon-title" className="x-h2 max-w-[40rem] text-white">{t("title")}</h2>
         <p className="x-lead mt-4 !text-white/70">{t("lead")}</p>

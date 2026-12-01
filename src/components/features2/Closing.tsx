@@ -1,6 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { SIGNUP_URL, appLink } from "@/lib/app-links";
+import { Honeycomb } from "@/components/site/Decor";
 
 /** Lời mời dùng thử cuối trang: chữ trái, không khung, một đường kẻ mảnh phía trên. Dùng chung cho Tính năng / Giải pháp / Hướng dẫn. */
 export function Closing({
@@ -17,10 +18,11 @@ export function Closing({
   link: { href: string; label: string };
 }) {
   return (
-    <section className="bg-white pb-12 lg:pb-28" aria-labelledby="closing-title">
+    <section className="bg-white pb-12 lg:pb-20" aria-labelledby="closing-title">
       <div className="x-wrap">
-        <div data-cta className="relative overflow-hidden rounded-[28px] bg-plum px-6 py-14 text-white sm:px-12 lg:flex lg:items-end lg:justify-between lg:gap-12 lg:px-16 lg:py-20">
+        <div data-cta className="relative isolate overflow-hidden rounded-[28px] bg-plum px-6 py-12 text-white sm:px-12 lg:flex lg:items-end lg:justify-between lg:gap-12 lg:px-16 lg:py-20">
           <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_80%_at_80%_120%,rgba(212,175,55,0.2)_0%,rgba(42,15,23,0)_70%)]" aria-hidden />
+          <Honeycomb id="fclose-hex" corner="tl" tone="gold" opacity={0.2} />
           <div className="relative">
             <h2 id="closing-title" className="x-h2 max-w-[40rem] text-white">{title}</h2>
             <p className="x-lead mt-5 max-w-[34rem] !text-white/70">{lead}</p>

@@ -5,6 +5,7 @@ import { SIGNUP_URL, appLink } from "@/lib/app-links";
 import { DesktopShot, PhoneShot } from "./Shots";
 import { DownloadBadges } from "@/components/site/DownloadBadges";
 import { splitTitle } from "./SectionHead";
+import { GoldRule, Strands } from "@/components/site/Decor";
 
 /**
  * Hero trang chủ (bản premium 2026-11): chữ ở trên, ảnh app lớn ở dưới như Linear/Stripe.
@@ -15,7 +16,8 @@ export async function LandingHero() {
   const nav = await getTranslations("site.nav");
   const locale = await getLocale();
   return (
-    <section className="relative overflow-hidden bg-white" aria-labelledby="hero-title">
+    <section className="relative isolate overflow-hidden bg-white" aria-labelledby="hero-title">
+      <Strands id="hero-strands" tone="ink" opacity={0.1} className="!h-[640px] sm:!h-[560px]" />
       <div className="x-wrap relative pt-10 sm:pt-16 lg:pt-20">
         <div className="max-w-[46rem] lg:mx-auto lg:text-center">
           <Link
@@ -27,7 +29,8 @@ export async function LandingHero() {
             <ArrowRight className="size-3.5 shrink-0 text-ink/40" aria-hidden />
           </Link>
           <h1 id="hero-title" className="x-display mt-7 text-ink">{splitTitle(t("title"))}</h1>
-          <p className="x-lead mt-6 max-w-[36rem] lg:mx-auto">{t("lead")}</p>
+          <GoldRule className="mt-6 w-24 lg:mx-auto" />
+          <p className="x-lead mt-5 max-w-[36rem] lg:mx-auto">{t("lead")}</p>
           <div data-cta className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap lg:justify-center">
             <a href={appLink(SIGNUP_URL, locale)} className="x-btn-primary !min-h-[54px] !px-8 text-base shadow-[0_10px_30px_-12px_rgba(122,30,52,0.55)]">
               {t("cta")}

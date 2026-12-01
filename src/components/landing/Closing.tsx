@@ -3,6 +3,7 @@ import { Link } from "@/i18n/navigation";
 import { ArrowRight, Plus } from "lucide-react";
 import { SIGNUP_URL, appLink } from "@/lib/app-links";
 import { SectionHead } from "./SectionHead";
+import { Strands } from "@/components/site/Decor";
 
 export const LANDING_FAQ = [1, 2, 3, 4, 5, 6] as const;
 
@@ -62,11 +63,12 @@ export async function FinalCta() {
   return (
     <section className="bg-white pb-12 lg:pb-20" aria-labelledby="final-title">
       <div className="x-wrap">
-        <div data-cta className="relative overflow-hidden rounded-[28px] bg-plum px-6 py-14 text-white sm:px-12 lg:px-16 lg:py-24">
+        <div data-cta className="relative isolate overflow-hidden rounded-[28px] bg-plum px-6 py-12 text-white sm:px-12 lg:px-16 lg:py-20">
           <div
             className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_80%_at_50%_120%,rgba(212,175,55,0.22)_0%,rgba(42,15,23,0)_70%)]"
             aria-hidden
           />
+          <Strands id="final-strands" tone="gold" variant="b" opacity={0.35} />
           <div className="relative lg:text-center">
             <SectionHead id="final-title" eyebrow={t("eyebrow")} title={t("title")} onDark className="lg:mx-auto lg:max-w-[60rem]" />
             <p className="x-lead mt-5 max-w-[34rem] !text-white/70 lg:mx-auto">{t("lead")}</p>

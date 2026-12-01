@@ -93,7 +93,7 @@
   },
   "pricing": {
     "title": "Clear prices, paid monthly",
-    "lead": "Plans differ in staff, locations and email marketing. Change or renew your plan on the web any time and the app updates straight away.",
+    "lead": "Plans differ in staff, locations and email marketing.",
     "month": "Kč/month",
     "year": "Kč/year",
     "staff": "up to {n} staff per location",
@@ -130,7 +130,7 @@
     "salon": {
       "tag": "Monthly · Cloud",
       "title": "SalonGo for salon owners",
-      "desc": "Calendar, online booking, checkout, EET, payroll and multiple locations. Works on computers, iPads and phones.",
+      "desc": "Calendar, online booking, checkout, EET, payroll and multiple locations.",
       "price": "from {from} Kč/month",
       "cta": "See plans"
     },
@@ -152,7 +152,7 @@
   "studio": {
     "eyebrow": "SalonGo Web Studio",
     "title": "A website for your salon,|designed like a big brand.",
-    "lead": "Pick one of {count} salon templates. We set up the text, photos and domain for you. Beautiful on phones and computers.",
+    "lead": "Pick one of {count} salon templates. We set up the text, photos and domain for you.",
     "scroll": "Swipe to see more templates"
   }
 }

@@ -8,7 +8,7 @@ export function FeaturesMore({ title, items }: { title: string; items: Item[] })
   return (
     <section aria-labelledby="more-title" className="bg-white">
       <div className="x-wrap">
-        <div className="border-t border-line pb-20 pt-14 sm:pt-16 lg:pb-28 lg:pt-24">
+        <div className="border-t border-line pb-14 pt-10 sm:pt-12 lg:pb-20 lg:pt-16">
           <h2 id="more-title" className="x-h2 max-w-[36rem] text-ink">{title}</h2>
           <ul className="mt-7 border-t border-ink/15 lg:mt-14">
             {items.map((m) => (

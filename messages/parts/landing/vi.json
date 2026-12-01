@@ -93,7 +93,7 @@
   },
   "pricing": {
     "title": "Giá rõ ràng, trả theo tháng",
-    "lead": "Các gói khác nhau ở số thợ, chi nhánh và email marketing. Đổi gói hoặc gia hạn trên web bất cứ lúc nào, app cập nhật ngay.",
+    "lead": "Các gói khác nhau ở số thợ, chi nhánh và email marketing.",
     "month": "Kč/tháng",
     "year": "Kč/năm",
     "staff": "đến {n} thợ mỗi chi nhánh",
@@ -130,7 +130,7 @@
     "salon": {
       "tag": "Thuê bao tháng · Cloud",
       "title": "SalonGo cho chủ tiệm",
-      "desc": "Lịch hẹn, đặt lịch online, tính tiền, EET, lương thợ và nhiều chi nhánh. Dùng trên máy tính, iPad và điện thoại.",
+      "desc": "Lịch hẹn, đặt lịch online, tính tiền, EET, lương thợ và nhiều chi nhánh.",
       "price": "từ {from} Kč/tháng",
       "cta": "Xem các gói"
     },
@@ -152,7 +152,7 @@
   "studio": {
     "eyebrow": "SalonGo Web Studio",
     "title": "Website riêng cho tiệm,|thiết kế như thương hiệu lớn.",
-    "lead": "Chọn một trong {count} mẫu thiết kế cho salon, chúng tôi làm xong nội dung, hình ảnh và tên miền. Đẹp trên điện thoại lẫn máy tính.",
+    "lead": "Chọn một trong {count} mẫu thiết kế cho salon, chúng tôi làm xong nội dung, hình ảnh và tên miền.",
     "scroll": "Kéo ngang để xem thêm mẫu"
   }
 }

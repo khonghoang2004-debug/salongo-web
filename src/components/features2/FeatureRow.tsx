@@ -35,7 +35,7 @@ export function FeatureRow({ id, title, lead, points, media, extra, wide = false
     <section id={id} aria-labelledby={`${id}-title`} className="scroll-mt-20 lg:scroll-mt-24">
       <div className="x-wrap">
         {wide ? (
-          <div className="border-t border-line py-14 sm:py-16 lg:py-24">
+          <div className="border-t border-line py-10 sm:py-12 lg:py-16">
             <div className="grid gap-x-12 lg:grid-cols-12 [&>*]:min-w-0">
               <h2 id={`${id}-title`} className={`${H2} lg:col-span-5`}>
                 {title}

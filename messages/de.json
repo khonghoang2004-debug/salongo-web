@@ -1392,7 +1392,7 @@
     },
     "pricing": {
       "title": "Klare Preise, monatlich bezahlt",
-      "lead": "Die Tarife unterscheiden sich bei Mitarbeitern, Filialen und E-Mail-Marketing. Tarif jederzeit im Web wechseln oder verlängern, die App aktualisiert sich sofort.",
+      "lead": "Die Tarife unterscheiden sich bei Mitarbeitern, Filialen und E-Mail-Marketing.",
       "month": "Kč/Monat",
       "year": "Kč/Jahr",
       "staff": "bis {n} Mitarbeiter pro Filiale",
@@ -1429,7 +1429,7 @@
       "salon": {
         "tag": "Monatlich · Cloud",
         "title": "SalonGo für Salonbesitzer",
-        "desc": "Kalender, Online-Buchung, Kasse, EET, Löhne und mehrere Filialen. Auf Computer, iPad und Smartphone.",
+        "desc": "Kalender, Online-Buchung, Kasse, EET, Löhne und mehrere Filialen.",
         "price": "ab {from} Kč/Monat",
         "cta": "Tarife ansehen"
       },
@@ -1451,7 +1451,7 @@
     "studio": {
       "eyebrow": "SalonGo Web Studio",
       "title": "Eine Website für Ihren Salon,|gestaltet wie eine große Marke.",
-      "lead": "Wählen Sie eine von {count} Salon-Vorlagen. Texte, Fotos und Domain richten wir für Sie ein. Schön auf Smartphone und Computer.",
+      "lead": "Wählen Sie eine von {count} Salon-Vorlagen. Texte, Fotos und Domain richten wir für Sie ein.",
       "scroll": "Seitlich wischen für mehr Vorlagen"
     }
   },
@@ -1894,7 +1894,7 @@
   "features2": {
     "crumb": "Funktionen",
     "h1": "SalonGo-Funktionen: Terminbuchung, Kasse, EET 2.0, Lohn",
-    "lead": "Termine, Kasse mit EET, Einnahmen und Ausgaben, Kunden und Löhne in einer App. Auf Handy, iPad und Computer.",
+    "lead": "Termine, Kasse mit EET, Einnahmen und Ausgaben, Kunden und Löhne in einer App.",
     "cta": "{days} Tage kostenlos testen",
     "pricing": "Preise ansehen",
     "indexLabel": "Auf dieser Seite",
@@ -2025,7 +2025,7 @@
     },
     "closing": {
       "title": "{days} Tage alle Funktionen gratis testen",
-      "lead": "Ohne Kreditkarte. Die Tarife unterscheiden sich bei Mitarbeitern, Filialen und E-Mail-Marketing.",
+      "lead": "Ohne Kreditkarte.",
       "cta": "Kostenlos testen",
       "link": "Preise ansehen"
     }

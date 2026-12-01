@@ -1,7 +1,8 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { ShieldCheck } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import { CONTACT_EMAIL, CONTACT_PHONE, CONTACT_WHATSAPP, CONTACT_FACEBOOK } from "@/lib/contact";
+import { CONTACT_WHATSAPP, CONTACT_FACEBOOK } from "@/lib/contact";
+import { GoldRule, Honeycomb } from "./Decor";
 import { siteConfig } from "@/lib/metadata";
 import { LOGIN_URL, SIGNUP_URL, appLink, renewLink } from "@/lib/app-links";
 import { LEGAL_DOCS, OPERATOR } from "@/lib/legal";
@@ -64,23 +65,21 @@ export async function SiteFooter() {
   ];
 
   return (
-    <footer className="bg-plum text-white">
-      <div className="x-wrap pb-8 pt-16 lg:pt-24">
+    <footer className="relative isolate overflow-hidden bg-plum text-white">
+      <GoldRule className="absolute inset-x-0 top-0 opacity-70" />
+      <Honeycomb id="footer-hex" corner="br" tone="gold" opacity={0.14} />
+      <div className="x-wrap pb-8 pt-14 lg:pt-20">
         <div className="grid gap-12 lg:grid-cols-[1.5fr_3.5fr] lg:gap-16">
           <div className="max-w-sm">
             <Link href="/" className="inline-flex rounded-lg focus-visible:!outline-white" aria-label={siteConfig.name}>
               <Logo onDark />
             </Link>
             <p className="mt-5 text-[1.05rem] leading-relaxed text-white/75">{t("footer.tagline")}</p>
-            <ul className="mt-6 space-y-0.5">
-              <li><a href={`mailto:${CONTACT_EMAIL}`} className={`${link} [overflow-wrap:anywhere]`}>{CONTACT_EMAIL}</a></li>
-              <li><a href={`tel:${CONTACT_PHONE.replace(/\s/g, "")}`} className={`${link} tabular-nums`}>{CONTACT_PHONE}</a></li>
-              <li className="flex gap-5">
-                <a href={CONTACT_WHATSAPP} target="_blank" rel="noopener noreferrer" className={link}>WhatsApp</a>
-                <a href={CONTACT_FACEBOOK} target="_blank" rel="noopener noreferrer" className={link}>Facebook</a>
-              </li>
-            </ul>
-            <p className="mt-3 text-[14px] leading-relaxed text-white/50">{t("footer.support")}</p>
+            {/* Không in số điện thoại / email cá nhân ở chân trang: liên hệ đầy đủ nằm ở trang Liên hệ */}
+            <p className="mt-5 flex gap-5">
+              <a href={CONTACT_WHATSAPP} target="_blank" rel="noopener noreferrer" className={link}>WhatsApp</a>
+              <a href={CONTACT_FACEBOOK} target="_blank" rel="noopener noreferrer" className={link}>Facebook</a>
+            </p>
           </div>
 
           <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-4">
@@ -99,7 +98,7 @@ export async function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col gap-5 border-t border-white/10 pt-8 md:flex-row md:items-center md:justify-between">
+        <div className="mt-12 flex flex-col gap-5 border-t border-white/10 pt-8 md:flex-row md:items-center md:justify-between">
           <p className="inline-flex items-center gap-2 text-[14px] text-white/60">
             <ShieldCheck className="size-4 shrink-0 text-[#9BD3B4]" aria-hidden />
             {t("footer.gdpr")}
@@ -117,9 +116,9 @@ export async function SiteFooter() {
               </li>
             ))}
           </ul>
-          {/* Tên + sídlo người bán (§ 435 OZ) nằm ở các trang pháp lý; footer chỉ giữ IČO cho gọn */}
+          {/* Chân trang chỉ ghi tên + IČO; sídlo (§ 435 OZ) nằm ở ô người vận hành trên các trang pháp lý */}
           <p className="mt-3">
-            © {new Date().getFullYear()} {siteConfig.name}
+            © {new Date().getFullYear()} {siteConfig.name} · {OPERATOR.name}
             {OPERATOR.ico ? ` · ${legal.ui.ico} ${OPERATOR.ico}` : ""}
           </p>
         </div>

@@ -1392,7 +1392,7 @@
     },
     "pricing": {
       "title": "Jasné ceny, platba měsíčně",
-      "lead": "Tarify se liší počtem personálu, poboček a e-mailovým marketingem. Tarif změníte nebo prodloužíte na webu kdykoli a aplikace se hned aktualizuje.",
+      "lead": "Tarify se liší počtem personálu, poboček a e-mailovým marketingem.",
       "month": "Kč/měsíc",
       "year": "Kč/rok",
       "staff": "až {n} osob na pobočku",
@@ -1429,7 +1429,7 @@
       "salon": {
         "tag": "Měsíčně · Cloud",
         "title": "SalonGo pro majitele salonu",
-        "desc": "Kalendář, online rezervace, pokladna, EET, mzdy a více poboček. Na počítači, iPadu i telefonu.",
+        "desc": "Kalendář, online rezervace, pokladna, EET, mzdy a více poboček.",
         "price": "od {from} Kč/měsíc",
         "cta": "Tarify"
       },
@@ -1451,7 +1451,7 @@
     "studio": {
       "eyebrow": "SalonGo Web Studio",
       "title": "Web pro váš salon,|navržený jako velká značka.",
-      "lead": "Vyberte si z {count} šablon pro salony. Texty, fotky i doménu připravíme za vás. Krásný na telefonu i počítači.",
+      "lead": "Vyberte si z {count} šablon pro salony. Texty, fotky i doménu připravíme za vás.",
       "scroll": "Posuňte do strany pro další šablony"
     }
   },
@@ -1894,7 +1894,7 @@
   "features2": {
     "crumb": "Funkce",
     "h1": "Funkce rezervačního systému a pokladny pro salon",
-    "lead": "Rezervace, pokladna s EET, příjmy a výdaje, klienti a mzdy v jedné aplikaci. V telefonu, na iPadu i v počítači.",
+    "lead": "Rezervace, pokladna s EET, příjmy a výdaje, klienti a mzdy v jedné aplikaci.",
     "cta": "{days} dní zdarma",
     "pricing": "Ceník",
     "indexLabel": "Na této stránce",
@@ -2025,7 +2025,7 @@
     },
     "closing": {
       "title": "{days} dní zdarma se všemi funkcemi",
-      "lead": "Bez platební karty. Tarify se liší počtem personálu, poboček a e-mailovým marketingem.",
+      "lead": "Bez platební karty.",
       "cta": "Vyzkoušet zdarma",
       "link": "Ceník"
     }

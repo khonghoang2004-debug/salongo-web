@@ -8,6 +8,7 @@ import { previewSrc, templateShot } from "../website/TemplatePreview";
 import { offerVars } from "../website/WebsiteOfferParts";
 import { DeviceDesktop, DevicePhone } from "./Shots";
 import { SectionHead } from "./SectionHead";
+import { Honeycomb } from "@/components/site/Decor";
 
 // Mẫu lớn trong khung máy tính + iPhone; dải bên dưới cuộn ngang qua 10 mẫu đầu của thư viện
 const HERO_PICK = "aurel-beauty";
@@ -27,13 +28,14 @@ export async function WebStudioSection() {
   const strip = TEMPLATES.filter((x) => x.slug !== HERO_PICK).slice(0, STRIP);
 
   return (
-    <section className="bg-white py-[clamp(3rem,2rem+4vw,6rem)]" aria-labelledby="web-offer-title">
+    <section className="bg-white py-[clamp(2.5rem,1.75rem+3vw,4.5rem)]" aria-labelledby="web-offer-title">
       <div className="x-wrap">
-        <div className="relative overflow-hidden rounded-[28px] bg-plum text-white">
+        <div className="relative isolate overflow-hidden rounded-[28px] bg-plum text-white">
           <div
             className="pointer-events-none absolute inset-0 bg-[radial-gradient(70%_60%_at_85%_10%,rgba(212,175,55,0.16)_0%,rgba(42,15,23,0)_60%)]"
             aria-hidden
           />
+          <Honeycomb id="studio-hex" corner="br" tone="gold" opacity={0.26} />
           <div className="relative grid gap-10 p-6 pt-9 sm:p-10 lg:grid-cols-12 lg:items-center lg:gap-12 lg:p-16 [&>*]:min-w-0">
             <div className="lg:col-span-6 [&_h2]:lg:!text-[clamp(2.4rem,1rem+2vw,3.3rem)]">
               <SectionHead id="web-offer-title" eyebrow={s("eyebrow")} title={s("title")} onDark />

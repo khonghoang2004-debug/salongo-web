@@ -1,7 +1,7 @@
 {
   "crumb": "Funkce",
   "h1": "Funkce rezervačního systému a pokladny pro salon",
-  "lead": "Rezervace, pokladna s EET, příjmy a výdaje, klienti a mzdy v jedné aplikaci. V telefonu, na iPadu i v počítači.",
+  "lead": "Rezervace, pokladna s EET, příjmy a výdaje, klienti a mzdy v jedné aplikaci.",
   "cta": "{days} dní zdarma",
   "pricing": "Ceník",
   "indexLabel": "Na této stránce",
@@ -132,7 +132,7 @@
   },
   "closing": {
     "title": "{days} dní zdarma se všemi funkcemi",
-    "lead": "Bez platební karty. Tarify se liší počtem personálu, poboček a e-mailovým marketingem.",
+    "lead": "Bez platební karty.",
     "cta": "Vyzkoušet zdarma",
     "link": "Ceník"
   }

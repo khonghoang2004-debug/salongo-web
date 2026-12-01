@@ -20,7 +20,7 @@ test("API hợp lệ: CZK từ cents, yearly dùng nguyên giá app, sắp xếp
   assert.equal(r.source, "api");
   assert.equal(r.trialDays, 120);
   assert.deepEqual(r.plans.map((p) => p.code), ["BASIC", "PRO", "PREMIUM"]);
-  assert.deepEqual(r.plans[0], { code: "BASIC", monthly: 199, listMonthly: null, monthlyDiscountPct: null, yearly: 2149.5, yearlyDiscountPct: 10, staff: 3, branches: 1, highlighted: false });
+  assert.deepEqual(r.plans[0], { code: "BASIC", monthly: 199, listMonthly: null, monthlyDiscountPct: null, yearly: 2149.5, yearlyDiscountPct: 10, staff: 3, branches: 1, marketing: 0, highlighted: false });
   assert.equal(r.plans[1].yearly, null);
   assert.equal(r.plans[1].highlighted, true);
   assert.equal(r.plans[2].staff, null);
@@ -56,9 +56,12 @@ test("giá dự phòng = bảng giá hiện tại trên web", () => {
   assert.equal(FALLBACK_PLANS.trialDays, 60);
   assert.deepEqual(FALLBACK_PLANS.plans.map((p) => [p.code, p.monthly, p.yearly, p.staff, p.branches, p.highlighted]), [
     ["BASIC", 199, 2149, 3, 1, false],
-    ["PRO", 499, 5389, 8, 3, true],
-    ["PREMIUM", 799, 8629, null, null, false],
+    ["PRO", 599, 6469, 8, 2, true],
+    ["PREMIUM", 999, 10789, 15, 3, false],
+    ["PLATINUM", 1599, 17269, 45, 5, false],
   ]);
+  // Plans 2026-12: e-mail marketing per month, always a number (never "unlimited").
+  assert.deepEqual(FALLBACK_PLANS.plans.map((p) => p.marketing), [0, 300, 1500, 10000]);
 });
 
 test("mã gói trùng: giữ bản đầu tiên", () => {
@@ -90,7 +93,7 @@ test("loadPlans: chưa từng tải được — lúc build dùng dự phòng, l
 
 test("điền số liệu vào văn bản; không có giảm giá năm thì bỏ đoạn [[discount:…]]", () => {
   const t = planTokens(FALLBACK_PLANS, "en");
-  assert.equal(fillPlanText("{days} days, from {from} CZK.[[discount: Save {discount}%.]] Pro {staffPro}/{branchesPro}", t), "60 days, from 199 CZK. Save 10%. Pro 8/3");
+  assert.equal(fillPlanText("{days} days, from {from} CZK.[[discount: Save {discount}%.]] Pro {staffPro}/{branchesPro}", t), "60 days, from 199 CZK. Save 10%. Pro 8/2");
   const noDisc = mapPlansResponse({ ...ok, plans: ok.plans.map((p) => ({ ...p, yearlyPriceCents: null, yearlyDiscountPct: null })) });
   const t2 = planTokens(noDisc, "cs");
   assert.equal(fillPlanText("Ceník.[[discount: Ročně sleva {discount} %.]] {days} dní", t2), "Ceník. 120 dní");
@@ -110,8 +113,10 @@ test("giảm giá theo tháng: giá gốc + % khi app gửi monthlyListPriceCent
 });
 
 test("giới hạn Premium thành chữ theo số liệu app (không ghi 'không giới hạn' khi app đặt giới hạn)", () => {
-  const unlimited = planTokens(FALLBACK_PLANS, "vi");
-  assert.equal(unlimited.premiumLimitsCap, "Không giới hạn thợ và chi nhánh");
+  const fallback = planTokens(FALLBACK_PLANS, "vi");
+  assert.equal(fallback.premiumLimitsCap, "Tối đa 15 thợ mỗi chi nhánh và 3 chi nhánh");
+  assert.equal(fallback.mailsPlatinum, formatNumber(10000, "vi"));
+  assert.equal(fallback.staffPlatinum, "45");
   const limited = mapPlansResponse({
     ...ok,
     plans: ok.plans.map((p) => (p.code === "PREMIUM" ? { ...p, maxStaff: null, maxLocations: 10 } : p)),
@@ -186,4 +191,16 @@ test("giảm giá theo năm: % ngoài (0, 100) bị bỏ, tổng năm lấy nguy
     assert.equal(r.plans[0].yearly, 2149.5);
   }
   assert.equal(maxYearlyDiscount(mapPlansResponse({ ...ok, plans: ok.plans.map((p) => ({ ...p, yearlyDiscountPct: null })) })), null);
+});
+
+test("gói 2026-12: PLATINUM được đọc, email marketing / tháng lấy từ app (thiếu thì theo mã gói)", () => {
+  const plat = { code: "PLATINUM", name: "Platinum", isPopular: false, monthlyPriceCents: 159900, yearlyPriceCents: 1726900, yearlyDiscountPct: 10, maxStaff: 45, maxLocations: 5, marketingEmailsPerMonth: 10000 };
+  const r = mapPlansResponse({ ...ok, plans: [plat, ...ok.plans.map((p) => (p.code === "PRO" ? { ...p, marketingEmailsPerMonth: 250 } : p))] });
+  assert.deepEqual(r.plans.map((p) => p.code), ["BASIC", "PRO", "PREMIUM", "PLATINUM"]);
+  assert.equal(r.plans.find((p) => p.code === "PRO").marketing, 250, "the app's number wins");
+  assert.equal(r.plans.find((p) => p.code === "PREMIUM").marketing, 1500, "an older app without the field → plan default");
+  assert.equal(r.plans.find((p) => p.code === "PLATINUM").marketing, 10000);
+  const t = planTokens(r, "cs");
+  assert.equal(t.pricePlatinum, formatNumber(1599, "cs"));
+  assert.equal(fillPlanText("Platinum {staffPlatinum}/{branchesPlatinum}, {mailsPlatinum}", t), `Platinum 45/5, ${formatNumber(10000, "cs")}`);
 });

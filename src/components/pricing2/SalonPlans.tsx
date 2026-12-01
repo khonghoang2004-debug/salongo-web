@@ -6,9 +6,9 @@ import { maxYearlyDiscount, type SitePlans } from "@/lib/plans";
 import { PlanTable, type PlanRow } from "./PlanTable";
 import { money } from "./format";
 
-export const PLAN_NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium" } as const;
+export const PLAN_NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
 
-/** Ba gói salon (giá từ app qua getPlans) + một dòng "gói nào cũng có". */
+/** Các gói salon (giá, giới hạn, email marketing / tháng từ app qua getPlans) + một dòng "gói nào cũng có". */
 export async function SalonPlans({ data }: { data: SitePlans }) {
   const t = await getTranslations("pricing2.plans");
   const locale = await getLocale();
@@ -22,7 +22,8 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
       fit: t(`fit${p.code}`),
       staff: p.staff === null ? t("staffAll") : t("staff", { n: p.staff }),
       branches: p.branches === null ? t("branchesAll") : t("branches", { n: p.branches }),
-      marketing: t(`marketing${p.code}`),
+      // Gói 2026-12: số email marketing / tháng của cả gói (mọi chi nhánh dùng chung), luôn là con số.
+      marketing: p.marketing > 0 ? t("marketingPerMonth", { n: money(locale, p.marketing) }) : t("marketingNone"),
       monthly: p.monthly,
       listMonthly: p.listMonthly,
       monthlyDiscountPct: p.monthlyDiscountPct,

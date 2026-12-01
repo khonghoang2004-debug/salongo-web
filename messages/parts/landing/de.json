@@ -104,7 +104,8 @@
     "popular": "Am häufigsten gewählt",
     "trial": "Neue Salons testen {days} Tage kostenlos, ohne Karte.",
     "yearly": "Bei jährlicher Zahlung bis zu {discount} % sparen.",
-    "all": "Alle Preise"
+    "all": "Alle Preise",
+    "mails": "{n} Marketing-E-Mails im Monat"
   },
   "website": {
     "title": "Brauchen Sie eine Website für Ihren Salon?",

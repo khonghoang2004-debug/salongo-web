@@ -10,7 +10,7 @@ export type PlanRow = {
   fit: string;
   staff: string;
   branches: string;
-  /** Email marketing per plan: Basic none, Pro 50 clients a day, Premium no limit (app: lib/marketing/plan-limit). */
+  /** Email marketing per month for the whole plan (from the app's plan row): Basic none, Pro 300, Premium 1 500, Platinum 10 000. */
   marketing: string;
   monthly: number;
   listMonthly: number | null;
@@ -38,7 +38,7 @@ export type PlanTableLabels = {
 };
 
 /**
- * Ba gói salon dạng bảng giá treo ở tiệm: mỗi gói một dòng, phân cách bằng đường mảnh.
+ * Các gói salon dạng bảng giá treo ở tiệm: mỗi gói một dòng, phân cách bằng đường mảnh.
  * Nút Theo tháng / Theo năm đổi giá hiển thị và đổi luôn kỳ hạn trên link Gia hạn.
  */
 export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[]; labels: PlanTableLabels; locale: string; signupHref: string }) {

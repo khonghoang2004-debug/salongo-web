@@ -111,7 +111,7 @@
       },
       {
         "q": "How do the plans differ?",
-        "a": "Basic, Pro and Premium have the same salon tools and differ by staff per location, number of locations and email marketing: none on Basic, 50 clients a day on Pro, unlimited on Premium."
+        "a": "Basic, Pro, Premium and Platinum have the same salon tools and differ by staff per location, number of locations and marketing e-mails a month: none on Basic, {mailsPro} on Pro, {mailsPremium} on Premium, {mailsPlatinum} on Platinum. All locations share one plan."
       },
       {
         "q": "Which languages can clients book in?",

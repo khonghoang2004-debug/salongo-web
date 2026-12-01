@@ -104,7 +104,8 @@
     "popular": "Nejčastější volba",
     "trial": "Nový salon zkouší zdarma {days} dní, bez karty.",
     "yearly": "Při roční platbě ušetříte až {discount} %.",
-    "all": "Celý ceník"
+    "all": "Celý ceník",
+    "mails": "{n} marketingových e-mailů měsíčně"
   },
   "website": {
     "title": "Potřebujete web pro salon?",

@@ -83,7 +83,7 @@
     "q12": "Co se stane, když tarif vyprší?",
     "a12": "Data zůstanou. Aplikace vás upozorní 2 dny předem. Po vypršení jsou některé funkce zamčené do prodloužení, pokladna a doklady fungují dál.",
     "q13": "Mám více poboček. Jde to?",
-    "a13": "Ano. Jeden účet majitele spravuje všechny pobočky a přepíná se v menu. Každá pobočka má vlastní tarif a datum konce.",
+    "a13": "Ano. Jeden účet majitele spravuje všechny pobočky a přepíná se v menu. Všechny pobočky v limitu tarifu sdílejí jeden tarif bez příplatku.",
     "q14": "V jakých jazycích je aplikace?",
     "a14": "Aplikace salonu je vietnamsky, česky, slovensky, anglicky, německy a francouzsky. Rezervační stránka pro klienty je česky, slovensky, anglicky, německy a francouzsky.",
     "q15": "Jak pošlu klientům marketingový e-mail?",
@@ -191,11 +191,11 @@
     "faqQ1": "Je potřeba dlouhodobá smlouva?",
     "faqA1": "Ne. Platíte měsíčně nebo ročně. Tarif placený kartou můžete kdykoli přestat prodlužovat, platí do konce zaplaceného období.",
     "faqQ2": "Je limit zákazníků?",
-    "faqA2": "Ne. Klienti, rezervace i účtenky jsou neomezené. Tarif omezuje zaměstnance, pobočky a počet klientů, kterým denně pošlete marketingový e-mail (Basic žádný, Pro 50, Premium bez omezení).",
+    "faqA2": "Ne. Klienti, rezervace i účtenky jsou neomezené. Tarif omezuje zaměstnance na pobočku, pobočky a marketingové e-maily za měsíc (Basic žádné, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}).",
     "faqQ3": "Funguje to na telefonu?",
     "faqA3": "Ano. Aplikaci otevřete v prohlížeči telefonu nebo použijete aplikaci pro Windows a Mac.",
     "faqQ5": "Může jeden majitel vést více poboček?",
-    "faqA5": "Ano. Jeden účet majitele spravuje všechny pobočky a přepíná se v menu. Každá pobočka má vlastní tarif a datum konce.",
+    "faqA5": "Ano. Jeden účet majitele spravuje všechny pobočky a přepíná se v menu. Všechny pobočky v limitu tarifu sdílejí jeden tarif bez příplatku.",
     "faqQ7": "Pomoc při nastavení?",
     "faqA7": "Ano — podporu poskytujeme telefonem, Facebookem, Instagramem a WhatsAppem.",
     "faqQ8": "Změna tarifu?",
@@ -209,7 +209,7 @@
     "allFeature3": "Neomezeně klientů a rezervací",
     "allFeature4": "Podpora vietnamsky a česky",
     "plansNote": "Ceny odpovídají obrazovce tarifů v aplikaci.[[discount: Při ročním placení sleva {discount} %.]] Nový salon má {days} dní zdarma, bez karty. Tarif Křeslo má 1 měsíc zdarma. Při platbě aplikace vždy použije aktuální cenu tarifu.",
-    "compareLead": "Tarify se liší počtem zaměstnanců, poboček a e-mailovým marketingem (Basic bez něj, Pro 50 klientů denně, Premium bez omezení). Ostatní funkce jsou stejné.",
+    "compareLead": "Tarify se liší počtem zaměstnanců na pobočku, poboček a marketingovými e-maily za měsíc (Basic žádné, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}). Vše ostatní je stejné.",
     "compareRowStaff": "Zaměstnanci na pobočku",
     "staffUnlimited": "Neomezeně zaměstnanců",
     "branchLimit": "{n, plural, =1 {1 pobočka} other {Až # pobočky}}",
@@ -270,7 +270,7 @@
     "solutionsTitle": "Řešení pro nehtová studia a salony",
     "solutionsDesc": "Žádné dvojité rezervace, chyby ve mzdách ani ztráty na pokladně: jak SalonGo pomáhá nehtovým studiím a salonům v Česku a v Evropě.",
     "pricingTitle": "Ceník rezervačního systému a aplikace pro salony",
-    "pricingDesc": "Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium} Kč/měsíc[[discount:, ročně o {discount} % levněji]]. Liší se počtem personálu, poboček a e-mailovým marketingem. {days} dní zdarma, prodloužení na webu.",
+    "pricingDesc": "Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium}, Platinum {pricePlatinum} Kč/měsíc[[discount:, ročně o {discount} % levněji]]. Liší se počtem personálu, poboček a e-mailovým marketingem. {days} dní zdarma, prodloužení na webu.",
     "aboutTitle": "O SalonGo: software pro salony z Česka",
     "aboutDesc": "SalonGo vyvíjí software pro nehtová studia, kadeřnictví a kosmetiku v Evropě. Data v EU, podpora česky i vietnamsky.",
     "faqTitle": "Časté dotazy: rezervační systém, EET 2.0, ceny",
@@ -993,7 +993,7 @@
       },
       {
         "h": "Cena rezervačního systému",
-        "p": "Tarify se liší počtem personálu na pobočku, počtem poboček a e-mailovým marketingem (Basic bez něj, Pro 50 klientů denně, Premium bez omezení): Basic {priceBasic} Kč/měsíc ({staffBasic} zaměstnanci, 1 pobočka), Pro {pricePro} Kč/měsíc ({staffPro} na pobočku, až {branchesPro} pobočky) a Premium {pricePremium} Kč/měsíc ({premiumLimits}).[[discount: Při roční platbě sleva {discount} %.]] Nový salon má {days} dní zdarma, bez karty.",
+        "p": "Tarify se liší počtem personálu na pobočku, počtem poboček a marketingovými e-maily za měsíc: Basic {priceBasic} Kč/měsíc ({staffBasic} zaměstnanci, 1 pobočka, bez marketingových e-mailů), Pro {pricePro} Kč/měsíc ({staffPro} na pobočku, až {branchesPro} pobočky, {mailsPro} e-mailů měsíčně), Premium {pricePremium} Kč/měsíc ({staffPremium} na pobočku, až {branchesPremium} pobočky, {mailsPremium} e-mailů měsíčně) a Platinum {pricePlatinum} Kč/měsíc ({staffPlatinum} na pobočku, až {branchesPlatinum} poboček, {mailsPlatinum} e-mailů měsíčně). Všechny pobočky sdílejí jeden tarif.[[discount: Při roční platbě sleva {discount} %.]] Nový salon má {days} dní zdarma, bez karty.",
         "link": {
           "href": "/bang-gia",
           "label": "Ceník"
@@ -1287,7 +1287,7 @@
     "q1": "Co je SalonGo?",
     "a1": "SalonGo je aplikace pro řízení nehtových, kadeřnických, lash a beauty salonů: rezervace, online objednávky pro klienty, pokladna, účtenky, EET 2.0, mzdy, e-maily klientům a přehledy. Funguje v prohlížeči, na počítači s Windows i Mac a v telefonu.",
     "q2": "Kolik SalonGo stojí?",
-    "a2": "Tarify pro salon od {from} CZK měsíčně (Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium} CZK), liší se počtem personálu, poboček a e-mailovým marketingem.[[discount: Při ročním placení sleva {discount} %.]] Nové salony mají {days} dní zdarma, bez karty.",
+    "a2": "Tarify pro salon od {from} CZK měsíčně (Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium}, Platinum {pricePlatinum} CZK), liší se počtem personálu, poboček a e-mailovým marketingem.[[discount: Při ročním placení sleva {discount} %.]] Nové salony mají {days} dní zdarma, bez karty.",
     "q3": "Podporuje SalonGo EET 2.0?",
     "a3": "Ano. EET 2.0 je v Česku povinná od 1. 1. 2027. V SalonGo nahrajete certifikát z DIS+, zadáte heslo a označení evidenční jednotky; každou platbu pak aplikace odešle sama. EET je v každém tarifu bez příplatku.",
     "q4": "V jakém jazyce se klienti objednávají?",
@@ -1403,7 +1403,8 @@
       "popular": "Nejčastější volba",
       "trial": "Nový salon zkouší zdarma {days} dní, bez karty.",
       "yearly": "Při roční platbě ušetříte až {discount} %.",
-      "all": "Celý ceník"
+      "all": "Celý ceník",
+      "mails": "{n} marketingových e-mailů měsíčně"
     },
     "website": {
       "title": "Potřebujete web pro salon?",
@@ -1673,7 +1674,7 @@
     "s3d": "Každá účtenka se odešle finanční správě hned při platbě. Vytištěná účtenka obsahuje kód FIK.",
     "faqTitle": "Otázky k EET 2.0",
     "q1": "Platí se v SalonGo za EET zvlášť?",
-    "a1": "Ne. EET je v každém tarifu: Basic, Pro, Premium i Křeslo.",
+    "a1": "Ne. EET je v každém tarifu: Basic, Pro, Premium, Platinum i Křeslo.",
     "q2": "Pronajímám si křeslo v salonu a mám vlastní IČO. Jak posílám EET?",
     "a2": "S tarifem Křeslo a vaším vlastním certifikátem EET. Účtenky jsou na vaše jméno a majitel salonu vaše tržby nevidí.",
     "q3": "Co když si certifikát nezvládnu získat sám?",
@@ -1755,7 +1756,7 @@
   "pricing2": {
     "hero": {
       "title": "Ceník SalonGo: od {from} Kč měsíčně, EET 2.0 v ceně",
-      "lead": "Vybíráte podle počtu zaměstnanců, poboček a klientů, kterým denně pošlete marketingový e-mail.",
+      "lead": "Vybíráte podle počtu zaměstnanců na pobočku, počtu poboček a marketingových e-mailů za měsíc.",
       "jump": "Rychlá volba",
       "salon": "Mám salon",
       "salonPrice": "od {from} Kč/měsíc",
@@ -1781,11 +1782,11 @@
       "popular": "Nejoblíbenější",
       "staff": "{n, plural, one {# zaměstnanec} few {# zaměstnanci} other {# zaměstnanců}} na pobočku",
       "staffAll": "Neomezeně zaměstnanců",
-      "branches": "{n, plural, one {# pobočka} few {# pobočky} other {# poboček}}",
+      "branches": "{n, plural, one {# pobočka} few {# pobočky, jeden společný tarif} other {# poboček, jeden společný tarif}}",
       "branchesAll": "Neomezeně poboček",
       "fitBASIC": "Menší salon, začátky",
-      "fitPRO": "Rostoucí salon, více poboček",
-      "fitPREMIUM": "Síť salonů",
+      "fitPRO": "Rostoucí salon, až 2 pobočky",
+      "fitPREMIUM": "Větší salon, až 3 pobočky",
       "trial": "Vyzkoušet",
       "trialAria": "Vyzkoušet zdarma, tarif {plan}",
       "renew": "Prodloužit",
@@ -1804,9 +1805,9 @@
       ],
       "note": "Žádné skryté poplatky.[[discount: Při ročním placení sleva {discount} %.]] Při platbě aplikace vždy použije aktuální cenu.",
       "terms": "Obchodní podmínky",
-      "marketingBASIC": "Bez e-mailového marketingu",
-      "marketingPRO": "E-mailový marketing: 50 klientů denně",
-      "marketingPREMIUM": "E-mailový marketing bez omezení"
+      "fitPLATINUM": "Síť salonů, až 5 poboček",
+      "marketingPerMonth": "{n} marketingových e-mailů měsíčně",
+      "marketingNone": "Bez marketingových e-mailů"
     },
     "desk": {
       "title": "Kolik platí nájemce křesla s vlastním IČO?",
@@ -1860,9 +1861,9 @@
       "q5": "Můžu přejít na jiný tarif?",
       "a5": "Ano, na stránce Prodloužit tarif. Vyšší tarif platí hned, nižší od dalšího období.",
       "q6": "Je omezený počet klientů nebo rezervací?",
-      "a6": "Ne. Klienti, rezervace i účtenky jsou neomezené. Tarif omezuje zaměstnance, pobočky a počet klientů, kterým denně pošlete marketingový e-mail (Basic žádný, Pro 50, Premium bez omezení).",
+      "a6": "Ne. Klienti, rezervace i účtenky jsou neomezené. Tarif omezuje zaměstnance na pobočku, pobočky a marketingové e-maily za měsíc (Basic žádné, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}). E-maily k rezervacím, připomínky a automatická přání k narozeninám se nepočítají.",
       "q7": "Může jeden majitel vést více poboček?",
-      "a7": "Ano. Jeden účet majitele spravuje všechny pobočky. Každá pobočka má vlastní tarif a datum konce.",
+      "a7": "Ano. Jeden účet majitele spravuje všechny pobočky. Pobočka je salon přidaný přes „Přidat salon“, s vlastními klienty, službami a zaměstnanci, a sdílí váš jeden tarif v jeho limitu (Pro {branchesPro}, Premium {branchesPremium}, Platinum {branchesPlatinum} poboček) bez příplatku.",
       "q8": "Stojí EET něco navíc?",
       "a8": "Ne. EET 2.0 je v každém tarifu, i v tarifu Křeslo.",
       "q9": "Pronajímám si křeslo v salonu a mám vlastní IČO. Jaký tarif?",
@@ -2148,7 +2149,7 @@
         "id": "gia",
         "h": "Kolik stojí rezervační systém pro salon",
         "body": [
-          "Tarify se liší počtem personálu na pobočku, počtem poboček a e-mailovým marketingem (Basic bez něj, Pro 50 klientů denně, Premium bez omezení): Basic {priceBasic} Kč/měsíc ({staffBasic} zaměstnanci, 1 pobočka), Pro {pricePro} Kč/měsíc ({staffPro} na pobočku, až {branchesPro} pobočky) a Premium {pricePremium} Kč/měsíc ({premiumLimits}).[[discount: Při roční platbě sleva {discount} %.]] Nový salon má {days} dní zdarma, bez karty.",
+          "Tarify se liší počtem personálu na pobočku, počtem poboček a marketingovými e-maily za měsíc: Basic {priceBasic} Kč/měsíc ({staffBasic} zaměstnanci, 1 pobočka, bez marketingových e-mailů), Pro {pricePro} Kč/měsíc ({staffPro} na pobočku, až {branchesPro} pobočky, {mailsPro} e-mailů měsíčně), Premium {pricePremium} Kč/měsíc ({staffPremium} na pobočku, až {branchesPremium} pobočky, {mailsPremium} e-mailů měsíčně) a Platinum {pricePlatinum} Kč/měsíc ({staffPlatinum} na pobočku, až {branchesPlatinum} poboček, {mailsPlatinum} e-mailů měsíčně). Všechny pobočky sdílejí jeden tarif.[[discount: Při roční platbě sleva {discount} %.]] Nový salon má {days} dní zdarma, bez karty.",
           "Nájemci křesla s vlastním IČO mají tarif Křeslo za {priceDesk} Kč měsíčně. Tarify se kupují a prodlužují v prohlížeči; aplikace pro iPhone tarify neprodává."
         ],
         "link": {
@@ -2318,7 +2319,7 @@
         },
         {
           "q": "Čím se tarify liší?",
-          "a": "Basic, Pro a Premium mají stejné nástroje pro salon a liší se počtem personálu na pobočku, počtem poboček a e-mailovým marketingem: Basic bez něj, Pro 50 klientů denně, Premium bez omezení."
+          "a": "Basic, Pro, Premium a Platinum mají stejné nástroje pro salon a liší se počtem personálu na pobočku, počtem poboček a marketingovými e-maily za měsíc: Basic žádné, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}. Všechny pobočky sdílejí jeden tarif."
         },
         {
           "q": "V jakém jazyce se klienti objednávají?",

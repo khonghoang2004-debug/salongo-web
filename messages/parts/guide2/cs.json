@@ -86,7 +86,7 @@
       "id": "gia",
       "h": "Kolik stojí rezervační systém pro salon",
       "body": [
-        "Tarify se liší počtem personálu na pobočku, počtem poboček a e-mailovým marketingem (Basic bez něj, Pro 50 klientů denně, Premium bez omezení): Basic {priceBasic} Kč/měsíc ({staffBasic} zaměstnanci, 1 pobočka), Pro {pricePro} Kč/měsíc ({staffPro} na pobočku, až {branchesPro} pobočky) a Premium {pricePremium} Kč/měsíc ({premiumLimits}).[[discount: Při roční platbě sleva {discount} %.]] Nový salon má {days} dní zdarma, bez karty.",
+        "Tarify se liší počtem personálu na pobočku, počtem poboček a marketingovými e-maily za měsíc: Basic {priceBasic} Kč/měsíc ({staffBasic} zaměstnanci, 1 pobočka, bez marketingových e-mailů), Pro {pricePro} Kč/měsíc ({staffPro} na pobočku, až {branchesPro} pobočky, {mailsPro} e-mailů měsíčně), Premium {pricePremium} Kč/měsíc ({staffPremium} na pobočku, až {branchesPremium} pobočky, {mailsPremium} e-mailů měsíčně) a Platinum {pricePlatinum} Kč/měsíc ({staffPlatinum} na pobočku, až {branchesPlatinum} poboček, {mailsPlatinum} e-mailů měsíčně). Všechny pobočky sdílejí jeden tarif.[[discount: Při roční platbě sleva {discount} %.]] Nový salon má {days} dní zdarma, bez karty.",
         "Nájemci křesla s vlastním IČO mají tarif Křeslo za {priceDesk} Kč měsíčně. Tarify se kupují a prodlužují v prohlížeči; aplikace pro iPhone tarify neprodává."
       ],
       "link": { "href": "/bang-gia", "label": "Ceník" }

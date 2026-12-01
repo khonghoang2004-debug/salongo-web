@@ -111,7 +111,7 @@
       },
       {
         "q": "Čím se tarify liší?",
-        "a": "Basic, Pro a Premium mají stejné nástroje pro salon a liší se počtem personálu na pobočku, počtem poboček a e-mailovým marketingem: Basic bez něj, Pro 50 klientů denně, Premium bez omezení."
+        "a": "Basic, Pro, Premium a Platinum mají stejné nástroje pro salon a liší se počtem personálu na pobočku, počtem poboček a marketingovými e-maily za měsíc: Basic žádné, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}. Všechny pobočky sdílejí jeden tarif."
       },
       {
         "q": "V jakém jazyce se klienti objednávají?",

@@ -3,7 +3,7 @@
  * Nguồn: GET https://app.salongo.eu/api/public/plans?currency=CZK. Lỗi / chưa có endpoint → FALLBACK_PLANS.
  */
 
-export type PlanCode = "BASIC" | "PRO" | "PREMIUM";
+export type PlanCode = "BASIC" | "PRO" | "PREMIUM" | "PLATINUM";
 
 export type SitePlan = {
   code: PlanCode;
@@ -19,8 +19,10 @@ export type SitePlan = {
   yearlyDiscountPct: number | null;
   /** Nhân viên mỗi chi nhánh; null = không giới hạn */
   staff: number | null;
-  /** Số chi nhánh; null = không giới hạn */
+  /** Số chi nhánh; null = không giới hạn. Mọi chi nhánh trong giới hạn dùng chung 1 gói (app 2026-12-01). */
   branches: number | null;
+  /** Email marketing mỗi tháng cho cả gói (mọi chi nhánh dùng chung); 0 = gói không có. Không có "không giới hạn". */
+  marketing: number;
   highlighted: boolean;
 };
 
@@ -50,7 +52,7 @@ export type SitePlans = {
   source: "api" | "fallback";
 };
 
-const CODES: readonly PlanCode[] = ["BASIC", "PRO", "PREMIUM"];
+const CODES: readonly PlanCode[] = ["BASIC", "PRO", "PREMIUM", "PLATINUM"];
 
 /** Mã gói Bàn trong app (SubscriptionPlan.code). */
 export const DESK_CODE = "DESK";
@@ -65,23 +67,32 @@ export const FALLBACK_DESK: DeskPlan = {
   live: false,
 };
 
-// Khớp với các gói đang bán trong app (SubscriptionPlan, đối chiếu 29/10/2026). Trả theo năm giảm 10%.
+// Khớp với các gói trong app (gói 2026-12, quyết định của chủ 01/12/2026). Trả theo năm giảm 10%.
 const FALLBACK_DISCOUNT = 10;
-const fb = (code: PlanCode, monthly: number, staff: number | null, branches: number | null, highlighted: boolean): SitePlan => ({
+const fb = (code: PlanCode, monthly: number, staff: number | null, branches: number | null, marketing: number, highlighted: boolean): SitePlan => ({
   code,
   monthly,
   listMonthly: null,
   monthlyDiscountPct: null,
-  yearly: Math.round(monthly * 12 * (1 - FALLBACK_DISCOUNT / 100)), // như màn Nâng cấp gói trong app
+  yearly: Math.floor(monthly * 12 * (1 - FALLBACK_DISCOUNT / 100)), // như app: làm tròn xuống Kč
   yearlyDiscountPct: FALLBACK_DISCOUNT,
   staff,
   branches,
+  marketing,
   highlighted,
 });
 
+/** Email marketing / tháng theo gói khi app chưa gửi số (app cũ): như gói 2026-12. */
+const FALLBACK_MARKETING: Record<PlanCode, number> = { BASIC: 0, PRO: 300, PREMIUM: 1500, PLATINUM: 10000 };
+
 export const FALLBACK_PLANS: SitePlans = {
   trialDays: 60,
-  plans: [fb("BASIC", 199, 3, 1, false), fb("PRO", 499, 8, 3, true), fb("PREMIUM", 799, null, null, false)],
+  plans: [
+    fb("BASIC", 199, 3, 1, 0, false),
+    fb("PRO", 599, 8, 2, 300, true),
+    fb("PREMIUM", 999, 15, 3, 1500, false),
+    fb("PLATINUM", 1599, 45, 5, 10000, false),
+  ],
   desk: FALLBACK_DESK,
   source: "fallback",
 };
@@ -142,7 +153,9 @@ export function mapPlansResponse(json: unknown): SitePlans | null {
     const staff = limit(raw.maxStaff);
     const branches = limit(raw.maxLocations);
     if (staff === undefined || branches === undefined) return null;
-    plans.push({ code: code as PlanCode, ...price, staff, branches, highlighted: raw.isPopular === true });
+    const mk = raw.marketingEmailsPerMonth;
+    const marketing = typeof mk === "number" && Number.isInteger(mk) && mk >= 0 ? mk : FALLBACK_MARKETING[code as PlanCode];
+    plans.push({ code: code as PlanCode, ...price, staff, branches, marketing, highlighted: raw.isPopular === true });
   }
   if (plans.length === 0) return null;
   plans.sort((a, b) => CODES.indexOf(a.code) - CODES.indexOf(b.code));
@@ -205,8 +218,10 @@ export async function loadPlans(fetcher: PlansFetcher, state: PlansLoaderState, 
 }
 
 // ---------------------------------------------------------------------------------------------
-// Số liệu trong văn bản (messages/*.json): {days}, {from}, {discount}, {priceBasic|Pro|Premium},
-// {staffBasic|Pro}, {branchesBasic|Pro}, {priceDesk} (gói Bàn), {premiumLimits} / {premiumLimitsCap} (giới hạn gói Premium thành chữ). Đoạn "[[discount:…]]" chỉ hiện khi có giảm giá theo năm.
+// Số liệu trong văn bản (messages/*.json): {days}, {from}, {discount}, {priceBasic|Pro|Premium|Platinum},
+// {staffBasic|Pro|Premium|Platinum}, {branchesBasic|Pro|Premium|Platinum}, {mailsPro|Premium|Platinum} (email marketing
+// / tháng), {priceDesk} (gói Bàn), {premiumLimits} / {premiumLimitsCap} (giới hạn gói Premium thành chữ). Đoạn
+// "[[discount:…]]" chỉ hiện khi có giảm giá theo năm.
 
 const NUMBER_LOCALE: Record<string, string> = { vi: "vi-VN", cs: "cs-CZ", en: "en-GB", de: "de-DE" };
 
@@ -230,10 +245,18 @@ export function planTokens(p: SitePlans, locale: string): Record<string, string>
     priceBasic: num(by("BASIC").monthly),
     pricePro: num(by("PRO").monthly),
     pricePremium: num(by("PREMIUM").monthly),
+    pricePlatinum: num(by("PLATINUM").monthly),
     staffBasic: lim(by("BASIC").staff),
     staffPro: lim(by("PRO").staff),
+    staffPremium: lim(by("PREMIUM").staff),
+    staffPlatinum: lim(by("PLATINUM").staff),
     branchesBasic: lim(by("BASIC").branches),
     branchesPro: lim(by("PRO").branches),
+    branchesPremium: lim(by("PREMIUM").branches),
+    branchesPlatinum: lim(by("PLATINUM").branches),
+    mailsPro: num(by("PRO").marketing),
+    mailsPremium: num(by("PREMIUM").marketing),
+    mailsPlatinum: num(by("PLATINUM").marketing),
     premiumLimits: limitsPhrase(by("PREMIUM"), locale, num),
     premiumLimitsCap: capitalize(limitsPhrase(by("PREMIUM"), locale, num)),
     priceDesk: num(p.desk.monthly),
@@ -274,7 +297,8 @@ export function limitsPhrase(plan: SitePlan, locale: string, num: (n: number) =>
   }
 }
 
-const TOKEN = /\{(days|from|discount|priceBasic|pricePro|pricePremium|staffBasic|staffPro|branchesBasic|branchesPro|premiumLimits|premiumLimitsCap|priceDesk)\}/g;
+const TOKEN =
+  /\{(days|from|discount|priceBasic|pricePro|pricePremium|pricePlatinum|staffBasic|staffPro|staffPremium|staffPlatinum|branchesBasic|branchesPro|branchesPremium|branchesPlatinum|mailsPro|mailsPremium|mailsPlatinum|premiumLimits|premiumLimitsCap|priceDesk)\}/g;
 const DISCOUNT_PART = /\[\[discount:([\s\S]*?)\]\]/g;
 
 export function fillPlanText(text: string, tokens: Record<string, string>): string {

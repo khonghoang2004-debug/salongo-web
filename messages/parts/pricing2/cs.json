@@ -1,7 +1,7 @@
 {
   "hero": {
     "title": "Ceník SalonGo: od {from} Kč měsíčně, EET 2.0 v ceně",
-    "lead": "Vybíráte podle počtu zaměstnanců, poboček a klientů, kterým denně pošlete marketingový e-mail.",
+    "lead": "Vybíráte podle počtu zaměstnanců na pobočku, počtu poboček a marketingových e-mailů za měsíc.",
     "jump": "Rychlá volba",
     "salon": "Mám salon",
     "salonPrice": "od {from} Kč/měsíc",
@@ -27,11 +27,11 @@
     "popular": "Nejoblíbenější",
     "staff": "{n, plural, one {# zaměstnanec} few {# zaměstnanci} other {# zaměstnanců}} na pobočku",
     "staffAll": "Neomezeně zaměstnanců",
-    "branches": "{n, plural, one {# pobočka} few {# pobočky} other {# poboček}}",
+    "branches": "{n, plural, one {# pobočka} few {# pobočky, jeden společný tarif} other {# poboček, jeden společný tarif}}",
     "branchesAll": "Neomezeně poboček",
     "fitBASIC": "Menší salon, začátky",
-    "fitPRO": "Rostoucí salon, více poboček",
-    "fitPREMIUM": "Síť salonů",
+    "fitPRO": "Rostoucí salon, až 2 pobočky",
+    "fitPREMIUM": "Větší salon, až 3 pobočky",
     "trial": "Vyzkoušet",
     "trialAria": "Vyzkoušet zdarma, tarif {plan}",
     "renew": "Prodloužit",
@@ -50,9 +50,9 @@
     ],
     "note": "Žádné skryté poplatky.[[discount: Při ročním placení sleva {discount} %.]] Při platbě aplikace vždy použije aktuální cenu.",
     "terms": "Obchodní podmínky",
-    "marketingBASIC": "Bez e-mailového marketingu",
-    "marketingPRO": "E-mailový marketing: 50 klientů denně",
-    "marketingPREMIUM": "E-mailový marketing bez omezení"
+    "fitPLATINUM": "Síť salonů, až 5 poboček",
+    "marketingPerMonth": "{n} marketingových e-mailů měsíčně",
+    "marketingNone": "Bez marketingových e-mailů"
   },
   "desk": {
     "title": "Kolik platí nájemce křesla s vlastním IČO?",
@@ -106,9 +106,9 @@
     "q5": "Můžu přejít na jiný tarif?",
     "a5": "Ano, na stránce Prodloužit tarif. Vyšší tarif platí hned, nižší od dalšího období.",
     "q6": "Je omezený počet klientů nebo rezervací?",
-    "a6": "Ne. Klienti, rezervace i účtenky jsou neomezené. Tarif omezuje zaměstnance, pobočky a počet klientů, kterým denně pošlete marketingový e-mail (Basic žádný, Pro 50, Premium bez omezení).",
+    "a6": "Ne. Klienti, rezervace i účtenky jsou neomezené. Tarif omezuje zaměstnance na pobočku, pobočky a marketingové e-maily za měsíc (Basic žádné, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}). E-maily k rezervacím, připomínky a automatická přání k narozeninám se nepočítají.",
     "q7": "Může jeden majitel vést více poboček?",
-    "a7": "Ano. Jeden účet majitele spravuje všechny pobočky. Každá pobočka má vlastní tarif a datum konce.",
+    "a7": "Ano. Jeden účet majitele spravuje všechny pobočky. Pobočka je salon přidaný přes „Přidat salon“, s vlastními klienty, službami a zaměstnanci, a sdílí váš jeden tarif v jeho limitu (Pro {branchesPro}, Premium {branchesPremium}, Platinum {branchesPlatinum} poboček) bez příplatku.",
     "q8": "Stojí EET něco navíc?",
     "a8": "Ne. EET 2.0 je v každém tarifu, i v tarifu Křeslo.",
     "q9": "Pronajímám si křeslo v salonu a mám vlastní IČO. Jaký tarif?",

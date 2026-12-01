@@ -20,8 +20,7 @@ export async function DeskPrice({ desk }: { desk: DeskPlan }) {
       <div className="x-wrap grid gap-12 lg:grid-cols-12 lg:gap-8 [&>*]:min-w-0">
         <div className="lg:col-span-5">
           <h2 id="desk-price-title" className="x-h2 text-ink">{t("title")}</h2>
-          <p className="x-lead mt-5 max-w-[28rem]">{t("lead")}</p>
-          <p className="mt-9 flex flex-wrap items-baseline gap-x-2">
+          <p className="mt-7 flex flex-wrap items-baseline gap-x-2">
             {desk.listMonthly !== null && <s className="text-[1.1rem] tabular-nums text-muted">{money(locale, desk.listMonthly)}</s>}
             <span className="text-[clamp(3.5rem,2.5rem+3vw,5rem)] font-semibold leading-none tracking-[-0.05em] text-brand-800 tabular-nums">{money(locale, deskHeadline(desk))}</span>
             <span className="text-[16px] text-muted">{desk.yearlyOnly ? t("perYear") : t("perMonth")}</span>

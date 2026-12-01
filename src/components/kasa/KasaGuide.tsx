@@ -177,7 +177,6 @@ function Art({ step, m }: { step: number; m: (k: string) => string }) {
           {[
             [<WindowsIcon key="w" className="size-4" />, m("win"), ".exe"],
             [<AppleIcon key="a" className="size-4" />, m("mac"), ".dmg"],
-            [<AppleIcon key="i" className="size-4 opacity-60" />, m("macIntel"), ".dmg"],
           ].map(([icon, label, ext], i) => (
             <li key={i} className={`flex items-center gap-3 rounded-[10px] border px-3 py-2.5 text-[13.5px] ${i === 0 ? "border-brand-700 bg-[#F8EEF1]" : "border-line"}`}>
               {icon}

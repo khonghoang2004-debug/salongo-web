@@ -197,8 +197,8 @@
     "title": "Cài Kasa từng bước,|không cần biết máy tính.",
     "lead": "Làm theo 5 bước dưới đây, khoảng 10 phút là tính tiền được. Bị kẹt ở bước nào, gọi SalonGo, chúng tôi làm cùng bạn qua điện thoại.",
     "note": "Hình minh hoạ, màn hình thật có thể khác một chút.",
-    "s1t": "Tải bản cài đúng máy",
-    "s1d": "Vào trang Tải Kasa và chọn: Windows, Mac (Apple M1–M4) hoặc Mac (Intel). Không biết Mac loại nào? Bấm menu Apple → Giới thiệu về máy Mac.",
+    "s1t": "Tải bản cài",
+    "s1d": "Vào trang Tải Kasa và chọn Windows hoặc Mac. Bản Mac dùng chung cho mọi máy Mac (Apple M1–M4 và Intel).",
     "s2t": "Mở file vừa tải và cài",
     "s2d": "Windows: mở file .exe, bấm Cài đặt rồi chờ xong. Mac: mở file .dmg, kéo biểu tượng Kasa vào thư mục Ứng dụng.",
     "s3t": "Liên hệ SalonGo, nhập mã kích hoạt",
@@ -213,8 +213,7 @@
     "dlCta": "Mở trang Tải Kasa",
     "m": {
       "win": "Windows",
-      "mac": "Mac (Apple)",
-      "macIntel": "Mac (Intel)",
+      "mac": "Mac",
       "install": "Cài đặt",
       "apps": "Ứng dụng",
       "drag": "Kéo vào đây",
@@ -230,7 +229,7 @@
     "step": "Bước"
   },
   "pricing": {
-    "title": "Giá Kasa: trả một lần, không phí tháng",
+    "title": "Trả một lần,|không phí tháng.",
     "lead": "Một máy tính cho một tiệm. Mã kích hoạt đã gồm 1 IČO. Tiệm có thợ tự đứng IČO riêng thì mở thêm IČO trên cùng máy, mỗi IČO có hoá đơn, EET và sổ sách riêng.",
     "mainLabel": "Mã kích hoạt Kasa",
     "once": "Trả một lần, dùng mãi",
@@ -247,6 +246,7 @@
     "packNote": "≈ {price} cho mỗi IČO thêm",
     "note": "Giá cuối cùng, không cộng thêm VAT. Đổi máy tính: SalonGo chuyển mã sang máy mới, dữ liệu giữ nguyên.",
     "buy": "Liên hệ mua",
-    "download": "Tải về miễn phí"
+    "download": "Tải về miễn phí",
+    "eyebrow": "Giá"
   }
 }

@@ -71,7 +71,7 @@ export default async function KasaDownloadPage({ params, searchParams }: Props) 
               {t("afterTitle")}
             </p>
             <p className="mt-1.5 pl-6 text-[14.5px] leading-relaxed text-brand-800/80">{t("afterText")}</p>
-            <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-3">
+            <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-[minmax(0,1.7fr)_1fr_1fr]">
               <li className="col-span-2 sm:col-span-1">
                 <a href={`tel:${CONTACT_PHONE.replace(/\s/g, "")}`} className="x-btn-primary !min-h-[48px] w-full !justify-center gap-2 text-[15px]">
                   <Phone className="size-4" aria-hidden />

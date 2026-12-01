@@ -2586,8 +2586,8 @@
       "title": "Install Kasa step by step,|no tech skills needed.",
       "lead": "Follow these 5 steps and you can take payments in about 10 minutes. Stuck anywhere? Call SalonGo and we'll do it with you on the phone.",
       "note": "Illustrations. The real screens may look slightly different.",
-      "s1t": "Download the right installer",
-      "s1d": "On the Download Kasa page, pick Windows, Mac (Apple M1–M4) or Mac (Intel). Not sure which Mac? Apple menu → About This Mac.",
+      "s1t": "Download the installer",
+      "s1d": "On the Download Kasa page, pick Windows or Mac. The Mac version works on every Mac (Apple M1–M4 and Intel).",
       "s2t": "Open the file and install",
       "s2d": "Windows: open the .exe file, click Install and wait. Mac: open the .dmg file and drag the Kasa icon into Applications.",
       "s3t": "Contact SalonGo and enter your activation code",
@@ -2602,8 +2602,7 @@
       "dlCta": "Open the download page",
       "m": {
         "win": "Windows",
-        "mac": "Mac (Apple)",
-        "macIntel": "Mac (Intel)",
+        "mac": "Mac",
         "install": "Install",
         "apps": "Applications",
         "drag": "Drag here",
@@ -2619,7 +2618,7 @@
       "step": "Step"
     },
     "pricing": {
-      "title": "Kasa pricing: pay once, no monthly fee",
+      "title": "Pay once,|no monthly fee.",
       "lead": "One computer for one shop. The activation code includes 1 IČO. If people in your shop work under their own IČO, add more IČO on the same computer, each with its own receipts, EET and books.",
       "mainLabel": "Kasa activation code",
       "once": "One-time, yours for good",
@@ -2636,7 +2635,8 @@
       "packNote": "≈ {price} per extra IČO",
       "note": "Final prices, no VAT on top (SalonGo is not a VAT payer). New computer: SalonGo moves the code, your data stays.",
       "buy": "Get in touch to buy",
-      "download": "Download for free"
+      "download": "Download for free",
+      "eyebrow": "Pricing"
     }
   },
   "downloads": {

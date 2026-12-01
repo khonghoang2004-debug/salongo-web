@@ -197,8 +197,8 @@
     "title": "Instalace krok za krokem,|bez technických znalostí.",
     "lead": "Projděte 5 kroků a asi za 10 minut můžete účtovat. Zaseknete se? Zavolejte SalonGo a projdeme to spolu po telefonu.",
     "note": "Ilustrační obrázky, skutečné obrazovky se mohou trochu lišit.",
-    "s1t": "Stáhněte správný instalátor",
-    "s1d": "Na stránce Stáhnout Kasu vyberte Windows, Mac (Apple M1–M4) nebo Mac (Intel). Nevíte, jaký Mac máte? Menu Apple → O tomto Macu.",
+    "s1t": "Stáhněte instalátor",
+    "s1d": "Na stránce Stáhnout Kasu vyberte Windows, nebo Mac. Verze pro Mac funguje na všech Macích (Apple M1–M4 i Intel).",
     "s2t": "Otevřete soubor a nainstalujte",
     "s2d": "Windows: otevřete soubor .exe, klikněte na Instalovat a počkejte. Mac: otevřete soubor .dmg a přetáhněte ikonu Kasy do Aplikací.",
     "s3t": "Kontaktujte SalonGo a zadejte aktivační kód",
@@ -213,8 +213,7 @@
     "dlCta": "Otevřít stránku ke stažení",
     "m": {
       "win": "Windows",
-      "mac": "Mac (Apple)",
-      "macIntel": "Mac (Intel)",
+      "mac": "Mac",
       "install": "Instalovat",
       "apps": "Aplikace",
       "drag": "Přetáhněte sem",
@@ -230,7 +229,7 @@
     "step": "Krok"
   },
   "pricing": {
-    "title": "Cena Kasy: platíte jednou, bez měsíčních poplatků",
+    "title": "Zaplatíte jednou,|žádné měsíční poplatky.",
     "lead": "Jeden počítač pro jednu provozovnu. Aktivační kód obsahuje 1 IČO. Pracují-li u vás lidé na vlastní IČO, přidáte další IČO na stejný počítač – každé má vlastní doklady, EET a účetnictví.",
     "mainLabel": "Aktivační kód Kasa",
     "once": "Jednorázově, navždy",
@@ -247,6 +246,7 @@
     "packNote": "≈ {price} za každé další IČO",
     "note": "Konečné ceny, bez DPH navíc (nejsme plátci DPH). Výměna počítače: SalonGo převede kód na nový počítač, data zůstávají.",
     "buy": "Chci koupit",
-    "download": "Stáhnout zdarma"
+    "download": "Stáhnout zdarma",
+    "eyebrow": "Cena"
   }
 }

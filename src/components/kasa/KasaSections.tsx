@@ -3,6 +3,7 @@ import { ArrowRight, Check, Download, PiggyBank, Printer, ReceiptText, Scissors,
 import { Link } from "@/i18n/navigation";
 import { DesktopShot } from "@/components/landing/Shots";
 import { Receipt } from "@/components/landing/Receipt";
+import { SectionHead } from "@/components/landing/SectionHead";
 import { KASA_EXTRA_ICO_CZK, KASA_ICO_PACKS, KASA_PRICE_CZK, kasaBankReady, kasaCardReady, kasaPrice } from "@/lib/kasa";
 
 /** /kasa hero: EET 2.0 pill, name, one line, one-time price, Buy + Download, three short facts; POS screenshot. */
@@ -176,10 +177,9 @@ export async function KasaPricing() {
     perIco: kasaPrice(locale, Math.round(p.extra / (p.icos - 1) / 10) * 10),
   }));
   return (
-    <section id="gia" className="x-section-tight scroll-mt-20 bg-white" aria-labelledby="kasa-pricing-title">
+    <section id="gia" className="x-section scroll-mt-20 bg-white" aria-labelledby="kasa-pricing-title">
       <div className="x-wrap max-w-[60rem]">
-        <h2 id="kasa-pricing-title" className="x-h2 text-ink">{t("title")}</h2>
-        <p className="x-lead mt-3 max-w-[44rem]">{t("lead")}</p>
+        <SectionHead id="kasa-pricing-title" eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} className="max-w-[46rem]" />
 
         <div className="mt-8 grid gap-4 md:grid-cols-2">
           <div className="flex flex-col rounded-[24px] bg-[#F8EEF1] p-6 ring-1 ring-brand-700/15">

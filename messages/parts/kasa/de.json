@@ -197,8 +197,8 @@
     "title": "Kasa Schritt für Schritt installieren,|ganz ohne Technikwissen.",
     "lead": "Mit diesen 5 Schritten kassieren Sie nach etwa 10 Minuten. Hängen Sie irgendwo fest? Rufen Sie SalonGo an, wir machen es gemeinsam am Telefon.",
     "note": "Illustrationen. Die echten Bildschirme können leicht abweichen.",
-    "s1t": "Das richtige Installationsprogramm laden",
-    "s1d": "Auf der Seite Kasa herunterladen wählen Sie Windows, Mac (Apple M1–M4) oder Mac (Intel). Welcher Mac? Apple-Menü → Über diesen Mac.",
+    "s1t": "Installationsprogramm laden",
+    "s1d": "Auf der Seite Kasa herunterladen wählen Sie Windows oder Mac. Die Mac-Version läuft auf jedem Mac (Apple M1–M4 und Intel).",
     "s2t": "Datei öffnen und installieren",
     "s2d": "Windows: die .exe-Datei öffnen, auf Installieren klicken und warten. Mac: die .dmg-Datei öffnen und das Kasa-Symbol in Programme ziehen.",
     "s3t": "SalonGo kontaktieren, Aktivierungscode eingeben",
@@ -213,8 +213,7 @@
     "dlCta": "Zur Download-Seite",
     "m": {
       "win": "Windows",
-      "mac": "Mac (Apple)",
-      "macIntel": "Mac (Intel)",
+      "mac": "Mac",
       "install": "Installieren",
       "apps": "Programme",
       "drag": "Hierher ziehen",
@@ -230,7 +229,7 @@
     "step": "Schritt"
   },
   "pricing": {
-    "title": "Kasa-Preise: einmal zahlen, keine Monatsgebühr",
+    "title": "Einmal zahlen,|keine Monatsgebühr.",
     "lead": "Ein Computer für ein Geschäft. Der Aktivierungscode enthält 1 IČO. Arbeiten bei Ihnen Selbstständige mit eigener IČO, fügen Sie weitere IČO auf demselben Computer hinzu – jede mit eigenen Belegen, EET und Büchern.",
     "mainLabel": "Kasa Aktivierungscode",
     "once": "Einmalig, dauerhaft",
@@ -247,6 +246,7 @@
     "packNote": "≈ {price} pro weiterer IČO",
     "note": "Endpreise, keine zusätzliche MwSt. (SalonGo ist nicht umsatzsteuerpflichtig). Neuer Computer: SalonGo überträgt den Code, Ihre Daten bleiben.",
     "buy": "Kontakt zum Kauf",
-    "download": "Kostenlos herunterladen"
+    "download": "Kostenlos herunterladen",
+    "eyebrow": "Preise"
   }
 }

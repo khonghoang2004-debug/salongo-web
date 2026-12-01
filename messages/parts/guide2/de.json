@@ -86,7 +86,7 @@
       "id": "gia",
       "h": "Was kostet die Salonsoftware?",
       "body": [
-        "Die Tarife unterscheiden sich nach Mitarbeitern pro Filiale, Anzahl der Filialen und E-Mail-Marketing (Basic ohne, Pro 50 Kunden pro Tag, Premium unbegrenzt): Basic {priceBasic} CZK/Monat ({staffBasic} Mitarbeiter, 1 Filiale), Pro {pricePro} CZK/Monat ({staffPro} pro Filiale, bis zu {branchesPro} Filialen) und Premium {pricePremium} CZK/Monat ({premiumLimits}).[[discount: Jährlich {discount} % günstiger.]] Neue Salons testen {days} Tage gratis, ohne Karte.",
+        "Die Tarife unterscheiden sich nach Mitarbeitern und E-Mail-Marketing (Basic ohne, Pro 50 Kunden pro Tag, Premium unbegrenzt): Basic {priceBasic} CZK/Monat ({staffBasic} Mitarbeiter), Pro {pricePro} CZK/Monat ({staffPro} Mitarbeiter) und Premium {pricePremium} CZK/Monat (unbegrenzt Mitarbeiter). Jede Filiale hat einen eigenen Tarif.[[discount: Jährlich {discount} % günstiger.]] Neue Salons testen {days} Tage gratis, ohne Karte.",
         "Stuhlmieter mit eigener IČO nutzen den Tarif Stuhl für {priceDesk} CZK im Monat. Tarife werden im Browser gekauft und verlängert; die iPhone-App verkauft keine Tarife."
       ],
       "link": { "href": "/bang-gia", "label": "Preise ansehen" }

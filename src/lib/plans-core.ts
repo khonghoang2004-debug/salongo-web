@@ -3,10 +3,14 @@
  * Nguồn: GET https://app.salongo.eu/api/public/plans?currency=CZK. Lỗi / chưa có endpoint → FALLBACK_PLANS.
  */
 
-export type PlanCode = "BASIC" | "PRO" | "PREMIUM";
+/** Ba gói salon web có sẵn chữ (mô tả, email marketing). Gói salon mới của app (vd. PLATINUM) vẫn hiện, với tên app gửi. */
+export type KnownPlanCode = "BASIC" | "PRO" | "PREMIUM";
+export type PlanCode = KnownPlanCode | (string & {});
 
 export type SitePlan = {
   code: PlanCode;
+  /** Tên hiển thị: tên chuẩn cho 3 gói quen, tên app gửi cho gói mới */
+  name: string;
   /** Giá phải trả / tháng (CZK), đã trừ giảm giá theo tháng nếu có */
   monthly: number;
   /** Giá gốc / tháng trước giảm giá (CZK); null = gói không giảm giá */
@@ -50,7 +54,10 @@ export type SitePlans = {
   source: "api" | "fallback";
 };
 
-const CODES: readonly PlanCode[] = ["BASIC", "PRO", "PREMIUM"];
+export const KNOWN_CODES: readonly KnownPlanCode[] = ["BASIC", "PRO", "PREMIUM"];
+const CODES = KNOWN_CODES;
+const KNOWN_NAMES: Record<KnownPlanCode, string> = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium" };
+export const isKnownPlan = (code: string): code is KnownPlanCode => (KNOWN_CODES as readonly string[]).includes(code);
 
 /** Mã gói Bàn trong app (SubscriptionPlan.code). */
 export const DESK_CODE = "DESK";
@@ -67,8 +74,9 @@ export const FALLBACK_DESK: DeskPlan = {
 
 // Khớp với các gói đang bán trong app (SubscriptionPlan, đối chiếu 29/10/2026). Trả theo năm giảm 10%.
 const FALLBACK_DISCOUNT = 10;
-const fb = (code: PlanCode, monthly: number, staff: number | null, branches: number | null, highlighted: boolean): SitePlan => ({
+const fb = (code: KnownPlanCode, monthly: number, staff: number | null, branches: number | null, highlighted: boolean): SitePlan => ({
   code,
+  name: KNOWN_NAMES[code],
   monthly,
   listMonthly: null,
   monthlyDiscountPct: null,
@@ -129,7 +137,10 @@ export function mapPlansResponse(json: unknown): SitePlans | null {
     if (!isObj(raw)) return null;
     const code = typeof raw.code === "string" ? raw.code.toUpperCase() : "";
     const isDesk = code === DESK_CODE;
-    if (!isDesk && !CODES.includes(code as PlanCode)) continue; // gói lạ: website chưa có nhãn cho nó
+    // Gói salon mới của app (kind "salon", có tên, vd. PLATINUM) cũng hiện; mã lạ khác (TRIAL…) bỏ qua
+    const extraName = typeof raw.name === "string" ? raw.name.trim() : "";
+    const extra = !isDesk && !isKnownPlan(code) && /^[A-Z][A-Z0-9_]{1,30}$/.test(code) && raw.kind === "salon" && extraName !== "";
+    if (!isDesk && !isKnownPlan(code) && !extra) continue;
     if (seen.has(code)) continue; // mã trùng: giữ bản đầu tiên
     seen.add(code);
     const price = mapPrice(raw);
@@ -142,10 +153,11 @@ export function mapPlansResponse(json: unknown): SitePlans | null {
     const staff = limit(raw.maxStaff);
     const branches = limit(raw.maxLocations);
     if (staff === undefined || branches === undefined) return null;
-    plans.push({ code: code as PlanCode, ...price, staff, branches, highlighted: raw.isPopular === true });
+    plans.push({ code, name: isKnownPlan(code) ? KNOWN_NAMES[code] : extraName, ...price, staff, branches, highlighted: raw.isPopular === true });
   }
-  if (plans.length === 0) return null;
-  plans.sort((a, b) => CODES.indexOf(a.code) - CODES.indexOf(b.code));
+  if (!plans.some((p) => isKnownPlan(p.code))) return null;
+  // Gói quen theo thứ tự cố định; gói mới xếp theo giá giữa chúng (rẻ → đắt)
+  plans.sort((a, b) => a.monthly - b.monthly || CODES.indexOf(a.code as KnownPlanCode) - CODES.indexOf(b.code as KnownPlanCode));
   return {
     trialDays: posInt(json.trialDays) ? json.trialDays : FALLBACK_PLANS.trialDays,
     plans,
@@ -220,7 +232,7 @@ export function formatNumber(n: number, locale: string, maximumFractionDigits = 
 
 export function planTokens(p: SitePlans, locale: string): Record<string, string> {
   const num = (n: number) => formatNumber(n, locale);
-  const by = (code: PlanCode) => p.plans.find((x) => x.code === code) ?? FALLBACK_PLANS.plans.find((x) => x.code === code)!;
+  const by = (code: KnownPlanCode) => p.plans.find((x) => x.code === code) ?? FALLBACK_PLANS.plans.find((x) => x.code === code)!;
   const lim = (n: number | null) => (n === null ? "∞" : num(n));
   const discount = maxYearlyDiscount(p);
   return {

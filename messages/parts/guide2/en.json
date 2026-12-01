@@ -86,7 +86,7 @@
       "id": "gia",
       "h": "Salon software pricing",
       "body": [
-        "Plans differ by staff per location, number of locations and email marketing (none on Basic, 50 clients a day on Pro, unlimited on Premium): Basic {priceBasic} CZK/month ({staffBasic} staff, 1 location), Pro {pricePro} CZK/month ({staffPro} staff per location, up to {branchesPro} locations) and Premium {pricePremium} CZK/month ({premiumLimits}).[[discount: Paying yearly saves {discount}%.]] New salons get a free {days}-day trial, no card needed.",
+        "Plans differ by staff and email marketing (none on Basic, 50 clients a day on Pro, unlimited on Premium): Basic {priceBasic} CZK/month ({staffBasic} staff), Pro {pricePro} CZK/month ({staffPro} staff) and Premium {pricePremium} CZK/month (unlimited staff). Each location has its own plan.[[discount: Paying yearly saves {discount}%.]] New salons get a free {days}-day trial, no card needed.",
         "Chair renters with their own IČO use the Chair plan, {priceDesk} CZK/month. Plans are bought and renewed in the browser; the iPhone app does not sell plans."
       ],
       "link": { "href": "/bang-gia", "label": "See pricing" }

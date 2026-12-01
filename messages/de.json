@@ -270,7 +270,7 @@
     "solutionsTitle": "Lösungen für Nagelstudios und Salons",
     "solutionsDesc": "Keine Doppelbuchungen, falschen Löhne oder Kassenverluste: wie SalonGo Nagelstudios und Salons in Europa den Alltag erleichtert.",
     "pricingTitle": "Preise der Salon-App und Salonsoftware",
-    "pricingDesc": "Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium} CZK/Monat[[discount:, jährlich {discount} % günstiger]]. Unterschiede bei Mitarbeitern, Filialen und E-Mail-Marketing. {days} Tage testen, im Web verlängern.",
+    "pricingDesc": "Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium} CZK/Monat[[discount:, jährlich {discount} % günstiger]]. Unterschiede bei Mitarbeitern und E-Mail-Marketing. {days} Tage testen, im Web verlängern.",
     "aboutTitle": "Über SalonGo: Salonsoftware aus Tschechien",
     "aboutDesc": "SalonGo entwickelt Software für Nagel-, Friseur-, Wimpern- und Kosmetikstudios in Europa. Daten in der EU, Support auf Tschechisch und Vietnamesisch.",
     "faqTitle": "FAQ: Salonsoftware, EET 2.0, Preise",
@@ -1287,7 +1287,7 @@
     "q1": "Was ist SalonGo?",
     "a1": "SalonGo ist eine Software für Nagel-, Friseur-, Lash- und Beauty-Salons: Termine, Online-Buchung für Kunden, Kasse, Belege, tschechische EET 2.0, Lohnabrechnung, E-Mails an Kunden und Berichte. Sie läuft im Browser, auf Windows und Mac und auf dem Handy.",
     "q2": "Was kostet SalonGo?",
-    "a2": "Salontarife ab {from} CZK im Monat (Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium} CZK), mit Unterschieden bei Mitarbeitern, Filialen und E-Mail-Marketing.[[discount: Bei jährlicher Zahlung {discount} % günstiger.]] Neue Salons testen {days} Tage kostenlos, ohne Karte.",
+    "a2": "Salontarife ab {from} CZK im Monat (Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium} CZK), mit Unterschieden bei Mitarbeitern und E-Mail-Marketing.[[discount: Bei jährlicher Zahlung {discount} % günstiger.]] Neue Salons testen {days} Tage kostenlos, ohne Karte.",
     "q3": "Unterstützt SalonGo die EET 2.0?",
     "a3": "Ja. Die EET 2.0 ist in Tschechien ab 1. Januar 2027 Pflicht. In SalonGo laden Sie Ihr Zertifikat aus DIS+ hoch und geben Passwort und Kennung der Verkaufsstelle ein; danach meldet die App jede Zahlung automatisch. EET ist in jedem Tarif enthalten.",
     "q4": "In welchen Sprachen buchen Kunden?",
@@ -1392,12 +1392,12 @@
     },
     "pricing": {
       "title": "Klare Preise, monatlich bezahlt",
-      "lead": "Die Tarife unterscheiden sich bei Mitarbeitern, Filialen und E-Mail-Marketing. Tarif jederzeit im Web wechseln oder verlängern, die App aktualisiert sich sofort.",
+      "lead": "Die Tarife unterscheiden sich bei Mitarbeitern und E-Mail-Marketing. Tarif jederzeit im Web wechseln oder verlängern, die App aktualisiert sich sofort.",
       "month": "Kč/Monat",
-      "staff": "bis {n} Mitarbeiter pro Filiale",
+      "staff": "bis {n} Mitarbeiter",
       "staffAll": "unbegrenzt Mitarbeiter",
-      "branches": "{n} Filialen",
-      "branchesAll": "unbegrenzt Filialen",
+      "branches": "1 Tarif pro Filiale",
+      "branchesAll": "1 Tarif pro Filiale",
       "desk": "Stuhl",
       "deskLine": "1 Person, eigene IČO",
       "popular": "Am häufigsten gewählt",
@@ -1755,7 +1755,7 @@
   "pricing2": {
     "hero": {
       "title": "SalonGo Preise: ab {from} CZK im Monat, EET 2.0 inklusive",
-      "lead": "Sie wählen nach Mitarbeitern, Filialen und der Zahl der Kunden, die täglich Marketing-E-Mails erhalten.",
+      "lead": "Sie wählen nach Mitarbeitern und der Zahl der Kunden, die täglich Marketing-E-Mails erhalten.",
       "jump": "Schnellwahl",
       "salon": "Ich habe einen Salon",
       "salonPrice": "ab {from} CZK/Monat",
@@ -1779,13 +1779,13 @@
       "orYearly": "oder {total} CZK/Jahr",
       "monthOnly": "Nur monatlich",
       "popular": "Am beliebtesten",
-      "staff": "{n} Mitarbeiter pro Filiale",
+      "staff": "Bis zu {n} Mitarbeiter",
       "staffAll": "Unbegrenzt Mitarbeiter",
-      "branches": "{n, plural, =1 {1 Filiale} other {# Filialen}}",
-      "branchesAll": "Unbegrenzt Filialen",
-      "fitBASIC": "Kleiner Salon, am Anfang",
-      "fitPRO": "Wachsender Salon, mehr Filialen",
-      "fitPREMIUM": "Salonketten",
+      "branches": "1 Tarif pro Filiale",
+      "branchesAll": "1 Tarif pro Filiale",
+      "fitBASIC": "Kleiner Salon, kleines Team",
+      "fitPRO": "Größeres Team, E-Mails an Kunden",
+      "fitPREMIUM": "Großer Salon, ohne Limits",
       "trial": "Testen",
       "trialAria": "Testen, Tarif {plan}, kostenlos",
       "renew": "Verlängern",
@@ -1860,7 +1860,7 @@
       "q5": "Kann ich den Tarif wechseln?",
       "a5": "Ja, auf der Seite Tarif verlängern. Ein Upgrade gilt sofort, ein Downgrade ab dem nächsten Zeitraum.",
       "q6": "Gibt es ein Limit für Kunden oder Termine?",
-      "a6": "Nein. Kunden, Termine und Rechnungen sind unbegrenzt. Der Tarif begrenzt Mitarbeiter, Filialen und wie viele Kunden täglich Ihre Marketing-E-Mail erhalten (Basic keine, Pro 50, Premium unbegrenzt).",
+      "a6": "Nein. Kunden, Termine und Rechnungen sind unbegrenzt. Der Tarif begrenzt Mitarbeiter und wie viele Kunden täglich Ihre Marketing-E-Mail erhalten (Basic keine, Pro 50, Premium unbegrenzt).",
       "q7": "Kann ein Inhaber mehrere Filialen führen?",
       "a7": "Ja. Ein Inhaberkonto führt alle Filialen. Jede Filiale hat eigenen Tarif und eigenes Enddatum.",
       "q8": "Kostet EET extra?",
@@ -2019,7 +2019,7 @@
     },
     "closing": {
       "title": "{days} Tage alle Funktionen gratis testen",
-      "lead": "Ohne Kreditkarte. Die Tarife unterscheiden sich bei Mitarbeitern, Filialen und E-Mail-Marketing.",
+      "lead": "Ohne Kreditkarte. Die Tarife unterscheiden sich bei Mitarbeitern und E-Mail-Marketing.",
       "cta": "Kostenlos testen",
       "link": "Preise ansehen"
     }
@@ -2148,7 +2148,7 @@
         "id": "gia",
         "h": "Was kostet die Salonsoftware?",
         "body": [
-          "Die Tarife unterscheiden sich nach Mitarbeitern pro Filiale, Anzahl der Filialen und E-Mail-Marketing (Basic ohne, Pro 50 Kunden pro Tag, Premium unbegrenzt): Basic {priceBasic} CZK/Monat ({staffBasic} Mitarbeiter, 1 Filiale), Pro {pricePro} CZK/Monat ({staffPro} pro Filiale, bis zu {branchesPro} Filialen) und Premium {pricePremium} CZK/Monat ({premiumLimits}).[[discount: Jährlich {discount} % günstiger.]] Neue Salons testen {days} Tage gratis, ohne Karte.",
+          "Die Tarife unterscheiden sich nach Mitarbeitern und E-Mail-Marketing (Basic ohne, Pro 50 Kunden pro Tag, Premium unbegrenzt): Basic {priceBasic} CZK/Monat ({staffBasic} Mitarbeiter), Pro {pricePro} CZK/Monat ({staffPro} Mitarbeiter) und Premium {pricePremium} CZK/Monat (unbegrenzt Mitarbeiter). Jede Filiale hat einen eigenen Tarif.[[discount: Jährlich {discount} % günstiger.]] Neue Salons testen {days} Tage gratis, ohne Karte.",
           "Stuhlmieter mit eigener IČO nutzen den Tarif Stuhl für {priceDesk} CZK im Monat. Tarife werden im Browser gekauft und verlängert; die iPhone-App verkauft keine Tarife."
         ],
         "link": {
@@ -2314,11 +2314,11 @@
       "items": [
         {
           "q": "Passt SalonGo auch für einen kleinen Salon?",
-          "a": "Ja. Basic ist für {staffBasic} Mitarbeiter und 1 Filiale, mit allen Salon-Werkzeugen außer E-Mail-Marketing. Wächst das Team, wechseln Sie jederzeit den Tarif."
+          "a": "Ja. Basic ist für {staffBasic} Mitarbeiter, mit allen Salon-Werkzeugen außer E-Mail-Marketing. Wächst das Team, wechseln Sie jederzeit den Tarif."
         },
         {
           "q": "Worin unterscheiden sich die Tarife?",
-          "a": "Basic, Pro und Premium haben dieselben Salon-Werkzeuge und unterscheiden sich nach Mitarbeitern pro Filiale, Anzahl der Filialen und E-Mail-Marketing: Basic ohne, Pro 50 Kunden pro Tag, Premium unbegrenzt."
+          "a": "Basic, Pro und Premium haben dieselben Salon-Werkzeuge und unterscheiden sich nach Mitarbeitern und E-Mail-Marketing: Basic ohne, Pro 50 Kunden pro Tag, Premium unbegrenzt. Jede Filiale hat einen eigenen Tarif."
         },
         {
           "q": "In welchen Sprachen buchen Kunden?",

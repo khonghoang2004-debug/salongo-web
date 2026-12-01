@@ -270,7 +270,7 @@
     "solutionsTitle": "Řešení pro nehtová studia a salony",
     "solutionsDesc": "Žádné dvojité rezervace, chyby ve mzdách ani ztráty na pokladně: jak SalonGo pomáhá nehtovým studiím a salonům v Česku a v Evropě.",
     "pricingTitle": "Ceník rezervačního systému a aplikace pro salony",
-    "pricingDesc": "Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium} Kč/měsíc[[discount:, ročně o {discount} % levněji]]. Liší se počtem personálu, poboček a e-mailovým marketingem. {days} dní zdarma, prodloužení na webu.",
+    "pricingDesc": "Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium} Kč/měsíc[[discount:, ročně o {discount} % levněji]]. Liší se počtem personálu a e-mailovým marketingem. {days} dní zdarma, prodloužení na webu.",
     "aboutTitle": "O SalonGo: software pro salony z Česka",
     "aboutDesc": "SalonGo vyvíjí software pro nehtová studia, kadeřnictví a kosmetiku v Evropě. Data v EU, podpora česky i vietnamsky.",
     "faqTitle": "Časté dotazy: rezervační systém, EET 2.0, ceny",
@@ -1287,7 +1287,7 @@
     "q1": "Co je SalonGo?",
     "a1": "SalonGo je aplikace pro řízení nehtových, kadeřnických, lash a beauty salonů: rezervace, online objednávky pro klienty, pokladna, účtenky, EET 2.0, mzdy, e-maily klientům a přehledy. Funguje v prohlížeči, na počítači s Windows i Mac a v telefonu.",
     "q2": "Kolik SalonGo stojí?",
-    "a2": "Tarify pro salon od {from} CZK měsíčně (Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium} CZK), liší se počtem personálu, poboček a e-mailovým marketingem.[[discount: Při ročním placení sleva {discount} %.]] Nové salony mají {days} dní zdarma, bez karty.",
+    "a2": "Tarify pro salon od {from} CZK měsíčně (Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium} CZK), liší se počtem personálu a e-mailovým marketingem.[[discount: Při ročním placení sleva {discount} %.]] Nové salony mají {days} dní zdarma, bez karty.",
     "q3": "Podporuje SalonGo EET 2.0?",
     "a3": "Ano. EET 2.0 je v Česku povinná od 1. 1. 2027. V SalonGo nahrajete certifikát z DIS+, zadáte heslo a označení evidenční jednotky; každou platbu pak aplikace odešle sama. EET je v každém tarifu bez příplatku.",
     "q4": "V jakém jazyce se klienti objednávají?",
@@ -1392,12 +1392,12 @@
     },
     "pricing": {
       "title": "Jasné ceny, platba měsíčně",
-      "lead": "Tarify se liší počtem personálu, poboček a e-mailovým marketingem. Tarif změníte nebo prodloužíte na webu kdykoli a aplikace se hned aktualizuje.",
+      "lead": "Tarify se liší počtem personálu a e-mailovým marketingem. Tarif změníte nebo prodloužíte na webu kdykoli a aplikace se hned aktualizuje.",
       "month": "Kč/měsíc",
-      "staff": "až {n} osob na pobočku",
+      "staff": "až {n} zaměstnanců",
       "staffAll": "neomezený personál",
-      "branches": "pobočky: {n}",
-      "branchesAll": "neomezené pobočky",
+      "branches": "1 tarif na pobočku",
+      "branchesAll": "1 tarif na pobočku",
       "desk": "Křeslo",
       "deskLine": "1 osoba, vlastní IČO",
       "popular": "Nejčastější volba",
@@ -1755,7 +1755,7 @@
   "pricing2": {
     "hero": {
       "title": "Ceník SalonGo: od {from} Kč měsíčně, EET 2.0 v ceně",
-      "lead": "Vybíráte podle počtu zaměstnanců, poboček a klientů, kterým denně pošlete marketingový e-mail.",
+      "lead": "Vybíráte podle počtu zaměstnanců a klientů, kterým denně pošlete marketingový e-mail.",
       "jump": "Rychlá volba",
       "salon": "Mám salon",
       "salonPrice": "od {from} Kč/měsíc",
@@ -1779,13 +1779,13 @@
       "orYearly": "nebo {total} Kč/rok",
       "monthOnly": "Jen měsíčně",
       "popular": "Nejoblíbenější",
-      "staff": "{n, plural, one {# zaměstnanec} few {# zaměstnanci} other {# zaměstnanců}} na pobočku",
+      "staff": "Až {n, plural, one {# zaměstnanec} few {# zaměstnanci} other {# zaměstnanců}}",
       "staffAll": "Neomezeně zaměstnanců",
-      "branches": "{n, plural, one {# pobočka} few {# pobočky} other {# poboček}}",
-      "branchesAll": "Neomezeně poboček",
-      "fitBASIC": "Menší salon, začátky",
-      "fitPRO": "Rostoucí salon, více poboček",
-      "fitPREMIUM": "Síť salonů",
+      "branches": "1 tarif na pobočku",
+      "branchesAll": "1 tarif na pobočku",
+      "fitBASIC": "Menší salon, malý tým",
+      "fitPRO": "Větší tým, e-maily klientům",
+      "fitPREMIUM": "Velký salon bez omezení",
       "trial": "Vyzkoušet",
       "trialAria": "Vyzkoušet zdarma, tarif {plan}",
       "renew": "Prodloužit",
@@ -1860,7 +1860,7 @@
       "q5": "Můžu přejít na jiný tarif?",
       "a5": "Ano, na stránce Prodloužit tarif. Vyšší tarif platí hned, nižší od dalšího období.",
       "q6": "Je omezený počet klientů nebo rezervací?",
-      "a6": "Ne. Klienti, rezervace i účtenky jsou neomezené. Tarif omezuje zaměstnance, pobočky a počet klientů, kterým denně pošlete marketingový e-mail (Basic žádný, Pro 50, Premium bez omezení).",
+      "a6": "Ne. Klienti, rezervace i účtenky jsou neomezené. Tarif omezuje počet zaměstnanců a klientů, kterým denně pošlete marketingový e-mail (Basic žádný, Pro 50, Premium bez omezení).",
       "q7": "Může jeden majitel vést více poboček?",
       "a7": "Ano. Jeden účet majitele spravuje všechny pobočky. Každá pobočka má vlastní tarif a datum konce.",
       "q8": "Stojí EET něco navíc?",
@@ -2019,7 +2019,7 @@
     },
     "closing": {
       "title": "{days} dní zdarma se všemi funkcemi",
-      "lead": "Bez platební karty. Tarify se liší počtem personálu, poboček a e-mailovým marketingem.",
+      "lead": "Bez platební karty. Tarify se liší počtem personálu a e-mailovým marketingem.",
       "cta": "Vyzkoušet zdarma",
       "link": "Ceník"
     }
@@ -2148,7 +2148,7 @@
         "id": "gia",
         "h": "Kolik stojí rezervační systém pro salon",
         "body": [
-          "Tarify se liší počtem personálu na pobočku, počtem poboček a e-mailovým marketingem (Basic bez něj, Pro 50 klientů denně, Premium bez omezení): Basic {priceBasic} Kč/měsíc ({staffBasic} zaměstnanci, 1 pobočka), Pro {pricePro} Kč/měsíc ({staffPro} na pobočku, až {branchesPro} pobočky) a Premium {pricePremium} Kč/měsíc ({premiumLimits}).[[discount: Při roční platbě sleva {discount} %.]] Nový salon má {days} dní zdarma, bez karty.",
+          "Tarify se liší počtem personálu a e-mailovým marketingem (Basic bez něj, Pro 50 klientů denně, Premium bez omezení): Basic {priceBasic} Kč/měsíc ({staffBasic} zaměstnanci), Pro {pricePro} Kč/měsíc ({staffPro} zaměstnanců) a Premium {pricePremium} Kč/měsíc (neomezený personál). Každá pobočka má vlastní tarif.[[discount: Při roční platbě sleva {discount} %.]] Nový salon má {days} dní zdarma, bez karty.",
           "Nájemci křesla s vlastním IČO mají tarif Křeslo za {priceDesk} Kč měsíčně. Tarify se kupují a prodlužují v prohlížeči; aplikace pro iPhone tarify neprodává."
         ],
         "link": {
@@ -2314,11 +2314,11 @@
       "items": [
         {
           "q": "Hodí se SalonGo i pro malý salon?",
-          "a": "Ano. Basic je pro {staffBasic} zaměstnance a 1 pobočku, se všemi nástroji pro salon kromě e-mailového marketingu. Když tým vyroste, tarif kdykoli změníte."
+          "a": "Ano. Basic je pro {staffBasic} zaměstnance, se všemi nástroji pro salon kromě e-mailového marketingu. Když tým vyroste, tarif kdykoli změníte."
         },
         {
           "q": "Čím se tarify liší?",
-          "a": "Basic, Pro a Premium mají stejné nástroje pro salon a liší se počtem personálu na pobočku, počtem poboček a e-mailovým marketingem: Basic bez něj, Pro 50 klientů denně, Premium bez omezení."
+          "a": "Basic, Pro a Premium mají stejné nástroje pro salon a liší se počtem personálu a e-mailovým marketingem: Basic bez něj, Pro 50 klientů denně, Premium bez omezení. Každá pobočka má vlastní tarif."
         },
         {
           "q": "V jakém jazyce se klienti objednávají?",

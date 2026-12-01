@@ -270,7 +270,7 @@
     "solutionsTitle": "Solutions for nail and beauty salons",
     "solutionsDesc": "No double bookings, payroll mistakes or cash losses: how SalonGo helps Vietnamese-run nail and beauty salons in Europe run smoothly.",
     "pricingTitle": "Salon management app pricing",
-    "pricingDesc": "Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium} CZK/month[[discount:, {discount}% off yearly]]. Plans differ in staff, locations and email marketing. {days}-day trial, renew on the web.",
+    "pricingDesc": "Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium} CZK/month[[discount:, {discount}% off yearly]]. Plans differ in staff and email marketing. {days}-day trial, renew on the web.",
     "aboutTitle": "About SalonGo: salon software made in Czechia",
     "aboutDesc": "SalonGo builds software for nail, hair, lash and beauty studios in Europe. Data stored in the EU, support in Czech and Vietnamese.",
     "faqTitle": "FAQ: SalonGo salon software, EET 2.0, pricing",
@@ -1287,7 +1287,7 @@
     "q1": "What is SalonGo?",
     "a1": "SalonGo is salon management software for nail, hair, lash and beauty salons in Europe: appointments, online booking for clients, checkout, receipts, Czech EET 2.0, payroll, client emails and reports. It runs in the browser, on Windows and Mac, and on the phone.",
     "q2": "How much does SalonGo cost?",
-    "a2": "Salon plans start at {from} CZK a month (Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium} CZK), differing in staff, locations and email marketing.[[discount: Paying yearly saves {discount}%.]] New salons get a {days}-day free trial, no card needed.",
+    "a2": "Salon plans start at {from} CZK a month (Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium} CZK), differing in staff and email marketing.[[discount: Paying yearly saves {discount}%.]] New salons get a {days}-day free trial, no card needed.",
     "q3": "Does SalonGo support EET 2.0?",
     "a3": "Yes. EET 2.0 is mandatory in Czechia from 1 January 2027. In SalonGo you upload your certificate from DIS+, enter its password and the sales unit ID; after that every payment is reported automatically. EET is included in every plan.",
     "q4": "Which languages can clients book in?",
@@ -1392,12 +1392,12 @@
     },
     "pricing": {
       "title": "Clear prices, paid monthly",
-      "lead": "Plans differ in staff, locations and email marketing. Change or renew your plan on the web any time and the app updates straight away.",
+      "lead": "Plans differ in staff and email marketing. Change or renew your plan on the web any time and the app updates straight away.",
       "month": "Kč/month",
-      "staff": "up to {n} staff per location",
+      "staff": "up to {n} staff",
       "staffAll": "unlimited staff",
-      "branches": "{n} locations",
-      "branchesAll": "unlimited locations",
+      "branches": "1 plan per location",
+      "branchesAll": "1 plan per location",
       "desk": "Chair",
       "deskLine": "1 person, own IČO",
       "popular": "Most chosen",
@@ -1755,7 +1755,7 @@
   "pricing2": {
     "hero": {
       "title": "SalonGo pricing: from {from} CZK a month, EET 2.0 included",
-      "lead": "You choose by staff, locations and how many clients get your marketing email each day.",
+      "lead": "You choose by staff and how many clients get your marketing email each day.",
       "jump": "Jump to",
       "salon": "I own a salon",
       "salonPrice": "from {from} CZK/month",
@@ -1779,13 +1779,13 @@
       "orYearly": "or {total} CZK/year",
       "monthOnly": "Monthly only",
       "popular": "Most popular",
-      "staff": "{n} staff per location",
+      "staff": "Up to {n} staff",
       "staffAll": "Unlimited staff",
-      "branches": "{n, plural, =1 {1 location} other {# locations}}",
-      "branchesAll": "Unlimited locations",
-      "fitBASIC": "Small salon, just starting",
-      "fitPRO": "Growing salon, more locations",
-      "fitPREMIUM": "Salon chains",
+      "branches": "1 plan per location",
+      "branchesAll": "1 plan per location",
+      "fitBASIC": "Small salon, small team",
+      "fitPRO": "Bigger team, email to clients",
+      "fitPREMIUM": "Large salon, no limits",
       "trial": "Try free",
       "trialAria": "Try free, {plan} plan",
       "renew": "Renew",
@@ -1860,7 +1860,7 @@
       "q5": "Can I switch plans?",
       "a5": "Yes, on the Renew page. An upgrade starts right away, a downgrade starts with the next period.",
       "q6": "Is there a limit on clients or appointments?",
-      "a6": "No. Clients, appointments and invoices are unlimited. Plans limit staff, locations and how many clients get your marketing email each day (none on Basic, 50 on Pro, unlimited on Premium).",
+      "a6": "No. Clients, appointments and invoices are unlimited. Plans limit staff and how many clients get your marketing email each day (none on Basic, 50 on Pro, unlimited on Premium).",
       "q7": "Can one owner run several locations?",
       "a7": "Yes. One owner account runs every location. Each location has its own plan and end date.",
       "q8": "Does EET cost extra?",
@@ -2019,7 +2019,7 @@
     },
     "closing": {
       "title": "Try every feature free for {days} days",
-      "lead": "No card needed. Plans differ in staff, locations and email marketing.",
+      "lead": "No card needed. Plans differ in staff and email marketing.",
       "cta": "Start free trial",
       "link": "See pricing"
     }
@@ -2148,7 +2148,7 @@
         "id": "gia",
         "h": "Salon software pricing",
         "body": [
-          "Plans differ by staff per location, number of locations and email marketing (none on Basic, 50 clients a day on Pro, unlimited on Premium): Basic {priceBasic} CZK/month ({staffBasic} staff, 1 location), Pro {pricePro} CZK/month ({staffPro} staff per location, up to {branchesPro} locations) and Premium {pricePremium} CZK/month ({premiumLimits}).[[discount: Paying yearly saves {discount}%.]] New salons get a free {days}-day trial, no card needed.",
+          "Plans differ by staff and email marketing (none on Basic, 50 clients a day on Pro, unlimited on Premium): Basic {priceBasic} CZK/month ({staffBasic} staff), Pro {pricePro} CZK/month ({staffPro} staff) and Premium {pricePremium} CZK/month (unlimited staff). Each location has its own plan.[[discount: Paying yearly saves {discount}%.]] New salons get a free {days}-day trial, no card needed.",
           "Chair renters with their own IČO use the Chair plan, {priceDesk} CZK/month. Plans are bought and renewed in the browser; the iPhone app does not sell plans."
         ],
         "link": {
@@ -2314,11 +2314,11 @@
       "items": [
         {
           "q": "Is SalonGo right for a small salon?",
-          "a": "Yes. Basic covers {staffBasic} staff and 1 location with every salon tool except email marketing. When the team grows, switch plans any time."
+          "a": "Yes. Basic covers {staffBasic} staff with every salon tool except email marketing. When the team grows, switch plans any time."
         },
         {
           "q": "How do the plans differ?",
-          "a": "Basic, Pro and Premium have the same salon tools and differ by staff per location, number of locations and email marketing: none on Basic, 50 clients a day on Pro, unlimited on Premium."
+          "a": "Basic, Pro and Premium have the same salon tools and differ by staff and email marketing: none on Basic, 50 clients a day on Pro, unlimited on Premium. Each location has its own plan."
         },
         {
           "q": "Which languages can clients book in?",

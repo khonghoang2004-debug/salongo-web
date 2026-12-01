@@ -33,7 +33,7 @@ const appLang = (locale: string) => (oneOf(APP_LOCALES, locale) ? locale : APP_L
 export function renewLink(locale: string, plan?: PlanCode | "DESK", cycle?: BillingCycle): string {
   const u = new URL(RENEW_URL);
   u.searchParams.set("lang", appLang(locale));
-  if (oneOf(APP_PLANS, plan)) {
+  if (oneOf(APP_PLANS, plan) || (typeof plan === "string" && /^[A-Z][A-Z0-9_]{1,30}$/.test(plan))) {
     u.searchParams.set("plan", plan);
     if (oneOf(BILLING_CYCLES, cycle)) u.searchParams.set("cycle", cycle);
   }

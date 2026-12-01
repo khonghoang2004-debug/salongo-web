@@ -107,11 +107,11 @@
     "items": [
       {
         "q": "Is SalonGo right for a small salon?",
-        "a": "Yes. Basic covers {staffBasic} staff and 1 location with every salon tool except email marketing. When the team grows, switch plans any time."
+        "a": "Yes. Basic covers {staffBasic} staff with every salon tool except email marketing. When the team grows, switch plans any time."
       },
       {
         "q": "How do the plans differ?",
-        "a": "Basic, Pro and Premium have the same salon tools and differ by staff per location, number of locations and email marketing: none on Basic, 50 clients a day on Pro, unlimited on Premium."
+        "a": "Basic, Pro and Premium have the same salon tools and differ by staff and email marketing: none on Basic, 50 clients a day on Pro, unlimited on Premium. Each location has its own plan."
       },
       {
         "q": "Which languages can clients book in?",

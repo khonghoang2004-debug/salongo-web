@@ -65,7 +65,7 @@ export function ClipReel({ items, playLabel, pauseLabel }: { items: ClipItem[]; 
     <div className="grid gap-8 lg:grid-cols-12 lg:gap-12 [&>*]:min-w-0">
       <div className="lg:col-span-4">
         <div className="no-scrollbar -mx-5 overflow-x-auto px-5 sm:-mx-8 sm:px-8 lg:mx-0 lg:overflow-visible lg:px-0" role="tablist" aria-label="Video">
-          <div className="flex w-max gap-2 lg:w-auto lg:flex-col lg:gap-0 lg:border-t lg:border-line">
+          <div className="flex w-max gap-2 lg:w-auto lg:flex-col lg:gap-0 lg:border-t lg:border-white/10">
             {items.map((it) => {
               const on = it.id === active;
               return (
@@ -75,24 +75,29 @@ export function ClipReel({ items, playLabel, pauseLabel }: { items: ClipItem[]; 
                   role="tab"
                   aria-selected={on}
                   onClick={() => setActive(it.id)}
-                  className={`min-h-11 whitespace-nowrap rounded-full border px-4 text-left text-[15px] font-medium transition-colors lg:whitespace-normal lg:rounded-none lg:border-0 lg:border-b lg:border-line lg:px-0 lg:py-4 ${
-                    on ? "border-ink bg-ink text-white lg:bg-transparent lg:text-ink" : "border-line bg-white text-ink/70 hover:text-ink lg:bg-transparent"
+                  className={`min-h-11 whitespace-nowrap rounded-full border px-4 text-left text-[15px] font-medium transition-colors lg:whitespace-normal lg:rounded-none lg:border-0 lg:border-b lg:border-white/10 lg:px-0 lg:py-4 ${
+                    on ? "border-white bg-white text-brand-800 lg:bg-transparent lg:text-white" : "border-white/20 bg-white/[0.04] text-white/70 hover:text-white lg:bg-transparent"
                   }`}
                 >
                   <span className="flex items-center gap-3">
-                    <span className={`hidden size-1.5 shrink-0 rounded-full lg:block ${on ? "bg-brand-700" : "bg-transparent"}`} aria-hidden />
+                    <span className={`hidden size-1.5 shrink-0 rounded-full lg:block ${on ? "bg-[#d4af37]" : "bg-transparent"}`} aria-hidden />
                     {it.title}
                   </span>
-                  {on && <span className="mt-1.5 hidden pl-[1.125rem] text-[14.5px] font-normal leading-relaxed text-muted lg:block">{it.desc}</span>}
+                  {on && <span className="mt-1.5 hidden pl-[1.125rem] text-[14.5px] font-normal leading-relaxed text-white/60 lg:block">{it.desc}</span>}
                 </button>
               );
             })}
           </div>
         </div>
-        <p className="mt-5 text-[15px] leading-relaxed text-muted lg:hidden">{cur.desc}</p>
+        <p className="mt-5 text-[15px] leading-relaxed text-white/65 lg:hidden">{cur.desc}</p>
       </div>
       <div ref={box} className="relative lg:col-span-8">
-        <div className={`relative mx-auto overflow-hidden rounded-[18px] bg-porcelain ring-1 ring-black/[0.06] ${mobile ? "aspect-[4/5] max-w-[440px]" : "aspect-[16/10]"}`}>
+        {/* Điện thoại: video đã cắt sát khung máy (không còn nền sáng trong video), bo góc theo máy. Máy tính: khung 16:10. */}
+        <div
+          className={`relative mx-auto overflow-hidden bg-black/30 shadow-[0_30px_80px_-30px_rgba(0,0,0,0.7)] ${
+            mobile ? "aspect-[478/1030] w-[68%] max-w-[300px] rounded-[10%/4.6%]" : "aspect-[16/10] rounded-[18px] ring-1 ring-white/10"
+          }`}
+        >
           <video
             ref={video}
             key={`${active}-${mobile}`}

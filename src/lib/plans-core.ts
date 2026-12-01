@@ -97,7 +97,7 @@ const fb = (code: PlanCode, monthly: number, staff: number | null, branches: num
 const FALLBACK_MARKETING: Record<PlanCode, number> = { BASIC: 0, PRO: 300, PREMIUM: 1500, PLATINUM: 10000 };
 
 export const FALLBACK_PLANS: SitePlans = {
-  trialDays: 60,
+  trialDays: 14,
   plans: [
     fb("BASIC", 199, 3, 1, 0, false),
     fb("PRO", 599, 8, 2, 300, true),

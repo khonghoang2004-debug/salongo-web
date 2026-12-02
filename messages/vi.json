@@ -2503,7 +2503,7 @@
       "amount": "Số tiền",
       "vs": "Mã VS",
       "message": "Nội dung",
-      "bankNote": "Chuyển khoản xong, bạn tải và cài Kasa, rồi liên hệ SalonGo để nhận mã kích hoạt.",
+      "bankNote": "Chuyển khoản xong, hãy liên hệ SalonGo để nhận mã kích hoạt. Bạn tải và cài Kasa trước cũng được.",
       "fallback": "Không mở được trang thanh toán. Thử lại sau.",
       "contactLead": "Bạn gọi hoặc nhắn cho SalonGo là được. Khi nhận tiền xong, chúng tôi gửi mã KASA-… và giúp bạn cài đặt luôn.",
       "hours": "Trả lời bằng tiếng Việt hoặc tiếng Séc, thường trong ngày.",
@@ -2512,7 +2512,8 @@
       "contactFacebook": "Facebook",
       "contactEmail": "E-mail",
       "icoNote": "Cần nhiều IČO trên cùng máy? Mỗi IČO thêm {extra}, có gói 5 / 10 / 15 IČO.",
-      "icoNoteLink": "Xem bảng giá"
+      "icoNoteLink": "Xem bảng giá",
+      "qr": "Quét mã bằng app ngân hàng: số tài khoản, số tiền và nội dung đã điền sẵn."
     },
     "download": {
       "title": "Tải SalonGo Kasa",

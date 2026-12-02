@@ -2503,7 +2503,7 @@
       "amount": "Částka",
       "vs": "Variabilní symbol",
       "message": "Zpráva pro příjemce",
-      "bankNote": "Po zaplacení si stáhněte a nainstalujte Kasu a pak kontaktujte SalonGo kvůli aktivačnímu kódu.",
+      "bankNote": "Po zaplacení nás kontaktujte a pošleme vám aktivační kód. Kasu si můžete stáhnout a nainstalovat už předem.",
       "fallback": "Platební stránku se nepodařilo otevřít. Zkuste to později.",
       "contactLead": "Stačí zavolat nebo napsat SalonGo. Po přijetí platby vám pošleme kód KASA-… a pomůžeme s instalací.",
       "hours": "Odpovídáme česky nebo vietnamsky, obvykle ještě týž den.",
@@ -2512,7 +2512,8 @@
       "contactFacebook": "Facebook",
       "contactEmail": "E-mail",
       "icoNote": "Více IČO na stejném počítači? Každé další IČO {extra}, balíčky 5 / 10 / 15 IČO.",
-      "icoNoteLink": "Ceník"
+      "icoNoteLink": "Ceník",
+      "qr": "Naskenujte kód v bankovní aplikaci: účet, částka i zpráva se vyplní samy."
     },
     "download": {
       "title": "Stáhnout SalonGo Kasa",

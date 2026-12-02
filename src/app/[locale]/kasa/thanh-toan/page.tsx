@@ -41,6 +41,10 @@ const TEXT_KEYS = [
   "message",
   "bankNote",
   "fallback",
+  "qr",
+  "contactCall",
+  "contactWhatsapp",
+  "contactEmail",
 ] as const;
 
 /** Kasa buy page (IČO + ARES, e-mail, consent → card or bank transfer). Never indexed. */
@@ -152,7 +156,6 @@ export default async function KasaBuyPage({ params }: Props) {
                 text={text}
                 consent={consent}
                 locale={locale}
-                price={price}
                 cardReady={kasaCardReady()}
                 bank={
                   kasaBankReady()

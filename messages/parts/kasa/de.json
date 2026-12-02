@@ -109,7 +109,7 @@
     "amount": "Betrag",
     "vs": "Variables Symbol (VS)",
     "message": "Verwendungszweck",
-    "bankNote": "Nach der Zahlung Kasa herunterladen und installieren, dann SalonGo für Ihren Aktivierungscode kontaktieren.",
+    "bankNote": "Nach der Zahlung SalonGo kontaktieren, wir schicken Ihnen den Aktivierungscode. Kasa können Sie schon vorher installieren.",
     "fallback": "Die Zahlungsseite ließ sich nicht öffnen. Bitte später erneut versuchen.",
     "contactLead": "Einfach SalonGo anrufen oder schreiben. Nach Zahlungseingang senden wir Ihnen den Code KASA-… und helfen bei der Installation.",
     "hours": "Wir antworten auf Tschechisch, Vietnamesisch oder Englisch, meist am selben Tag.",
@@ -118,7 +118,8 @@
     "contactFacebook": "Facebook",
     "contactEmail": "E-Mail",
     "icoNote": "Mehrere IČO auf demselben Computer? Jede weitere IČO {extra}, Pakete mit 5 / 10 / 15 IČO.",
-    "icoNoteLink": "Preise ansehen"
+    "icoNoteLink": "Preise ansehen",
+    "qr": "Code in der Banking-App scannen: Konto, Betrag und Verwendungszweck sind schon ausgefüllt."
   },
   "download": {
     "title": "SalonGo Kasa herunterladen",

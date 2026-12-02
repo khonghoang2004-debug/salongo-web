@@ -4,14 +4,15 @@ import { useCallback, useRef, useState, type ReactNode } from "react";
 import { loadStripe } from "@stripe/stripe-js";
 import { EmbeddedCheckout, EmbeddedCheckoutProvider } from "@stripe/react-stripe-js";
 import { CreditCard, Landmark, Loader2, Lock, Search } from "lucide-react";
-import { isEmail, isValidIco, kasaTransferMessage, normalizeIco, type KasaCompany } from "@/lib/kasa";
+import { isEmail, isValidIco, KASA_ICO_PACKS, KASA_PRICE_CZK, KASA_TRANSFER_MESSAGE, kasaPrice, kasaQrSrc, normalizeIco, type KasaCompany } from "@/lib/kasa";
+import { CONTACT_EMAIL, CONTACT_PHONE, CONTACT_WHATSAPP } from "@/lib/contact";
 
 const stripePromise = process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY ? loadStripe(process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY) : null;
 
 type Text = Record<
   | "ico" | "icoPlaceholder" | "lookup" | "looking" | "found" | "invalid" | "notFound" | "unavailable" | "company" | "address" | "email"
   | "pay" | "card" | "bank" | "next" | "fillFirst" | "soon" | "secure" | "edit" | "account" | "iban" | "amount" | "vs" | "message"
-  | "bankNote" | "fallback",
+  | "bankNote" | "fallback" | "qr" | "contactCall" | "contactWhatsapp" | "contactEmail",
   string
 >;
 type Method = "card" | "bank";
@@ -23,20 +24,18 @@ const label = "block text-[14px] font-medium text-ink";
 
 /**
  * Kasa buy form: IČO (ARES fills company + address), e-mail, consent; then card (Stripe Embedded Checkout) or bank
- * transfer (VS = IČO). Card / bank show a "coming soon" note while env / the account number are not set.
+ * transfer (ready-made QR per package, then the buyer contacts SalonGo for the code). Card is hidden until its env is set.
  */
 export function KasaBuyForm({
   text,
   consent,
   locale,
-  price,
   cardReady,
   bank,
 }: {
   text: Text;
   consent: ReactNode;
   locale: string;
-  price: string;
   cardReady: boolean;
   bank: { account: string; iban: string } | null;
 }) {
@@ -45,7 +44,8 @@ export function KasaBuyForm({
   const [address, setAddress] = useState("");
   const [email, setEmail] = useState("");
   const [agreed, setAgreed] = useState(false);
-  const [method, setMethod] = useState<Method>("card");
+  const [method, setMethod] = useState<Method>(cardReady ? "card" : "bank");
+  const [amount, setAmount] = useState<number>(KASA_PRICE_CZK);
   const [lookup, setLookup] = useState<Lookup>("idle");
   const [tried, setTried] = useState(false);
   const [step, setStep] = useState<"form" | "pay">("form");
@@ -111,7 +111,7 @@ export function KasaBuyForm({
       <div>
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-porcelain px-4 py-3 text-[14.5px] text-ink/80">
           <span className="min-w-0 truncate">
-            {company || cleanIco} · {cleanEmail}
+            {[company || cleanIco, cleanEmail].filter(Boolean).join(" · ")}
           </span>
           <button type="button" onClick={() => setStep("form")} className="x-link">
             {text.edit}
@@ -135,14 +135,35 @@ export function KasaBuyForm({
           </>
         ) : (
           <>
-            <dl className="mt-6 divide-y divide-line rounded-2xl border border-line bg-white">
+            {/* Gói: 1 IČO (giá chính) hoặc gói 5 / 10 / 15 IČO; mỗi gói có mã QR làm sẵn với đúng số tiền */}
+            <div className="mt-6 grid grid-cols-4 gap-2" role="radiogroup" aria-label={text.amount}>
+              {[{ icos: 1, total: KASA_PRICE_CZK }, ...KASA_ICO_PACKS.map((p) => ({ icos: p.icos, total: KASA_PRICE_CZK + p.extra }))].map((p) => (
+                <button
+                  key={p.total}
+                  type="button"
+                  role="radio"
+                  aria-checked={amount === p.total}
+                  onClick={() => setAmount(p.total)}
+                  className={`min-h-12 rounded-xl border px-1 text-[14.5px] font-medium transition-colors ${
+                    amount === p.total ? "border-brand-700 bg-brand-50 text-brand-800" : "border-line bg-white text-ink hover:border-ink/30"
+                  }`}
+                >
+                  {p.icos} IČO
+                </button>
+              ))}
+            </div>
+            <div className="mt-4 flex flex-col items-center gap-2 rounded-2xl border border-line bg-white p-4 sm:flex-row sm:items-center sm:gap-5">
+              {/* eslint-disable-next-line @next/next/no-img-element -- SVG nhỏ làm sẵn, không cần tối ưu ảnh */}
+              <img src={kasaQrSrc(amount)} alt={`QR ${kasaPrice(locale, amount)}`} width={176} height={176} className="size-44 shrink-0" />
+              <p className="text-center text-[14.5px] leading-snug text-muted sm:text-left">{text.qr}</p>
+            </div>
+            <dl className="mt-4 divide-y divide-line rounded-2xl border border-line bg-white">
               {(
                 [
                   [text.account, bank!.account],
                   ...(bank!.iban ? [[text.iban, bank!.iban]] : []),
-                  [text.amount, price],
-                  ...(cleanIco ? [[text.vs, cleanIco]] : []),
-                  [text.message, kasaTransferMessage(cleanEmail)],
+                  [text.amount, kasaPrice(locale, amount)],
+                  [text.message, KASA_TRANSFER_MESSAGE],
                 ] as [string, string][]
               ).map(([k, v]) => (
                 <div key={k} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5 px-4 py-3.5">
@@ -151,7 +172,23 @@ export function KasaBuyForm({
                 </div>
               ))}
             </dl>
-            <p className="mt-3 text-[14px] text-muted">{text.bankNote}</p>
+            <p className="mt-4 text-[15px] font-medium leading-snug text-ink">{text.bankNote}</p>
+            <div className="mt-3 grid grid-cols-3 gap-2">
+              {[
+                { href: `tel:${CONTACT_PHONE.replace(/\s/g, "")}`, label: text.contactCall, primary: true },
+                { href: CONTACT_WHATSAPP, label: text.contactWhatsapp, external: true },
+                { href: `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`SalonGo Kasa ${cleanIco || cleanEmail}`)}`, label: text.contactEmail },
+              ].map((c) => (
+                <a
+                  key={c.href}
+                  href={c.href}
+                  {...(c.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                  className={`${c.primary ? "x-btn-primary" : "x-btn-light"} !min-h-12 w-full !justify-center !px-2 text-[14.5px]`}
+                >
+                  {c.label}
+                </a>
+              ))}
+            </div>
           </>
         )}
       </div>
@@ -236,28 +273,31 @@ export function KasaBuyForm({
         />
       </div>
 
+      {/* Chỉ có chuyển khoản khi thẻ chưa bật (env Stripe) → không cần ô chọn cách trả */}
+      {cardReady && (
       <fieldset>
-        <legend className={label}>{text.pay}</legend>
-        <div className="mt-1.5 grid grid-cols-2 gap-2">
-          {(
-            [
-              ["card", CreditCard, text.card],
-              ["bank", Landmark, text.bank],
-            ] as const
-          ).map(([m, Icon, l]) => (
-            <label
-              key={m}
-              className={`flex min-h-12 cursor-pointer items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border px-2 text-[15px] font-medium transition-colors ${
-                method === m ? "border-brand-700 bg-brand-50 text-brand-800" : "border-line bg-white text-ink hover:border-ink/30"
-              } has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand-700/30`}
-            >
-              <input type="radio" name="kasa-method" value={m} checked={method === m} onChange={() => setMethod(m)} className="sr-only" />
-              <Icon className="size-4" aria-hidden />
-              {l}
-            </label>
-          ))}
-        </div>
-      </fieldset>
+          <legend className={label}>{text.pay}</legend>
+          <div className="mt-1.5 grid grid-cols-2 gap-2">
+            {(
+              [
+                ["card", CreditCard, text.card],
+                ["bank", Landmark, text.bank],
+              ] as const
+            ).filter(([m]) => m === "bank" || cardReady).map(([m, Icon, l]) => (
+              <label
+                key={m}
+                className={`flex min-h-12 cursor-pointer items-center justify-center gap-1.5 whitespace-nowrap rounded-xl border px-2 text-[15px] font-medium transition-colors ${
+                  method === m ? "border-brand-700 bg-brand-50 text-brand-800" : "border-line bg-white text-ink hover:border-ink/30"
+                } has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-brand-700/30`}
+              >
+                <input type="radio" name="kasa-method" value={m} checked={method === m} onChange={() => setMethod(m)} className="sr-only" />
+                <Icon className="size-4" aria-hidden />
+                {l}
+              </label>
+            ))}
+          </div>
+        </fieldset>
+      )}
 
       <label className="flex cursor-pointer items-start gap-3 text-[14.5px] leading-snug text-ink/85">
         <input

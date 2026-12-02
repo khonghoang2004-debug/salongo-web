@@ -45,15 +45,20 @@ export const KASA_DOWNLOAD = {
  * "coming soon" instead of payment details (never show a made-up account number).
  */
 export const KASA_BANK = {
-  /** Czech format, e.g. "123456789/0800". TODO: set before launch. */
-  account: "",
-  /** e.g. "CZ65 0800 0000 1920 0014 5399". TODO: set before launch. */
-  iban: "",
+  /** Czech format (Air Bank, owner 2026-12-02). */
+  account: "2332271017/3030",
+  /** Same account as IBAN (printed in groups of 4; the QR uses it without spaces). */
+  iban: "CZ10 3030 0000 0023 3227 1017",
 } as const;
 export const kasaBankReady = () => Boolean(KASA_BANK.account);
 
-/** Message for the payee on the transfer (Czech banks: up to 140 characters). */
-export const kasaTransferMessage = (email: string) => `KASA ${email}`.slice(0, 140);
+/**
+ * Message for the payee, same as in the ready-made QR codes (public/images/kasa/kasa-qr-<amount>.svg, QR Platba / SPD
+ * with ACC + AM + CC + MSG, made once with the qrcode package). The buyer then contacts SalonGo for the activation code.
+ * New account or price → make the QR files again (amounts: KASA_PRICE_CZK and KASA_PRICE_CZK + each pack's extra).
+ */
+export const KASA_TRANSFER_MESSAGE = "SALONGO KASA";
+export const kasaQrSrc = (amount: number) => `/images/kasa/kasa-qr-${amount}.svg`;
 
 /** Card payment needs the Stripe secret + publishable key and the Kasa price id (env, set on Vercel). */
 export const kasaCardReady = () =>

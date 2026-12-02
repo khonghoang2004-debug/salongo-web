@@ -5,54 +5,58 @@ import { DesktopShot } from "@/components/landing/Shots";
 import { Receipt } from "@/components/landing/Receipt";
 import { SectionHead } from "@/components/landing/SectionHead";
 import { KASA_EXTRA_ICO_CZK, KASA_ICO_PACKS, KASA_PRICE_CZK, kasaBankReady, kasaCardReady, kasaPrice } from "@/lib/kasa";
+import { HeroFx } from "@/components/landing/HeroFx";
+import { splitTitle } from "@/components/landing/SectionHead";
 
 /** /kasa hero: EET 2.0 pill, name, one line, one-time price, Buy + Download, three short facts; POS screenshot. */
 export async function KasaHero() {
   const t = await getTranslations("kasa.hero");
   const locale = await getLocale();
   return (
-    <section className="overflow-hidden bg-white pb-10 pt-10 lg:pb-16" aria-labelledby="kasa-hero-title">
+    <section className="relative isolate overflow-hidden bg-[#0d070a] pb-14 pt-12 text-white lg:pb-20 lg:pt-16" aria-labelledby="kasa-hero-title">
+      {/* Mận đen + vàng: máy tính tiền của tiệm. Tổ ong góc trái, vệt sáng chạy qua */}
+      <HeroFx theme="plum" motif="kasa" corners={["left"]} />
       <div className="x-wrap grid items-center gap-12 lg:grid-cols-12 lg:gap-8 [&>*]:min-w-0">
         <div className="lg:col-span-6 xl:col-span-5">
           <Link
             href="/eet-2-0"
-            className="inline-flex max-w-full items-center gap-2 rounded-full border border-line bg-white py-1.5 pl-1.5 pr-4 text-[13.5px] text-ink/80 transition-colors hover:border-ink/25"
+            className="inline-flex max-w-full items-center gap-2 rounded-full border border-white/15 bg-white/[0.05] py-1.5 pl-1.5 pr-4 text-[13.5px] text-white/80 transition-colors hover:border-white/40"
           >
             <span className="shrink-0 whitespace-nowrap rounded-full bg-[#E8F1EC] px-2 py-0.5 text-[12px] font-semibold text-[#2F5E47]">EET 2.0</span>
             <span className="truncate">{t("pill")}</span>
           </Link>
-          <h1 id="kasa-hero-title" className="x-display mt-6 text-ink max-sm:!text-[2.6rem] lg:!text-[clamp(3rem,1rem+3.6vw,4.6rem)]">
-            {t("title")}
+          <h1 id="kasa-hero-title" className="x-display x-hero-title mt-6 text-white max-sm:!text-[2.6rem] lg:!text-[clamp(3rem,1rem+3.6vw,4.6rem)]">
+            {splitTitle(t("title"))}
           </h1>
-          <p className="x-lead mt-5 max-w-[30rem]">{t("lead")}</p>
+          <p className="x-lead mt-5 max-w-[30rem] !text-white/70">{t("lead")}</p>
           <p className="mt-7 flex flex-wrap items-baseline gap-x-3 gap-y-1">
-            <span className="text-[2.25rem] font-semibold tracking-[-0.04em] text-brand-800 tabular-nums">{kasaPrice(locale)}</span>
-            <span className="text-[15px] text-muted">
+            <span className="metal-gold-text text-[2.6rem] font-semibold tracking-[-0.04em] tabular-nums">{kasaPrice(locale)}</span>
+            <span className="text-[15px] text-white/60">
               {t("once")} · {t("platforms")}
             </span>
           </p>
           <div data-cta className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-            <Link href="/kasa/thanh-toan" className="x-btn-primary !min-h-[52px] !px-7 text-base">
+            <Link href="/kasa/thanh-toan" className="x-btn-onDark metal-sheen !min-h-[52px] !px-7 text-base" data-shine="on">
               {kasaCardReady() || kasaBankReady() ? t("buy") : t("buyContact")}
             </Link>
-            <Link href="/kasa/download" className="x-btn-light !min-h-[52px] !px-7 text-base">
+            <Link href="/kasa/download" className="x-btn-ghostDark !min-h-[52px] !px-7 text-base">
               <Download className="size-4" aria-hidden />
               {t("download")}
             </Link>
           </div>
-          <ul className="mt-7 flex flex-wrap gap-x-5 gap-y-2 text-[14.5px] text-ink/80">
+          <ul className="mt-7 flex flex-wrap gap-x-5 gap-y-2 text-[14.5px] text-white/75">
             {(["fact1", "fact2", "fact3"] as const).map((k) => (
               <li key={k} className="inline-flex items-center gap-1.5">
-                <Check className="size-4 text-brand-700" strokeWidth={2.5} aria-hidden />
+                <Check className="size-4 text-[#d4af37]" strokeWidth={2.5} aria-hidden />
                 {t(k)}
               </li>
             ))}
           </ul>
         </div>
         <div className="relative lg:col-span-6 xl:col-span-7">
-          <div className="absolute -inset-x-5 -bottom-16 top-10 rounded-[28px] bg-porcelain sm:-inset-x-8 lg:-right-[50vw] lg:left-10 lg:rounded-r-none" aria-hidden />
+          <div className="absolute -inset-x-5 -bottom-16 top-10 rounded-[28px] bg-white/[0.05] ring-1 ring-white/10 sm:-inset-x-8 lg:-right-[50vw] lg:left-10 lg:rounded-r-none" aria-hidden />
           <div className="relative pb-4 sm:pl-[8%]">
-            <DesktopShot id="checkout" alt={t("alt")} priority className="x-hero-desktop lg:w-[112%] lg:max-w-none" />
+            <DesktopShot id="checkout" alt={t("alt")} priority className="x-hero-desktop" />
             {/* Printed receipt with EET codes over the shot's sidebar (the cloud app's menu is not part of Kasa) */}
             <Receipt className="absolute -bottom-8 left-0 hidden origin-bottom-left -rotate-2 scale-[0.6] sm:block lg:-left-4 xl:scale-[0.7]" />
           </div>

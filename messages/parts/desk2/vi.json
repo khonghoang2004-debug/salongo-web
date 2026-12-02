@@ -2,8 +2,8 @@
   "hero": {
     "kicker": "Gói IČO riêng, cho thợ thuê bàn trong salon",
     "soon": "Sắp ra mắt",
-    "title": "Tính tiền, hoá đơn và EET cho thợ thuê bàn trong salon",
-    "lead": "Hoá đơn đứng tên bạn, EET gửi bằng chứng chỉ của bạn. Doanh thu chỉ bạn xem được.",
+    "title": "Hoá đơn đứng tên bạn,|doanh thu chỉ bạn xem.",
+    "lead": "Tính tiền, hoá đơn và EET cho thợ thuê bàn có IČO riêng, bằng chứng chỉ của chính bạn.",
     "price": "{priceDesk} Kč/năm",
     "trial": "Dùng thử miễn phí 7 ngày",
     "expected": "Giá dự kiến khi mở bán",

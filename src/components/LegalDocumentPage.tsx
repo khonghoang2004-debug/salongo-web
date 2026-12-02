@@ -106,7 +106,7 @@ export async function LegalDocumentPage({ locale, docKey }: { locale: string; do
         </div>
       </header>
 
-      <section className="bg-white pb-12 pt-4 sm:pb-28">
+      <section className="bg-white pb-12 pt-4 sm:pb-20">
         <div className="x-wrap"><div className="max-w-3xl">
           <OperatorBox locale={locale} />
           {doc.sections.map((s) => (

@@ -2,8 +2,8 @@
   "hero": {
     "kicker": "Tarif Eigene IČO, für Stuhlmieter mit eigener IČO",
     "soon": "Bald verfügbar",
-    "title": "Kasse, Belege und EET für Stuhlmieter im Salon",
-    "lead": "Belege auf Ihren Namen, EET mit Ihrem Zertifikat. Ihren Umsatz sehen nur Sie.",
+    "title": "Belege auf Ihren Namen,|Umsatz nur für Sie sichtbar.",
+    "lead": "Kasse, Belege und EET für Stuhlmieter mit eigener IČO, mit Ihrem eigenen Zertifikat.",
     "price": "{priceDesk} CZK/Jahr",
     "trial": "7 Tage kostenlos testen",
     "expected": "Voraussichtlicher Preis zum Start",

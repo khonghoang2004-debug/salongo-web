@@ -1077,13 +1077,13 @@
   },
   "webOffer": {
     "eyebrow": "SalonGo Web Studio",
-    "lead": "Thiết kế riêng cho salon, đẹp trên cả điện thoại và máy tính.",
+    "lead": "Chọn mẫu, SalonGo làm xong nội dung, hình ảnh và tên miền.",
     "hosting": "Phí thiết kế thanh toán một lần. Hosting được tư vấn và báo giá riêng.",
     "ctaTemplates": "Xem mẫu website",
     "ctaContact": "Liên hệ làm website",
     "previewLabel": "Xem trước mẫu {name}",
     "allTemplates": "Xem cả {count} mẫu",
-    "heroTitle": "Website cho salon,|đẹp như thương hiệu lớn.",
+    "heroTitle": "Website cho salon,|đúng chất tiệm của bạn.",
     "heroLead": "Thiết kế riêng cho salon",
     "galleryKicker": "Thư viện mẫu",
     "galleryTitle": "Mẫu website cho nail, tóc, spa, mi và barbershop",
@@ -1299,9 +1299,9 @@
   },
   "landing": {
     "hero": {
-      "eet": "SalonGo đã sẵn sàng cho EET 2.0",
-      "title": "Cả tiệm của bạn,|gọn trong một app.",
-      "lead": "Lịch hẹn, khách tự đặt lịch, tính tiền có EET 2.0, thu chi và lương thợ. Dành cho tiệm nail, tóc, mi và spa.",
+      "eet": "Sẵn sàng cho ngày 1.1.2027",
+      "title": "Salon sang trọng|bắt đầu từ cách quản lý.",
+      "lead": "Lịch hẹn, đặt lịch online, tính tiền có EET 2.0 và lương thợ trong một app tinh gọn. Cho tiệm nail, tóc, mi và spa.",
       "cta": "Dùng thử {days} ngày miễn phí",
       "secondary": "Xem bảng giá",
       "note": "Không cần thẻ thanh toán. Hỗ trợ bằng tiếng Việt và tiếng Séc.",
@@ -1310,7 +1310,7 @@
       "chipToday": "Hôm nay",
       "chipBookings": "lịch hẹn",
       "chipIncome": "Thu hôm nay",
-      "eyebrow": "Phần mềm quản lý salon · Séc và châu Âu"
+      "eyebrow": "Phần mềm quản lý salon"
     },
     "platforms": {
       "label": "Một tài khoản, dùng trên",
@@ -1392,20 +1392,21 @@
     },
     "pricing": {
       "title": "Giá rõ ràng, trả theo tháng",
-      "lead": "Các gói khác nhau ở số thợ, chi nhánh và email marketing. Đổi gói hoặc gia hạn trên web bất cứ lúc nào, app cập nhật ngay.",
+      "lead": "Các gói khác nhau ở số thợ, chi nhánh và email marketing.",
       "month": "Kč/tháng",
       "year": "Kč/năm",
-      "staff": "đến {n} thợ mỗi chi nhánh",
-      "staffAll": "không giới hạn thợ",
-      "branches": "{n} chi nhánh",
-      "branchesAll": "không giới hạn chi nhánh",
+      "staff": "{n} thợ mỗi chi nhánh",
+      "staffAll": "Không giới hạn thợ",
+      "branches": "Tối đa {n} chi nhánh",
+      "branchesAll": "Không giới hạn chi nhánh",
       "desk": "IČO riêng",
       "deskLine": "1 người, IČO riêng",
       "popular": "Chọn nhiều nhất",
       "trial": "Tiệm mới dùng thử {days} ngày, không cần thẻ.",
       "yearly": "Trả theo năm rẻ hơn đến {discount}%.",
       "all": "Xem bảng giá đầy đủ",
-      "mails": "{n} email marketing/tháng"
+      "mails": "{n} email marketing/tháng",
+      "renew": "Gia hạn gói"
     },
     "website": {
       "title": "Cần website cho tiệm?",
@@ -1429,7 +1430,7 @@
       "salon": {
         "tag": "Thuê bao tháng · Cloud",
         "title": "SalonGo cho chủ tiệm",
-        "desc": "Lịch hẹn, đặt lịch online, tính tiền, EET, lương thợ và nhiều chi nhánh. Dùng trên máy tính, iPad và điện thoại.",
+        "desc": "Lịch hẹn, đặt lịch online, tính tiền, EET, lương thợ và nhiều chi nhánh.",
         "price": "từ {from} Kč/tháng",
         "cta": "Xem các gói"
       },
@@ -1450,8 +1451,8 @@
     },
     "studio": {
       "eyebrow": "SalonGo Web Studio",
-      "title": "Website riêng cho tiệm,|thiết kế như thương hiệu lớn.",
-      "lead": "Chọn một trong {count} mẫu thiết kế cho salon, chúng tôi làm xong nội dung, hình ảnh và tên miền. Đẹp trên điện thoại lẫn máy tính.",
+      "title": "Website riêng cho tiệm,|đúng phong cách của bạn.",
+      "lead": "Chọn một trong {count} mẫu thiết kế cho salon, chúng tôi làm xong nội dung, hình ảnh và tên miền.",
       "scroll": "Kéo ngang để xem thêm mẫu"
     }
   },
@@ -1582,13 +1583,13 @@
   },
   "pages2": {
     "faq": {
-      "title": "Câu hỏi thường gặp",
-      "lead": "Không thấy câu bạn cần? Nhắn cho chúng tôi, trả lời trong 24 giờ.",
+      "title": "Câu hỏi thường gặp,|trả lời ngắn gọn.",
+      "lead": "Không thấy câu bạn cần? Nhắn cho chúng tôi.",
       "contact": "Hỏi chúng tôi"
     },
     "contact": {
-      "title": "Liên hệ SalonGo",
-      "lead": "Gọi, nhắn hoặc gửi email. Chúng tôi trả lời trong 24 giờ, bằng tiếng Việt hoặc tiếng Séc.",
+      "title": "Liên hệ SalonGo,|trả lời trong 24 giờ.",
+      "lead": "Gọi, nhắn hoặc gửi email, bằng tiếng Việt hoặc tiếng Séc.",
       "phone": "Điện thoại",
       "whatsapp": "WhatsApp",
       "email": "Email",
@@ -1603,8 +1604,8 @@
       "help3": "Câu hỏi về gói, hoá đơn và gia hạn"
     },
     "about": {
-      "title": "Về SalonGo",
-      "lead": "SalonGo làm phần mềm cho tiệm nail, tóc, mi và spa ở châu Âu, bắt đầu từ các tiệm của người Việt ở Séc.",
+      "title": "Về SalonGo,|bắt đầu từ các tiệm Việt ở Séc.",
+      "lead": "Phần mềm cho tiệm nail, tóc, mi và spa ở châu Âu.",
       "whyTitle": "Vì sao có SalonGo",
       "why1": "Nhiều tiệm vẫn ghi lịch vào sổ, tính lương bằng tay và cuối tháng mới biết lời lỗ.",
       "why2": "Phần mềm có sẵn thường không có tiếng Việt và không làm theo cách tiệm người Việt vận hành.",
@@ -1651,8 +1652,8 @@
   },
   "eet2": {
     "crumb": "EET 2.0",
-    "title": "EET 2.0 cho tiệm nail và salon: cần làm gì trước 1/1/2027",
-    "lead": "Từ 1.1.2027, tiệm ở Séc phải gửi từng hoá đơn lên sở thuế. Với SalonGo, bạn không cần mua máy tính tiền: bật EET một lần, sau đó app tự gửi.",
+    "title": "EET 2.0 từ 1.1.2027,|bật một lần là xong.",
+    "lead": "Từ 1.1.2027, mỗi hoá đơn ở Séc phải gửi lên sở thuế. Với SalonGo không cần mua máy tính tiền: bật EET một lần, app tự gửi.",
     "countdown": "Còn {n} ngày",
     "live": "Đang áp dụng",
     "summaryTitle": "Tóm tắt",
@@ -1690,8 +1691,8 @@
     "hero": {
       "kicker": "Gói IČO riêng, cho thợ thuê bàn trong salon",
       "soon": "Sắp ra mắt",
-      "title": "Tính tiền, hoá đơn và EET cho thợ thuê bàn trong salon",
-      "lead": "Hoá đơn đứng tên bạn, EET gửi bằng chứng chỉ của bạn. Doanh thu chỉ bạn xem được.",
+      "title": "Hoá đơn đứng tên bạn,|doanh thu chỉ bạn xem.",
+      "lead": "Tính tiền, hoá đơn và EET cho thợ thuê bàn có IČO riêng, bằng chứng chỉ của chính bạn.",
       "price": "{priceDesk} Kč/năm",
       "trial": "Dùng thử miễn phí 7 ngày",
       "expected": "Giá dự kiến khi mở bán",
@@ -1758,8 +1759,8 @@
   },
   "pricing2": {
     "hero": {
-      "title": "Bảng giá SalonGo: từ {from} Kč/tháng, có EET 2.0",
-      "lead": "Bạn chọn theo số thợ mỗi chi nhánh, số chi nhánh và số email marketing mỗi tháng.",
+      "title": "Bảng giá SalonGo,|rõ ràng từng gói.",
+      "lead": "Gói nào cũng có EET 2.0. Chọn theo số thợ, số chi nhánh và email marketing của tiệm.",
       "jump": "Chọn nhanh",
       "salon": "Tôi là chủ salon",
       "salonPrice": "từ {from} Kč/tháng",
@@ -1785,7 +1786,7 @@
       "popular": "Chọn nhiều nhất",
       "staff": "{n} thợ mỗi chi nhánh",
       "staffAll": "Không giới hạn thợ",
-      "branches": "{n, plural, =1 {1 chi nhánh} other {# chi nhánh, dùng chung 1 gói}}",
+      "branches": "Tối đa {n} chi nhánh",
       "branchesAll": "Không giới hạn chi nhánh",
       "fitBASIC": "Tiệm nhỏ, mới bắt đầu",
       "fitPRO": "Tiệm đang lớn, tới 2 chi nhánh",
@@ -1893,8 +1894,8 @@
   },
   "features2": {
     "crumb": "Tính năng",
-    "h1": "Tính năng SalonGo: đặt lịch, tính tiền, EET 2.0, tính lương",
-    "lead": "Đặt lịch, tính tiền có EET, thu chi, khách hàng và lương thợ trong một app. Dùng trên điện thoại, iPad và máy tính.",
+    "h1": "Mọi việc của tiệm,|chạy êm trong một app.",
+    "lead": "Đặt lịch, tính tiền có EET 2.0, thu chi, khách hàng và lương thợ. Bấm một mục để xem kỹ.",
     "cta": "Dùng thử {days} ngày miễn phí",
     "pricing": "Xem bảng giá",
     "indexLabel": "Trên trang này",
@@ -2025,10 +2026,11 @@
     },
     "closing": {
       "title": "Dùng thử {days} ngày, đủ mọi tính năng",
-      "lead": "Không cần thẻ. Các gói khác nhau ở số thợ, chi nhánh và email marketing.",
+      "lead": "Không cần thẻ.",
       "cta": "Dùng thử miễn phí",
       "link": "Xem bảng giá"
-    }
+    },
+    "eyebrow": "Tính năng SalonGo"
   },
   "guide2": {
     "crumb": "Phần mềm quản lý salon",
@@ -2213,8 +2215,8 @@
   },
   "solutions2": {
     "crumb": "Giải pháp theo loại tiệm",
-    "h1": "Giải pháp cho từng loại tiệm: nail, tóc, mi, spa",
-    "lead": "Mỗi kiểu tiệm có cách làm riêng. Đây là phần SalonGo làm cho từng kiểu, kể cả khi bạn chỉ thuê một bàn.",
+    "h1": "Mỗi tiệm một kiểu,|SalonGo hợp với kiểu của bạn.",
+    "lead": "Từ tiệm nail đông khách đến người thuê một bàn: đây là cách SalonGo làm cho từng kiểu tiệm.",
     "cta": "Dùng thử {days} ngày miễn phí",
     "features": "Xem tính năng",
     "indexLabel": "Chọn kiểu tiệm",
@@ -2341,7 +2343,8 @@
       "lead": "Không cần thẻ. Hỗ trợ bằng tiếng Việt và tiếng Séc.",
       "cta": "Dùng thử miễn phí",
       "link": "Xem bảng giá"
-    }
+    },
+    "eyebrow": "Giải pháp cho nail, tóc, mi, spa"
   },
   "webHosting": {
     "eyebrow": "Hosting & bảo trì",
@@ -2403,8 +2406,8 @@
     },
     "hero": {
       "pill": "Sẵn sàng cho EET 2.0 từ 1.1.2027",
-      "title": "SalonGo Kasa",
-      "lead": "Phần mềm tính tiền cho tiệm nail, mua một lần là dùng mãi. Cài trên máy tính của tiệm, mất mạng vẫn bán được.",
+      "title": "SalonGo Kasa,|mua một lần, dùng mãi.",
+      "lead": "Phần mềm tính tiền cài trên máy tính của tiệm. Mất mạng vẫn bán được.",
       "once": "mua một lần, không phí tháng",
       "platforms": "Windows · macOS",
       "buy": "Mua Kasa",
@@ -2531,7 +2534,7 @@
       "soon": "Bản cài đang được cập nhật. Bạn nhắn SalonGo, chúng tôi gửi link tải ngay.",
       "s4": "Mở Kasa, nhập mã kích hoạt và đặt mã PIN. Tên tiệm, IČO điền sau cũng được.",
       "afterTitle": "Tải xong, hãy liên hệ SalonGo để nhận mã kích hoạt",
-      "afterText": "Mã có dạng KASA-XXXX-XXXX-XXXX-XXXX, mỗi mã dùng cho 1 máy. Gọi hoặc nhắn cho chúng tôi, mình gửi mã và giúp bạn cài luôn.",
+      "afterText": "Mã có dạng KASA-XXXX-XXXX-XXXX-XXXX, mỗi mã cho 1 máy. Gọi hoặc nhắn SalonGo, chúng tôi gửi mã và giúp bạn cài.",
       "call": "Gọi",
       "whatsapp": "WhatsApp",
       "facebook": "Facebook"
@@ -2552,7 +2555,7 @@
     "what": {
       "eyebrow": "Kasa là gì",
       "title": "Một máy tính tiền,|nằm trong máy tính của tiệm.",
-      "lead": "Kasa là phần mềm tính tiền bạn cài vào máy tính Windows hoặc Mac ở quầy. Nó làm việc của một máy POS: tính tiền, in bill, gửi EET và ghi sổ thu chi.",
+      "lead": "Phần mềm tính tiền cài trên máy tính Windows hoặc Mac ở quầy: tính tiền, in bill, gửi EET và ghi thu chi.",
       "c1t": "Mua một lần, dùng lâu dài",
       "c1d": "Trả {price} một lần cho một máy tính. Không có phí tháng, không phải gia hạn.",
       "c2t": "Chạy ngay trên máy của tiệm",
@@ -2590,7 +2593,7 @@
     "guide": {
       "eyebrow": "Hướng dẫn cài đặt",
       "title": "Cài Kasa từng bước,|không cần biết máy tính.",
-      "lead": "Làm theo 5 bước dưới đây, khoảng 10 phút là tính tiền được. Bị kẹt ở bước nào, gọi SalonGo, chúng tôi làm cùng bạn qua điện thoại.",
+      "lead": "5 bước, khoảng 10 phút. Kẹt ở bước nào, gọi SalonGo, chúng tôi làm cùng bạn.",
       "note": "Hình minh hoạ, màn hình thật có thể khác một chút.",
       "s1t": "Tải bản cài",
       "s1d": "Vào trang Tải Kasa và chọn Windows hoặc Mac. Bản Mac dùng chung cho mọi máy Mac (Apple M1–M4 và Intel).",
@@ -2625,7 +2628,7 @@
     },
     "pricing": {
       "title": "Trả một lần,|không phí tháng.",
-      "lead": "Một máy tính cho một tiệm. Mã kích hoạt đã gồm 1 IČO. Tiệm có thợ tự đứng IČO riêng thì mở thêm IČO trên cùng máy, mỗi IČO có hoá đơn, EET và sổ sách riêng.",
+      "lead": "Một mã cho một máy tính, đã gồm 1 IČO. Thợ có IČO riêng thì thêm IČO trên cùng máy.",
       "mainLabel": "Mã kích hoạt Kasa",
       "once": "Trả một lần, dùng mãi",
       "m1": "1 máy tính, 1 IČO",
@@ -2634,7 +2637,7 @@
       "m4": "Chạy cả khi mất mạng",
       "extraLabel": "Thêm IČO trên cùng máy",
       "perIco": "/ IČO",
-      "extraText": "Cho thợ tự đứng IČO hoặc người thuê chỗ trong tiệm. Mỗi người đăng nhập bằng PIN riêng, hoá đơn in tên tiệm và tên người giữ IČO. Mở thêm bất cứ lúc nào.",
+      "extraText": "Cho thợ hoặc người thuê chỗ có IČO riêng. Mỗi người một mã PIN, hoá đơn và sổ sách riêng.",
       "packsTitle": "Gói cho tiệm nhiều thợ",
       "packsLead": "Giá trọn gói gồm mã kích hoạt và các IČO thêm. Càng nhiều IČO, giá mỗi IČO càng rẻ.",
       "pack": "Tiệm {count} IČO",
@@ -2650,8 +2653,8 @@
       "title": "Tải app SalonGo cho Mac, Windows, iPhone và iPad",
       "desc": "Tải SalonGo cho Mac, Windows, iPhone, iPad, và SalonGo Kasa (máy tính tiền trả một lần) cho Mac và Windows. Miễn phí tải về."
     },
-    "title": "Tải app",
-    "lead": "Chọn app và thiết bị bạn dùng. Tải về hoàn toàn miễn phí.",
+    "title": "Tải app SalonGo,|cho mọi máy của tiệm.",
+    "lead": "SalonGo và Kasa cho iPhone, iPad, Mac và Windows. Tải miễn phí.",
     "salongo": {
       "name": "SalonGo",
       "tag": "Lịch hẹn, tính tiền, EET, thu chi, lương thợ. Một tài khoản dùng trên mọi thiết bị.",
@@ -2661,7 +2664,7 @@
     },
     "kasa": {
       "name": "SalonGo Kasa",
-      "tag": "Phần mềm tính tiền cho tiệm nail, mua một lần dùng mãi, dữ liệu nằm ngay trên máy của tiệm. Kích hoạt bằng mã SalonGo gửi cho bạn.",
+      "tag": "Phần mềm tính tiền cho tiệm, mua một lần, dữ liệu nằm trên máy của tiệm.",
       "more": "Xem SalonGo Kasa",
       "buy": "Mua Kasa",
       "after": "Tải xong, hãy liên hệ SalonGo để nhận mã kích hoạt."

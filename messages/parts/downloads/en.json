@@ -3,8 +3,8 @@
     "title": "Download SalonGo for Mac, Windows, iPhone and iPad",
     "desc": "Download SalonGo for Mac, Windows, iPhone and iPad, and SalonGo Kasa (one-time-purchase POS) for Mac and Windows. Free to download."
   },
-  "title": "Download",
-  "lead": "Pick the app and the device you use. Downloads are free.",
+  "title": "Download SalonGo|for every device in your salon.",
+  "lead": "SalonGo and Kasa for iPhone, iPad, Mac and Windows. Free to download.",
   "salongo": {
     "name": "SalonGo",
     "tag": "Booking, checkout, EET, income and expenses, payroll. One account on every device.",
@@ -14,7 +14,7 @@
   },
   "kasa": {
     "name": "SalonGo Kasa",
-    "tag": "Checkout software for nail salons, buy once and keep it, your data stays on the salon's computer. Activated with a code from SalonGo.",
+    "tag": "Checkout software for salons, buy once, your data stays on the salon's computer.",
     "more": "About SalonGo Kasa",
     "buy": "Buy Kasa",
     "after": "After downloading, contact SalonGo to get your activation code."

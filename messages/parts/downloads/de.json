@@ -3,8 +3,8 @@
     "title": "SalonGo herunterladen für Mac, Windows, iPhone und iPad",
     "desc": "SalonGo für Mac, Windows, iPhone und iPad und SalonGo Kasa (Kasse mit Einmalkauf) für Mac und Windows herunterladen. Kostenloser Download."
   },
-  "title": "Herunterladen",
-  "lead": "App und Gerät wählen. Der Download ist kostenlos.",
+  "title": "SalonGo herunterladen,|für jedes Gerät im Studio.",
+  "lead": "SalonGo und Kasa für iPhone, iPad, Mac und Windows. Kostenloser Download.",
   "salongo": {
     "name": "SalonGo",
     "tag": "Termine, Kasse, EET, Einnahmen und Ausgaben, Löhne. Ein Konto auf allen Geräten.",
@@ -14,7 +14,7 @@
   },
   "kasa": {
     "name": "SalonGo Kasa",
-    "tag": "Kassensoftware für Nagelstudios, einmal kaufen und behalten, die Daten bleiben auf dem Studio-Computer. Aktivierung mit einem Code von SalonGo.",
+    "tag": "Kassensoftware für Salons, einmal kaufen, die Daten bleiben auf dem Salon-Computer.",
     "more": "Mehr über SalonGo Kasa",
     "buy": "Kasa kaufen",
     "after": "Nach dem Download SalonGo kontaktieren, um den Aktivierungscode zu erhalten."

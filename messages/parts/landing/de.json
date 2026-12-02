@@ -1,8 +1,8 @@
 {
   "hero": {
-    "eet": "SalonGo ist bereit für EET 2.0",
-    "title": "Ihr ganzer Salon|in einer App.",
-    "lead": "Termine, Online-Buchung, Kasse mit EET 2.0, Einnahmen und Ausgaben sowie Löhne. Für Nagelstudios, Friseure, Wimpern- und Kosmetikstudios.",
+    "eet": "Bereit für den 1. 1. 2027",
+    "title": "Ein edler Salon|beginnt mit guter Organisation.",
+    "lead": "Termine, Online-Buchung, Kasse mit EET 2.0 und Löhne in einer eleganten App. Für Nagel-, Friseur-, Wimpern- und Kosmetikstudios.",
     "cta": "{days} Tage kostenlos testen",
     "secondary": "Preise ansehen",
     "note": "Ohne Kreditkarte. Support auf Tschechisch, Vietnamesisch und Englisch.",
@@ -11,7 +11,7 @@
     "chipToday": "Heute",
     "chipBookings": "Termine",
     "chipIncome": "Einnahmen heute",
-    "eyebrow": "Salonsoftware · Tschechien und Europa"
+    "eyebrow": "Software für Salons"
   },
   "platforms": {
     "label": "Ein Konto, läuft auf",
@@ -93,20 +93,21 @@
   },
   "pricing": {
     "title": "Klare Preise, monatlich bezahlt",
-    "lead": "Die Tarife unterscheiden sich bei Mitarbeitern, Filialen und E-Mail-Marketing. Tarif jederzeit im Web wechseln oder verlängern, die App aktualisiert sich sofort.",
+    "lead": "Die Tarife unterscheiden sich bei Mitarbeitern, Filialen und E-Mail-Marketing.",
     "month": "Kč/Monat",
     "year": "Kč/Jahr",
-    "staff": "bis {n} Mitarbeiter pro Filiale",
-    "staffAll": "unbegrenzt Mitarbeiter",
-    "branches": "{n} Filialen",
-    "branchesAll": "unbegrenzt Filialen",
+    "staff": "{n} Mitarbeiter pro Filiale",
+    "staffAll": "Unbegrenzt Mitarbeiter",
+    "branches": "Bis zu {n, plural, =1 {1 Filiale} other {# Filialen}}",
+    "branchesAll": "Unbegrenzt Filialen",
     "desk": "Stuhl",
     "deskLine": "1 Person, eigene IČO",
     "popular": "Am häufigsten gewählt",
     "trial": "Neue Salons testen {days} Tage kostenlos, ohne Karte.",
     "yearly": "Bei jährlicher Zahlung bis zu {discount} % sparen.",
     "all": "Alle Preise",
-    "mails": "{n} Marketing-E-Mails im Monat"
+    "mails": "{n} Marketing-E-Mails im Monat",
+    "renew": "Tarif verlängern"
   },
   "website": {
     "title": "Brauchen Sie eine Website für Ihren Salon?",
@@ -130,7 +131,7 @@
     "salon": {
       "tag": "Monatlich · Cloud",
       "title": "SalonGo für Salonbesitzer",
-      "desc": "Kalender, Online-Buchung, Kasse, EET, Löhne und mehrere Filialen. Auf Computer, iPad und Smartphone.",
+      "desc": "Kalender, Online-Buchung, Kasse, EET, Löhne und mehrere Filialen.",
       "price": "ab {from} Kč/Monat",
       "cta": "Tarife ansehen"
     },
@@ -151,8 +152,8 @@
   },
   "studio": {
     "eyebrow": "SalonGo Web Studio",
-    "title": "Eine Website für Ihren Salon,|gestaltet wie eine große Marke.",
-    "lead": "Wählen Sie eine von {count} Salon-Vorlagen. Texte, Fotos und Domain richten wir für Sie ein. Schön auf Smartphone und Computer.",
+    "title": "Eine Website für Ihren Salon,|in Ihrem eigenen Stil.",
+    "lead": "Wählen Sie eine von {count} Salon-Vorlagen. Texte, Fotos und Domain richten wir für Sie ein.",
     "scroll": "Seitlich wischen für mehr Vorlagen"
   }
 }

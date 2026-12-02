@@ -2,8 +2,8 @@
   "hero": {
     "kicker": "Own IČO plan, for chair renters with their own IČO",
     "soon": "Coming soon",
-    "title": "Checkout, receipts and EET for chair renters in a salon",
-    "lead": "Receipts carry your name, EET goes out with your certificate. Only you see your revenue.",
+    "title": "Receipts in your name,|revenue only you can see.",
+    "lead": "Checkout, receipts and EET for chair renters with their own IČO, using your own certificate.",
     "price": "{priceDesk} CZK/year",
     "trial": "7-day free trial",
     "expected": "Expected price at launch",

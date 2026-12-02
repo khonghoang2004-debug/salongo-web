@@ -703,7 +703,7 @@ button {
     @apply mx-auto w-full max-w-[1240px] px-5 sm:px-8 lg:px-10;
   }
   .x-section {
-    padding-block: clamp(4.5rem, 3rem + 5vw, 8rem);
+    padding-block: clamp(3.5rem, 2.5rem + 3.5vw, 6rem);
   }
   .x-section-tight {
     padding-block: clamp(2rem, 1.5rem + 2vw, 3.5rem);
@@ -964,3 +964,58 @@ button {
 @media (prefers-reduced-motion: reduce) {
   .metal-sheen[data-shine="on"]::after { animation: none; }
 }
+
+/* Hero trang chủ (HeroFx): vệt sáng lướt qua tổ ong và chạy dọc đường cong, mỗi cái 1 lần */
+.hx-sweep {
+  background-image: linear-gradient(105deg, rgba(245,230,168,0) 38%, rgba(245,230,168,.95) 50%, rgba(245,230,168,0) 62%);
+  background-size: 300% 100%;
+  background-repeat: no-repeat;
+  background-position: 110% 0;
+  opacity: 0;
+  animation: hx-sweep 2.6s cubic-bezier(.4,0,.2,1) 1 both;
+}
+@keyframes hx-sweep {
+  0% { opacity: 0; background-position: 110% 0; }
+  12% { opacity: 1; }
+  85% { opacity: 1; }
+  100% { opacity: 0; background-position: -10% 0; }
+}
+.hx-streak {
+  stroke-dasharray: 90 1000;
+  stroke-dashoffset: 90;
+  opacity: 0;
+  animation: hx-streak 2.8s cubic-bezier(.45,0,.25,1) 1 both;
+}
+.hx-star {
+  opacity: 0;
+  transform-origin: center;
+  filter: drop-shadow(0 0 6px rgba(245,230,168,.6));
+  animation: hx-star 1.8s ease-out 1 both;
+}
+@keyframes hx-star {
+  0% { opacity: 0; transform: scale(.2) rotate(-30deg); }
+  45% { opacity: 1; transform: scale(1.15) rotate(0deg); }
+  100% { opacity: .45; transform: scale(1) rotate(0deg); }
+}
+@keyframes hx-streak {
+  0% { stroke-dashoffset: 90; opacity: 0; }
+  10% { opacity: .9; }
+  85% { opacity: .9; }
+  100% { stroke-dashoffset: -1000; opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hx-sweep, .hx-streak { animation: none; opacity: 0; }
+  .hx-star { animation: none; opacity: .45; }
+}
+/* Chữ nghiêng trong tiêu đề hero tối: vàng gold ánh kim */
+.x-hero-title em {
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  background-image: linear-gradient(100deg,#b8912f 0%,#d4af37 30%,#f5e6a8 52%,#d4af37 74%,#b8912f 100%);
+  padding-right: .08em;
+}
+/* Chữ nghiêng tiêu đề hero tối theo màu nhấn của trang */
+.x-hero-title.accent-platinum em { background-image: linear-gradient(100deg,#8b5cf6 0%,#c4b5fd 30%,#f5f3ff 52%,#c4b5fd 72%,#7c3aed 100%); }
+.x-hero-title.accent-teal em { background-image: linear-gradient(100deg,#2dd4bf 0%,#99f6e4 40%,#f0fdfa 55%,#5eead4 80%,#14b8a6 100%); }
+.x-hero-title.accent-mint em { background-image: linear-gradient(100deg,#6fbf95 0%,#9bd3b4 35%,#e6f7ee 55%,#9bd3b4 78%,#5aa882 100%); }

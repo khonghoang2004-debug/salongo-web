@@ -1,7 +1,7 @@
 {
   "crumb": "Lösungen nach Salontyp",
-  "h1": "Lösungen für jeden Salontyp: Nägel, Friseur, Wimpern, Spa",
-  "lead": "Jeder Salon arbeitet anders. Das macht SalonGo für jeden Typ, auch wenn Sie nur einen Stuhl mieten.",
+  "h1": "Jeder Salon ist anders,|SalonGo passt zu Ihrem.",
+  "lead": "Vom vollen Nagelstudio bis zum gemieteten Stuhl: So arbeitet SalonGo für jeden Salontyp.",
   "cta": "{days} Tage kostenlos testen",
   "features": "Funktionen ansehen",
   "indexLabel": "Salontyp wählen",
@@ -128,5 +128,6 @@
     "lead": "Ohne Kreditkarte. Support auf Vietnamesisch und Tschechisch.",
     "cta": "Kostenlos testen",
     "link": "Preise ansehen"
-  }
+  },
+  "eyebrow": "Lösungen für Nägel, Friseur, Wimpern, Spa"
 }

@@ -1,7 +1,7 @@
 {
   "crumb": "Giải pháp theo loại tiệm",
-  "h1": "Giải pháp cho từng loại tiệm: nail, tóc, mi, spa",
-  "lead": "Mỗi kiểu tiệm có cách làm riêng. Đây là phần SalonGo làm cho từng kiểu, kể cả khi bạn chỉ thuê một bàn.",
+  "h1": "Mỗi tiệm một kiểu,|SalonGo hợp với kiểu của bạn.",
+  "lead": "Từ tiệm nail đông khách đến người thuê một bàn: đây là cách SalonGo làm cho từng kiểu tiệm.",
   "cta": "Dùng thử {days} ngày miễn phí",
   "features": "Xem tính năng",
   "indexLabel": "Chọn kiểu tiệm",
@@ -128,5 +128,6 @@
     "lead": "Không cần thẻ. Hỗ trợ bằng tiếng Việt và tiếng Séc.",
     "cta": "Dùng thử miễn phí",
     "link": "Xem bảng giá"
-  }
+  },
+  "eyebrow": "Giải pháp cho nail, tóc, mi, spa"
 }

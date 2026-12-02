@@ -1077,13 +1077,13 @@
   },
   "webOffer": {
     "eyebrow": "SalonGo Web Studio",
-    "lead": "Für Salons gestaltet, schön auf Smartphone und Computer.",
+    "lead": "Vorlage wählen, SalonGo richtet Texte, Fotos und Domain ein.",
     "hosting": "Die Designgebühr zahlen Sie einmalig. Hosting beraten und kalkulieren wir separat.",
     "ctaTemplates": "Vorlagen ansehen",
     "ctaContact": "Website anfragen",
     "previewLabel": "Vorschau der Vorlage {name}",
     "allTemplates": "Alle {count} Vorlagen",
-    "heroTitle": "Eine Salon-Website,|die wie eine große Marke wirkt.",
+    "heroTitle": "Eine Salon-Website,|die zu Ihrem Studio passt.",
     "heroLead": "Für Salons gestaltet",
     "galleryKicker": "Vorlagen",
     "galleryTitle": "Website-Vorlagen für Nägel, Haare, Spa, Wimpern und Barbershops",
@@ -1299,9 +1299,9 @@
   },
   "landing": {
     "hero": {
-      "eet": "SalonGo ist bereit für EET 2.0",
-      "title": "Ihr ganzer Salon|in einer App.",
-      "lead": "Termine, Online-Buchung, Kasse mit EET 2.0, Einnahmen und Ausgaben sowie Löhne. Für Nagelstudios, Friseure, Wimpern- und Kosmetikstudios.",
+      "eet": "Bereit für den 1. 1. 2027",
+      "title": "Ein edler Salon|beginnt mit guter Organisation.",
+      "lead": "Termine, Online-Buchung, Kasse mit EET 2.0 und Löhne in einer eleganten App. Für Nagel-, Friseur-, Wimpern- und Kosmetikstudios.",
       "cta": "{days} Tage kostenlos testen",
       "secondary": "Preise ansehen",
       "note": "Ohne Kreditkarte. Support auf Tschechisch, Vietnamesisch und Englisch.",
@@ -1310,7 +1310,7 @@
       "chipToday": "Heute",
       "chipBookings": "Termine",
       "chipIncome": "Einnahmen heute",
-      "eyebrow": "Salonsoftware · Tschechien und Europa"
+      "eyebrow": "Software für Salons"
     },
     "platforms": {
       "label": "Ein Konto, läuft auf",
@@ -1392,20 +1392,21 @@
     },
     "pricing": {
       "title": "Klare Preise, monatlich bezahlt",
-      "lead": "Die Tarife unterscheiden sich bei Mitarbeitern, Filialen und E-Mail-Marketing. Tarif jederzeit im Web wechseln oder verlängern, die App aktualisiert sich sofort.",
+      "lead": "Die Tarife unterscheiden sich bei Mitarbeitern, Filialen und E-Mail-Marketing.",
       "month": "Kč/Monat",
       "year": "Kč/Jahr",
-      "staff": "bis {n} Mitarbeiter pro Filiale",
-      "staffAll": "unbegrenzt Mitarbeiter",
-      "branches": "{n} Filialen",
-      "branchesAll": "unbegrenzt Filialen",
+      "staff": "{n} Mitarbeiter pro Filiale",
+      "staffAll": "Unbegrenzt Mitarbeiter",
+      "branches": "Bis zu {n, plural, =1 {1 Filiale} other {# Filialen}}",
+      "branchesAll": "Unbegrenzt Filialen",
       "desk": "Stuhl",
       "deskLine": "1 Person, eigene IČO",
       "popular": "Am häufigsten gewählt",
       "trial": "Neue Salons testen {days} Tage kostenlos, ohne Karte.",
       "yearly": "Bei jährlicher Zahlung bis zu {discount} % sparen.",
       "all": "Alle Preise",
-      "mails": "{n} Marketing-E-Mails im Monat"
+      "mails": "{n} Marketing-E-Mails im Monat",
+      "renew": "Tarif verlängern"
     },
     "website": {
       "title": "Brauchen Sie eine Website für Ihren Salon?",
@@ -1429,7 +1430,7 @@
       "salon": {
         "tag": "Monatlich · Cloud",
         "title": "SalonGo für Salonbesitzer",
-        "desc": "Kalender, Online-Buchung, Kasse, EET, Löhne und mehrere Filialen. Auf Computer, iPad und Smartphone.",
+        "desc": "Kalender, Online-Buchung, Kasse, EET, Löhne und mehrere Filialen.",
         "price": "ab {from} Kč/Monat",
         "cta": "Tarife ansehen"
       },
@@ -1450,8 +1451,8 @@
     },
     "studio": {
       "eyebrow": "SalonGo Web Studio",
-      "title": "Eine Website für Ihren Salon,|gestaltet wie eine große Marke.",
-      "lead": "Wählen Sie eine von {count} Salon-Vorlagen. Texte, Fotos und Domain richten wir für Sie ein. Schön auf Smartphone und Computer.",
+      "title": "Eine Website für Ihren Salon,|in Ihrem eigenen Stil.",
+      "lead": "Wählen Sie eine von {count} Salon-Vorlagen. Texte, Fotos und Domain richten wir für Sie ein.",
       "scroll": "Seitlich wischen für mehr Vorlagen"
     }
   },
@@ -1582,12 +1583,12 @@
   },
   "pages2": {
     "faq": {
-      "title": "Häufige Fragen",
+      "title": "Häufige Fragen,|kurze Antworten.",
       "lead": "Antwort nicht gefunden? Schreiben Sie uns, wir antworten innerhalb von 24 Stunden.",
       "contact": "Frage stellen"
     },
     "contact": {
-      "title": "Kontakt zu SalonGo",
+      "title": "Kontakt zu SalonGo,|Antwort in 24 Stunden.",
       "lead": "Anrufen, schreiben oder mailen. Wir antworten innerhalb von 24 Stunden, auf Tschechisch, Vietnamesisch oder Englisch.",
       "phone": "Telefon",
       "whatsapp": "WhatsApp",
@@ -1603,7 +1604,7 @@
       "help3": "Fragen zu Tarifen, Rechnungen und Verlängerung"
     },
     "about": {
-      "title": "Über SalonGo",
+      "title": "Über SalonGo,|Software für Salons in Europa.",
       "lead": "SalonGo entwickelt Software für Nagel-, Friseur-, Wimpern- und Kosmetikstudios in Europa, angefangen bei vietnamesischen Salons in Tschechien.",
       "whyTitle": "Warum es SalonGo gibt",
       "why1": "Viele Salons schreiben Termine noch ins Heft, rechnen Löhne von Hand und sehen den Gewinn erst am Monatsende.",
@@ -1651,8 +1652,8 @@
   },
   "eet2": {
     "crumb": "EET 2.0",
-    "title": "Tschechische EET 2.0 für Nagel- und Kosmetiksalons: was bis 1.1.2027 zu tun ist",
-    "lead": "Ab 1. Januar 2027 müssen Betriebe in Tschechien jeden Beleg ans Finanzamt melden. Mit SalonGo brauchen Sie keine Kasse: EET einmal einschalten, die App meldet selbst.",
+    "title": "EET 2.0 ab 1.1.2027,|einmal einschalten, fertig.",
+    "lead": "Ab 1. Januar 2027 geht jeder Beleg in Tschechien ans Finanzamt. Mit SalonGo brauchen Sie keine Kasse: EET einmal einschalten, die App meldet selbst.",
     "countdown": "Noch {n} Tage",
     "live": "In Kraft",
     "summaryTitle": "Kurz gesagt",
@@ -1690,8 +1691,8 @@
     "hero": {
       "kicker": "Tarif Eigene IČO, für Stuhlmieter mit eigener IČO",
       "soon": "Bald verfügbar",
-      "title": "Kasse, Belege und EET für Stuhlmieter im Salon",
-      "lead": "Belege auf Ihren Namen, EET mit Ihrem Zertifikat. Ihren Umsatz sehen nur Sie.",
+      "title": "Belege auf Ihren Namen,|Umsatz nur für Sie sichtbar.",
+      "lead": "Kasse, Belege und EET für Stuhlmieter mit eigener IČO, mit Ihrem eigenen Zertifikat.",
       "price": "{priceDesk} CZK/Jahr",
       "trial": "7 Tage kostenlos testen",
       "expected": "Voraussichtlicher Preis zum Start",
@@ -1758,8 +1759,8 @@
   },
   "pricing2": {
     "hero": {
-      "title": "SalonGo Preise: ab {from} CZK im Monat, EET 2.0 inklusive",
-      "lead": "Sie wählen nach Mitarbeitern pro Filiale, Anzahl der Filialen und Marketing-E-Mails im Monat.",
+      "title": "SalonGo Preise,|klar für jeden Tarif.",
+      "lead": "EET 2.0 ist in jedem Tarif enthalten. Sie wählen nach Mitarbeitern, Filialen und E-Mail-Marketing.",
       "jump": "Schnellwahl",
       "salon": "Ich habe einen Salon",
       "salonPrice": "ab {from} CZK/Monat",
@@ -1785,7 +1786,7 @@
       "popular": "Am beliebtesten",
       "staff": "{n} Mitarbeiter pro Filiale",
       "staffAll": "Unbegrenzt Mitarbeiter",
-      "branches": "{n, plural, =1 {1 Filiale} other {# Filialen, ein gemeinsamer Tarif}}",
+      "branches": "Bis zu {n, plural, =1 {1 Filiale} other {# Filialen}}",
       "branchesAll": "Unbegrenzt Filialen",
       "fitBASIC": "Kleiner Salon, am Anfang",
       "fitPRO": "Wachsender Salon, bis zu 2 Filialen",
@@ -1893,8 +1894,8 @@
   },
   "features2": {
     "crumb": "Funktionen",
-    "h1": "SalonGo-Funktionen: Terminbuchung, Kasse, EET 2.0, Lohn",
-    "lead": "Termine, Kasse mit EET, Einnahmen und Ausgaben, Kunden und Löhne in einer App. Auf Handy, iPad und Computer.",
+    "h1": "Der ganze Salonalltag,|ruhig in einer App.",
+    "lead": "Termine, Kasse mit EET 2.0, Einnahmen und Ausgaben, Kunden und Löhne. Tippen Sie auf einen Punkt für Details.",
     "cta": "{days} Tage kostenlos testen",
     "pricing": "Preise ansehen",
     "indexLabel": "Auf dieser Seite",
@@ -2025,10 +2026,11 @@
     },
     "closing": {
       "title": "{days} Tage alle Funktionen gratis testen",
-      "lead": "Ohne Kreditkarte. Die Tarife unterscheiden sich bei Mitarbeitern, Filialen und E-Mail-Marketing.",
+      "lead": "Ohne Kreditkarte.",
       "cta": "Kostenlos testen",
       "link": "Preise ansehen"
-    }
+    },
+    "eyebrow": "SalonGo Funktionen"
   },
   "guide2": {
     "crumb": "Salonsoftware",
@@ -2213,8 +2215,8 @@
   },
   "solutions2": {
     "crumb": "Lösungen nach Salontyp",
-    "h1": "Lösungen für jeden Salontyp: Nägel, Friseur, Wimpern, Spa",
-    "lead": "Jeder Salon arbeitet anders. Das macht SalonGo für jeden Typ, auch wenn Sie nur einen Stuhl mieten.",
+    "h1": "Jeder Salon ist anders,|SalonGo passt zu Ihrem.",
+    "lead": "Vom vollen Nagelstudio bis zum gemieteten Stuhl: So arbeitet SalonGo für jeden Salontyp.",
     "cta": "{days} Tage kostenlos testen",
     "features": "Funktionen ansehen",
     "indexLabel": "Salontyp wählen",
@@ -2341,7 +2343,8 @@
       "lead": "Ohne Kreditkarte. Support auf Vietnamesisch und Tschechisch.",
       "cta": "Kostenlos testen",
       "link": "Preise ansehen"
-    }
+    },
+    "eyebrow": "Lösungen für Nägel, Friseur, Wimpern, Spa"
   },
   "webHosting": {
     "eyebrow": "Hosting & Pflege",
@@ -2403,8 +2406,8 @@
     },
     "hero": {
       "pill": "Bereit für EET 2.0 ab 1.1.2027",
-      "title": "SalonGo Kasa",
-      "lead": "Kassensoftware für Nagelstudios, einmal kaufen und behalten. Läuft direkt auf dem Studio-Computer und verkauft auch ohne Internet.",
+      "title": "SalonGo Kasa,|einmal kaufen, dauerhaft nutzen.",
+      "lead": "Kassensoftware direkt auf dem Studio-Computer. Verkauft auch ohne Internet.",
       "once": "einmalig, keine Monatsgebühr",
       "platforms": "Windows · macOS",
       "buy": "Kasa kaufen",
@@ -2552,7 +2555,7 @@
     "what": {
       "eyebrow": "Was ist Kasa",
       "title": "Eine Kasse, die auf dem|Salon-Computer läuft.",
-      "lead": "Kasa ist Kassensoftware, die Sie auf dem Windows-PC oder Mac am Empfang installieren. Sie erledigt die Arbeit eines Kassenterminals: kassieren, Belege drucken, EET senden und Einnahmen und Ausgaben führen.",
+      "lead": "Kassensoftware für den Windows-PC oder Mac am Empfang: kassieren, Belege drucken, EET senden, Einnahmen und Ausgaben führen.",
       "c1t": "Einmal kaufen, behalten",
       "c1d": "Sie zahlen einmalig {price} pro Computer. Keine Monatsgebühr, nichts zu verlängern.",
       "c2t": "Läuft auf Ihrem Computer",
@@ -2590,7 +2593,7 @@
     "guide": {
       "eyebrow": "Installationsanleitung",
       "title": "Kasa Schritt für Schritt installieren,|ganz ohne Technikwissen.",
-      "lead": "Mit diesen 5 Schritten kassieren Sie nach etwa 10 Minuten. Hängen Sie irgendwo fest? Rufen Sie SalonGo an, wir machen es gemeinsam am Telefon.",
+      "lead": "5 Schritte, etwa 10 Minuten. Hängen Sie fest? Rufen Sie SalonGo an, wir machen es gemeinsam.",
       "note": "Illustrationen. Die echten Bildschirme können leicht abweichen.",
       "s1t": "Installationsprogramm laden",
       "s1d": "Auf der Seite Kasa herunterladen wählen Sie Windows oder Mac. Die Mac-Version läuft auf jedem Mac (Apple M1–M4 und Intel).",
@@ -2625,7 +2628,7 @@
     },
     "pricing": {
       "title": "Einmal zahlen,|keine Monatsgebühr.",
-      "lead": "Ein Computer für ein Geschäft. Der Aktivierungscode enthält 1 IČO. Arbeiten bei Ihnen Selbstständige mit eigener IČO, fügen Sie weitere IČO auf demselben Computer hinzu – jede mit eigenen Belegen, EET und Büchern.",
+      "lead": "Ein Code für einen Computer, inklusive 1 IČO. Selbstständige mit eigener IČO fügen Sie auf demselben Computer hinzu.",
       "mainLabel": "Kasa Aktivierungscode",
       "once": "Einmalig, dauerhaft",
       "m1": "1 Computer, 1 IČO",
@@ -2634,7 +2637,7 @@
       "m4": "Funktioniert auch offline",
       "extraLabel": "Weitere IČO auf demselben Computer",
       "perIco": "/ IČO",
-      "extraText": "Für selbstständige Nageldesignerinnen oder Platzmieter im Salon. Jede Person meldet sich mit eigener PIN an; auf dem Beleg stehen Geschäftsname und IČO-Inhaber. Jederzeit erweiterbar.",
+      "extraText": "Für Selbstständige oder Platzmieter mit eigener IČO. Jede Person hat eigene PIN, Belege und Bücher.",
       "packsTitle": "Pakete für Salons mit vielen Mitarbeitern",
       "packsLead": "Paketpreise enthalten Aktivierungscode und weitere IČO. Je mehr IČO, desto günstiger pro IČO.",
       "pack": "Salon mit {count} IČO",
@@ -2650,8 +2653,8 @@
       "title": "SalonGo herunterladen für Mac, Windows, iPhone und iPad",
       "desc": "SalonGo für Mac, Windows, iPhone und iPad und SalonGo Kasa (Kasse mit Einmalkauf) für Mac und Windows herunterladen. Kostenloser Download."
     },
-    "title": "Herunterladen",
-    "lead": "App und Gerät wählen. Der Download ist kostenlos.",
+    "title": "SalonGo herunterladen,|für jedes Gerät im Studio.",
+    "lead": "SalonGo und Kasa für iPhone, iPad, Mac und Windows. Kostenloser Download.",
     "salongo": {
       "name": "SalonGo",
       "tag": "Termine, Kasse, EET, Einnahmen und Ausgaben, Löhne. Ein Konto auf allen Geräten.",
@@ -2661,7 +2664,7 @@
     },
     "kasa": {
       "name": "SalonGo Kasa",
-      "tag": "Kassensoftware für Nagelstudios, einmal kaufen und behalten, die Daten bleiben auf dem Studio-Computer. Aktivierung mit einem Code von SalonGo.",
+      "tag": "Kassensoftware für Salons, einmal kaufen, die Daten bleiben auf dem Salon-Computer.",
       "more": "Mehr über SalonGo Kasa",
       "buy": "Kasa kaufen",
       "after": "Nach dem Download SalonGo kontaktieren, um den Aktivierungscode zu erhalten."

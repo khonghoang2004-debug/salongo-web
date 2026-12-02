@@ -16,6 +16,7 @@ import { DevicePhone } from "@/components/landing/Shots";
 import { WebsiteContactPanel } from "@/components/website/WebsiteContact";
 import { WebHostingSection } from "@/components/website/WebHostingSection";
 import { SectionHead } from "@/components/landing/SectionHead";
+import { HeroFx } from "@/components/landing/HeroFx";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -105,37 +106,39 @@ export default async function WebsitePage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
 
       {/* 1. Đầu trang: chữ + giá bên trái, mẫu thật trong khung máy tính + iPhone bên phải */}
-      <section className="relative overflow-hidden bg-white pb-10 pt-8 sm:pt-12 lg:pb-12 lg:pt-10">
+      <section className="relative isolate overflow-hidden bg-[#03110b] pb-14 pt-10 text-white sm:pt-12 lg:pb-20 lg:pt-14">
+        {/* Xanh lục rừng + vàng gold: Web Studio là dịch vụ thiết kế, tách màu khỏi phần mềm */}
+        <HeroFx theme="forest" motif="studio" corners={["left"]} />
         <div className="x-wrap grid items-center gap-10 lg:grid-cols-12 lg:gap-12 [&>*]:min-w-0">
           <div className="lg:col-span-5">
-            <p className="inline-flex max-w-full items-center gap-2 rounded-full border border-line bg-white py-1.5 pl-1.5 pr-4 text-[14px] text-ink/80">
-              <span className="shrink-0 whitespace-nowrap rounded-full bg-blush px-2.5 py-0.5 text-[13px] font-semibold text-brand-800">{t("studio")}</span>
+            <p className="inline-flex max-w-full items-center gap-2 rounded-full border border-white/15 bg-white/[0.05] py-1.5 pl-1.5 pr-4 text-[14px] text-white/80">
+              <span className="shrink-0 whitespace-nowrap metal-gold-fill rounded-full px-2.5 py-0.5 text-[13px] font-semibold text-[#2a1f05]">{t("studio")}</span>
               <span className="truncate">{t("heroLead")}</span>
             </p>
-            <h1 className="x-display mt-6 text-ink lg:!text-[clamp(2.6rem,1rem+2.6vw,3.9rem)]">
-              {h1a} {h1b && <em>{h1b}</em>}
+            <h1 className="x-display x-hero-title mt-6 text-white lg:!text-[clamp(2.8rem,1rem+2.8vw,4.2rem)]">
+              {h1a} {h1b && <em className="lg:block">{h1b}</em>}
             </h1>
-            <p className="x-lead mt-5 max-w-[32rem]">{t("lead")}</p>
+            <p className="x-lead mt-5 max-w-[32rem] !text-white/70">{t("lead")}</p>
             <div className="mt-7 flex flex-wrap items-end gap-x-4 gap-y-1">
-              <p className="text-[15px] font-medium text-muted">{t("priceLabel")}</p>
-              <p className="whitespace-nowrap text-[2.6rem] font-semibold leading-none tracking-[-0.04em] text-brand-700 sm:text-[3rem]">{v.price}</p>
-              <p className="basis-full text-[15px] leading-snug text-muted sm:basis-auto sm:pb-1">
+              <p className="text-[15px] font-medium text-white/55">{t("priceLabel")}</p>
+              <p className="whitespace-nowrap text-[2.6rem] font-semibold leading-none tracking-[-0.04em] metal-gold-text sm:text-[3rem]">{v.price}</p>
+              <p className="basis-full text-[15px] leading-snug text-white/55 sm:basis-auto sm:pb-1">
                 {pl1}
-                {pl2 && <span className="block text-ink/80">{pl2}</span>}
+                {pl2 && <span className="block text-white/80">{pl2}</span>}
               </p>
             </div>
             <div data-cta className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-              <a href="#mau" className="x-btn-primary !min-h-[52px] !px-7 text-base">
+              <a href="#mau" className="x-btn metal-gold-fill metal-sheen !min-h-[52px] !px-7 text-base text-[#2a1f05] hover:brightness-105" data-shine="on">
                 {t("ctaTemplates")}
                 <ArrowDown className="size-[18px]" aria-hidden />
               </a>
-              <a href="#lien-he" className="x-btn-light !min-h-[52px] !px-7 text-base">
+              <a href="#lien-he" className="x-btn-ghostDark !min-h-[52px] !px-7 text-base">
                 {t("ctaContact")}
               </a>
             </div>
           </div>
           <div className="relative lg:col-span-7">
-            <div className="absolute -inset-x-5 -bottom-14 -top-6 rounded-[28px] bg-porcelain sm:-inset-x-8 lg:-right-[50vw] lg:left-0 lg:rounded-r-none" aria-hidden />
+            <div className="absolute -inset-x-5 -bottom-14 -top-6 rounded-[28px] bg-white/[0.04] ring-1 ring-white/10 sm:-inset-x-8 lg:-right-[50vw] lg:left-0 lg:rounded-r-none" aria-hidden />
             <div className="relative px-0 pt-2 sm:px-2 lg:pl-8">
               <LivePreview items={live} label={t("previewGroup")} demoLabel={t("viewDemo")} desktopLabel={t("desktop")} mobileLabel={t("mobile")} />
             </div>
@@ -154,7 +157,7 @@ export default async function WebsitePage({ params }: Props) {
             <p className="x-body max-w-[22rem]">{t("galleryLead")}</p>
           </div>
           <div className="mt-8">
-            <TemplateGallery />
+            <TemplateGallery later={HERO_PICKS} />
           </div>
         </div>
       </section>

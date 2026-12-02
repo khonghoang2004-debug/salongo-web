@@ -39,7 +39,7 @@ export function DeskPanel({
             </Link>
           </div>
           <div className="flex items-end justify-center px-7 pt-2 lg:col-span-5 lg:pt-14">
-            <DevicePhone shot={s} alt={alt} crop className="h-[320px] w-[240px] sm:h-[380px] sm:w-[270px]" />
+            <DevicePhone shot={s} alt={alt} className="mb-8 w-[210px] sm:w-[240px] lg:mb-12" />
           </div>
         </div>
       </div>

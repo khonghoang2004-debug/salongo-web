@@ -10,6 +10,8 @@ import { getPlans } from "@/lib/plans";
 import { pageMetadata, pageUrl } from "@/lib/seo";
 import { siteConfig } from "@/lib/metadata";
 import { jsonLdString } from "@/lib/json-ld";
+import { HeroFx } from "@/components/landing/HeroFx";
+import { splitTitle } from "@/components/landing/SectionHead";
 
 type Props = { params: Promise<{ locale: string }> };
 const PATH = "/tai-app";
@@ -96,12 +98,15 @@ export default async function DownloadsPage({ params }: Props) {
   return (
     <PageShell>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }} />
-      <section className="bg-white pb-6 pt-10 sm:pt-14">
+      {/* Đỏ đô gọn: trang tải app chỉ cần tiêu đề, các nút tải nằm ngay bên dưới */}
+      <section className="relative isolate overflow-hidden bg-[#22000a] pb-12 pt-10 text-white sm:pt-14">
+        <HeroFx theme="burgundy" motif="downloads" corners={["right"]} strands={false} />
         <div className="x-wrap">
-          <h1 className="x-display text-ink max-sm:!text-[2.2rem]">{t("title")}</h1>
-          <p className="x-lead mt-4 max-w-[40rem]">{t("lead")}</p>
+          <h1 className="x-display x-hero-title text-white max-sm:!text-[2.4rem]">{splitTitle(t("title"))}</h1>
+          <p className="x-lead mt-4 max-w-[40rem] !text-white/70">{t("lead")}</p>
         </div>
       </section>
+      <div className="h-8 bg-white sm:h-12" aria-hidden />
 
       <section className="bg-white pb-14">
         <div className="x-wrap grid gap-5 lg:grid-cols-2">

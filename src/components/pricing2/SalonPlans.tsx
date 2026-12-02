@@ -36,11 +36,11 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
   });
 
   return (
-    <section id="salon" className="x-section scroll-mt-20 bg-[#0B0B0C] text-white" aria-labelledby="salon-title">
+    <section id="salon" className="relative isolate scroll-mt-20 overflow-hidden bg-[#0B0B0C] pb-14 pt-6 text-white lg:pb-20" aria-labelledby="salon-title">
       <div className="x-wrap">
-        <h2 id="salon-title" className="x-h2 max-w-[40rem] text-white">{t("title")}</h2>
-        <p className="x-lead mt-4 !text-white/70">{t("lead")}</p>
-        <div className="mt-7">
+        {/* Tiêu đề phần chỉ cho trình đọc màn hình: trang mở ra là thẻ gói */}
+        <h2 id="salon-title" className="sr-only">{t("title")}</h2>
+        <div>
           <PlanTable
             rows={rows}
             locale={locale}

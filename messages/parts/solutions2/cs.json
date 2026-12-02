@@ -1,7 +1,7 @@
 {
   "crumb": "Řešení podle typu salonu",
-  "h1": "Software pro nehtová studia, kadeřnictví a řasy",
-  "lead": "Každý salon funguje jinak. Tady je, co SalonGo dělá pro každý typ, i když si jen pronajímáte křeslo.",
+  "h1": "Každý salon je jiný,|SalonGo se přizpůsobí tomu vašemu.",
+  "lead": "Od rušného nehtového studia po pronájem jednoho křesla: takhle SalonGo pracuje pro každý typ.",
   "cta": "{days} dní zdarma",
   "features": "Funkce",
   "indexLabel": "Vyberte typ salonu",
@@ -128,5 +128,6 @@
     "lead": "Bez platební karty. Podpora česky i vietnamsky.",
     "cta": "Vyzkoušet zdarma",
     "link": "Ceník"
-  }
+  },
+  "eyebrow": "Řešení pro nehty, vlasy, řasy, kosmetiku"
 }

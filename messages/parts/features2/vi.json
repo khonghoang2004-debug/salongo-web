@@ -1,7 +1,7 @@
 {
   "crumb": "Tính năng",
-  "h1": "Tính năng SalonGo: đặt lịch, tính tiền, EET 2.0, tính lương",
-  "lead": "Đặt lịch, tính tiền có EET, thu chi, khách hàng và lương thợ trong một app. Dùng trên điện thoại, iPad và máy tính.",
+  "h1": "Mọi việc của tiệm,|chạy êm trong một app.",
+  "lead": "Đặt lịch, tính tiền có EET 2.0, thu chi, khách hàng và lương thợ. Bấm một mục để xem kỹ.",
   "cta": "Dùng thử {days} ngày miễn phí",
   "pricing": "Xem bảng giá",
   "indexLabel": "Trên trang này",
@@ -132,8 +132,9 @@
   },
   "closing": {
     "title": "Dùng thử {days} ngày, đủ mọi tính năng",
-    "lead": "Không cần thẻ. Các gói khác nhau ở số thợ, chi nhánh và email marketing.",
+    "lead": "Không cần thẻ.",
     "cta": "Dùng thử miễn phí",
     "link": "Xem bảng giá"
-  }
+  },
+  "eyebrow": "Tính năng SalonGo"
 }

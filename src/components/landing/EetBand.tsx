@@ -3,6 +3,7 @@ import { Link } from "@/i18n/navigation";
 import { Check } from "lucide-react";
 import { daysUntilEet } from "@/lib/eet";
 import { Receipt } from "./Receipt";
+import { Honeycomb } from "@/components/site/Decor";
 
 /** EET 2.0: khối mận đậm duy nhất giữa trang, hoá đơn in nhiệt là hình chính. */
 export async function EetBand() {
@@ -12,8 +13,9 @@ export async function EetBand() {
     <section className="x-section bg-white" aria-labelledby="eet-title">
       <div className="x-wrap">
         <div className="x-panel grid overflow-hidden bg-brand-800 text-white lg:grid-cols-12">
-          <div className="p-7 sm:p-10 lg:col-span-7 lg:p-14">
-            <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-[14px] tabular-nums text-white/85">
+          <div className="relative isolate p-7 sm:p-10 lg:col-span-7 lg:p-14">
+            <Honeycomb id="eet-hex" corner="tl" tone="gold" opacity={0.3} />
+            <p className="relative inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-[14px] tabular-nums text-white/85">
               <span className="size-1.5 rounded-full bg-[#9BD3B4]" aria-hidden />
               {days > 0 ? t("countdown", { n: days }) : t("live")}
             </p>

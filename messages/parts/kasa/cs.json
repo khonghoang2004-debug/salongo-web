@@ -8,8 +8,8 @@
   },
   "hero": {
     "pill": "Připraveno na EET 2.0 od 1. 1. 2027",
-    "title": "SalonGo Kasa",
-    "lead": "Pokladna pro nehtová studia, kterou koupíte jednou a máte napořád. Běží přímo v počítači salonu, prodává i bez internetu.",
+    "title": "SalonGo Kasa,|koupíte jednou, máte napořád.",
+    "lead": "Pokladna přímo v počítači salonu. Prodává i bez internetu.",
     "once": "jednorázově, bez měsíčních poplatků",
     "platforms": "Windows · macOS",
     "buy": "Koupit Kasu",
@@ -157,7 +157,7 @@
   "what": {
     "eyebrow": "Co je Kasa",
     "title": "Pokladna, která běží|v počítači salonu.",
-    "lead": "Kasa je pokladní software, který nainstalujete do počítače s Windows nebo do Macu na recepci. Dělá práci pokladního terminálu: účtuje, tiskne účtenky, odesílá EET a vede příjmy a výdaje.",
+    "lead": "Pokladní software pro počítač s Windows nebo Mac na recepci: účtuje, tiskne účtenky, odesílá EET a vede příjmy a výdaje.",
     "c1t": "Koupíte jednou, máte napořád",
     "c1d": "Zaplatíte {price} jednorázově za jeden počítač. Žádné měsíční poplatky, nic se neprodlužuje.",
     "c2t": "Běží ve vašem počítači",
@@ -195,7 +195,7 @@
   "guide": {
     "eyebrow": "Návod k instalaci",
     "title": "Instalace krok za krokem,|bez technických znalostí.",
-    "lead": "Projděte 5 kroků a asi za 10 minut můžete účtovat. Zaseknete se? Zavolejte SalonGo a projdeme to spolu po telefonu.",
+    "lead": "5 kroků, asi 10 minut. Zaseknete se? Zavolejte SalonGo a projdeme to spolu.",
     "note": "Ilustrační obrázky, skutečné obrazovky se mohou trochu lišit.",
     "s1t": "Stáhněte instalátor",
     "s1d": "Na stránce Stáhnout Kasu vyberte Windows, nebo Mac. Verze pro Mac funguje na všech Macích (Apple M1–M4 i Intel).",
@@ -230,7 +230,7 @@
   },
   "pricing": {
     "title": "Zaplatíte jednou,|žádné měsíční poplatky.",
-    "lead": "Jeden počítač pro jednu provozovnu. Aktivační kód obsahuje 1 IČO. Pracují-li u vás lidé na vlastní IČO, přidáte další IČO na stejný počítač – každé má vlastní doklady, EET a účetnictví.",
+    "lead": "Jeden kód pro jeden počítač, včetně 1 IČO. Pracují-li u vás lidé na vlastní IČO, přidáte je na stejný počítač.",
     "mainLabel": "Aktivační kód Kasa",
     "once": "Jednorázově, navždy",
     "m1": "1 počítač, 1 IČO",
@@ -239,7 +239,7 @@
     "m4": "Funguje i bez internetu",
     "extraLabel": "Další IČO na stejném počítači",
     "perIco": "/ IČO",
-    "extraText": "Pro pracovníky na vlastní IČO nebo nájemce místa v salonu. Každý se přihlašuje vlastním PINem, na účtence je název provozovny a jméno držitele IČO. Přidat lze kdykoli.",
+    "extraText": "Pro pracovníky nebo nájemce místa na vlastní IČO. Každý má svůj PIN, vlastní doklady a účetnictví.",
     "packsTitle": "Balíčky pro salony s více pracovníky",
     "packsLead": "Cena balíčku zahrnuje aktivační kód i další IČO. Čím více IČO, tím nižší cena za jedno.",
     "pack": "Salon s {count} IČO",

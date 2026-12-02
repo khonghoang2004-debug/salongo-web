@@ -1,6 +1,7 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ChevronRight } from "lucide-react";
+import { renewLink } from "@/lib/app-links";
 import { deskHeadline, getPlans, maxYearlyDiscount } from "@/lib/plans";
 
 const NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
@@ -30,18 +31,20 @@ export async function PriceBoard() {
     ...p.plans.map((pl) => ({
       key: pl.code,
       name: NAMES[pl.code],
-      line: [
+      // Mỗi giới hạn một dòng riêng cho dễ đọc (owner 2026-12-01)
+      lines: [
         pl.staff === null ? t("staffAll") : t("staff", { n: pl.staff }),
         pl.branches === null ? t("branchesAll") : t("branches", { n: pl.branches }),
         // Gói 2026-12: email marketing / tháng của cả gói (Basic không có → không ghi).
         ...(pl.marketing > 0 ? [t("mails", { n: num(pl.marketing) })] : []),
-      ].join(", "),
+      ],
+      href: `/bang-gia#plan-${pl.code.toLowerCase()}`,
       price: pl.monthly,
       list: pl.listMonthly,
       hot: pl.highlighted,
       unit: t("month"),
     })),
-    { key: "DESK", name: t("desk"), line: t("deskLine"), price: deskHeadline(p.desk), list: p.desk.yearlyOnly ? null : p.desk.listMonthly, hot: false, unit: p.desk.yearlyOnly ? t("year") : t("month") },
+    { key: "DESK", name: t("desk"), lines: [t("deskLine")], href: "/goi-ban", price: deskHeadline(p.desk), list: p.desk.yearlyOnly ? null : p.desk.listMonthly, hot: false, unit: p.desk.yearlyOnly ? t("year") : t("month") },
   ];
 
   return (
@@ -52,19 +55,26 @@ export async function PriceBoard() {
           <p className="x-lead mt-5 max-w-[28rem]">{t("lead")}</p>
           <p className="mt-6 text-[15px] text-ink/80">{t("trial")}</p>
           {discount !== null && <p className="mt-1 text-[15px] text-ink/80">{t("yearly", { discount: num(discount) })}</p>}
-          <Link href="/bang-gia" className="x-btn-dark mt-9">
-            {t("all")}
-            <ArrowRight className="size-4" aria-hidden />
-          </Link>
+          <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <a href={renewLink(locale)} className="x-btn-dark">
+              {t("renew")}
+              <ArrowRight className="size-4" aria-hidden />
+            </a>
+            <Link href="/bang-gia" className="x-btn-light">
+              {t("all")}
+            </Link>
+          </div>
         </div>
         <div className="lg:col-span-7">
           <ul className="x-panel bg-white px-6 py-2 ring-1 ring-black/[0.05] sm:px-9">
             {rows.map((r) => (
-              <li key={r.key} className="border-b border-line py-6 last:border-0">
+              <li key={r.key} className="border-b border-line last:border-0">
+                {/* Cả dòng bấm được: mở đúng gói trên trang Bảng giá (IČO riêng → trang Gói IČO riêng) */}
+                <Link href={r.href} className="group -mx-3 block rounded-xl px-3 py-5 transition-colors hover:bg-[#FAFAF9] sm:py-6">
                 <div className="flex items-baseline gap-3">
                   <span className={`size-3 shrink-0 translate-y-[-1px] self-center rounded-full ${SWATCH[r.key] ?? SWATCH.BASIC}`} aria-hidden />
                   <span className="text-[1.25rem] font-semibold tracking-[-0.02em] text-ink">{r.name}</span>
-                  {r.hot && <span className="metal-gold-fill rounded-full px-2.5 py-0.5 text-[12.5px] font-semibold text-[#1a1306]">{t("popular")}</span>}
+                  {r.hot && <span className="metal-gold-fill whitespace-nowrap rounded-full px-2.5 py-0.5 text-[12.5px] font-semibold text-[#1a1306]">{t("popular")}</span>}
                   <span className="mx-1 hidden flex-1 translate-y-[-4px] border-b-2 border-dotted border-ink/15 sm:block" aria-hidden />
                   <span className="ml-auto whitespace-nowrap text-right sm:ml-0">
                     {r.list !== null && r.list > r.price && <s className="mr-2 text-[15px] tabular-nums text-muted">{num(r.list)}</s>}
@@ -72,7 +82,13 @@ export async function PriceBoard() {
                     <span className="ml-1 text-[14px] text-muted">{r.unit}</span>
                   </span>
                 </div>
-                <p className="mt-1 pl-6 text-[14.5px] text-muted">{r.line}</p>
+                <div className="mt-1.5 flex items-end justify-between gap-3 pl-6">
+                  <ul className="space-y-0.5 text-[14.5px] leading-snug text-muted">
+                    {r.lines.map((l) => <li key={l}>{l}</li>)}
+                  </ul>
+                  <ChevronRight className="size-4 shrink-0 text-ink/30 transition-transform group-hover:translate-x-0.5 group-hover:text-ink/60" aria-hidden />
+                </div>
+                </Link>
               </li>
             ))}
           </ul>

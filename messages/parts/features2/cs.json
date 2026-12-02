@@ -1,7 +1,7 @@
 {
   "crumb": "Funkce",
-  "h1": "Funkce rezervačního systému a pokladny pro salon",
-  "lead": "Rezervace, pokladna s EET, příjmy a výdaje, klienti a mzdy v jedné aplikaci. V telefonu, na iPadu i v počítači.",
+  "h1": "Celý chod salonu|hladce v jedné aplikaci.",
+  "lead": "Rezervace, pokladna s EET 2.0, příjmy a výdaje, klienti a mzdy. Klepněte na položku a podívejte se blíž.",
   "cta": "{days} dní zdarma",
   "pricing": "Ceník",
   "indexLabel": "Na této stránce",
@@ -132,8 +132,9 @@
   },
   "closing": {
     "title": "{days} dní zdarma se všemi funkcemi",
-    "lead": "Bez platební karty. Tarify se liší počtem personálu, poboček a e-mailovým marketingem.",
+    "lead": "Bez platební karty.",
     "cta": "Vyzkoušet zdarma",
     "link": "Ceník"
-  }
+  },
+  "eyebrow": "Funkce SalonGo"
 }

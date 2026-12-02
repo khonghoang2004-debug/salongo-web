@@ -1,7 +1,7 @@
 {
   "hero": {
-    "title": "Ceník SalonGo: od {from} Kč měsíčně, EET 2.0 v ceně",
-    "lead": "Vybíráte podle počtu zaměstnanců na pobočku, počtu poboček a marketingových e-mailů za měsíc.",
+    "title": "Ceník SalonGo,|jasně u každého tarifu.",
+    "lead": "EET 2.0 je v každém tarifu. Vybíráte podle personálu, poboček a e-mailového marketingu.",
     "jump": "Rychlá volba",
     "salon": "Mám salon",
     "salonPrice": "od {from} Kč/měsíc",
@@ -27,7 +27,7 @@
     "popular": "Nejoblíbenější",
     "staff": "{n, plural, one {# zaměstnanec} few {# zaměstnanci} other {# zaměstnanců}} na pobočku",
     "staffAll": "Neomezeně zaměstnanců",
-    "branches": "{n, plural, one {# pobočka} few {# pobočky, jeden společný tarif} other {# poboček, jeden společný tarif}}",
+    "branches": "Max. {n, plural, one {# pobočka} few {# pobočky} other {# poboček}}",
     "branchesAll": "Neomezeně poboček",
     "fitBASIC": "Menší salon, začátky",
     "fitPRO": "Rostoucí salon, až 2 pobočky",

@@ -31,7 +31,7 @@ export function SectionHead({
 }) {
   return (
     <div className={className}>
-      {eyebrow && <p className={`x-eyebrow ${onDark ? "!text-[#f1c9d3]" : ""}`}>{eyebrow}</p>}
+      {eyebrow && <p className={`x-eyebrow ${onDark ? "!text-[#e8c766]" : ""}`}>{eyebrow}</p>}
       <Tag id={id} className={`${Tag === "h1" ? "x-display" : "x-h2"} ${eyebrow ? "mt-4" : ""} ${onDark ? "text-white" : "text-ink"}`}>
         {splitTitle(title, onDark)}
       </Tag>

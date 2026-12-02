@@ -68,7 +68,7 @@ export async function KasaPick() {
   const t = await getTranslations("kasa.pick");
   const col = (dark: boolean, tag: string, title: string, items: string[], cta?: React.ReactNode) => (
     <article className={`flex flex-col rounded-[24px] p-6 sm:p-8 ${dark ? "bg-plum text-white" : "bg-blush/60 text-ink"}`}>
-      <p className={`text-[13px] font-medium uppercase tracking-[0.12em] ${dark ? "text-[#f1c9d3]" : "text-brand-700"}`}>{tag}</p>
+      <p className={`text-[13px] font-medium uppercase tracking-[0.12em] ${dark ? "text-[#e8c766]" : "text-brand-700"}`}>{tag}</p>
       <h3 className="mt-3 text-[1.75rem] font-medium leading-tight tracking-[-0.02em] [font-family:var(--font-serif)]">{title}</h3>
       <ul className="mt-5 space-y-3">
         {items.map((s) => (
@@ -154,10 +154,10 @@ export async function KasaBuySteps() {
 function Win({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <div className="overflow-hidden rounded-[12px] bg-white shadow-[0_18px_40px_-24px_rgba(42,15,23,0.45)] ring-1 ring-black/[0.08]">
-      <div className="flex h-7 items-center gap-1.5 border-b border-black/[0.06] bg-[#FCFAFA] px-3">
-        <span className="size-2.5 rounded-full bg-[#E9E1E3]" />
-        <span className="size-2.5 rounded-full bg-[#E9E1E3]" />
-        <span className="size-2.5 rounded-full bg-[#E9E1E3]" />
+      <div className="flex h-7 items-center gap-1.5 border-b border-black/[0.06] bg-porcelain px-3">
+        <span className="size-2.5 rounded-full bg-[#E7E5E4]" />
+        <span className="size-2.5 rounded-full bg-[#E7E5E4]" />
+        <span className="size-2.5 rounded-full bg-[#E7E5E4]" />
         <span className="ml-2 truncate text-[11.5px] font-medium text-ink/50">{title}</span>
       </div>
       <div className="p-4 sm:p-5">{children}</div>
@@ -178,7 +178,7 @@ function Art({ step, m }: { step: number; m: (k: string) => string }) {
             [<WindowsIcon key="w" className="size-4" />, m("win"), ".exe"],
             [<AppleIcon key="a" className="size-4" />, m("mac"), ".dmg"],
           ].map(([icon, label, ext], i) => (
-            <li key={i} className={`flex items-center gap-3 rounded-[10px] border px-3 py-2.5 text-[13.5px] ${i === 0 ? "border-brand-700 bg-[#F8EEF1]" : "border-line"}`}>
+            <li key={i} className={`flex items-center gap-3 rounded-[10px] border px-3 py-2.5 text-[13.5px] ${i === 0 ? "border-brand-700 bg-porcelain" : "border-line"}`}>
               {icon}
               <span className="flex-1 font-medium text-ink">{label}</span>
               <span className="text-ink/45">{ext}</span>
@@ -203,7 +203,7 @@ function Art({ step, m }: { step: number; m: (k: string) => string }) {
             <KasaIcon className="size-11 text-lg" />
             <ArrowRight className="size-4 shrink-0 text-brand-700" />
             <span className="flex flex-col items-center gap-1">
-              <span className="grid size-11 place-items-center rounded-[10px] border-2 border-dashed border-brand-700/50 bg-[#F8EEF1] text-[10px] font-semibold text-brand-700">A</span>
+              <span className="grid size-11 place-items-center rounded-[10px] border-2 border-dashed border-brand-700/50 bg-porcelain text-[10px] font-semibold text-brand-700">A</span>
               <span className="text-[11px] text-ink/60">{m("apps")}</span>
             </span>
           </div>

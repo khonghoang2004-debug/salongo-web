@@ -16,11 +16,6 @@ export async function LandingHero() {
   const locale = await getLocale();
   return (
     <section className="relative overflow-hidden bg-white" aria-labelledby="hero-title">
-      {/* Quầng sáng hồng phấn rất nhẹ phía sau tiêu đề */}
-      <div
-        className="pointer-events-none absolute inset-x-0 top-0 h-[720px] bg-[radial-gradient(60%_55%_at_50%_0%,#F8E9ED_0%,rgba(255,255,255,0)_70%)]"
-        aria-hidden
-      />
       <div className="x-wrap relative pt-10 sm:pt-16 lg:pt-20">
         <div className="max-w-[46rem] lg:mx-auto lg:text-center">
           <Link

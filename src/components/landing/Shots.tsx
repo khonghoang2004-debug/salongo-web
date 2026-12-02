@@ -24,10 +24,10 @@ export function DeviceDesktop({
 }) {
   return (
     <figure className={`x-shot ${className}`}>
-      <div className="flex h-7 items-center gap-1.5 border-b border-black/[0.06] bg-[#FCFAFA] px-3" aria-hidden>
-        <span className="size-2.5 rounded-full bg-[#E9E1E3]" />
-        <span className="size-2.5 rounded-full bg-[#E9E1E3]" />
-        <span className="size-2.5 rounded-full bg-[#E9E1E3]" />
+      <div className="flex h-7 items-center gap-1.5 border-b border-black/[0.06] bg-porcelain px-3" aria-hidden>
+        <span className="size-2.5 rounded-full bg-[#E7E5E4]" />
+        <span className="size-2.5 rounded-full bg-[#E7E5E4]" />
+        <span className="size-2.5 rounded-full bg-[#E7E5E4]" />
       </div>
       <img
         src={src}

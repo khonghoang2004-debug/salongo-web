@@ -16,10 +16,6 @@ export default function NotFound() {
   return (
     <PageShell cta={false}>
       <section className="relative overflow-hidden bg-white py-16 sm:py-28">
-        <div
-          className="pointer-events-none absolute inset-x-0 top-0 h-[520px] bg-[radial-gradient(55%_60%_at_20%_0%,#F8E9ED_0%,rgba(255,255,255,0)_70%)]"
-          aria-hidden
-        />
         <div className="x-wrap relative">
           <p className="x-eyebrow tabular-nums">404</p>
           <h1 className="x-display mt-4 max-w-[40rem] text-ink">{t("title")}</h1>

@@ -30,7 +30,7 @@ export async function AboutView() {
               <li key={k} className="rounded-full bg-porcelain px-3 py-1.5 text-[14px] text-ink/80 ring-1 ring-black/[0.05]">{t(k)}</li>
             ))}
             <li>
-              <Link href="/goi-ban" className="inline-flex rounded-full bg-blush px-3 py-1.5 text-[14px] font-medium text-brand-800 ring-1 ring-brand-700/10 hover:bg-[#F3E2E7]">
+              <Link href="/goi-ban" className="inline-flex rounded-full bg-blush px-3 py-1.5 text-[14px] font-medium text-brand-800 ring-1 ring-brand-700/10 hover:bg-porcelain">
                 {t("for6")}
               </Link>
             </li>

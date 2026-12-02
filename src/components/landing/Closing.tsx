@@ -64,7 +64,7 @@ export async function FinalCta() {
       <div className="x-wrap">
         <div data-cta className="relative overflow-hidden rounded-[28px] bg-plum px-6 py-14 text-white sm:px-12 lg:px-16 lg:py-24">
           <div
-            className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_80%_at_50%_120%,rgba(241,201,211,0.22)_0%,rgba(42,15,23,0)_70%)]"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_80%_at_50%_120%,rgba(212,175,55,0.22)_0%,rgba(42,15,23,0)_70%)]"
             aria-hidden
           />
           <div className="relative lg:text-center">

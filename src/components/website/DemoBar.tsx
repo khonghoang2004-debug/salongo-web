@@ -31,7 +31,7 @@ export async function DemoBar({ name, type }: { name: string; type: string }) {
         </div>
         <ChooseTemplateButton
           template={name}
-          className="inline-flex min-h-11 shrink-0 items-center rounded-full bg-white px-4 text-sm font-semibold text-[#2A1219] transition-colors hover:bg-[#F7E3E9] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          className="inline-flex min-h-11 shrink-0 items-center rounded-full bg-white px-4 text-sm font-semibold text-[#2A1219] transition-colors hover:bg-porcelain focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         >
           {t("choose")}
         </ChooseTemplateButton>

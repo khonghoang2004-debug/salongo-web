@@ -31,7 +31,7 @@ export async function Products() {
               }`}
             >
               <div className="flex flex-1 flex-col p-6 sm:p-8">
-                <p className={`text-[13px] font-medium uppercase tracking-[0.12em] ${it.dark ? "text-[#f1c9d3]" : "text-brand-700"}`}>
+                <p className={`text-[13px] font-medium uppercase tracking-[0.12em] ${it.dark ? "text-[#e8c766]" : "text-brand-700"}`}>
                   {t(`${it.key}.tag`)}
                 </p>
                 <h3 className="mt-3 text-[1.85rem] font-medium leading-[1.12] tracking-[-0.02em] [font-family:var(--font-serif)]">

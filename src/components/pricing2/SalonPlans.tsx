@@ -36,10 +36,10 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
   });
 
   return (
-    <section id="salon" className="x-section scroll-mt-20 bg-porcelain" aria-labelledby="salon-title">
+    <section id="salon" className="x-section scroll-mt-20 bg-[#0B0B0C] text-white" aria-labelledby="salon-title">
       <div className="x-wrap">
-        <h2 id="salon-title" className="x-h2 max-w-[40rem] text-ink">{t("title")}</h2>
-        <p className="x-lead mt-4">{t("lead")}</p>
+        <h2 id="salon-title" className="x-h2 max-w-[40rem] text-white">{t("title")}</h2>
+        <p className="x-lead mt-4 !text-white/70">{t("lead")}</p>
         <div className="mt-7">
           <PlanTable
             rows={rows}
@@ -61,20 +61,20 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
           />
         </div>
 
-        <div className="mt-7 grid gap-4 lg:grid-cols-12">
-          <h3 className="text-[15px] font-semibold text-ink lg:col-span-3">{t("includedTitle")}</h3>
+        <div className="mt-10 grid gap-4 border-t border-white/10 pt-8 lg:grid-cols-12">
+          <h3 className="text-[15px] font-semibold text-white lg:col-span-3">{t("includedTitle")}</h3>
           <ul className="flex flex-wrap gap-x-6 gap-y-2.5 lg:col-span-9">
             {(t.raw("included") as string[]).map((f) => (
-              <li key={f} className="flex items-center gap-2 text-[15px] text-ink/80">
-                <Check className="size-4 shrink-0 text-brand-700" aria-hidden />
+              <li key={f} className="flex items-center gap-2 text-[15px] text-white/80">
+                <Check className="size-4 shrink-0 text-[#d4af37]" aria-hidden />
                 {f}
               </li>
             ))}
           </ul>
         </div>
-        <p className="mt-8 text-[14px] text-muted">
+        <p className="mt-8 text-[14px] text-white/55">
           {t("note")}{" "}
-          <Link href="/terms" className="underline decoration-ink/20 underline-offset-4 hover:text-ink">
+          <Link href="/terms" className="underline decoration-white/30 underline-offset-4 hover:text-white">
             {t("terms")}
           </Link>
         </p>

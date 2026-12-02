@@ -9,6 +9,15 @@ const NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Plati
  * Bảng giá kiểu bảng giá dịch vụ treo ở tiệm: tên gói, giới hạn, đường chấm, giá. Giá lấy từ app (GET /api/public/plans),
  * cập nhật trong khoảng 1 phút khi app đổi giá.
  */
+/** Chấm màu từng gói, cùng màu thẻ gói trong app và trên trang Bảng giá. */
+const SWATCH: Record<string, string> = {
+  BASIC: "bg-[linear-gradient(135deg,#1f2937,#9ca3af)]",
+  PRO: "bg-[linear-gradient(135deg,#3d0414,#b0284f)]",
+  PREMIUM: "metal-gold-fill ring-1 ring-black/40",
+  PLATINUM: "metal-platinum-fill ring-1 ring-[#2a0c4e]/50",
+  DESK: "bg-[linear-gradient(135deg,#0f3b3a,#0f766e)]",
+};
+
 export async function PriceBoard() {
   const t = await getTranslations("landing.pricing");
   const locale = await getLocale();
@@ -53,8 +62,9 @@ export async function PriceBoard() {
             {rows.map((r) => (
               <li key={r.key} className="border-b border-line py-6 last:border-0">
                 <div className="flex items-baseline gap-3">
+                  <span className={`size-3 shrink-0 translate-y-[-1px] self-center rounded-full ${SWATCH[r.key] ?? SWATCH.BASIC}`} aria-hidden />
                   <span className="text-[1.25rem] font-semibold tracking-[-0.02em] text-ink">{r.name}</span>
-                  {r.hot && <span className="rounded-full bg-blush px-2.5 py-0.5 text-[12.5px] font-medium text-brand-800">{t("popular")}</span>}
+                  {r.hot && <span className="metal-gold-fill rounded-full px-2.5 py-0.5 text-[12.5px] font-semibold text-[#1a1306]">{t("popular")}</span>}
                   <span className="mx-1 hidden flex-1 translate-y-[-4px] border-b-2 border-dotted border-ink/15 sm:block" aria-hidden />
                   <span className="ml-auto whitespace-nowrap text-right sm:ml-0">
                     {r.list !== null && r.list > r.price && <s className="mr-2 text-[15px] tabular-nums text-muted">{num(r.list)}</s>}
@@ -62,7 +72,7 @@ export async function PriceBoard() {
                     <span className="ml-1 text-[14px] text-muted">{r.unit}</span>
                   </span>
                 </div>
-                <p className="mt-1 text-[14.5px] text-muted">{r.line}</p>
+                <p className="mt-1 pl-6 text-[14.5px] text-muted">{r.line}</p>
               </li>
             ))}
           </ul>

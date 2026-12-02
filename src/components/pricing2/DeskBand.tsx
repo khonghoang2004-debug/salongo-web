@@ -25,7 +25,7 @@ export async function DeskBand({ desk }: { desk: DeskPlan }) {
   const mark = (on: boolean) =>
     on ? (
       <>
-        <Check className="mx-auto size-[18px] text-brand-700" strokeWidth={2.5} aria-hidden />
+        <Check className="mx-auto size-[18px] text-[#0f766e]" strokeWidth={2.5} aria-hidden />
         <span className="sr-only">{t("yes")}</span>
       </>
     ) : (
@@ -45,7 +45,7 @@ export async function DeskBand({ desk }: { desk: DeskPlan }) {
 
           <p className="mt-9 flex flex-wrap items-baseline gap-x-2">
             {desk.listMonthly !== null && <s className="text-[1.05rem] tabular-nums text-muted">{money(locale, desk.listMonthly)}</s>}
-            <span className="text-[3rem] font-semibold leading-none tracking-[-0.045em] text-brand-800 tabular-nums">{money(locale, deskHeadline(desk))}</span>
+            <span className="text-[3rem] font-semibold leading-none tracking-[-0.045em] text-[#0f766e] tabular-nums">{money(locale, deskHeadline(desk))}</span>
             <span className="text-[15px] text-muted">{desk.yearlyOnly ? t("perYear") : t("perMonth")}</span>
           </p>
           <p className="mt-2 text-[14.5px] tabular-nums text-muted">

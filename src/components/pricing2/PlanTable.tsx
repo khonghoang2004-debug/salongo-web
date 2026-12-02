@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { Check } from "lucide-react";
 import type { BillingCycle, PlanCode } from "@/lib/app-links";
 import { money, withTotal } from "./format";
 
@@ -38,17 +39,90 @@ export type PlanTableLabels = {
 };
 
 /**
- * Các gói salon dạng bảng giá treo ở tiệm: mỗi gói một dòng, phân cách bằng đường mảnh.
+ * Màu từng gói giống trang Gói trong app (plan-compare-table / subscription-pricing): dải màu như thẻ ngân hàng
+ * giữ tên + giá, thân thẻ trắng. Basic xám đá, Pro đỏ rượu, Premium đen + vàng gold, Platinum tím platinum ánh kim.
+ * Gói mới chưa có màu riêng dùng màu Basic.
+ */
+type Tier = { band: string; title: string; price: string; sub: string; frame: string; cta: string; badge: string; metal: boolean };
+const TIERS: Record<string, Tier> = {
+  BASIC: {
+    band: "bg-[linear-gradient(135deg,#1f2937_0%,#4b5563_55%,#9ca3af_100%)]",
+    title: "text-white",
+    price: "text-white",
+    sub: "text-white/75",
+    frame: "ring-1 ring-black/[0.06]",
+    cta: "x-btn bg-[#1f2937] text-white hover:bg-[#111827]",
+    badge: "bg-white text-ink",
+    metal: false,
+  },
+  PRO: {
+    band: "bg-[linear-gradient(135deg,#3d0414_0%,#800020_55%,#b0284f_100%)]",
+    title: "text-white",
+    price: "text-white",
+    sub: "text-white/75",
+    frame: "ring-1 ring-black/[0.06]",
+    cta: "x-btn-primary",
+    badge: "metal-gold-fill text-[#1a1306]",
+    metal: false,
+  },
+  PREMIUM: {
+    band: "bg-[linear-gradient(135deg,#050505_0%,#1a1a1a_55%,#2e2a24_100%)]",
+    title: "metal-gold-text",
+    price: "metal-gold-text",
+    sub: "text-[#e8dcb5]/80",
+    frame: "ring-[1.5px] ring-[#d4af37] shadow-[0_24px_48px_-30px_rgba(120,90,30,0.7)]",
+    cta: "x-btn metal-gold-fill metal-sheen text-[#1a1306] hover:brightness-105",
+    badge: "metal-gold-fill text-[#1a1306]",
+    metal: true,
+  },
+  PLATINUM: {
+    band: "bg-[linear-gradient(135deg,#0e0418_0%,#2a0c4e_50%,#4c1d95_100%)]",
+    title: "metal-platinum-text",
+    price: "metal-platinum-text",
+    sub: "text-[#ddd6fe]/80",
+    frame: "ring-[1.5px] ring-[#a78bfa] shadow-[0_24px_48px_-28px_rgba(76,29,149,0.75)]",
+    cta: "x-btn metal-platinum-fill metal-sheen text-[#1e0a3c] hover:brightness-105",
+    badge: "metal-platinum-fill text-[#1e0a3c]",
+    metal: true,
+  },
+};
+const tierOf = (code: string) => TIERS[code] ?? TIERS.BASIC;
+
+/** Vệt sáng lướt một lần khi thẻ kim loại hiện ra (không lặp; tắt khi máy bật giảm chuyển động, xem globals.css). */
+function useShineOnce<T extends HTMLElement>() {
+  const ref = useRef<T>(null);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || typeof IntersectionObserver === "undefined") return;
+    const io = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) {
+          if (!e.isIntersecting) continue;
+          e.target.querySelectorAll<HTMLElement>(".metal-sheen").forEach((x) => (x.dataset.shine = "on"));
+          io.unobserve(e.target);
+        }
+      },
+      { threshold: 0.45 },
+    );
+    el.querySelectorAll("[data-metal]").forEach((x) => io.observe(x));
+    return () => io.disconnect();
+  }, []);
+  return ref;
+}
+
+/**
+ * Các gói salon dạng thẻ, đặt trên nền tối của mục Bảng giá. Điện thoại: thẻ xếp dọc; máy tính bảng 2 cột; máy tính 4 cột.
  * Nút Theo tháng / Theo năm đổi giá hiển thị và đổi luôn kỳ hạn trên link Gia hạn.
  */
 export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[]; labels: PlanTableLabels; locale: string; signupHref: string }) {
   const [cycle, setCycle] = useState<BillingCycle>("month");
   const anyYearly = rows.some((r) => r.yearly !== null);
+  const listRef = useShineOnce<HTMLUListElement>();
 
   return (
     <div>
       {anyYearly && (
-        <div role="radiogroup" aria-label={labels.cycle} className="inline-flex rounded-full border border-line bg-white p-1">
+        <div role="radiogroup" aria-label={labels.cycle} className="inline-flex rounded-full border border-white/15 bg-white/[0.06] p-1">
           {(["month", "year"] as const).map((c) => (
             <button
               key={c}
@@ -56,72 +130,65 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
               role="radio"
               aria-checked={cycle === c}
               onClick={() => setCycle(c)}
-              className={`inline-flex min-h-11 items-center gap-2 rounded-full px-5 text-[15px] font-medium transition-colors motion-reduce:transition-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-700 ${
-                cycle === c ? "bg-ink text-white" : "text-ink/70 hover:text-ink"
+              className={`inline-flex min-h-11 items-center gap-2 rounded-full px-5 text-[15px] font-medium transition-colors motion-reduce:transition-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${
+                cycle === c ? "bg-white text-ink" : "text-white/75 hover:text-white"
               }`}
             >
               {c === "month" ? labels.month : labels.year}
               {c === "year" && labels.yearBadge && (
-                <span className={`rounded-full px-2 py-0.5 text-[12.5px] tabular-nums ${cycle === c ? "bg-white/15 text-white" : "bg-blush text-brand-800"}`}>
-                  {labels.yearBadge}
-                </span>
+                <span className="metal-gold-fill rounded-full px-2 py-0.5 text-[12.5px] font-semibold tabular-nums text-[#1a1306]">{labels.yearBadge}</span>
               )}
             </button>
           ))}
         </div>
       )}
 
-      <ul className="mt-8 border-t border-ink/80">
+      <ul ref={listRef} className={`mt-8 grid gap-4 sm:grid-cols-2 ${rows.length >= 4 ? "xl:grid-cols-4" : "lg:grid-cols-3"}`}>
         {rows.map((r) => {
+          const tier = tierOf(r.code);
           const yearOn = cycle === "year" && r.yearly !== null;
           const shown = yearOn ? r.yearly! / 12 : r.monthly;
           const effectiveCycle: BillingCycle = yearOn ? "year" : "month";
           return (
-            <li
-              key={r.code}
-              className="grid gap-x-8 gap-y-4 border-b border-line py-7 md:grid-cols-[minmax(0,1fr)_auto] lg:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)_minmax(0,1fr)_auto] lg:items-center lg:py-8 [&>*]:min-w-0"
-            >
-              <div className="md:col-start-1 md:row-start-1">
-                <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-                  <h3 className="text-[1.6rem] font-semibold tracking-[-0.025em] text-ink">{r.name}</h3>
-                  {r.highlighted && <span className="rounded-full bg-blush px-2.5 py-0.5 text-[13px] font-medium text-brand-800">{labels.popular}</span>}
+            <li key={r.code} data-tier={r.code.toLowerCase()} {...(tier.metal ? { "data-metal": "" } : {})} className={`flex min-w-0 flex-col overflow-hidden rounded-[20px] bg-white ${tier.frame}`}>
+              <div className={`relative px-6 pb-6 pt-6 ${tier.band} ${tier.metal ? "metal-sheen" : ""}`}>
+                <div className="flex items-start justify-between gap-3">
+                  <h3 className={`text-[1.55rem] font-semibold leading-tight tracking-[-0.02em] ${tier.title}`}>{r.name}</h3>
+                  {r.highlighted && <span className={`shrink-0 rounded-full px-2.5 py-1 text-[12.5px] font-semibold ${tier.badge}`}>{labels.popular}</span>}
                 </div>
-                <p className="mt-1 text-[15px] text-muted">{r.fit}</p>
-              </div>
-
-              <p className="text-[15px] leading-relaxed text-ink/80 md:col-start-1 md:row-start-2 lg:col-start-2 lg:row-start-1">
-                {r.staff}
-                <br />
-                {r.branches}
-                <br />
-                {r.marketing}
-              </p>
-
-              <div className="md:col-start-2 md:row-span-2 md:row-start-1 md:text-right lg:col-start-3 lg:row-span-1 lg:text-left" aria-live="polite">
-                <p className="flex flex-wrap items-baseline gap-x-2 md:justify-end lg:justify-start">
-                  {!yearOn && r.listMonthly !== null && <s className="text-[1.05rem] tabular-nums text-muted">{money(locale, r.listMonthly)}</s>}
-                  <span className="text-[2.4rem] font-semibold leading-none tracking-[-0.04em] text-ink tabular-nums">{money(locale, shown, yearOn ? 0 : 2)}</span>
-                  <span className="text-[14px] text-muted">{labels.perMonth}</span>
-                  {!yearOn && r.monthlyDiscountPct !== null && (
-                    <span className="rounded-full bg-blush px-2 py-0.5 text-[12.5px] tabular-nums text-brand-800">−{r.monthlyDiscountPct}%</span>
-                  )}
+                <p className={`mt-1 text-[14.5px] ${tier.sub}`}>{r.fit}</p>
+                <p className="mt-6 flex flex-wrap items-baseline gap-x-2" aria-live="polite">
+                  {!yearOn && r.listMonthly !== null && <s className={`text-[1.05rem] tabular-nums ${tier.sub}`}>{money(locale, r.listMonthly)}</s>}
+                  <span className={`text-[2.6rem] font-semibold leading-none tracking-[-0.04em] tabular-nums ${tier.price}`}>{money(locale, shown, yearOn ? 0 : 2)}</span>
+                  <span className={`text-[14px] ${tier.sub}`}>{labels.perMonth}</span>
                 </p>
-                <p className="mt-2 text-[14px] tabular-nums text-muted">
+                <p className={`mt-2 min-h-[1.25rem] text-[13.5px] tabular-nums ${tier.sub}`}>
                   {yearOn
                     ? withTotal(labels.billedYearly, money(locale, r.yearly!))
                     : r.yearly !== null
                       ? withTotal(labels.orYearly, money(locale, r.yearly))
                       : labels.monthOnly}
+                  {!yearOn && r.monthlyDiscountPct !== null && ` · −${r.monthlyDiscountPct}%`}
                 </p>
               </div>
 
-              <div className="flex flex-wrap items-center gap-x-6 gap-y-3 md:col-span-2 md:row-start-3 lg:col-span-1 lg:col-start-4 lg:row-start-1 lg:justify-end">
-                <a href={signupHref} aria-label={r.trialAria} className={`${r.highlighted ? "x-btn-primary" : "x-btn-light"} min-w-[9.5rem] flex-1 sm:flex-none`}>
-                  {labels.trial}
-                </a>
-                <a href={r.renewHref[effectiveCycle]} aria-label={r.renewAria} className="x-link min-h-11">
-                  {labels.renew}
-                </a>
+              <div className="flex flex-1 flex-col px-6 pb-6 pt-5">
+                <ul className="space-y-2.5 text-[15px] leading-snug text-ink/85">
+                  {[r.staff, r.branches, r.marketing].map((line) => (
+                    <li key={line} className="flex gap-2.5">
+                      <Check className="mt-0.5 size-4 shrink-0 text-ink/45" strokeWidth={2.5} aria-hidden />
+                      {line}
+                    </li>
+                  ))}
+                </ul>
+                <div className="mt-auto flex flex-col gap-2 pt-6">
+                  <a href={signupHref} aria-label={r.trialAria} className={`${tier.cta} w-full`}>
+                    {labels.trial}
+                  </a>
+                  <a href={r.renewHref[effectiveCycle]} aria-label={r.renewAria} className="inline-flex min-h-11 items-center justify-center text-[14.5px] font-medium text-ink/70 underline-offset-4 hover:text-ink hover:underline">
+                    {labels.renew}
+                  </a>
+                </div>
               </div>
             </li>
           );

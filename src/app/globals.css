@@ -910,3 +910,57 @@ button {
   .x-hero-phone { animation: x-rise 900ms 260ms cubic-bezier(.2,.7,.2,1) both; }
   @keyframes x-rise { from { opacity: 0; transform: translateY(28px); } to { opacity: 1; transform: none; } }
 }
+
+/* ---------- Kim loại (2026-12): vàng gold = Premium, tím platinum = Platinum; màu lấy đúng từ app (trang Gói) ----------
+   Chỉ là điểm nhấn: chữ ngắn cỡ lớn trên nền tối, viền 1–1.5px, huy hiệu, nút đặc biệt. Mỗi màn hình tối đa một màu kim loại.
+   Vệt sáng lướt (.metal-sheen) chạy đúng MỘT lần khi phần tử có data-shine="on" (đặt bằng IntersectionObserver), không lặp. */
+@layer components {
+  .metal-gold-fill {
+    background-image: linear-gradient(100deg, #8a6a2f 0%, #d4af37 35%, #f5e6a8 55%, #d4af37 75%, #b8912f 100%);
+  }
+  .metal-platinum-fill {
+    background-image: linear-gradient(100deg, #5b21b6 0%, #a78bfa 32%, #ede9fe 52%, #a78bfa 72%, #6d28d9 100%);
+  }
+  .metal-gold-text,
+  .metal-platinum-text {
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .metal-gold-text {
+    background-image: linear-gradient(100deg, #b8912f 0%, #d4af37 30%, #f5e6a8 52%, #d4af37 74%, #b8912f 100%);
+  }
+  .metal-platinum-text {
+    background-image: linear-gradient(100deg, #8b5cf6 0%, #c4b5fd 30%, #f5f3ff 52%, #c4b5fd 72%, #7c3aed 100%);
+  }
+  /* Vạch kim loại mảnh dùng làm đường kẻ */
+  .metal-gold-line {
+    background-image: linear-gradient(90deg, rgba(212, 175, 55, 0) 0%, #d4af37 30%, #f5e6a8 50%, #d4af37 70%, rgba(212, 175, 55, 0) 100%);
+  }
+  .metal-sheen {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .metal-sheen::after {
+    content: "";
+    position: absolute;
+    inset: -20% auto -20% -60%;
+    width: 45%;
+    pointer-events: none;
+    background: linear-gradient(100deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.38) 50%, rgba(255, 255, 255, 0) 100%);
+    transform: skewX(-18deg) translateX(0);
+    opacity: 0;
+  }
+  .metal-sheen[data-shine="on"]::after {
+    animation: metal-sheen 1.4s cubic-bezier(0.4, 0, 0.2, 1) 0.15s 1 both;
+  }
+}
+@keyframes metal-sheen {
+  0% { opacity: 0; transform: skewX(-18deg) translateX(0); }
+  15% { opacity: 1; }
+  100% { opacity: 0; transform: skewX(-18deg) translateX(420%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .metal-sheen[data-shine="on"]::after { animation: none; }
+}

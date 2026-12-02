@@ -31,7 +31,7 @@ export default async function DeskPlanPage({ params }: Props) {
   const tPages = await getTranslations("pages");
   const tName = await getTranslations("pricing2.desk");
   const { desk } = await getPlans();
-  const vs = videoSrc(DESK_VIDEO);
+  const vs = videoSrc(DESK_VIDEO, locale);
   const faq = FAQ.map((i) => ({ q: t(`faq.q${i}`), a: t(`faq.a${i}`) }));
 
   // JSON-LD: FAQPage (đúng các câu đang hiện) + video + Product/Offer khi app đang bán gói
@@ -53,7 +53,7 @@ export default async function DeskPlanPage({ params }: Props) {
         contentUrl: `${siteConfig.url}${vs.pc}`,
         uploadDate: "2026-11-19",
         duration: DESK_VIDEO.iso,
-        inLanguage: "vi",
+        inLanguage: locale,
       },
       ...(desk.live
         ? [

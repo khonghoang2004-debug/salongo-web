@@ -14,7 +14,7 @@ import { PriceBoard } from "@/components/landing/PriceBoard";
 import { FaqShort, FinalCta, LANDING_FAQ } from "@/components/landing/Closing";
 import { siteConfig } from "@/lib/metadata";
 import { getPlans, priceRange } from "@/lib/plans";
-import { CLIPS } from "@/lib/clips";
+import { clipsFor } from "@/lib/clips";
 import { CONTACT_EMAIL, CONTACT_FACEBOOK, CONTACT_PHONE } from "@/lib/contact";
 import { OPERATOR } from "@/lib/legal";
 
@@ -149,8 +149,8 @@ export default async function Home({ params }: Props) {
           acceptedAnswer: { "@type": "Answer", text: tFaq(`a${i}`) },
         })),
       },
-      // Đoạn phim ngắn đang hiện ở mục ClipSection (không tiếng → không ghi inLanguage; chú thích theo ngôn ngữ trang)
-      ...CLIPS.map((c) => ({
+      // Đoạn phim ngắn đang hiện ở mục ClipSection (không tiếng; chữ trong app theo ngôn ngữ trang, chú thích cũng vậy)
+      ...clipsFor(locale).map((c) => ({
         "@type": "VideoObject",
         "@id": `${pageUrl}/#clip-${c.id}`,
         name: `${siteConfig.name} – ${tVid(`items.${c.id}.title`)}`,

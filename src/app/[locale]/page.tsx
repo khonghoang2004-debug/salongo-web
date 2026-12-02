@@ -17,7 +17,7 @@ import { getPlans } from "@/lib/plans";
 import { kasaOffer, subscriptionOffers } from "@/lib/offers-ld";
 import { PLAN_NAMES } from "@/components/pricing2/SalonPlans";
 import { CLIPS } from "@/lib/clips";
-import { CONTACT_EMAIL, CONTACT_FACEBOOK, CONTACT_PHONE } from "@/lib/contact";
+import { CONTACT_EMAIL, CONTACT_FACEBOOK, CONTACT_INSTAGRAM, CONTACT_PHONE } from "@/lib/contact";
 import { OPERATOR } from "@/lib/legal";
 
 type Props = { params: Promise<{ locale: string }> };
@@ -85,8 +85,8 @@ export default async function Home({ params }: Props) {
         // IČO đủ để Google/AI nhận đúng thực thể; tên và địa chỉ người vận hành chỉ ở trang pháp lý
         identifier: { "@type": "PropertyValue", propertyID: "IČO", value: OPERATOR.ico },
         address: { "@type": "PostalAddress", addressCountry: "CZ" },
-        // Chỉ trang của doanh nghiệp; Instagram hiện là tài khoản cá nhân nên không đưa vào sameAs
-        sameAs: [CONTACT_FACEBOOK],
+        // Chỉ trang của doanh nghiệp (Facebook + Instagram @salongo.eu)
+        sameAs: [CONTACT_FACEBOOK, CONTACT_INSTAGRAM],
         areaServed: [
           { "@type": "Country", name: "Czech Republic" },
           { "@type": "Place", name: "Europe" },

@@ -1566,6 +1566,10 @@
         }
       },
       "resources": {
+        "blog": {
+          "title": "Blog",
+          "desc": "EET 2.0, Steuern, Salonführung"
+        },
         "faq": {
           "title": "Häufige Fragen",
           "desc": "Antworten auf die wichtigsten Fragen"
@@ -2675,5 +2679,24 @@
     "help": "Klappt etwas nicht oder haben Sie eine Frage? Schreiben Sie SalonGo, wir antworten auf Tschechisch, Vietnamesisch oder Englisch.",
     "contact": "Kontakt",
     "kasaMacNote": ".dmg · Mac mit Apple-Chip (M1–M4) und Intel"
+  },
+  "blog": {
+    "crumb": "Blog",
+    "title": "Ratgeber für Salons",
+    "lead": "Tschechische EET 2.0, Steuern und Salonführung.",
+    "metaTitle": "Blog für Salons: EET 2.0, Steuern, Salonführung",
+    "metaDesc": "Praxisartikel für Salonbetreiber in Tschechien: EET 2.0 ab 1.1.2027, DIS+-Zertifikate, EET OFF und Salonführung.",
+    "readMin": "{n} Min. Lesezeit",
+    "read": "Artikel lesen",
+    "published": "Veröffentlicht",
+    "updated": "Aktualisiert",
+    "toc": "In diesem Artikel",
+    "faq": "Häufige Fragen",
+    "related": "Ähnliche Artikel",
+    "all": "Alle Artikel",
+    "ctaTitle": "Kasse, die EET 2.0 selbst sendet",
+    "ctaEet": "EET 2.0 in SalonGo",
+    "alsoIn": "Auch verfügbar auf:",
+    "disclaimer": "Allgemeine Informationen, keine Steuer- oder Rechtsberatung. Regeln können sich ändern; offizielle Quelle: eet.gov.cz und die tschechische Finanzverwaltung. Fragen Sie Ihre Steuerberatung."
   }
 }

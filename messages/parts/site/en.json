@@ -103,6 +103,10 @@
       }
     },
     "resources": {
+      "blog": {
+        "title": "Blog",
+        "desc": "EET 2.0, taxes, running a salon"
+      },
       "faq": {
         "title": "FAQ",
         "desc": "Answers to common questions"

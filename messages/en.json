@@ -1566,6 +1566,10 @@
         }
       },
       "resources": {
+        "blog": {
+          "title": "Blog",
+          "desc": "EET 2.0, taxes, running a salon"
+        },
         "faq": {
           "title": "FAQ",
           "desc": "Answers to common questions"
@@ -2675,5 +2679,24 @@
     "help": "Stuck or have a question? Message SalonGo, we answer in Czech, Vietnamese or English.",
     "contact": "Contact",
     "kasaMacNote": ".dmg · Apple silicon (M1–M4) and Intel Macs"
+  },
+  "blog": {
+    "crumb": "Blog",
+    "title": "Guides for salon owners",
+    "lead": "Czech EET 2.0, taxes and running a salon.",
+    "metaTitle": "Blog for salon owners: EET 2.0, taxes, salon management",
+    "metaDesc": "Practical articles for salon owners in the Czech Republic: EET 2.0 from 1 Jan 2027, DIS+ certificates, EET OFF and salon management.",
+    "readMin": "{n} min read",
+    "read": "Read article",
+    "published": "Published",
+    "updated": "Updated",
+    "toc": "In this article",
+    "faq": "FAQ",
+    "related": "Related articles",
+    "all": "All articles",
+    "ctaTitle": "Checkout that sends EET 2.0 for you",
+    "ctaEet": "EET 2.0 in SalonGo",
+    "alsoIn": "Also available in:",
+    "disclaimer": "General information, not tax or legal advice. Rules may change; official source: eet.gov.cz and the Czech Financial Administration. Ask your accountant about your situation."
   }
 }

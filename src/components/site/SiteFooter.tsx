@@ -1,7 +1,8 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { ShieldCheck } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import { CONTACT_WHATSAPP, CONTACT_FACEBOOK } from "@/lib/contact";
+import { CONTACT_WHATSAPP, CONTACT_FACEBOOK, CONTACT_INSTAGRAM } from "@/lib/contact";
+import { isBlogLocale } from "@/lib/blog-locales";
 import { GoldRule, Honeycomb } from "./Decor";
 import { siteConfig } from "@/lib/metadata";
 import { LOGIN_URL, SIGNUP_URL, appLink, renewLink } from "@/lib/app-links";
@@ -47,6 +48,7 @@ export async function SiteFooter() {
     {
       title: t("footer.resources"),
       items: [
+        ...(isBlogLocale(locale) ? ([["/blog", m("resources.blog")]] as Item[]) : []),
         ["/giai-phap", t("footer.solutions")],
         ["/phan-mem-quan-ly-salon", t("footer.guide")],
         ["/faq", m("resources.faq")],
@@ -79,6 +81,7 @@ export async function SiteFooter() {
             <p className="mt-5 flex gap-5">
               <a href={CONTACT_WHATSAPP} target="_blank" rel="noopener noreferrer" className={link}>WhatsApp</a>
               <a href={CONTACT_FACEBOOK} target="_blank" rel="noopener noreferrer" className={link}>Facebook</a>
+              <a href={CONTACT_INSTAGRAM} target="_blank" rel="noopener noreferrer" className={link}>Instagram</a>
             </p>
           </div>
 

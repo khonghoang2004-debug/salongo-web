@@ -103,6 +103,10 @@
       }
     },
     "resources": {
+      "blog": {
+        "title": "Blog",
+        "desc": "EET 2.0, Steuern, Salonführung"
+      },
       "faq": {
         "title": "Häufige Fragen",
         "desc": "Antworten auf die wichtigsten Fragen"

@@ -103,6 +103,10 @@
       }
     },
     "resources": {
+      "blog": {
+        "title": "Blog",
+        "desc": "EET 2.0, daně a provoz salonu"
+      },
       "faq": {
         "title": "Časté dotazy",
         "desc": "Odpovědi na nejčastější otázky"

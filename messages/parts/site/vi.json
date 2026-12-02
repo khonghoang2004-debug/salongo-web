@@ -103,6 +103,10 @@
       }
     },
     "resources": {
+      "blog": {
+        "title": "Cẩm nang",
+        "desc": "EET 2.0, thuế, quản lý tiệm"
+      },
       "faq": {
         "title": "Hỏi đáp",
         "desc": "Câu trả lời cho câu hỏi hay gặp"

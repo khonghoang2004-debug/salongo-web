@@ -27,22 +27,25 @@ import {
   CircleHelp,
   Info,
   Mail,
+  Newspaper,
   type LucideIcon,
 } from "lucide-react";
 import { AppleIcon, WindowsIcon } from "@/components/site/BrandIcons";
 import { siteConfig } from "@/lib/metadata";
 import { DOWNLOAD_LINKS, LOGIN_URL, SIGNUP_URL, appLink, renewLink } from "@/lib/app-links";
+import { BLOG_LOCALES } from "@/lib/blog-locales";
 
 const LocaleSwitcher = dynamic(() => import("../LocaleSwitcher").then((m) => m.LocaleSwitcher), {
   ssr: false,
   loading: () => <div className="h-10 w-[60px] shrink-0 rounded-full border border-line xl:h-11 xl:w-[76px]" />,
 });
 
-type Item = { key: string; href: string; icon: LucideIcon };
+/** locales: chỉ hiện ở các ngôn ngữ này (vd blog chỉ có vi / cs) */
+type Item = { key: string; href: string; icon: LucideIcon; locales?: readonly string[] };
 type Group = { key: "product" | "solutions" | "studio" | "resources"; items: Item[]; feature: "product" | "studio" };
 
 /** Menu chính: 4 nhóm mở ra bảng chọn + một liên kết Bảng giá. Web Studio là một nhóm riêng, ngang hàng Sản phẩm. */
-const GROUPS: Group[] = [
+const ALL_GROUPS: Group[] = [
   {
     key: "product",
     feature: "product",
@@ -78,6 +81,7 @@ const GROUPS: Group[] = [
     key: "resources",
     feature: "product",
     items: [
+      { key: "blog", href: "/blog", icon: Newspaper, locales: BLOG_LOCALES },
       { key: "faq", href: "/faq", icon: CircleHelp },
       { key: "about", href: "/ve-salongo", icon: Info },
       { key: "contact", href: "/lien-he", icon: Mail },
@@ -112,6 +116,7 @@ export function SiteNav() {
   const t = useTranslations("site");
   const locale = useLocale();
   const pathname = usePathname();
+  const GROUPS = ALL_GROUPS.map((g) => ({ ...g, items: g.items.filter((i) => !i.locales || i.locales.includes(locale)) }));
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const [mounted, setMounted] = useState(false);

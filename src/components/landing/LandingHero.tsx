@@ -17,19 +17,20 @@ export async function LandingHero() {
   const nav = await getTranslations("site.nav");
   const locale = await getLocale();
   return (
-    <section className="relative isolate overflow-hidden bg-[#22000a] text-white" aria-labelledby="hero-title">
+    <section className="relative isolate overflow-hidden bg-[#22000a] text-white" aria-labelledby="hero-h1">
       <HeroFx />
       <div className="x-wrap relative pt-10 sm:pt-16 lg:pt-20">
         {/* Bố cục kiểu tạp chí: trái là nhãn + tiêu đề lớn, phải là một câu + nút. Điện thoại: xếp dọc, canh trái. */}
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end lg:gap-12">
           <div className="lg:col-span-7">
-            <p className="flex items-center gap-3 text-[12.5px] font-semibold uppercase tracking-[0.2em] text-[#e8c766]">
+            {/* SEO: H1 là dòng nhãn có từ khoá (phần mềm quản lý tiệm nail / salon); câu lớn chỉ là khẩu hiệu nên để <p> */}
+            <h1 id="hero-h1" className="flex items-center gap-3 text-[12.5px] font-semibold uppercase tracking-[0.2em] text-[#e8c766]">
               <GoldRule className="w-10 shrink-0" />
               {t("eyebrow")}
-            </p>
-            <h1 id="hero-title" className="x-display x-hero-title mt-6 text-white lg:!text-[clamp(3.6rem,1.8rem+3.6vw,5.6rem)]">
-              {splitTitle(t("title"))}
             </h1>
+            <p id="hero-title" className="x-display x-hero-title mt-6 text-white lg:!text-[clamp(3.6rem,1.8rem+3.6vw,5.6rem)]">
+              {splitTitle(t("title"))}
+            </p>
           </div>
           <div className="lg:col-span-5 lg:pb-3">
             <p className="max-w-[30rem] text-[1.0625rem] leading-relaxed text-white/75 sm:text-[1.125rem]">{t("lead")}</p>

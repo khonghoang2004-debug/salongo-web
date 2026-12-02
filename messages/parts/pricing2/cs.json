@@ -6,7 +6,7 @@
     "salon": "Mám salon",
     "salonPrice": "od {from} Kč/měsíc",
     "desk": "Pronajímám si křeslo, mám vlastní IČO",
-    "deskPrice": "{priceDesk} Kč/rok",
+    "deskPrice": "{priceDeskMonthly} Kč/měsíc · {priceDesk} Kč/rok",
     "staffHint": "Jste zaměstnanec salonu? Tarif nepotřebujete: majitel vás přidá jako zaměstnance.",
     "renewTitle": "Už SalonGo používáte?",
     "renewLead": "Tarif prodloužíte na webu. Po zaplacení se aplikace hned aktualizuje.",
@@ -81,7 +81,8 @@
     "rowThuchi": "Příjmy a výdaje",
     "rowCalendar": "Kalendář, online rezervace",
     "rowTeam": "Zaměstnanci, mzdy",
-    "rowMarketing": "E-mailový marketing"
+    "rowMarketing": "E-mailový marketing",
+    "yearOnly": "= {price} Kč/rok · platí se jen ročně"
   },
   "renew": {
     "title": "Jak prodloužit tarif SalonGo?",
@@ -118,18 +119,8 @@
     "q10": "Jsem zaměstnanec salonu. Potřebuji tarif?",
     "a10": "Ne. Majitel vás přidá jako zaměstnance do účtu salonu."
   },
-  "other": {
-    "eyebrow": "Další produkty",
-    "title": "Nechcete předplatné?|Máte ještě dvě možnosti.",
-    "kasaTag": "Jednorázově · Windows, macOS",
-    "kasaTitle": "SalonGo Kasa",
-    "kasaDesc": "Pokladní software v počítači salonu: účtování, účtenky, EET 2.0, příjmy a výdaje. Bez měsíčního poplatku.",
-    "kasaPrice": "{kasa} jednorázově za 1 počítač · další IČO {extra}",
-    "kasaCta": "Co je Kasa?",
-    "studioTag": "Jednorázově · Web Studio",
-    "studioTitle": "Web pro váš salon",
-    "studioDesc": "Vyberte si z {count} šablon a SalonGo za vás připraví texty, fotky i doménu.",
-    "studioPrice": "od {price} za web o {pages} stránkách",
-    "studioCta": "Prohlédnout šablony"
+  "kasa": {
+    "eyebrow": "SalonGo Kasa · pokladna na jednorázovou platbu",
+    "lead": "Pokladní program na počítači salonu: účtování, tisk účtenek, EET 2.0, příjmy a výdaje. Jeden kód na jeden počítač, včetně 1 IČO. Žádný měsíční poplatek."
   }
 }

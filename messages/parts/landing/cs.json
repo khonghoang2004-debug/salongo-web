@@ -11,7 +11,7 @@
     "chipToday": "Dnes",
     "chipBookings": "rezervací",
     "chipIncome": "Tržba dnes",
-    "eyebrow": "Software pro salony"
+    "eyebrow": "Rezervační systém a pokladna pro salony"
   },
   "platforms": {
     "label": "Jeden účet, funguje na",
@@ -92,8 +92,8 @@
     "receiptTitle": "Ukázková účtenka s kódem EET"
   },
   "pricing": {
-    "title": "Jasné ceny, platba měsíčně",
-    "lead": "Tarify se liší počtem personálu, poboček a e-mailovým marketingem.",
+    "title": "Jasné ceny, vše na jednom místě",
+    "lead": "Tarif Vlastní IČO pro pronájem místa, tarify pro salon podle počtu personálu a poboček, Kasa na jednorázovou platbu.",
     "month": "Kč/měsíc",
     "year": "Kč/rok",
     "staff": "{n} osob na pobočku",
@@ -107,7 +107,12 @@
     "yearly": "Při roční platbě ušetříte až {discount} %.",
     "all": "Celý ceník",
     "mails": "{n} marketingových e-mailů měsíčně",
-    "renew": "Prodloužit tarif"
+    "renew": "Prodloužit tarif",
+    "deskYear": "{price} Kč/rok, platí se ročně",
+    "kasa": "SalonGo Kasa",
+    "kasaUnit": "Kč jednorázově",
+    "kasaExtra": "+{price} Kč za každé další IČO",
+    "kasaPacks": "Balíčky 5, 10, 15 IČO od {price} Kč"
   },
   "website": {
     "title": "Potřebujete web pro salon?",

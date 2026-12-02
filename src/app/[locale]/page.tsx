@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { pageMetadata } from "@/lib/seo";
+import { pageMetadata, pageUrl as seoPageUrl } from "@/lib/seo";
 import { setRequestLocale } from "next-intl/server";
 import { getTranslations } from "next-intl/server";
 import { PageShell } from "@/components/PageShell";
@@ -13,7 +13,9 @@ import { EetBand } from "@/components/landing/EetBand";
 import { PriceBoard } from "@/components/landing/PriceBoard";
 import { FaqShort, FinalCta, LANDING_FAQ } from "@/components/landing/Closing";
 import { siteConfig } from "@/lib/metadata";
-import { getPlans, priceRange } from "@/lib/plans";
+import { getPlans } from "@/lib/plans";
+import { kasaOffer, subscriptionOffers } from "@/lib/offers-ld";
+import { PLAN_NAMES } from "@/components/pricing2/SalonPlans";
 import { clipsFor } from "@/lib/clips";
 import { CONTACT_EMAIL, CONTACT_FACEBOOK, CONTACT_PHONE } from "@/lib/contact";
 import { OPERATOR } from "@/lib/legal";
@@ -38,7 +40,10 @@ export default async function Home({ params }: Props) {
   const tVid = await getTranslations({ locale, namespace: "landing.videos" });
   const tFaq = await getTranslations({ locale, namespace: "homeFaq" });
   const org = `${base}/#organization`;
-  const prices = priceRange(await getPlans());
+  const tPricing = await getTranslations({ locale, namespace: "pricing2" });
+  const plans = await getPlans();
+  const kasaUrl = seoPageUrl(locale, "/kasa");
+  const kasaId = `${kasaUrl}#app`;
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -87,14 +92,8 @@ export default async function Home({ params }: Props) {
           { "@type": "Place", name: "Europe" },
         ],
         knowsLanguage: ["vi", "cs", "en", "de"],
-        // Dịch vụ làm website cho salon (chi tiết: JSON-LD Service trên trang /website)
-        makesOffer: {
-          "@type": "Offer",
-          price: 4999,
-          priceCurrency: "CZK",
-          url: `${pageUrl}/website`,
-          itemOffered: { "@id": `${pageUrl}/website#service` },
-        },
+        // Hai sản phẩm phần mềm (dịch vụ làm website có JSON-LD riêng trên trang /website, không trộn vào đây)
+        owns: [{ "@id": `${base}/#software` }, { "@id": kasaId }],
         contactPoint: {
           "@type": "ContactPoint",
           contactType: "customer support",
@@ -129,15 +128,20 @@ export default async function Home({ params }: Props) {
           "Reports and exports",
           "Multiple locations in one account",
         ],
-        // Giá các gói đang bán trong app (lib/plans: lấy từ app, dự phòng Basic 199 / Pro 499 / Premium 799 CZK/tháng)
-        offers: {
-          "@type": "AggregateOffer",
-          priceCurrency: "CZK",
-          lowPrice: prices.low,
-          highPrice: prices.high,
-          offerCount: prices.count,
-          url: `${pageUrl}/bang-gia`,
-        },
+        // Giá đúng như bảng giá (lấy từ app): gói salon theo tháng, gói IČO riêng theo năm
+        offers: subscriptionOffers(plans, `${pageUrl}/bang-gia`, { plan: (c) => PLAN_NAMES[c as keyof typeof PLAN_NAMES], desk: tPricing("desk.name") }),
+      },
+      // SalonGo Kasa: phần mềm thu ngân offline, mua một lần (cùng @id với JSON-LD trên trang /kasa)
+      {
+        "@type": "SoftwareApplication",
+        "@id": kasaId,
+        name: `${siteConfig.name} Kasa`,
+        url: kasaUrl,
+        applicationCategory: "BusinessApplication",
+        applicationSubCategory: "Point of sale software",
+        operatingSystem: "Windows, macOS",
+        publisher: { "@id": org },
+        offers: kasaOffer(kasaUrl),
       },
       // Câu hỏi ngắn ở trang chủ (đúng nội dung đang hiện ở mục HomeFaq)
       {

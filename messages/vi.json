@@ -1310,7 +1310,7 @@
       "chipToday": "Hôm nay",
       "chipBookings": "lịch hẹn",
       "chipIncome": "Thu hôm nay",
-      "eyebrow": "Phần mềm quản lý salon"
+      "eyebrow": "Phần mềm quản lý tiệm nail, salon ở Séc"
     },
     "platforms": {
       "label": "Một tài khoản, dùng trên",
@@ -1391,8 +1391,8 @@
       "receiptTitle": "Hoá đơn mẫu có mã EET"
     },
     "pricing": {
-      "title": "Giá rõ ràng, trả theo tháng",
-      "lead": "Các gói khác nhau ở số thợ, chi nhánh và email marketing.",
+      "title": "Giá rõ ràng, thấy hết một chỗ",
+      "lead": "Gói IČO riêng cho người thuê bàn, gói salon theo số thợ và chi nhánh, Kasa trả một lần.",
       "month": "Kč/tháng",
       "year": "Kč/năm",
       "staff": "{n} thợ mỗi chi nhánh",
@@ -1406,7 +1406,12 @@
       "yearly": "Trả theo năm rẻ hơn đến {discount}%.",
       "all": "Xem bảng giá đầy đủ",
       "mails": "{n} email marketing/tháng",
-      "renew": "Gia hạn gói"
+      "renew": "Gia hạn gói",
+      "deskYear": "{price} Kč/năm, trả theo năm",
+      "kasa": "SalonGo Kasa",
+      "kasaUnit": "Kč một lần",
+      "kasaExtra": "+{price} Kč mỗi IČO thêm",
+      "kasaPacks": "Gói 5, 10, 15 IČO từ {price} Kč"
     },
     "website": {
       "title": "Cần website cho tiệm?",
@@ -1765,7 +1770,7 @@
       "salon": "Tôi là chủ salon",
       "salonPrice": "từ {from} Kč/tháng",
       "desk": "Tôi thuê bàn, có IČO riêng",
-      "deskPrice": "{priceDesk} Kč/năm",
+      "deskPrice": "{priceDeskMonthly} Kč/tháng · {priceDesk} Kč/năm",
       "staffHint": "Bạn làm công cho salon? Bạn không cần mua gói: chủ salon thêm bạn làm nhân viên.",
       "renewTitle": "Đã dùng SalonGo?",
       "renewLead": "Gia hạn trên web. Thanh toán xong, app cập nhật ngay.",
@@ -1840,7 +1845,8 @@
       "rowThuchi": "Thu & Chi",
       "rowCalendar": "Lịch hẹn, đặt lịch online",
       "rowTeam": "Nhân viên, tính lương",
-      "rowMarketing": "Email marketing"
+      "rowMarketing": "Email marketing",
+      "yearOnly": "= {price} Kč/năm · chỉ bán theo năm"
     },
     "renew": {
       "title": "Gia hạn gói SalonGo thế nào?",
@@ -1877,19 +1883,9 @@
       "q10": "Tôi làm công cho salon. Tôi có cần mua gói không?",
       "a10": "Không. Chủ salon thêm bạn làm nhân viên trong app của salon."
     },
-    "other": {
-      "eyebrow": "Sản phẩm khác",
-      "title": "Không cần thuê bao?|Còn hai lựa chọn.",
-      "kasaTag": "Trả một lần · Windows, macOS",
-      "kasaTitle": "SalonGo Kasa",
-      "kasaDesc": "Phần mềm tính tiền cài trên máy tính của tiệm: tính tiền, in bill, EET 2.0, thu chi. Không có phí tháng.",
-      "kasaPrice": "{kasa} một lần cho 1 máy · thêm IČO {extra} / IČO",
-      "kasaCta": "Kasa là gì?",
-      "studioTag": "Trả một lần · Web Studio",
-      "studioTitle": "Website cho salon",
-      "studioDesc": "Chọn một trong {count} mẫu thiết kế, SalonGo làm xong nội dung, hình ảnh và tên miền cho bạn.",
-      "studioPrice": "từ {price} cho website {pages} trang",
-      "studioCta": "Xem mẫu website"
+    "kasa": {
+      "eyebrow": "SalonGo Kasa · máy tính tiền trả một lần",
+      "lead": "Phần mềm tính tiền cài trên máy tính của tiệm: tính tiền, in bill, EET 2.0, thu chi. Một mã cho một máy, đã gồm 1 IČO. Không phí tháng."
     }
   },
   "features2": {

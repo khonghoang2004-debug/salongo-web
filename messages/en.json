@@ -1310,7 +1310,7 @@
       "chipToday": "Today",
       "chipBookings": "bookings",
       "chipIncome": "Income today",
-      "eyebrow": "Salon management software"
+      "eyebrow": "Salon software: booking, POS, EET 2.0"
     },
     "platforms": {
       "label": "One account, works on",
@@ -1391,8 +1391,8 @@
       "receiptTitle": "Sample receipt with EET code"
     },
     "pricing": {
-      "title": "Clear prices, paid monthly",
-      "lead": "Plans differ in staff, locations and email marketing.",
+      "title": "Clear prices, all in one place",
+      "lead": "Own-IČO plan for desk renters, salon plans by staff and locations, Kasa paid once.",
       "month": "Kč/month",
       "year": "Kč/year",
       "staff": "{n} staff per location",
@@ -1406,7 +1406,12 @@
       "yearly": "Pay yearly and save up to {discount}%.",
       "all": "See full pricing",
       "mails": "{n} marketing e-mails a month",
-      "renew": "Renew your plan"
+      "renew": "Renew your plan",
+      "deskYear": "{price} Kč/year, paid yearly",
+      "kasa": "SalonGo Kasa",
+      "kasaUnit": "Kč one-time",
+      "kasaExtra": "+{price} Kč per extra IČO",
+      "kasaPacks": "5, 10, 15 IČO bundles from {price} Kč"
     },
     "website": {
       "title": "Need a website for your salon?",
@@ -1765,7 +1770,7 @@
       "salon": "I own a salon",
       "salonPrice": "from {from} CZK/month",
       "desk": "I rent a chair, with my own IČO",
-      "deskPrice": "{priceDesk} CZK/year",
+      "deskPrice": "{priceDeskMonthly} CZK/month · {priceDesk} CZK/year",
       "staffHint": "Employed by a salon? You don't need a plan: the owner adds you as staff.",
       "renewTitle": "Already on SalonGo?",
       "renewLead": "Renew on the web. Once you pay, the app updates right away.",
@@ -1840,7 +1845,8 @@
       "rowThuchi": "Income & expenses",
       "rowCalendar": "Calendar, online booking",
       "rowTeam": "Staff, payroll",
-      "rowMarketing": "Email marketing"
+      "rowMarketing": "Email marketing",
+      "yearOnly": "= {price} CZK/year · sold yearly only"
     },
     "renew": {
       "title": "How do I renew my SalonGo plan?",
@@ -1877,19 +1883,9 @@
       "q10": "I'm employed by a salon. Do I need a plan?",
       "a10": "No. The owner adds you as staff in the salon's account."
     },
-    "other": {
-      "eyebrow": "Other products",
-      "title": "No subscription?|Two more options.",
-      "kasaTag": "One-time · Windows, macOS",
-      "kasaTitle": "SalonGo Kasa",
-      "kasaDesc": "Checkout software installed on the salon's computer: payments, receipts, EET 2.0, income and expenses. No monthly fee.",
-      "kasaPrice": "{kasa} one-time per computer · extra IČO {extra} each",
-      "kasaCta": "What is Kasa?",
-      "studioTag": "One-time · Web Studio",
-      "studioTitle": "A website for your salon",
-      "studioDesc": "Pick one of {count} designs and SalonGo sets up the text, photos and domain for you.",
-      "studioPrice": "from {price} for a {pages}-page website",
-      "studioCta": "See website templates"
+    "kasa": {
+      "eyebrow": "SalonGo Kasa · one-time checkout software",
+      "lead": "Checkout software on the salon's computer: payments, receipt printing, EET 2.0, income and expenses. One code per computer, 1 IČO included. No monthly fee."
     }
   },
   "features2": {

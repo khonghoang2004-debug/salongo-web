@@ -6,7 +6,7 @@
     "salon": "Ich habe einen Salon",
     "salonPrice": "ab {from} CZK/Monat",
     "desk": "Ich miete einen Stuhl, mit eigener IČO",
-    "deskPrice": "{priceDesk} CZK/Jahr",
+    "deskPrice": "{priceDeskMonthly} CZK/Monat · {priceDesk} CZK/Jahr",
     "staffHint": "Im Salon angestellt? Sie brauchen keinen Tarif: Der Inhaber fügt Sie als Mitarbeiter hinzu.",
     "renewTitle": "Sie nutzen SalonGo schon?",
     "renewLead": "Verlängern Sie im Web. Nach der Zahlung ist die App sofort aktuell.",
@@ -81,7 +81,8 @@
     "rowThuchi": "Einnahmen und Ausgaben",
     "rowCalendar": "Kalender, Online-Buchung",
     "rowTeam": "Mitarbeiter, Lohnabrechnung",
-    "rowMarketing": "E-Mail-Marketing"
+    "rowMarketing": "E-Mail-Marketing",
+    "yearOnly": "= {price} CZK/Jahr · nur jährlich"
   },
   "renew": {
     "title": "Wie verlängere ich meinen Tarif?",
@@ -118,18 +119,8 @@
     "q10": "Ich bin im Salon angestellt. Brauche ich einen Tarif?",
     "a10": "Nein. Der Inhaber fügt Sie als Mitarbeiter im Konto des Salons hinzu."
   },
-  "other": {
-    "eyebrow": "Weitere Produkte",
-    "title": "Kein Abo gewünscht?|Zwei weitere Optionen.",
-    "kasaTag": "Einmalig · Windows, macOS",
-    "kasaTitle": "SalonGo Kasa",
-    "kasaDesc": "Kassensoftware auf dem Salon-Computer: kassieren, Belege, EET 2.0, Einnahmen und Ausgaben. Keine Monatsgebühr.",
-    "kasaPrice": "{kasa} einmalig pro Computer · weitere IČO je {extra}",
-    "kasaCta": "Was ist Kasa?",
-    "studioTag": "Einmalig · Web Studio",
-    "studioTitle": "Eine Website für Ihren Salon",
-    "studioDesc": "Wählen Sie eine von {count} Vorlagen, SalonGo richtet Texte, Fotos und Domain für Sie ein.",
-    "studioPrice": "ab {price} für eine Website mit {pages} Seiten",
-    "studioCta": "Vorlagen ansehen"
+  "kasa": {
+    "eyebrow": "SalonGo Kasa · Kassensoftware zum Einmalpreis",
+    "lead": "Kassensoftware auf dem Salon-Computer: Kassieren, Belegdruck, EET 2.0, Einnahmen und Ausgaben. Ein Code pro Computer, 1 IČO inklusive. Keine Monatsgebühr."
   }
 }

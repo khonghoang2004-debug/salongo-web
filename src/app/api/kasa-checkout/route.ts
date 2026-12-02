@@ -1,13 +1,14 @@
 import Stripe from "stripe";
 import { routing } from "@/i18n/routing";
-import { isEmail, isValidIco, normalizeIco } from "@/lib/kasa";
+import { KASA_PRICE_CZK, isEmail, isValidIco, normalizeIco } from "@/lib/kasa";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 /**
  * POST { ico, email, company?, locale } → { clientSecret } for Stripe Embedded Checkout of one SalonGo Kasa licence
- * (one-time payment, price = env STRIPE_KASA_PRICE_ID). metadata { product: "kasa", ico, email } on the session and
+ * (one-time payment: the product of env STRIPE_KASA_PRICE_ID, amount = KASA_PRICE_CZK, so a price change on the
+ * site needs no new Stripe price). metadata { product: "kasa", ico, email } on the session and
  * the PaymentIntent, so the licence tooling / webhook can issue the key. Without env → 503 not_configured and the
  * buy page shows "coming soon" (it already hides the card option then). No e-mails are sent from here.
  */
@@ -29,10 +30,13 @@ export async function POST(req: Request) {
   const stripe = new Stripe(key);
   try {
     const origin = new URL(req.url).origin;
+    // Same Stripe product as the configured price, at the price the site shows.
+    const configured = await stripe.prices.retrieve(price);
+    const product = typeof configured.product === "string" ? configured.product : configured.product.id;
     const session = await stripe.checkout.sessions.create({
       ui_mode: "embedded_page",
       mode: "payment",
-      line_items: [{ price, quantity: 1 }],
+      line_items: [{ price_data: { currency: "czk", unit_amount: KASA_PRICE_CZK * 100, product }, quantity: 1 }],
       customer_email: email,
       return_url: `${origin}/${locale}/kasa/cam-on?session_id={CHECKOUT_SESSION_ID}`,
       locale,

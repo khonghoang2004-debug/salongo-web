@@ -43,14 +43,17 @@ export async function DeskBand({ desk }: { desk: DeskPlan }) {
           <h2 id="desk-title" className="x-h2 text-ink">{t("title")}</h2>
           <p className="x-lead mt-5 max-w-[30rem]">{t("lead")}</p>
 
+          {/* Chỉ bán theo năm, nhưng giá in to theo tháng cho dễ so (owner 2026-12-02), giá năm ngay dưới */}
           <p className="mt-9 flex flex-wrap items-baseline gap-x-2">
-            {desk.listMonthly !== null && <s className="text-[1.05rem] tabular-nums text-muted">{money(locale, desk.listMonthly)}</s>}
-            <span className="text-[3rem] font-semibold leading-none tracking-[-0.045em] text-[#0f766e] tabular-nums">{money(locale, deskHeadline(desk))}</span>
-            <span className="text-[15px] text-muted">{desk.yearlyOnly ? t("perYear") : t("perMonth")}</span>
+            {!desk.yearlyOnly && desk.listMonthly !== null && <s className="text-[1.05rem] tabular-nums text-muted">{money(locale, desk.listMonthly)}</s>}
+            <span className="text-[3rem] font-semibold leading-none tracking-[-0.045em] text-[#0f766e] tabular-nums">
+              {desk.yearlyOnly ? money(locale, Math.round(deskHeadline(desk) / 12), 0) : money(locale, deskHeadline(desk))}
+            </span>
+            <span className="text-[15px] text-muted">{t("perMonth")}</span>
           </p>
           <p className="mt-2 text-[14.5px] tabular-nums text-muted">
             {desk.yearlyOnly
-              ? `${t("approxMonthly", { price: money(locale, Math.round(deskHeadline(desk) / 12)) })} · ${desk.live ? t("trial") : t("expected")}`
+              ? `${t("yearOnly", { price: money(locale, deskHeadline(desk)) })} · ${desk.live ? t("trial") : t("expected")}`
               : !desk.live
               ? t("expected")
               : desk.yearly !== null

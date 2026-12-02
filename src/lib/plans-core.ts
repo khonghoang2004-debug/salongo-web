@@ -231,7 +231,7 @@ export async function loadPlans(fetcher: PlansFetcher, state: PlansLoaderState, 
 // ---------------------------------------------------------------------------------------------
 // Số liệu trong văn bản (messages/*.json): {days}, {from}, {discount}, {priceBasic|Pro|Premium|Platinum},
 // {staffBasic|Pro|Premium|Platinum}, {branchesBasic|Pro|Premium|Platinum}, {mailsPro|Premium|Platinum} (email marketing
-// / tháng), {priceDesk} (gói IČO riêng: giá năm nếu chỉ bán theo năm), {premiumLimits} / {premiumLimitsCap} (giới hạn
+// / tháng), {priceDesk} (gói IČO riêng: giá năm nếu chỉ bán theo năm), {priceDeskMonthly} (giá đó chia 12), {premiumLimits} / {premiumLimitsCap} (giới hạn
 // gói Premium thành chữ). Đoạn "[[discount:…]]" chỉ hiện khi có giảm giá theo năm.
 
 const NUMBER_LOCALE: Record<string, string> = { vi: "vi-VN", cs: "cs-CZ", en: "en-GB", de: "de-DE" };
@@ -271,6 +271,8 @@ export function planTokens(p: SitePlans, locale: string): Record<string, string>
     premiumLimits: limitsPhrase(by("PREMIUM"), locale, num),
     premiumLimitsCap: capitalize(limitsPhrase(by("PREMIUM"), locale, num)),
     priceDesk: num(deskHeadline(p.desk)),
+    /** IČO riêng per month (yearly price / 12 when sold yearly only), for "from 75 Kč/month" wording. */
+    priceDeskMonthly: num(p.desk.yearlyOnly && p.desk.yearly !== null ? Math.round(p.desk.yearly / 12) : p.desk.monthly),
   };
 }
 
@@ -309,7 +311,7 @@ export function limitsPhrase(plan: SitePlan, locale: string, num: (n: number) =>
 }
 
 const TOKEN =
-  /\{(days|from|discount|priceBasic|pricePro|pricePremium|pricePlatinum|staffBasic|staffPro|staffPremium|staffPlatinum|branchesBasic|branchesPro|branchesPremium|branchesPlatinum|mailsPro|mailsPremium|mailsPlatinum|premiumLimits|premiumLimitsCap|priceDesk)\}/g;
+  /\{(days|from|discount|priceBasic|pricePro|pricePremium|pricePlatinum|staffBasic|staffPro|staffPremium|staffPlatinum|branchesBasic|branchesPro|branchesPremium|branchesPlatinum|mailsPro|mailsPremium|mailsPlatinum|premiumLimits|premiumLimitsCap|priceDesk|priceDeskMonthly)\}/g;
 const DISCOUNT_PART = /\[\[discount:([\s\S]*?)\]\]/g;
 
 export function fillPlanText(text: string, tokens: Record<string, string>): string {

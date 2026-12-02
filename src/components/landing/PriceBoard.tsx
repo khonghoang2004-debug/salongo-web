@@ -3,6 +3,7 @@ import { Link } from "@/i18n/navigation";
 import { ArrowRight, ChevronRight } from "lucide-react";
 import { renewLink } from "@/lib/app-links";
 import { deskHeadline, getPlans, maxYearlyDiscount } from "@/lib/plans";
+import { KASA_EXTRA_ICO_CZK, KASA_ICO_PACKS, KASA_PRICE_CZK } from "@/lib/kasa";
 
 const NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
 
@@ -17,6 +18,7 @@ const SWATCH: Record<string, string> = {
   PREMIUM: "metal-gold-fill ring-1 ring-black/40",
   PLATINUM: "metal-platinum-fill ring-1 ring-[#2a0c4e]/50",
   DESK: "bg-[linear-gradient(135deg,#0f3b3a,#0f766e)]",
+  KASA: "bg-[linear-gradient(135deg,#7a5a14,#d4af37)]",
 };
 
 export async function PriceBoard() {
@@ -27,7 +29,22 @@ export async function PriceBoard() {
   const num = (n: number) => new Intl.NumberFormat(tag, { maximumFractionDigits: 0 }).format(n);
   const discount = maxYearlyDiscount(p);
 
+  // Owner 2026-12-02: everything SalonGo sells on one board — IČO riêng first (sold yearly, shown per month with the
+  // yearly price under it), the salon plans, then Kasa (one-time, extra IČO and bundles). No website offer here.
+  const desk = p.desk;
+  const deskYearly = deskHeadline(desk);
+  const kasaFrom = Math.min(...KASA_ICO_PACKS.map((k) => KASA_PRICE_CZK + k.extra));
   const rows = [
+    {
+      key: "DESK",
+      name: t("desk"),
+      lines: desk.yearlyOnly ? [t("deskLine"), t("deskYear", { price: num(deskYearly) })] : [t("deskLine")],
+      href: "/goi-ban",
+      price: desk.yearlyOnly ? Math.round(deskYearly / 12) : deskYearly,
+      list: desk.yearlyOnly ? null : desk.listMonthly,
+      hot: false,
+      unit: t("month"),
+    },
     ...p.plans.map((pl) => ({
       key: pl.code,
       name: NAMES[pl.code],
@@ -44,7 +61,16 @@ export async function PriceBoard() {
       hot: pl.highlighted,
       unit: t("month"),
     })),
-    { key: "DESK", name: t("desk"), lines: [t("deskLine")], href: "/goi-ban", price: deskHeadline(p.desk), list: p.desk.yearlyOnly ? null : p.desk.listMonthly, hot: false, unit: p.desk.yearlyOnly ? t("year") : t("month") },
+    {
+      key: "KASA",
+      name: t("kasa"),
+      lines: [t("kasaExtra", { price: num(KASA_EXTRA_ICO_CZK) }), t("kasaPacks", { price: num(kasaFrom) })],
+      href: "/bang-gia#kasa",
+      price: KASA_PRICE_CZK,
+      list: null as number | null,
+      hot: false,
+      unit: t("kasaUnit"),
+    },
   ];
 
   return (

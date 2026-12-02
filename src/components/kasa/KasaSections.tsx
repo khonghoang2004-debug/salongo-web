@@ -172,7 +172,7 @@ export async function KasaCompare() {
  * bundles for shops with many self-employed nail technicians. No monthly fee, no EET fee; prices are final
  * (SalonGo is not a VAT payer).
  */
-export async function KasaPricing() {
+export async function KasaPricing({ id = "gia", eyebrow, lead, tone = "white" }: { id?: string; eyebrow?: string; lead?: string; tone?: "white" | "porcelain" } = {}) {
   const t = await getTranslations("kasa.pricing");
   const locale = await getLocale();
   const packs = KASA_ICO_PACKS.map((p) => ({
@@ -181,12 +181,12 @@ export async function KasaPricing() {
     perIco: kasaPrice(locale, Math.round(p.extra / (p.icos - 1) / 10) * 10),
   }));
   return (
-    <section id="gia" className="x-section scroll-mt-20 bg-white" aria-labelledby="kasa-pricing-title">
+    <section id={id} className={`x-section scroll-mt-20 ${tone === "porcelain" ? "bg-porcelain" : "bg-white"}`} aria-labelledby={`${id}-kasa-pricing-title`}>
       <div className="x-wrap max-w-[60rem]">
-        <SectionHead id="kasa-pricing-title" eyebrow={t("eyebrow")} title={t("title")} lead={t("lead")} className="max-w-[46rem]" />
+        <SectionHead id={`${id}-kasa-pricing-title`} eyebrow={eyebrow ?? t("eyebrow")} title={t("title")} lead={lead ?? t("lead")} className="max-w-[46rem]" />
 
         <div className="mt-8 grid gap-4 md:grid-cols-2">
-          <div className="flex flex-col rounded-[24px] bg-porcelain p-6 ring-1 ring-brand-700/15">
+          <div className={`flex flex-col rounded-[24px] p-6 ring-1 ring-brand-700/15 ${tone === "porcelain" ? "bg-white" : "bg-porcelain"}`}>
             <p className="text-[14px] font-semibold uppercase tracking-[0.06em] text-brand-800">{t("mainLabel")}</p>
             <p className="mt-2 text-[2.4rem] font-semibold leading-none tracking-[-0.03em] text-ink tabular-nums">{kasaPrice(locale)}</p>
             <p className="mt-1 text-[14px] text-muted">{t("once")}</p>

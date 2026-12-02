@@ -11,9 +11,9 @@ export async function PricingHero() {
   const t = await getTranslations("pricing2.hero");
   const locale = await getLocale();
   const jumps = [
-    { href: "#salon", label: t("salon"), price: t("salonPrice") },
     { href: "#goi-ban", label: t("desk"), price: t("deskPrice") },
-    { href: "#san-pham-khac", label: t("kasa"), price: t("kasaPrice", { kasa: kasaPrice(locale) }) },
+    { href: "#salon", label: t("salon"), price: t("salonPrice") },
+    { href: "#kasa", label: t("kasa"), price: t("kasaPrice", { kasa: kasaPrice(locale) }) },
   ];
   return (
     <section className="relative isolate overflow-hidden bg-[#0B0B0C] pb-2 pt-10 text-white lg:pt-16" aria-labelledby="pricing-title">

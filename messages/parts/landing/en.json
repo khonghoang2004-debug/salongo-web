@@ -92,8 +92,8 @@
     "receiptTitle": "Sample receipt with EET code"
   },
   "pricing": {
-    "title": "Clear prices, paid monthly",
-    "lead": "Plans differ in staff, locations and email marketing.",
+    "title": "Clear prices, all in one place",
+    "lead": "Own-IČO plan for desk renters, salon plans by staff and locations, Kasa paid once.",
     "month": "Kč/month",
     "year": "Kč/year",
     "staff": "{n} staff per location",
@@ -107,7 +107,12 @@
     "yearly": "Pay yearly and save up to {discount}%.",
     "all": "See full pricing",
     "mails": "{n} marketing e-mails a month",
-    "renew": "Renew your plan"
+    "renew": "Renew your plan",
+    "deskYear": "{price} Kč/year, paid yearly",
+    "kasa": "SalonGo Kasa",
+    "kasaUnit": "Kč one-time",
+    "kasaExtra": "+{price} Kč per extra IČO",
+    "kasaPacks": "5, 10, 15 IČO bundles from {price} Kč"
   },
   "website": {
     "title": "Need a website for your salon?",

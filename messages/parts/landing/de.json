@@ -92,8 +92,8 @@
     "receiptTitle": "Beispielbeleg mit EET-Code"
   },
   "pricing": {
-    "title": "Klare Preise, monatlich bezahlt",
-    "lead": "Die Tarife unterscheiden sich bei Mitarbeitern, Filialen und E-Mail-Marketing.",
+    "title": "Klare Preise, alles auf einen Blick",
+    "lead": "Tarif mit eigener IČO für Platzmieter, Salon-Tarife nach Mitarbeitern und Filialen, Kasa zum Einmalpreis.",
     "month": "Kč/Monat",
     "year": "Kč/Jahr",
     "staff": "{n} Mitarbeiter pro Filiale",
@@ -107,7 +107,12 @@
     "yearly": "Bei jährlicher Zahlung bis zu {discount} % sparen.",
     "all": "Alle Preise",
     "mails": "{n} Marketing-E-Mails im Monat",
-    "renew": "Tarif verlängern"
+    "renew": "Tarif verlängern",
+    "deskYear": "{price} Kč/Jahr, jährlich bezahlt",
+    "kasa": "SalonGo Kasa",
+    "kasaUnit": "Kč einmalig",
+    "kasaExtra": "+{price} Kč je weitere IČO",
+    "kasaPacks": "Pakete mit 5, 10, 15 IČO ab {price} Kč"
   },
   "website": {
     "title": "Brauchen Sie eine Website für Ihren Salon?",

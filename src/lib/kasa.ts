@@ -4,9 +4,10 @@
  * No appointments / online booking / phones: that is SalonGo (cloud subscription).
  *
  * Price: SalonGo (the seller) is not a VAT payer, and the site shows every price without a VAT caption
- * (see src/lib/website-offer.ts), so Kasa does the same: "5 999 Kč" is the final price.
+ * (see src/lib/website-offer.ts), so Kasa does the same: "4 999 Kč" is the final price (owner 2026-12-02: 5 999 → 4 999).
+ * Card checkout charges this number (api/kasa-checkout builds the line from it), so the page and Stripe always agree.
  */
-export const KASA_PRICE_CZK = 5999;
+export const KASA_PRICE_CZK = 4999;
 
 /**
  * Kasa 1.4 (owner 2026-12-01): one computer = one shop; the main code includes 1 IČO, each further IČO on the same
@@ -20,7 +21,7 @@ export const KASA_ICO_PACKS = [
   { icos: 15, extra: 7490 },
 ] as const;
 
-/** "5 999 Kč" (vi / cs) or "5 999 CZK" (en / de), as /website/thanh-toan formats prices. Non-breaking space. */
+/** "4 999 Kč" (vi / cs) or "4 999 CZK" (en / de), as /website/thanh-toan formats prices. Non-breaking space. */
 export function kasaPrice(locale: string, n = KASA_PRICE_CZK): string {
   const num = n.toLocaleString("cs-CZ").replace(/\s/g, " ");
   return locale === "en" || locale === "de" ? `${num} CZK` : `${num} Kč`;

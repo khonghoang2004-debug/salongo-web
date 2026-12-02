@@ -263,8 +263,8 @@
     "tagline": "Software pro salony vietnamských majitelů v Evropě."
   },
   "pages": {
-    "homeTitle": "Rezervační systém a pokladna s EET 2.0 pro salony",
-    "homeDesc": "Online rezervace, pokladna s EET 2.0, příjmy a výdaje a mzdy pro nehtová studia, kadeřnictví a kosmetiku. Česky i vietnamsky. Od {from} Kč, {days} dní zdarma.",
+    "homeTitle": "Rezervační systém s EET 2.0 pro salony v ČR a EU",
+    "homeDesc": "Online rezervace, pokladna s EET 2.0, příjmy a výdaje a mzdy pro nehtová studia, kadeřnictví a kosmetiku v Česku i EU. Česky i vietnamsky. Od {from} Kč, {days} dní zdarma.",
     "featuresTitle": "Funkce: online rezervace, objednávky, pokladna, mzdy",
     "featuresDesc": "Online rezervace, kalendář podle personálu, pokladna, klienti, e-mailový marketing, přehledy tržeb, mzdy a více poboček v jedné aplikaci pro salony.",
     "solutionsTitle": "Řešení pro nehtová studia a salony",
@@ -1310,7 +1310,7 @@
       "chipToday": "Dnes",
       "chipBookings": "rezervací",
       "chipIncome": "Tržba dnes",
-      "eyebrow": "Rezervační systém a pokladna pro salony"
+      "eyebrow": "Rezervační systém a pokladna pro salony v Česku a EU"
     },
     "platforms": {
       "label": "Jeden účet, funguje na",

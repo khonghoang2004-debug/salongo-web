@@ -263,8 +263,8 @@
     "tagline": "Salon software made for Vietnamese-run salons in Europe."
   },
   "pages": {
-    "homeTitle": "Salon software with booking, POS and Czech EET 2.0",
-    "homeDesc": "Online booking, checkout with Czech EET 2.0, income and expenses, and payroll for nail, hair, lash and beauty salons. From {from} CZK a month, {days}-day free trial.",
+    "homeTitle": "Salon software for Czechia and the EU, with EET 2.0",
+    "homeDesc": "Booking, checkout with Czech EET 2.0, expenses and payroll for nail, hair, lash and beauty salons in Czechia and the EU. From {from} CZK a month, {days}-day free trial.",
     "featuresTitle": "Salon booking app, appointments, checkout, payroll",
     "featuresDesc": "Online booking, staff calendar, checkout, clients, email marketing, revenue reports, payroll and multiple locations in one salon management app.",
     "solutionsTitle": "Solutions for nail and beauty salons",
@@ -1310,7 +1310,7 @@
       "chipToday": "Today",
       "chipBookings": "bookings",
       "chipIncome": "Income today",
-      "eyebrow": "Salon software: booking, POS, EET 2.0"
+      "eyebrow": "Salon software for Czechia and the EU"
     },
     "platforms": {
       "label": "One account, works on",

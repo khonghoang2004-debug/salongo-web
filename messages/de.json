@@ -263,8 +263,8 @@
     "tagline": "Salon-Software für Salons vietnamesischer Inhaber in Europa."
   },
   "pages": {
-    "homeTitle": "Salonsoftware: Terminbuchung, Kasse und EET 2.0",
-    "homeDesc": "Online-Termine, Kasse mit tschechischer EET 2.0, Einnahmen und Ausgaben sowie Lohn für Nagel-, Friseur- und Kosmetiksalons. Ab {from} CZK im Monat, {days} Tage gratis.",
+    "homeTitle": "Salonsoftware für Tschechien und die EU, mit EET 2.0",
+    "homeDesc": "Termine, Kasse mit EET 2.0, Ausgaben und Lohn für Nagel-, Friseur- und Kosmetiksalons in Tschechien und der EU. Ab {from} CZK im Monat, {days} Tage gratis.",
     "featuresTitle": "Termin-App, Online-Buchung, Kasse, Lohn",
     "featuresDesc": "Online-Terminbuchung, Kalender pro Mitarbeiter, Kasse, Kunden, E-Mail-Marketing, Umsatzberichte, Lohnabrechnung und mehrere Filialen in einer Salon-App.",
     "solutionsTitle": "Lösungen für Nagelstudios und Salons",
@@ -1310,7 +1310,7 @@
       "chipToday": "Heute",
       "chipBookings": "Termine",
       "chipIncome": "Einnahmen heute",
-      "eyebrow": "Salonsoftware: Termine, Kasse, EET 2.0"
+      "eyebrow": "Salonsoftware für Tschechien und die EU"
     },
     "platforms": {
       "label": "Ein Konto, läuft auf",

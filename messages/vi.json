@@ -263,8 +263,8 @@
     "tagline": "Phần mềm quản lý salon làm cho tiệm của người Việt ở châu Âu."
   },
   "pages": {
-    "homeTitle": "Phần mềm quản lý tiệm nail ở Séc, có EET 2.0",
-    "homeDesc": "App quản lý tiệm nail, salon tóc, mi, spa cho người Việt ở Séc: đặt lịch online, tính tiền, EET 2.0, thu chi, tính lương thợ. Từ {from} Kč/tháng, dùng thử {days} ngày.",
+    "homeTitle": "Phần mềm quản lý tiệm nail ở Séc và EU, có EET 2.0",
+    "homeDesc": "App quản lý tiệm nail, salon tóc, mi, spa cho người Việt ở Séc và EU: đặt lịch online, tính tiền, EET 2.0, thu chi, tính lương thợ. Từ {from} Kč/tháng, dùng thử {days} ngày.",
     "featuresTitle": "App đặt lịch, nhận lịch hẹn, tính tiền, tính lương thợ",
     "featuresDesc": "Một app tiếng Việt cho salon: khách đặt lịch online, nhận lịch hẹn theo thợ, tính tiền tại quầy, khách hàng, email marketing, báo cáo, tính lương thợ, đa chi nhánh.",
     "solutionsTitle": "Giải pháp quản lý tiệm nail, salon tóc",
@@ -1310,7 +1310,7 @@
       "chipToday": "Hôm nay",
       "chipBookings": "lịch hẹn",
       "chipIncome": "Thu hôm nay",
-      "eyebrow": "Phần mềm quản lý tiệm nail, salon ở Séc"
+      "eyebrow": "Phần mềm quản lý tiệm nail, salon ở Séc và EU"
     },
     "platforms": {
       "label": "Một tài khoản, dùng trên",

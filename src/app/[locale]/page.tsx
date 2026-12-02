@@ -129,7 +129,7 @@ export default async function Home({ params }: Props) {
           "Multiple locations in one account",
         ],
         // Giá đúng như bảng giá (lấy từ app): gói salon theo tháng, gói IČO riêng theo năm
-        offers: subscriptionOffers(plans, `${pageUrl}/bang-gia`, { plan: (c) => PLAN_NAMES[c as keyof typeof PLAN_NAMES], desk: tPricing("desk.name") }),
+        offers: subscriptionOffers(plans, seoPageUrl(locale, "/bang-gia"), { plan: (c) => PLAN_NAMES[c as keyof typeof PLAN_NAMES], desk: tPricing("desk.name") }),
       },
       // SalonGo Kasa: phần mềm thu ngân offline, mua một lần (cùng @id với JSON-LD trên trang /kasa)
       {

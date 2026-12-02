@@ -1,14 +1,27 @@
 import type { Metadata } from "next";
 import { routing } from "@/i18n/routing";
 import { siteConfig } from "@/lib/metadata";
+import { localizePath } from "@/i18n/pathnames";
 
 const OG_LOCALE = { en: "en_US", vi: "vi_VN", cs: "cs_CZ", de: "de_DE" } as const;
 
-/** URL tuyệt đối của một trang: /{locale}{path}; path "" = trang chủ */
-export const pageUrl = (locale: string, path = "") => `${siteConfig.url}/${locale}${path}`;
+/** URL tuyệt đối của một trang: /{locale}{đường dẫn theo ngôn ngữ}; path là đường dẫn nội bộ, "" = trang chủ */
+export const pageUrl = (locale: string, path = "") => `${siteConfig.url}/${locale}${localizePath(locale, path)}`;
 
 /**
- * Metadata chuẩn SEO cho mỗi trang: canonical, hreflang cho 4 ngôn ngữ (+ x-default = tiếng Việt),
+ * hreflang cho một trang (dùng chung cho <head> và sitemap): 4 ngôn ngữ, thêm "sk" → bản tiếng Séc (người Slovakia
+ * đọc được tiếng Séc, web chưa có tiếng Slovakia) và x-default → tiếng Anh (khách EU không nói vi / cs / de).
+ */
+export function hreflangs(path = ""): Record<string, string> {
+  return {
+    ...Object.fromEntries(routing.locales.map((l) => [l, pageUrl(l, path)])),
+    sk: pageUrl("cs", path),
+    "x-default": pageUrl("en", path),
+  };
+}
+
+/**
+ * Metadata chuẩn SEO cho mỗi trang: canonical, hreflang (xem hreflangs),
  * Open Graph / Twitter riêng từng trang (thay cho tiêu đề chung của layout).
  * title: chuỗi đầy đủ khi `absolute` (trang chủ), còn lại layout tự thêm " | SalonGo".
  */
@@ -33,10 +46,7 @@ export function pageMetadata({
     description,
     alternates: {
       canonical: url,
-      languages: {
-        ...Object.fromEntries(routing.locales.map((l) => [l, pageUrl(l, path)])),
-        "x-default": pageUrl(routing.defaultLocale, path),
-      },
+      languages: hreflangs(path),
     },
     openGraph: {
       type: "website",

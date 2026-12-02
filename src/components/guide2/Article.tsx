@@ -1,6 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import type { Shot } from "@/lib/media";
+import { useLocale } from "next-intl";
+import { localizeSrc, type Shot } from "@/lib/media";
 
 export type GuideSection = {
   id: string;
@@ -48,14 +49,15 @@ export function Toc({ label, sections }: { label: string; sections: GuideSection
 
 /** Ảnh trong bài: điện thoại dưới md, máy tính từ md, có chú thích. */
 function Figure({ shot, caption }: { shot: Shot; caption: string }) {
+  const locale = useLocale();
   return (
     <figure className="mb-2 mt-7">
       <div className="w-[62%] max-w-[260px] md:hidden">
-        <img src={shot.phone} alt={caption} width={shot.pw} height={shot.ph} loading="lazy" decoding="async" className="x-phone block h-auto w-full" />
+        <img src={localizeSrc(shot.phone, locale)} alt={caption} width={shot.pw} height={shot.ph} loading="lazy" decoding="async" className="x-phone block h-auto w-full" />
       </div>
       <div className="x-shot hidden md:block">
         <div className="aspect-[16/10] overflow-hidden">
-          <img src={shot.desktop} alt={caption} width={shot.dw} height={shot.dh} loading="lazy" decoding="async" className="block h-full w-full object-cover object-left-top" />
+          <img src={localizeSrc(shot.desktop, locale)} alt={caption} width={shot.dw} height={shot.dh} loading="lazy" decoding="async" className="block h-full w-full object-cover object-left-top" />
         </div>
       </div>
       <figcaption className="mt-4 text-[14px] leading-snug text-muted">{caption}</figcaption>

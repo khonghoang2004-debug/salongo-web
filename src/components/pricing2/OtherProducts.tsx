@@ -6,7 +6,7 @@ import { KASA_EXTRA_ICO_CZK, kasaPrice } from "@/lib/kasa";
 import { TEMPLATE_COUNT_LABEL } from "@/lib/website-offer";
 import { offerVars } from "@/components/website/WebsiteOfferParts";
 import { previewSrc } from "@/components/website/TemplatePreview";
-import { SHOTS } from "@/lib/media";
+import { SHOTS, localizeSrc } from "@/lib/media";
 
 /** Bảng giá: hai sản phẩm trả một lần (Kasa, Web Studio) để khách thấy đủ mọi thứ SalonGo bán, ngay trên trang giá. */
 export async function OtherProducts() {
@@ -49,7 +49,7 @@ export async function OtherProducts() {
                 </div>
               </div>
               <div className="mt-auto px-6 pb-6 sm:px-8 sm:pb-8" aria-hidden>
-                <img src={c.img} alt="" width={2880} height={1800} loading="lazy" decoding="async" className="block h-auto w-full rounded-[12px] ring-1 ring-black/[0.07]" />
+                <img src={localizeSrc(c.img, locale)} alt="" width={2880} height={1800} loading="lazy" decoding="async" className="block h-auto w-full rounded-[12px] ring-1 ring-black/[0.07]" />
               </div>
             </article>
           ))}

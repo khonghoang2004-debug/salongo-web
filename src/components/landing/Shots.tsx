@@ -1,4 +1,5 @@
-import { SHOTS, type Shot, type ShotId } from "@/lib/media";
+import { useLocale } from "next-intl";
+import { SHOTS, localizeSrc, type Shot, type ShotId } from "@/lib/media";
 
 /** Ảnh app máy tính trong khung cửa sổ mảnh (3 chấm), không dùng khung laptop. */
 export function DesktopShot({ id, ...rest }: { id: ShotId; alt: string; priority?: boolean; className?: string }) {
@@ -22,6 +23,7 @@ export function DeviceDesktop({
   priority?: boolean;
   className?: string;
 }) {
+  const locale = useLocale();
   return (
     <figure className={`x-shot ${className}`}>
       <div className="flex h-7 items-center gap-1.5 border-b border-black/[0.06] bg-porcelain px-3" aria-hidden>
@@ -30,7 +32,7 @@ export function DeviceDesktop({
         <span className="size-2.5 rounded-full bg-[#E7E5E4]" />
       </div>
       <img
-        src={src}
+        src={localizeSrc(src, locale)}
         alt={alt}
         width={width}
         height={height}
@@ -54,6 +56,7 @@ export function PhoneShot({ id, ...rest }: { id: ShotId; alt: string; priority?:
 
 /** Cùng khung máy, nhận thẳng một Shot (dùng ở trang Tính năng / Giải pháp / Gói Bàn). */
 export function DevicePhone({ shot: s, alt, priority = false, className = "", crop = false }: { shot: Shot; alt: string; priority?: boolean; className?: string; crop?: boolean }) {
+  const locale = useLocale();
   return (
     <figure className={`x-phone ${crop ? "x-phone-crop" : ""} ${className}`}>
       <div className="x-phone-body">
@@ -63,7 +66,7 @@ export function DevicePhone({ shot: s, alt, priority = false, className = "", cr
             <span className="x-phone-battery" />
           </div>
           <img
-            src={s.phone}
+            src={localizeSrc(s.phone, locale)}
             alt={alt}
             width={s.pw}
             height={s.ph}

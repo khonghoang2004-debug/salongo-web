@@ -8,10 +8,10 @@ import { DeskBand } from "@/components/pricing2/DeskBand";
 import { RenewPanel } from "@/components/pricing2/RenewPanel";
 import { FaqList } from "@/components/pricing2/FaqList";
 import { SIGNUP_URL, appLink } from "@/lib/app-links";
-import { deskHeadline, getPlans } from "@/lib/plans";
+import { getPlans } from "@/lib/plans";
+import { kasaOffer, subscriptionOffers } from "@/lib/offers-ld";
 import { pageMetadata, pageUrl } from "@/lib/seo";
 import { siteConfig } from "@/lib/metadata";
-import { KASA_PRICE_CZK } from "@/lib/kasa";
 import { jsonLdString } from "@/lib/json-ld";
 import { Link } from "@/i18n/navigation";
 import { ArrowRight } from "lucide-react";
@@ -38,15 +38,6 @@ export default async function PricingPage({ params }: Props) {
 
   // JSON-LD: FAQPage (đúng các câu đang hiện) + giá từng gói (đúng giá trên bảng, lấy từ app)
   const url = pageUrl(locale, PATH);
-  const offer = (name: string, price: number) => ({
-    "@type": "Offer",
-    name,
-    price,
-    priceCurrency: "CZK",
-    url,
-    availability: "https://schema.org/InStock",
-    priceSpecification: { "@type": "UnitPriceSpecification", price, priceCurrency: "CZK", unitCode: "MON", referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "MON" } },
-  });
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -62,9 +53,8 @@ export default async function PricingPage({ params }: Props) {
         description: tPages("pricingDesc"),
         brand: { "@type": "Brand", name: siteConfig.name },
         offers: [
-          ...data.plans.map((p) => offer(`${siteConfig.name} ${PLAN_NAMES[p.code]}`, p.monthly)),
-          ...(data.desk.live ? [offer(`${siteConfig.name} – ${t("desk.name")}`, deskHeadline(data.desk))] : []),
-          { "@type": "Offer", name: `${siteConfig.name} Kasa`, price: KASA_PRICE_CZK, priceCurrency: "CZK", url: pageUrl(locale, "/kasa"), availability: "https://schema.org/InStock" },
+          ...subscriptionOffers(data, url, { plan: (c) => PLAN_NAMES[c as keyof typeof PLAN_NAMES], desk: t("desk.name") }),
+          kasaOffer(pageUrl(locale, "/kasa")),
         ],
       },
     ],

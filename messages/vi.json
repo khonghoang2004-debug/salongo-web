@@ -1821,8 +1821,8 @@
       "marketingNone": "Không có email marketing",
       "icos": "Tiệm tối đa {n} IČO",
       "extraIco": "Cần thêm IČO? Mỗi IČO thêm chỉ <b>{price} Kč/tháng</b>.",
-      "tagPREMIUM": "Sang trọng",
-      "tagPLATINUM": "Đỉnh cao"
+      "tagPREMIUM": "Mở rộng",
+      "tagPLATINUM": "Chuỗi salon"
     },
     "desk": {
       "title": "Thợ thuê bàn có IČO riêng trả bao nhiêu?",

@@ -56,8 +56,8 @@
     "marketingNone": "Bez marketingových e-mailů",
     "icos": "Až {n} IČO v salonu",
     "extraIco": "Potřebujete víc IČO? Každé další IČO jen <b>{price} Kč/měsíc</b>.",
-    "tagPREMIUM": "Luxusní",
-    "tagPLATINUM": "Elitní"
+    "tagPREMIUM": "Rozšíření",
+    "tagPLATINUM": "Řetězce salonů"
   },
   "desk": {
     "title": "Kolik platí nájemce křesla s vlastním IČO?",

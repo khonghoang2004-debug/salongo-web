@@ -11,7 +11,6 @@ export async function PricingHero() {
   const t = await getTranslations("pricing2.hero");
   const locale = await getLocale();
   const jumps = [
-    { href: "#goi-ban", label: t("desk"), price: t("deskPrice") },
     { href: "#salon", label: t("salon"), price: t("salonPrice") },
     { href: "#kasa", label: t("kasa"), price: t("kasaPrice", { kasa: kasaPrice(locale) }) },
   ];
@@ -23,6 +22,7 @@ export async function PricingHero() {
         <h1 id="pricing-title" className="x-display x-hero-title max-w-[48rem] text-white lg:!text-[clamp(2.9rem,1rem+3vw,4.4rem)]">
           {splitTitle(t("title"))}
         </h1>
+        <p className="mt-4 max-w-[40rem] text-[1.0625rem] leading-relaxed text-white/75">{t("icoLead")}</p>
         <nav aria-label={t("jump")} className="mt-6">
           <ul className="flex flex-wrap gap-2">
             {jumps.map((j) => (

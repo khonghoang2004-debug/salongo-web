@@ -93,15 +93,6 @@
       "alt": "Trang Tất cả salon: doanh thu của từng chi nhánh trong SalonGo"
     }
   },
-  "desk": {
-    "nav": "Thuê bàn, IČO riêng",
-    "title": "Phần mềm tính tiền cho thợ thuê bàn có IČO",
-    "lead": "Gói IČO riêng chỉ có tính tiền, hoá đơn, thu chi và EET đứng tên bạn. Chủ tiệm không xem được doanh thu của bạn.",
-    "price": "{priceDesk} Kč/năm",
-    "note": "Không có lịch hẹn và tính lương. Cần thì đổi sang Basic bất cứ lúc nào.",
-    "cta": "Xem gói IČO riêng",
-    "alt": "Màn tính tiền của gói IČO riêng trên điện thoại"
-  },
   "faq": {
     "title": "Hỏi nhanh",
     "items": [
@@ -118,8 +109,8 @@
         "a": "Trang đặt lịch có tiếng Séc, Slovakia, Đức, Anh và Pháp. Bạn và thợ dùng app bằng tiếng Việt."
       },
       {
-        "q": "Thợ thuê bàn trong tiệm cần gói nào?",
-        "a": "Thợ tự kinh doanh dùng gói IČO riêng, {priceDesk} Kč/năm, với EET bằng chứng chỉ của mình. Thợ là nhân viên của tiệm thì không cần: chủ tiệm thêm thợ vào tài khoản của tiệm."
+        "q": "Thợ có IČO riêng trong tiệm cần gói nào?",
+        "a": "Không cần gói riêng: chủ tiệm thêm IČO của thợ vào gói salon (Basic 2 IČO, Pro 5, Premium 10, Platinum 20; thêm IČO 99 Kč/tháng). Thợ là nhân viên của tiệm thì chỉ cần thêm vào tài khoản của tiệm."
       }
     ]
   },

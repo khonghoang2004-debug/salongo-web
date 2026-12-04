@@ -1371,10 +1371,6 @@
         "online": {
           "title": "Khách tự đặt lịch",
           "desc": "Trang đặt lịch của tiệm trên điện thoại của khách."
-        },
-        "desk": {
-          "title": "Gói IČO riêng",
-          "desc": "Người thuê bàn tính tiền nhanh và xem thu chi của riêng mình."
         }
       },
       "eyebrow": "Xem thực tế"
@@ -1383,7 +1379,7 @@
       "title": "EET 2.0 bắt buộc từ 1.1.2027. Bạn không cần mua thêm máy.",
       "lead": "Bật EET một lần trong app. Sau đó mỗi lần tính tiền, hoá đơn tự gửi lên sở thuế và in kèm mã FIK.",
       "p1": "Tải chứng chỉ từ DIS+, nhập mật khẩu và mã chỗ bán: xong.",
-      "p2": "Có trong mọi gói, kể cả gói IČO riêng. Không tính thêm tiền.",
+      "p2": "Có trong mọi gói. Không tính thêm tiền.",
       "p3": "Cần giúp lấy chứng chỉ, đội hỗ trợ làm cùng bạn bằng tiếng Việt.",
       "countdown": "Còn {n} ngày",
       "live": "Đang áp dụng",
@@ -1392,26 +1388,24 @@
     },
     "pricing": {
       "title": "Giá rõ ràng, thấy hết một chỗ",
-      "lead": "Gói IČO riêng cho người thuê bàn, gói salon theo số thợ và chi nhánh, Kasa trả một lần.",
+      "lead": "Gói salon theo số thợ, chi nhánh và IČO (thêm IČO 99 Kč/tháng), Kasa trả một lần.",
       "month": "Kč/tháng",
       "year": "Kč/năm",
       "staff": "{n} thợ mỗi chi nhánh",
       "staffAll": "Không giới hạn thợ",
       "branches": "Tối đa {n} chi nhánh",
       "branchesAll": "Không giới hạn chi nhánh",
-      "desk": "IČO riêng",
-      "deskLine": "1 người, IČO riêng",
       "popular": "Chọn nhiều nhất",
       "trial": "Tiệm mới dùng thử {days} ngày, không cần thẻ.",
       "yearly": "Trả theo năm rẻ hơn đến {discount}%.",
       "all": "Xem bảng giá đầy đủ",
       "mails": "{n} email marketing/tháng",
       "renew": "Gia hạn gói",
-      "deskYear": "{price} Kč/năm, trả theo năm",
       "kasa": "SalonGo Kasa",
       "kasaUnit": "Kč một lần",
       "kasaTier": "Tối đa {count} IČO, 1 máy tính",
-      "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč"
+      "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
+      "icos": "Tiệm tối đa {n} IČO"
     },
     "website": {
       "title": "Cần website cho tiệm?",
@@ -1439,13 +1433,6 @@
         "price": "từ {from} Kč/tháng",
         "cta": "Xem các gói"
       },
-      "desk": {
-        "tag": "Thuê bao tháng · 1 người",
-        "title": "Gói IČO riêng",
-        "desc": "Cho thợ thuê bàn có IČO riêng: tính tiền, hoá đơn và EET bằng chứng chỉ của chính mình. Chủ tiệm không xem được doanh thu của bạn.",
-        "price": "{priceDesk} Kč/năm",
-        "cta": "Xem gói IČO riêng"
-      },
       "kasa": {
         "tag": "Trả một lần · Windows, macOS",
         "title": "SalonGo Kasa",
@@ -1465,7 +1452,6 @@
     "nav": {
       "features": "Tính năng",
       "pricing": "Bảng giá",
-      "desk": "Gói IČO riêng",
       "kasa": "Kasa",
       "website": "Làm website",
       "faq": "Hỏi đáp",
@@ -1511,10 +1497,6 @@
         "features": {
           "title": "Phần mềm quản lý salon",
           "desc": "Lịch hẹn, đặt lịch online, tính tiền, lương thợ"
-        },
-        "desk": {
-          "title": "Gói IČO riêng",
-          "desc": "Cho thợ thuê bàn: tính tiền và EET bằng IČO của bạn"
         },
         "kasa": {
           "title": "SalonGo Kasa",
@@ -1636,7 +1618,6 @@
       "for3": "Mi & mày",
       "for4": "Spa & thẩm mỹ",
       "for5": "Barber",
-      "for6": "Thợ thuê bàn (Gói IČO riêng)",
       "factsTitle": "Điều bạn có thể tin",
       "fact5": "App có 6 ngôn ngữ: Việt, Séc, Slovakia, Anh, Đức, Pháp.",
       "fact6": "Dùng trên trình duyệt (điện thoại, iPad), Mac và Windows.",
@@ -1671,7 +1652,7 @@
     "k4": "Trong SalonGo",
     "v4": "Tải chứng chỉ lên một lần. Mỗi lần tính tiền, hoá đơn tự gửi và in kèm mã FIK.",
     "k5": "Chi phí",
-    "v5": "Có trong mọi gói SalonGo, kể cả gói IČO riêng. Không tính thêm.",
+    "v5": "Có trong mọi gói SalonGo. Không tính thêm.",
     "stepsTitle": "Bật EET trong SalonGo",
     "s1t": "Lấy chứng chỉ trên DIS+",
     "s1d": "Đăng nhập cổng thuế DIS+, tạo chứng chỉ EET cho cơ sở của bạn và tải file về.",
@@ -1681,9 +1662,9 @@
     "s3d": "Mỗi hoá đơn được gửi lên sở thuế ngay khi tính tiền. Hoá đơn in ra có mã FIK.",
     "faqTitle": "Câu hỏi về EET 2.0",
     "q1": "SalonGo có tính thêm tiền cho EET không?",
-    "a1": "Không. EET có trong mọi gói: Basic, Pro, Premium, Platinum và gói IČO riêng.",
-    "q2": "Tôi thuê bàn trong salon và có IČO riêng thì gửi EET thế nào?",
-    "a2": "Dùng gói IČO riêng với chứng chỉ EET của chính bạn. Hoá đơn của bạn đứng tên bạn, chủ tiệm không xem được doanh thu của bạn.",
+    "a1": "Không. EET có trong mọi gói: Basic, Pro, Premium và Platinum.",
+    "q2": "Thợ trong tiệm có IČO riêng thì gửi EET thế nào?",
+    "a2": "Chủ tiệm thêm IČO của thợ vào gói salon (mỗi gói có sẵn nhiều IČO). Hoá đơn và EET đứng tên IČO của thợ.",
     "q3": "Tôi không tự lấy được chứng chỉ thì sao?",
     "a3": "Đội hỗ trợ SalonGo làm cùng bạn qua điện thoại hoặc WhatsApp, bằng tiếng Việt hoặc tiếng Séc.",
     "q4": "Có cần mua máy tính tiền hay máy in riêng không?",
@@ -1764,19 +1745,18 @@
   },
   "pricing2": {
     "hero": {
-      "title": "Bảng giá SalonGo,|rõ ràng từng gói.",
+      "title": "Bảng giá SalonGo,|một tiệm, nhiều IČO.",
       "lead": "Gói nào cũng có EET 2.0. Chọn theo số thợ, số chi nhánh và email marketing của tiệm.",
       "jump": "Chọn nhanh",
       "salon": "Tôi là chủ salon",
       "salonPrice": "từ {from} Kč/tháng",
-      "desk": "Tôi thuê bàn, có IČO riêng",
-      "deskPrice": "{priceDeskMonthly} Kč/tháng · {priceDesk} Kč/năm",
       "staffHint": "Bạn làm công cho salon? Bạn không cần mua gói: chủ salon thêm bạn làm nhân viên.",
       "renewTitle": "Đã dùng SalonGo?",
       "renewLead": "Gia hạn trên web. Thanh toán xong, app cập nhật ngay.",
       "renewCta": "Gia hạn gói",
       "kasa": "Tôi chỉ cần máy tính tiền",
-      "kasaPrice": "từ {kasa} một lần"
+      "kasaPrice": "từ {kasa} một lần",
+      "icoLead": "SalonGo giờ hỗ trợ nhiều IČO trong cùng một tiệm. Gói nào cũng có sẵn IČO, cần thêm thì mỗi IČO chỉ 99 Kč/tháng."
     },
     "plans": {
       "title": "Phần mềm quản lý salon giá bao nhiêu?",
@@ -1816,43 +1796,17 @@
       "terms": "Điều khoản sử dụng",
       "fitPLATINUM": "Chuỗi salon, tới 5 chi nhánh",
       "marketingPerMonth": "{n} email marketing/tháng",
-      "marketingNone": "Không có email marketing"
-    },
-    "desk": {
-      "title": "Thợ thuê bàn có IČO riêng trả bao nhiêu?",
-      "lead": "Gói IČO riêng: tính tiền, hoá đơn và EET bằng IČO của bạn. Chủ salon không xem được doanh thu của bạn.",
-      "name": "Gói IČO riêng",
-      "perMonth": "Kč/tháng",
-      "perYear": "Kč/năm",
-      "approxMonthly": "khoảng {price} Kč/tháng, trả một lần mỗi năm",
-      "orYearly": "hoặc {total} Kč/năm",
-      "trial": "Dùng thử 7 ngày",
-      "expected": "Giá dự kiến",
-      "soon": "Sắp ra mắt",
-      "soonNote": "Gói IČO riêng sắp mở bán. Để lại liên hệ, chúng tôi báo bạn.",
-      "notify": "Báo tôi khi mở bán",
-      "signup": "Tạo tài khoản IČO riêng",
-      "buy": "Mua / gia hạn gói IČO riêng",
-      "more": "Chi tiết gói IČO riêng",
-      "caption": "Gói IČO riêng so với gói salon",
-      "colFeature": "Tính năng",
-      "colSalon": "Gói salon",
-      "colDesk": "Gói IČO riêng",
-      "yes": "Có",
-      "no": "Không có",
-      "rowCheckout": "Tính tiền và hoá đơn",
-      "rowEet": "EET 2.0",
-      "rowThuchi": "Thu & Chi",
-      "rowCalendar": "Lịch hẹn, đặt lịch online",
-      "rowTeam": "Nhân viên, tính lương",
-      "rowMarketing": "Email marketing",
-      "yearOnly": "= {price} Kč/năm · chỉ bán theo năm"
+      "marketingNone": "Không có email marketing",
+      "icos": "Tiệm tối đa {n} IČO",
+      "extraIco": "Cần thêm IČO? Mỗi IČO thêm chỉ <b>{price} Kč/tháng</b>.",
+      "tagPREMIUM": "Mở rộng",
+      "tagPLATINUM": "Chuỗi salon"
     },
     "renew": {
       "title": "Gia hạn gói SalonGo thế nào?",
       "lead": "Trên web. Thanh toán xong, app cập nhật ngay.",
       "s1": "Bấm Gia hạn gói",
-      "s2": "Đăng nhập bằng tài khoản chủ salon hoặc tài khoản IČO riêng",
+      "s2": "Đăng nhập bằng tài khoản chủ salon",
       "s3": "Kiểm tra đúng chi nhánh, chọn gói và kỳ hạn",
       "s4": "Trả bằng thẻ hoặc chuyển khoản",
       "note": "App trên iPhone không bán gói. Hãy gia hạn trên trình duyệt hoặc app máy tính.",
@@ -1877,9 +1831,9 @@
       "q7": "Một chủ quản lý được nhiều chi nhánh không?",
       "a7": "Được. Một tài khoản chủ quản lý mọi chi nhánh. Chi nhánh là salon thêm bằng “Thêm salon”, có khách, dịch vụ và nhân viên riêng, và dùng chung 1 gói của bạn trong giới hạn của gói (Pro {branchesPro}, Premium {branchesPremium}, Platinum {branchesPlatinum} chi nhánh), không trả thêm.",
       "q8": "EET có tính thêm tiền không?",
-      "a8": "Không. EET 2.0 có trong mọi gói, kể cả gói IČO riêng.",
-      "q9": "Tôi thuê bàn trong salon và có IČO riêng. Chọn gói nào?",
-      "a9": "Gói IČO riêng, {priceDesk} Kč/năm: tính tiền, hoá đơn và EET bằng chứng chỉ của bạn, không có lịch hẹn. Cần lịch hẹn thì đổi sang Basic bất cứ lúc nào.",
+      "a8": "Không. EET 2.0 có trong mọi gói.",
+      "q9": "Thợ trong tiệm có IČO riêng thì chọn gói nào?",
+      "a9": "Không cần gói riêng. Chủ tiệm thêm IČO của thợ vào gói salon: Basic có 2 IČO, Pro 5, Premium 10, Platinum 20, cần thêm thì mỗi IČO 99 Kč/tháng.",
       "q10": "Tôi làm công cho salon. Tôi có cần mua gói không?",
       "a10": "Không. Chủ salon thêm bạn làm nhân viên trong app của salon."
     },
@@ -2013,11 +1967,6 @@
       "devices": {
         "title": "Điện thoại, iPad, Mac, Windows và trình duyệt",
         "text": "Một tài khoản trên mọi máy, dữ liệu luôn giống nhau. App có 6 ngôn ngữ: Việt, Séc, Slovakia, Anh, Đức, Pháp."
-      },
-      "desk": {
-        "title": "Gói IČO riêng cho thợ thuê bàn",
-        "text": "Có IČO riêng? Tính tiền, hoá đơn và EET đứng tên bạn, {priceDesk} Kč/năm.",
-        "link": "Xem gói IČO riêng"
       }
     },
     "closing": {
@@ -2096,7 +2045,7 @@
         "h": "EET 2.0 bắt buộc từ 1.1.2027: tiệm cần chuẩn bị gì?",
         "body": [
           "Từ 1.1.2027, ở Séc mỗi lần khách trả tiền mặt hoặc thẻ đều phải gửi lên sở thuế. Với SalonGo, bạn không cần mua máy tính tiền hay phần mềm riêng.",
-          "Tải chứng chỉ từ cổng DIS+, nhập mật khẩu và mã chỗ bán trong app. Từ đó mỗi hoá đơn tự gửi EET và in kèm mã FIK. EET có trong mọi gói, kể cả gói IČO riêng, không tính thêm tiền."
+          "Tải chứng chỉ từ cổng DIS+, nhập mật khẩu và mã chỗ bán trong app. Từ đó mỗi hoá đơn tự gửi EET và in kèm mã FIK. EET có trong mọi gói, không tính thêm tiền."
         ],
         "link": {
           "href": "/eet-2-0",
@@ -2153,7 +2102,7 @@
         "h": "Giá phần mềm quản lý salon",
         "body": [
           "Các gói khác nhau ở số thợ mỗi chi nhánh, số chi nhánh và email marketing mỗi tháng: Basic {priceBasic} CZK/tháng ({staffBasic} thợ, 1 chi nhánh, không có email marketing), Pro {pricePro} CZK/tháng ({staffPro} thợ mỗi chi nhánh, tối đa {branchesPro} chi nhánh, {mailsPro} email/tháng), Premium {pricePremium} CZK/tháng ({staffPremium} thợ mỗi chi nhánh, tối đa {branchesPremium} chi nhánh, {mailsPremium} email/tháng) và Platinum {pricePlatinum} CZK/tháng ({staffPlatinum} thợ mỗi chi nhánh, tối đa {branchesPlatinum} chi nhánh, {mailsPlatinum} email/tháng). Mọi chi nhánh dùng chung 1 gói.[[discount: Trả theo năm giảm {discount}%.]] Salon mới được dùng thử miễn phí {days} ngày, không cần thẻ.",
-          "Thợ thuê bàn dùng gói IČO riêng, {priceDesk} Kč/năm. Mua và gia hạn gói trên trình duyệt; app trên iPhone không bán gói."
+          "Thợ có IČO riêng được thêm vào gói salon của tiệm (mỗi gói có sẵn nhiều IČO, thêm IČO 99 Kč/tháng). Mua và gia hạn gói trên trình duyệt; app trên iPhone không bán gói."
         ],
         "link": {
           "href": "/bang-gia",
@@ -2304,15 +2253,6 @@
         "alt": "Trang Tất cả salon: doanh thu của từng chi nhánh trong SalonGo"
       }
     },
-    "desk": {
-      "nav": "Thuê bàn, IČO riêng",
-      "title": "Phần mềm tính tiền cho thợ thuê bàn có IČO",
-      "lead": "Gói IČO riêng chỉ có tính tiền, hoá đơn, thu chi và EET đứng tên bạn. Chủ tiệm không xem được doanh thu của bạn.",
-      "price": "{priceDesk} Kč/năm",
-      "note": "Không có lịch hẹn và tính lương. Cần thì đổi sang Basic bất cứ lúc nào.",
-      "cta": "Xem gói IČO riêng",
-      "alt": "Màn tính tiền của gói IČO riêng trên điện thoại"
-    },
     "faq": {
       "title": "Hỏi nhanh",
       "items": [
@@ -2329,8 +2269,8 @@
           "a": "Trang đặt lịch có tiếng Séc, Slovakia, Đức, Anh và Pháp. Bạn và thợ dùng app bằng tiếng Việt."
         },
         {
-          "q": "Thợ thuê bàn trong tiệm cần gói nào?",
-          "a": "Thợ tự kinh doanh dùng gói IČO riêng, {priceDesk} Kč/năm, với EET bằng chứng chỉ của mình. Thợ là nhân viên của tiệm thì không cần: chủ tiệm thêm thợ vào tài khoản của tiệm."
+          "q": "Thợ có IČO riêng trong tiệm cần gói nào?",
+          "a": "Không cần gói riêng: chủ tiệm thêm IČO của thợ vào gói salon (Basic 2 IČO, Pro 5, Premium 10, Platinum 20; thêm IČO 99 Kč/tháng). Thợ là nhân viên của tiệm thì chỉ cần thêm vào tài khoản của tiệm."
         }
       ]
     },

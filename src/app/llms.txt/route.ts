@@ -1,5 +1,5 @@
 import { KASA_MAX_ICOS, KASA_TIERS } from "@/lib/kasa";
-import { getPlans, priceRange, type DeskPlan, type SitePlan } from "@/lib/plans";
+import { getPlans, PLAN_EXTRA_ICO_CZK, priceRange, type SitePlan } from "@/lib/plans";
 
 const SITE = "https://www.salongo.eu";
 
@@ -35,7 +35,6 @@ const SECTIONS = [
   ["/phan-mem-quan-ly-salon", "Salon software guide"],
   ["/giai-phap", "Solutions by salon type"],
   ["/bang-gia", "Pricing"],
-  ["/goi-ban", "Chair / desk renter plan"],
   ["/kasa", "SalonGo Kasa: one-time-purchase desktop POS"],
   ["/eet-2-0", "Czech EET 2.0 for salons: what to do by 1 Jan 2027"],
   ["/faq", "FAQ"],
@@ -76,14 +75,11 @@ const limits = (p: SitePlan) => {
   const staff = p.staff === null ? "unlimited staff" : `up to ${p.staff} staff per location`;
   const branches = p.branches === null ? "unlimited locations" : p.branches === 1 ? "1 location" : `up to ${p.branches} locations`;
   const mails = p.marketing > 0 ? `${p.marketing} marketing e-mails a month (shared by all locations)` : "no marketing e-mails";
-  return `${staff}, ${branches} on one shared plan, ${mails}`;
+  return `up to ${p.icos} IČO per salon, ${staff}, ${branches} on one shared plan, ${mails}`;
 };
 
 const NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
 
-// Gói Bàn (DESK): cho người thuê bàn / ghế có IČO riêng; "planned" khi app chưa bán
-const desk = (p: DeskPlan) =>
-  `- Chair / desk renter plan ("Bàn", code DESK) ${p.monthly}${p.yearly ? `; yearly ${p.yearly} CZK` : ""}${p.live ? "" : " (planned, not on sale yet)"}: for people who rent a chair or desk in a salon and work on their own IČO. Only checkout, receipts, revenue and Czech EET 2.0 with their own certificate; no appointments, staff or payroll. 1-month free trial for a new desk account. The salon owner cannot see the renter's revenue. Details: https://www.salongo.eu/en/goi-ban`;
 
 export async function GET() {
   const plans = await getPlans();
@@ -97,7 +93,7 @@ export async function GET() {
     "## Pricing (CZK per month, live from the app)",
     ...lines,
     `- ${discount ? `Paying yearly saves up to ${discount}%. ` : ""}New salons get a ${plans.trialDays}-day free trial, no card needed. Plans are renewed in the app (Plan screen).`,
-    desk(plans.desk),
+    `- One salon can hold several IČO (e.g. self-employed nail technicians with their own IČO): each plan includes a number of IČO (see above); each extra IČO is ${PLAN_EXTRA_ICO_CZK} CZK per month.`,
     `- SalonGo Kasa, one-time per computer (not a subscription), priced by the most IČO on that computer: ${KASA_TIERS.map((t) => `up to ${t.icos} IČO ${t.price} CZK`).join(", ")}; more than ${KASA_MAX_ICOS} IČO: call SalonGo for a custom package. Desktop POS for Windows and macOS for Czech salons. Only checkout, receipts, Czech EET 2.0, income & expenses (CSV/Excel/PDF export), services & prices, staff revenue and a simple customer list; data stays on the salon's computer with a daily encrypted backup. No appointments, online booking or phones (that is SalonGo). Details: https://www.salongo.eu/en/kasa`,
   ].join("\n");
   const body = `${HEAD}${answers(priceRange(plans).low, plans.trialDays)}${pricing}\n\n## Pages\n${PAGES}\n\n## Other\n${OTHER}\n`;

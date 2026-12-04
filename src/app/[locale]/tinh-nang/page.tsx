@@ -34,7 +34,6 @@ const MORE = [
   { key: "services", id: "dich-vu" },
   { key: "reports", id: "bao-cao" },
   { key: "devices", id: "ung-dung" },
-  { key: "desk", id: "goi-ban", href: "/goi-ban" },
 ] as const;
 
 type Props = { params: Promise<{ locale: string }> };
@@ -91,7 +90,6 @@ export default async function FeaturesPage({ params }: Props) {
     id: m.id,
     title: t(`more.${m.key}.title`),
     text: t(`more.${m.key}.text`),
-    ...("href" in m ? { href: m.href, link: t("more.desk.link") } : {}),
   }));
 
   const url = pageUrl(locale, PATH);

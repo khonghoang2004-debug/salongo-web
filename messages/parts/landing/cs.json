@@ -72,10 +72,6 @@
       "online": {
         "title": "Online rezervace",
         "desc": "Rezervační stránka salonu v telefonu klienta."
-      },
-      "desk": {
-        "title": "Tarif Vlastní IČO",
-        "desc": "Nájemkyně křesla rychle namarkuje a vidí své vlastní příjmy a výdaje."
       }
     },
     "eyebrow": "Ukázky z aplikace"
@@ -84,7 +80,7 @@
     "title": "EET 2.0 je povinná od 1. 1. 2027. Žádnou pokladnu navíc nekupujete.",
     "lead": "EET zapnete v aplikaci jednou. Pak se každá účtenka sama odešle finanční správě a vytiskne se s kódem FIK.",
     "p1": "Nahrajete certifikát z DIS+, zadáte heslo a číslo provozovny. Hotovo.",
-    "p2": "Je v každém tarifu včetně Vlastní IČO. Bez příplatku.",
+    "p2": "Je v každém tarifu. Bez příplatku.",
     "p3": "Potřebujete pomoct s certifikátem? Podpora to udělá s vámi.",
     "countdown": "Zbývá {n} dní",
     "live": "Platí",
@@ -93,26 +89,24 @@
   },
   "pricing": {
     "title": "Jasné ceny, vše na jednom místě",
-    "lead": "Tarif Vlastní IČO pro pronájem místa, tarify pro salon podle počtu personálu a poboček, Kasa na jednorázovou platbu.",
+    "lead": "Tarify pro salon podle personálu, poboček a IČO (další IČO 99 Kč/měsíc), Kasa na jednorázovou platbu.",
     "month": "Kč/měsíc",
     "year": "Kč/rok",
     "staff": "{n} osob na pobočku",
     "staffAll": "Neomezený personál",
     "branches": "Max. {n, plural, one {# pobočka} few {# pobočky} other {# poboček}}",
     "branchesAll": "Neomezené pobočky",
-    "desk": "Vlastní IČO",
-    "deskLine": "1 osoba, vlastní IČO",
     "popular": "Nejčastější volba",
     "trial": "Nový salon zkouší zdarma {days} dní, bez karty.",
     "yearly": "Při roční platbě ušetříte až {discount} %.",
     "all": "Celý ceník",
     "mails": "{n} marketingových e-mailů měsíčně",
     "renew": "Prodloužit tarif",
-    "deskYear": "{price} Kč/rok, platí se ročně",
     "kasa": "SalonGo Kasa",
     "kasaUnit": "Kč jednorázově",
     "kasaTier": "Až {count} IČO, 1 počítač",
-    "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč"
+    "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
+    "icos": "Až {n} IČO v salonu"
   },
   "website": {
     "title": "Potřebujete web pro salon?",
@@ -139,13 +133,6 @@
       "desc": "Kalendář, online rezervace, pokladna, EET, mzdy a více poboček.",
       "price": "od {from} Kč/měsíc",
       "cta": "Tarify"
-    },
-    "desk": {
-      "tag": "Měsíčně · 1 osoba",
-      "title": "Tarif Vlastní IČO (vlastní IČO)",
-      "desc": "Pro nájemce křesla s vlastním IČO: pokladna, účtenky a EET s vlastním certifikátem. Majitel salonu vaše tržby nevidí.",
-      "price": "{priceDesk} Kč/rok",
-      "cta": "Tarif Vlastní IČO"
     },
     "kasa": {
       "tag": "Jednorázově · Windows, macOS",

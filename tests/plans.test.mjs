@@ -20,7 +20,7 @@ test("API hợp lệ: CZK từ cents, yearly dùng nguyên giá app, sắp xếp
   assert.equal(r.source, "api");
   assert.equal(r.trialDays, 120);
   assert.deepEqual(r.plans.map((p) => p.code), ["BASIC", "PRO", "PREMIUM"]);
-  assert.deepEqual(r.plans[0], { code: "BASIC", monthly: 199, listMonthly: null, monthlyDiscountPct: null, yearly: 2149.5, yearlyDiscountPct: 10, staff: 3, branches: 1, marketing: 0, highlighted: false });
+  assert.deepEqual(r.plans[0], { code: "BASIC", monthly: 199, listMonthly: null, monthlyDiscountPct: null, yearly: 2149.5, yearlyDiscountPct: 10, staff: 3, branches: 1, marketing: 0, icos: 2, highlighted: false });
   assert.equal(r.plans[1].yearly, null);
   assert.equal(r.plans[1].highlighted, true);
   assert.equal(r.plans[2].staff, null);
@@ -215,4 +215,11 @@ test("gói 2026-12: PLATINUM được đọc, email marketing / tháng lấy t�
   const t = planTokens(r, "cs");
   assert.equal(t.pricePlatinum, formatNumber(1599, "cs"));
   assert.equal(fillPlanText("Platinum {staffPlatinum}/{branchesPlatinum}, {mailsPlatinum}", t), `Platinum 45/5, ${formatNumber(10000, "cs")}`);
+});
+
+test("IČO theo gói (04/12/2026): lấy maxIcos từ app, thiếu thì Basic 2 / Pro 5 / Premium 10 / Platinum 20", () => {
+  assert.deepEqual(FALLBACK_PLANS.plans.map((p) => p.icos), [2, 5, 10, 20]);
+  const r = mapPlansResponse({ ...ok, plans: ok.plans.map((p) => (p.code === "PRO" ? { ...p, maxIcos: 6 } : p)) });
+  assert.equal(r.plans.find((p) => p.code === "PRO").icos, 6, "the app's number wins");
+  assert.equal(r.plans.find((p) => p.code === "BASIC").icos, 2);
 });

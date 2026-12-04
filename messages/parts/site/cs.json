@@ -2,7 +2,6 @@
   "nav": {
     "features": "Funkce",
     "pricing": "Ceník",
-    "desk": "Tarif Vlastní IČO",
     "kasa": "Kasa",
     "website": "Web pro salon",
     "faq": "Dotazy",
@@ -48,10 +47,6 @@
       "features": {
         "title": "Software pro salon",
         "desc": "Rezervace, online objednávky, pokladna, mzdy"
-      },
-      "desk": {
-        "title": "Tarif Vlastní IČO",
-        "desc": "Pro nájemce křesla: pokladna a EET na vaše IČO"
       },
       "kasa": {
         "title": "SalonGo Kasa",

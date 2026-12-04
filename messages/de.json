@@ -1371,10 +1371,6 @@
         "online": {
           "title": "Online-Buchung",
           "desc": "Die Buchungsseite Ihres Salons auf dem Handy des Kunden."
-        },
-        "desk": {
-          "title": "Tarif Eigene IČO",
-          "desc": "Eine Stuhlmieterin kassiert schnell und sieht ihre eigenen Einnahmen und Ausgaben."
         }
       },
       "eyebrow": "In Aktion"
@@ -1383,7 +1379,7 @@
       "title": "EET 2.0 ist ab 1.1.2027 Pflicht. Eine extra Kasse brauchen Sie nicht.",
       "lead": "EET einmal in der App einschalten. Danach wird jeder Beleg ans Finanzamt gemeldet und mit FIK-Code gedruckt.",
       "p1": "Zertifikat aus DIS+ hochladen, Passwort und Betriebsstättennummer eingeben. Fertig.",
-      "p2": "In jedem Tarif enthalten, auch im Tarif Eigene IČO. Ohne Aufpreis.",
+      "p2": "In jedem Tarif enthalten. Ohne Aufpreis.",
       "p3": "Hilfe beim Zertifikat? Unser Support macht es mit Ihnen zusammen.",
       "countdown": "Noch {n} Tage",
       "live": "In Kraft",
@@ -1392,26 +1388,24 @@
     },
     "pricing": {
       "title": "Klare Preise, alles auf einen Blick",
-      "lead": "Tarif mit eigener IČO für Platzmieter, Salon-Tarife nach Mitarbeitern und Filialen, Kasa zum Einmalpreis.",
+      "lead": "Salon-Tarife nach Mitarbeitern, Filialen und IČO (weitere IČO 99 CZK/Monat), Kasa zum Einmalpreis.",
       "month": "Kč/Monat",
       "year": "Kč/Jahr",
       "staff": "{n} Mitarbeiter pro Filiale",
       "staffAll": "Unbegrenzt Mitarbeiter",
       "branches": "Bis zu {n, plural, =1 {1 Filiale} other {# Filialen}}",
       "branchesAll": "Unbegrenzt Filialen",
-      "desk": "Stuhl",
-      "deskLine": "1 Person, eigene IČO",
       "popular": "Am häufigsten gewählt",
       "trial": "Neue Salons testen {days} Tage kostenlos, ohne Karte.",
       "yearly": "Bei jährlicher Zahlung bis zu {discount} % sparen.",
       "all": "Alle Preise",
       "mails": "{n} Marketing-E-Mails im Monat",
       "renew": "Tarif verlängern",
-      "deskYear": "{price} Kč/Jahr, jährlich bezahlt",
       "kasa": "SalonGo Kasa",
       "kasaUnit": "Kč einmalig",
       "kasaTier": "Bis {count} IČO, 1 Computer",
-      "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč"
+      "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
+      "icos": "Bis zu {n} IČO pro Salon"
     },
     "website": {
       "title": "Brauchen Sie eine Website für Ihren Salon?",
@@ -1439,13 +1433,6 @@
         "price": "ab {from} Kč/Monat",
         "cta": "Tarife ansehen"
       },
-      "desk": {
-        "tag": "Monatlich · 1 Person",
-        "title": "Tarif Eigene IČO (eigene IČO)",
-        "desc": "Für Stuhlmieter mit eigener IČO: Kasse, Belege und EET mit eigenem Zertifikat. Die Salonbesitzerin sieht Ihren Umsatz nicht.",
-        "price": "{priceDesk} Kč/Jahr",
-        "cta": "Tarif Eigene IČO"
-      },
       "kasa": {
         "tag": "Einmalig · Windows, macOS",
         "title": "SalonGo Kasa",
@@ -1465,7 +1452,6 @@
     "nav": {
       "features": "Funktionen",
       "pricing": "Preise",
-      "desk": "Tarif Eigene IČO",
       "kasa": "Kasa",
       "website": "Salon-Website",
       "faq": "Fragen",
@@ -1511,10 +1497,6 @@
         "features": {
           "title": "Salonsoftware",
           "desc": "Termine, Online-Buchung, Kasse, Lohn"
-        },
-        "desk": {
-          "title": "Tarif Eigene IČO",
-          "desc": "Für Stuhlmieter: Kasse und EET mit eigener IČO"
         },
         "kasa": {
           "title": "SalonGo Kasa",
@@ -1636,7 +1618,6 @@
       "for3": "Wimpern & Brauen",
       "for4": "Spa & Kosmetik",
       "for5": "Barbershops",
-      "for6": "Stuhlmieter (Tarif Eigene IČO)",
       "factsTitle": "Darauf können Sie sich verlassen",
       "fact5": "Die App spricht 6 Sprachen: Vietnamesisch, Tschechisch, Slowakisch, Englisch, Deutsch, Französisch.",
       "fact6": "Läuft im Browser (Handy, iPad) sowie auf Mac und Windows.",
@@ -1671,7 +1652,7 @@
     "k4": "In SalonGo",
     "v4": "Zertifikat einmal hochladen. Danach wird jeder Verkauf gemeldet und der Beleg mit FIK-Code gedruckt.",
     "k5": "Kosten",
-    "v5": "In jedem SalonGo-Tarif enthalten, auch im Tarif Eigene IČO. Ohne Aufpreis.",
+    "v5": "In jedem SalonGo-Tarif enthalten. Ohne Aufpreis.",
     "stepsTitle": "EET in SalonGo einschalten",
     "s1t": "Zertifikat in DIS+ holen",
     "s1d": "Im Steuerportal DIS+ anmelden, ein EET-Zertifikat für Ihre Betriebsstätte erstellen und die Datei herunterladen.",
@@ -1681,9 +1662,9 @@
     "s3d": "Jeder Beleg wird beim Kassieren sofort gemeldet. Der gedruckte Beleg trägt den FIK-Code.",
     "faqTitle": "Fragen zur EET 2.0",
     "q1": "Kostet EET bei SalonGo extra?",
-    "a1": "Nein. EET ist in jedem Tarif enthalten: Basic, Pro, Premium, Platinum und Stuhl.",
-    "q2": "Ich miete einen Stuhl im Salon und habe eine eigene IČO. Wie melde ich EET?",
-    "a2": "Mit dem Tarif Eigene IČO und Ihrem eigenen EET-Zertifikat. Die Belege laufen auf Ihren Namen, die Salonbesitzerin sieht Ihren Umsatz nicht.",
+    "a1": "Nein. EET ist in jedem Tarif enthalten: Basic, Pro, Premium und Platinum.",
+    "q2": "Eine Mitarbeiterin im Salon hat eine eigene IČO. Wie meldet sie EET?",
+    "a2": "Der Inhaber fügt ihre IČO dem Salon-Tarif hinzu (jeder Tarif enthält mehrere IČO). Belege und EET laufen auf ihre IČO.",
     "q3": "Was, wenn ich das Zertifikat nicht selbst bekomme?",
     "a3": "Der SalonGo-Support macht es mit Ihnen per Telefon oder WhatsApp, auf Tschechisch oder Vietnamesisch.",
     "q4": "Brauche ich eine Kasse oder einen speziellen Drucker?",
@@ -1764,19 +1745,18 @@
   },
   "pricing2": {
     "hero": {
-      "title": "SalonGo Preise,|klar für jeden Tarif.",
+      "title": "SalonGo Preise,|ein Salon, mehrere IČO.",
       "lead": "EET 2.0 ist in jedem Tarif enthalten. Sie wählen nach Mitarbeitern, Filialen und E-Mail-Marketing.",
       "jump": "Schnellwahl",
       "salon": "Ich habe einen Salon",
       "salonPrice": "ab {from} CZK/Monat",
-      "desk": "Ich miete einen Stuhl, mit eigener IČO",
-      "deskPrice": "{priceDeskMonthly} CZK/Monat · {priceDesk} CZK/Jahr",
       "staffHint": "Im Salon angestellt? Sie brauchen keinen Tarif: Der Inhaber fügt Sie als Mitarbeiter hinzu.",
       "renewTitle": "Sie nutzen SalonGo schon?",
       "renewLead": "Verlängern Sie im Web. Nach der Zahlung ist die App sofort aktuell.",
       "renewCta": "Tarif verlängern",
       "kasa": "Ich brauche nur eine Kasse",
-      "kasaPrice": "ab {kasa} einmalig"
+      "kasaPrice": "ab {kasa} einmalig",
+      "icoLead": "SalonGo unterstützt jetzt mehrere IČO in einem Salon. Jeder Tarif enthält IČO, jede weitere IČO kostet nur 99 CZK im Monat."
     },
     "plans": {
       "title": "Was kostet eine Salonsoftware?",
@@ -1816,43 +1796,17 @@
       "terms": "Nutzungsbedingungen",
       "fitPLATINUM": "Salonketten, bis zu 5 Filialen",
       "marketingPerMonth": "{n} Marketing-E-Mails im Monat",
-      "marketingNone": "Keine Marketing-E-Mails"
-    },
-    "desk": {
-      "title": "Was zahlen Stuhlmieter mit eigener IČO?",
-      "lead": "Der Tarif Eigene IČO: Kasse, Belege und EET auf Ihre IČO. Der Salonbesitzer sieht Ihren Umsatz nicht.",
-      "name": "Tarif Eigene IČO",
-      "perMonth": "CZK/Monat",
-      "perYear": "CZK/Jahr",
-      "approxMonthly": "etwa {price} CZK im Monat, einmal jährlich bezahlt",
-      "orYearly": "oder {total} CZK/Jahr",
-      "trial": "7 Tage kostenlos",
-      "expected": "Voraussichtlicher Preis",
-      "soon": "Bald verfügbar",
-      "soonNote": "Der Tarif Eigene IČO startet bald. Hinterlassen Sie Ihren Kontakt, wir melden uns.",
-      "notify": "Zum Start benachrichtigen",
-      "signup": "Eigene-IČO-Konto erstellen",
-      "buy": "Tarif Eigene IČO kaufen / verlängern",
-      "more": "Mehr zum Tarif Eigene IČO",
-      "caption": "Tarif Eigene IČO im Vergleich zu den Salon-Tarifen",
-      "colFeature": "Funktion",
-      "colSalon": "Salon-Tarife",
-      "colDesk": "Tarif Eigene IČO",
-      "yes": "Ja",
-      "no": "Nein",
-      "rowCheckout": "Kasse und Belege",
-      "rowEet": "EET 2.0",
-      "rowThuchi": "Einnahmen und Ausgaben",
-      "rowCalendar": "Kalender, Online-Buchung",
-      "rowTeam": "Mitarbeiter, Lohnabrechnung",
-      "rowMarketing": "E-Mail-Marketing",
-      "yearOnly": "= {price} CZK/Jahr · nur jährlich"
+      "marketingNone": "Keine Marketing-E-Mails",
+      "icos": "Bis zu {n} IČO pro Salon",
+      "extraIco": "Mehr IČO nötig? Jede weitere IČO nur <b>{price} CZK/Monat</b>.",
+      "tagPREMIUM": "Expansion",
+      "tagPLATINUM": "Salonketten"
     },
     "renew": {
       "title": "Wie verlängere ich meinen Tarif?",
       "lead": "Im Web. Nach der Zahlung ist die App sofort aktuell.",
       "s1": "Auf Tarif verlängern klicken",
-      "s2": "Mit dem Inhaber- oder Eigene-IČO-Konto anmelden",
+      "s2": "Mit dem Inhaberkonto anmelden",
       "s3": "Filiale prüfen, Tarif und Zeitraum wählen",
       "s4": "Per Karte oder Überweisung bezahlen",
       "note": "Die iPhone-App verkauft keine Tarife. Verlängern Sie im Browser oder in der Desktop-App.",
@@ -1877,9 +1831,9 @@
       "q7": "Kann ein Inhaber mehrere Filialen führen?",
       "a7": "Ja. Ein Inhaberkonto führt alle Filialen. Eine Filiale ist ein Salon, der mit „Salon hinzufügen“ angelegt wird, mit eigenen Kunden, Leistungen und Mitarbeitern, und teilt Ihren einen Tarif im Limit des Tarifs (Pro {branchesPro}, Premium {branchesPremium}, Platinum {branchesPlatinum} Filialen) ohne Aufpreis.",
       "q8": "Kostet EET extra?",
-      "a8": "Nein. EET 2.0 ist in jedem Tarif enthalten, auch im Tarif Eigene IČO.",
-      "q9": "Ich miete einen Stuhl im Salon und habe eine eigene IČO. Welcher Tarif?",
-      "a9": "Der Tarif Eigene IČO, {priceDesk} CZK/Jahr: Kasse, Belege und EET mit Ihrem Zertifikat, ohne Kalender. Termine nötig? Wechseln Sie jederzeit zu Basic.",
+      "a8": "Nein. EET 2.0 ist in jedem Tarif enthalten.",
+      "q9": "Eine Mitarbeiterin hat eine eigene IČO. Welcher Tarif?",
+      "a9": "Kein eigener Tarif nötig. Der Inhaber fügt ihre IČO dem Salon-Tarif hinzu: Basic enthält 2 IČO, Pro 5, Premium 10, Platinum 20; jede weitere IČO kostet 99 CZK/Monat.",
       "q10": "Ich bin im Salon angestellt. Brauche ich einen Tarif?",
       "a10": "Nein. Der Inhaber fügt Sie als Mitarbeiter im Konto des Salons hinzu."
     },
@@ -2013,11 +1967,6 @@
       "devices": {
         "title": "Handy, iPad, Mac, Windows und Browser",
         "text": "Ein Konto auf allen Geräten, immer dieselben Daten. Die App spricht 6 Sprachen: Vietnamesisch, Tschechisch, Slowakisch, Englisch, Deutsch, Französisch."
-      },
-      "desk": {
-        "title": "Tarif Eigene IČO für Stuhlmieter",
-        "text": "Eigene IČO? Kasse, Belege und EET auf Ihren Namen für {priceDesk} CZK im Jahr.",
-        "link": "Zum Tarif Eigene IČO"
       }
     },
     "closing": {
@@ -2096,7 +2045,7 @@
         "h": "EET 2.0 ab 1. 1. 2027: was Salons in Tschechien brauchen",
         "body": [
           "Ab 1. 1. 2027 muss in Tschechien jede Bar- oder Kartenzahlung an das Finanzamt gemeldet werden. Mit SalonGo brauchen Sie keine Registrierkasse und keine Zusatzsoftware.",
-          "Laden Sie das Zertifikat aus dem DIS+-Portal hoch und geben Sie Passwort und Kennung der Verkaufsstelle ein. Danach geht jeder Beleg an EET und wird mit FIK-Code gedruckt. EET ist in jedem Tarif enthalten, auch im Tarif Eigene IČO, ohne Aufpreis."
+          "Laden Sie das Zertifikat aus dem DIS+-Portal hoch und geben Sie Passwort und Kennung der Verkaufsstelle ein. Danach geht jeder Beleg an EET und wird mit FIK-Code gedruckt. EET ist in jedem Tarif ohne Aufpreis enthalten."
         ],
         "link": {
           "href": "/eet-2-0",
@@ -2153,7 +2102,7 @@
         "h": "Was kostet die Salonsoftware?",
         "body": [
           "Die Tarife unterscheiden sich nach Mitarbeitern pro Filiale, Anzahl der Filialen und Marketing-E-Mails im Monat: Basic {priceBasic} CZK/Monat ({staffBasic} Mitarbeiter, 1 Filiale, keine Marketing-E-Mails), Pro {pricePro} CZK/Monat ({staffPro} pro Filiale, bis zu {branchesPro} Filialen, {mailsPro} E-Mails im Monat), Premium {pricePremium} CZK/Monat ({staffPremium} pro Filiale, bis zu {branchesPremium} Filialen, {mailsPremium} E-Mails im Monat) und Platinum {pricePlatinum} CZK/Monat ({staffPlatinum} pro Filiale, bis zu {branchesPlatinum} Filialen, {mailsPlatinum} E-Mails im Monat). Alle Filialen teilen einen Tarif.[[discount: Jährlich {discount} % günstiger.]] Neue Salons testen {days} Tage gratis, ohne Karte.",
-          "Stuhlmieter mit eigener IČO nutzen den Tarif Eigene IČO für {priceDesk} CZK im Jahr. Tarife werden im Browser gekauft und verlängert; die iPhone-App verkauft keine Tarife."
+          "Mitarbeiterinnen mit eigener IČO werden dem Salon-Tarif hinzugefügt (jeder Tarif enthält mehrere IČO, weitere IČO 99 CZK/Monat). Tarife werden im Browser gekauft und verlängert; die iPhone-App verkauft keine Tarife."
         ],
         "link": {
           "href": "/bang-gia",
@@ -2304,15 +2253,6 @@
         "alt": "Seite Alle Salons: Umsatz je Filiale in SalonGo"
       }
     },
-    "desk": {
-      "nav": "Stuhlmieter, eigene IČO",
-      "title": "Kassensoftware für Stuhlmieter mit eigener IČO",
-      "lead": "Der Tarif Eigene IČO hat nur Kasse, Belege, Einnahmen und Ausgaben und EET auf Ihren Namen. Der Salonbesitzer sieht Ihren Umsatz nicht.",
-      "price": "{priceDesk} CZK im Jahr",
-      "note": "Ohne Termine und Lohnabrechnung. Wechsel zu Basic jederzeit möglich.",
-      "cta": "Zum Tarif Eigene IČO",
-      "alt": "Kasse im Tarif Eigene IČO auf dem Handy"
-    },
     "faq": {
       "title": "Kurz gefragt",
       "items": [
@@ -2329,8 +2269,8 @@
           "a": "Die Buchungsseite gibt es auf Tschechisch, Slowakisch, Deutsch, Englisch und Französisch. Sie und Ihr Team nutzen die App auf Wunsch auf Vietnamesisch."
         },
         {
-          "q": "Welchen Tarif braucht ein Stuhlmieter?",
-          "a": "Mieter mit eigener IČO nutzen den Tarif Eigene IČO für {priceDesk} CZK im Jahr, mit EET über das eigene Zertifikat. Angestellte des Salons brauchen ihn nicht: der Inhaber fügt sie dem Salonkonto hinzu."
+          "q": "Welchen Tarif braucht eine Mitarbeiterin mit eigener IČO?",
+          "a": "Keinen eigenen: der Inhaber fügt ihre IČO dem Salon-Tarif hinzu (Basic 2 IČO, Pro 5, Premium 10, Platinum 20; weitere IČO 99 CZK/Monat). Angestellte werden einfach dem Salonkonto hinzugefügt."
         }
       ]
     },

@@ -123,11 +123,6 @@
     "devices": {
       "title": "Telefon, iPad, Mac, Windows a prohlížeč",
       "text": "Jeden účet na všech zařízeních, vždy stejná data. Aplikace umí 6 jazyků: vietnamsky, česky, slovensky, anglicky, německy, francouzsky."
-    },
-    "desk": {
-      "title": "Tarif Vlastní IČO pro nájemce",
-      "text": "Máte vlastní IČO? Pokladna, účtenky a EET na vaše jméno za {priceDesk} Kč ročně.",
-      "link": "Tarif Vlastní IČO"
     }
   },
   "closing": {

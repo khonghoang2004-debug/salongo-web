@@ -1,7 +1,7 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { ArrowRight, Check } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import { SHOTS } from "@/lib/media";
+import { SHOTS, localizeSrc } from "@/lib/media";
 import { kasaPrice } from "@/lib/kasa";
 import { SectionHead } from "./SectionHead";
 
@@ -51,7 +51,7 @@ export async function Products() {
               {/* Ảnh hiện trọn vẹn, không cắt */}
               <div className="mt-auto px-6 pb-6 sm:px-8 sm:pb-8" aria-hidden>
                 <img
-                  src={it.img}
+                  src={localizeSrc(it.img, locale)}
                   alt=""
                   width={2880}
                   height={1800}

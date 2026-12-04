@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useLocale } from "next-intl";
 import { Play } from "lucide-react";
 import { MOBILE_QUERY, videoSrc, type VideoFile } from "@/lib/videos";
 
@@ -23,7 +24,7 @@ export function FeatureVideo({
   priority?: boolean;
   className?: string;
 }) {
-  const s = videoSrc(video);
+  const s = videoSrc(video, useLocale());
   const [src, setSrc] = useState<string | null>(() =>
     autoPlay && typeof window !== "undefined" ? (window.matchMedia(MOBILE_QUERY).matches ? s.mobile : s.pc) : null,
   );

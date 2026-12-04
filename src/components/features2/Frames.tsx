@@ -1,4 +1,5 @@
-import type { Shot } from "@/lib/media";
+import { useLocale } from "next-intl";
+import { localizeSrc, type Shot } from "@/lib/media";
 import { DevicePhone } from "@/components/landing/Shots";
 
 /**
@@ -18,6 +19,7 @@ export function ResponsiveShot({ shot, alt, phoneAlt, className = "" }: { shot: 
 
 /** Cửa sổ app máy tính (3 chấm), cắt theo tỉ lệ 16:10 để mọi ảnh cùng khung. */
 export function Window({ shot, alt, className = "" }: { shot: Shot; alt: string; className?: string }) {
+  const locale = useLocale();
   return (
     <figure className={`x-shot ${className}`}>
       <div className="flex h-7 items-center gap-1.5 border-b border-black/[0.06] bg-porcelain px-3" aria-hidden>
@@ -26,7 +28,7 @@ export function Window({ shot, alt, className = "" }: { shot: Shot; alt: string;
         <span className="size-2.5 rounded-full bg-[#E7E5E4]" />
       </div>
       <div className="aspect-[16/10] overflow-hidden">
-        <img src={shot.desktop} alt={alt} width={shot.dw} height={shot.dh} loading="lazy" decoding="async" className="block h-full w-full object-cover object-left-top" />
+        <img src={localizeSrc(shot.desktop, locale)} alt={alt} width={shot.dw} height={shot.dh} loading="lazy" decoding="async" className="block h-full w-full object-cover object-left-top" />
       </div>
     </figure>
   );

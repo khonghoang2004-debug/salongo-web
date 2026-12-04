@@ -1,6 +1,6 @@
 {
   "hero": {
-    "title": "Bảng giá SalonGo,|rõ ràng từng gói.",
+    "title": "Bảng giá SalonGo,|một tiệm, nhiều IČO.",
     "lead": "Gói nào cũng có EET 2.0. Chọn theo số thợ, số chi nhánh và email marketing của tiệm.",
     "jump": "Chọn nhanh",
     "salon": "Tôi là chủ salon",
@@ -12,7 +12,8 @@
     "renewLead": "Gia hạn trên web. Thanh toán xong, app cập nhật ngay.",
     "renewCta": "Gia hạn gói",
     "kasa": "Tôi chỉ cần máy tính tiền",
-    "kasaPrice": "từ {kasa} một lần"
+    "kasaPrice": "từ {kasa} một lần",
+    "icoLead": "SalonGo giờ hỗ trợ nhiều IČO trong cùng một tiệm. Gói nào cũng có sẵn IČO, cần thêm thì mỗi IČO chỉ 99 Kč/tháng."
   },
   "plans": {
     "title": "Phần mềm quản lý salon giá bao nhiêu?",
@@ -52,7 +53,9 @@
     "terms": "Điều khoản sử dụng",
     "fitPLATINUM": "Chuỗi salon, tới 5 chi nhánh",
     "marketingPerMonth": "{n} email marketing/tháng",
-    "marketingNone": "Không có email marketing"
+    "marketingNone": "Không có email marketing",
+    "icos": "Tiệm tối đa {n} IČO",
+    "extraIco": "Cần thêm IČO? Mỗi IČO thêm chỉ <b>{price} Kč/tháng</b>."
   },
   "desk": {
     "title": "Thợ thuê bàn có IČO riêng trả bao nhiêu?",

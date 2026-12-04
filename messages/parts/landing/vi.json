@@ -93,7 +93,7 @@
   },
   "pricing": {
     "title": "Giá rõ ràng, thấy hết một chỗ",
-    "lead": "Gói IČO riêng cho người thuê bàn, gói salon theo số thợ và chi nhánh, Kasa trả một lần.",
+    "lead": "Gói IČO riêng cho người thuê bàn, gói salon theo số thợ, chi nhánh và IČO (thêm IČO 99 Kč/tháng), Kasa trả một lần.",
     "month": "Kč/tháng",
     "year": "Kč/năm",
     "staff": "{n} thợ mỗi chi nhánh",
@@ -112,7 +112,8 @@
     "kasa": "SalonGo Kasa",
     "kasaUnit": "Kč một lần",
     "kasaTier": "Tối đa {count} IČO, 1 máy tính",
-    "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč"
+    "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
+    "icos": "Tiệm tối đa {n} IČO"
   },
   "website": {
     "title": "Cần website cho tiệm?",

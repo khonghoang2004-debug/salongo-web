@@ -1392,7 +1392,7 @@
     },
     "pricing": {
       "title": "Klare Preise, alles auf einen Blick",
-      "lead": "Tarif mit eigener IČO für Platzmieter, Salon-Tarife nach Mitarbeitern und Filialen, Kasa zum Einmalpreis.",
+      "lead": "Tarif mit eigener IČO für Platzmieter, Salon-Tarife nach Mitarbeitern, Filialen und IČO (weitere IČO 99 CZK/Monat), Kasa zum Einmalpreis.",
       "month": "Kč/Monat",
       "year": "Kč/Jahr",
       "staff": "{n} Mitarbeiter pro Filiale",
@@ -1411,7 +1411,8 @@
       "kasa": "SalonGo Kasa",
       "kasaUnit": "Kč einmalig",
       "kasaTier": "Bis {count} IČO, 1 Computer",
-      "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč"
+      "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
+      "icos": "Bis zu {n} IČO pro Salon"
     },
     "website": {
       "title": "Brauchen Sie eine Website für Ihren Salon?",
@@ -1764,7 +1765,7 @@
   },
   "pricing2": {
     "hero": {
-      "title": "SalonGo Preise,|klar für jeden Tarif.",
+      "title": "SalonGo Preise,|ein Salon, mehrere IČO.",
       "lead": "EET 2.0 ist in jedem Tarif enthalten. Sie wählen nach Mitarbeitern, Filialen und E-Mail-Marketing.",
       "jump": "Schnellwahl",
       "salon": "Ich habe einen Salon",
@@ -1776,7 +1777,8 @@
       "renewLead": "Verlängern Sie im Web. Nach der Zahlung ist die App sofort aktuell.",
       "renewCta": "Tarif verlängern",
       "kasa": "Ich brauche nur eine Kasse",
-      "kasaPrice": "ab {kasa} einmalig"
+      "kasaPrice": "ab {kasa} einmalig",
+      "icoLead": "SalonGo unterstützt jetzt mehrere IČO in einem Salon. Jeder Tarif enthält IČO, jede weitere IČO kostet nur 99 CZK im Monat."
     },
     "plans": {
       "title": "Was kostet eine Salonsoftware?",
@@ -1816,7 +1818,9 @@
       "terms": "Nutzungsbedingungen",
       "fitPLATINUM": "Salonketten, bis zu 5 Filialen",
       "marketingPerMonth": "{n} Marketing-E-Mails im Monat",
-      "marketingNone": "Keine Marketing-E-Mails"
+      "marketingNone": "Keine Marketing-E-Mails",
+      "icos": "Bis zu {n} IČO pro Salon",
+      "extraIco": "Mehr IČO nötig? Jede weitere IČO nur <b>{price} CZK/Monat</b>."
     },
     "desk": {
       "title": "Was zahlen Stuhlmieter mit eigener IČO?",

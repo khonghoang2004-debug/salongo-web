@@ -93,7 +93,7 @@
   },
   "pricing": {
     "title": "Clear prices, all in one place",
-    "lead": "Own-IČO plan for desk renters, salon plans by staff and locations, Kasa paid once.",
+    "lead": "Own-IČO plan for desk renters, salon plans by staff, locations and IČO (extra IČO 99 CZK/month), Kasa paid once.",
     "month": "Kč/month",
     "year": "Kč/year",
     "staff": "{n} staff per location",
@@ -112,7 +112,8 @@
     "kasa": "SalonGo Kasa",
     "kasaUnit": "Kč one-time",
     "kasaTier": "Up to {count} IČO, 1 computer",
-    "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč"
+    "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
+    "icos": "Up to {n} IČO per salon"
   },
   "website": {
     "title": "Need a website for your salon?",

@@ -1,6 +1,6 @@
 {
   "hero": {
-    "title": "Ceník SalonGo,|jasně u každého tarifu.",
+    "title": "Ceník SalonGo,|jeden salon, více IČO.",
     "lead": "EET 2.0 je v každém tarifu. Vybíráte podle personálu, poboček a e-mailového marketingu.",
     "jump": "Rychlá volba",
     "salon": "Mám salon",
@@ -12,7 +12,8 @@
     "renewLead": "Tarif prodloužíte na webu. Po zaplacení se aplikace hned aktualizuje.",
     "renewCta": "Prodloužit tarif",
     "kasa": "Stačí mi pokladna",
-    "kasaPrice": "od {kasa} jednorázově"
+    "kasaPrice": "od {kasa} jednorázově",
+    "icoLead": "SalonGo nyní podporuje více IČO v jednom salonu. Každý tarif IČO obsahuje a každé další IČO stojí jen 99 Kč měsíčně."
   },
   "plans": {
     "title": "Kolik stojí rezervační systém pro salon?",
@@ -52,7 +53,9 @@
     "terms": "Obchodní podmínky",
     "fitPLATINUM": "Síť salonů, až 5 poboček",
     "marketingPerMonth": "{n} marketingových e-mailů měsíčně",
-    "marketingNone": "Bez marketingových e-mailů"
+    "marketingNone": "Bez marketingových e-mailů",
+    "icos": "Až {n} IČO v salonu",
+    "extraIco": "Potřebujete víc IČO? Každé další IČO jen <b>{price} Kč/měsíc</b>."
   },
   "desk": {
     "title": "Kolik platí nájemce křesla s vlastním IČO?",

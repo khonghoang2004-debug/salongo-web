@@ -49,6 +49,7 @@ export async function PriceBoard() {
       name: NAMES[pl.code],
       // Mỗi giới hạn một dòng riêng cho dễ đọc (owner 2026-12-01)
       lines: [
+        t("icos", { n: pl.icos }),
         pl.staff === null ? t("staffAll") : t("staff", { n: pl.staff }),
         pl.branches === null ? t("branchesAll") : t("branches", { n: pl.branches }),
         // Gói 2026-12: email marketing / tháng của cả gói (Basic không có → không ghi).

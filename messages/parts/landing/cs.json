@@ -93,7 +93,7 @@
   },
   "pricing": {
     "title": "Jasné ceny, vše na jednom místě",
-    "lead": "Tarif Vlastní IČO pro pronájem místa, tarify pro salon podle počtu personálu a poboček, Kasa na jednorázovou platbu.",
+    "lead": "Tarif Vlastní IČO pro pronájem místa, tarify pro salon podle personálu, poboček a IČO (další IČO 99 Kč/měsíc), Kasa na jednorázovou platbu.",
     "month": "Kč/měsíc",
     "year": "Kč/rok",
     "staff": "{n} osob na pobočku",
@@ -112,7 +112,8 @@
     "kasa": "SalonGo Kasa",
     "kasaUnit": "Kč jednorázově",
     "kasaTier": "Až {count} IČO, 1 počítač",
-    "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč"
+    "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
+    "icos": "Až {n} IČO v salonu"
   },
   "website": {
     "title": "Potřebujete web pro salon?",

@@ -1392,7 +1392,7 @@
     },
     "pricing": {
       "title": "Jasné ceny, vše na jednom místě",
-      "lead": "Tarif Vlastní IČO pro pronájem místa, tarify pro salon podle počtu personálu a poboček, Kasa na jednorázovou platbu.",
+      "lead": "Tarif Vlastní IČO pro pronájem místa, tarify pro salon podle personálu, poboček a IČO (další IČO 99 Kč/měsíc), Kasa na jednorázovou platbu.",
       "month": "Kč/měsíc",
       "year": "Kč/rok",
       "staff": "{n} osob na pobočku",
@@ -1411,7 +1411,8 @@
       "kasa": "SalonGo Kasa",
       "kasaUnit": "Kč jednorázově",
       "kasaTier": "Až {count} IČO, 1 počítač",
-      "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč"
+      "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
+      "icos": "Až {n} IČO v salonu"
     },
     "website": {
       "title": "Potřebujete web pro salon?",
@@ -1764,7 +1765,7 @@
   },
   "pricing2": {
     "hero": {
-      "title": "Ceník SalonGo,|jasně u každého tarifu.",
+      "title": "Ceník SalonGo,|jeden salon, více IČO.",
       "lead": "EET 2.0 je v každém tarifu. Vybíráte podle personálu, poboček a e-mailového marketingu.",
       "jump": "Rychlá volba",
       "salon": "Mám salon",
@@ -1776,7 +1777,8 @@
       "renewLead": "Tarif prodloužíte na webu. Po zaplacení se aplikace hned aktualizuje.",
       "renewCta": "Prodloužit tarif",
       "kasa": "Stačí mi pokladna",
-      "kasaPrice": "od {kasa} jednorázově"
+      "kasaPrice": "od {kasa} jednorázově",
+      "icoLead": "SalonGo nyní podporuje více IČO v jednom salonu. Každý tarif IČO obsahuje a každé další IČO stojí jen 99 Kč měsíčně."
     },
     "plans": {
       "title": "Kolik stojí rezervační systém pro salon?",
@@ -1816,7 +1818,9 @@
       "terms": "Obchodní podmínky",
       "fitPLATINUM": "Síť salonů, až 5 poboček",
       "marketingPerMonth": "{n} marketingových e-mailů měsíčně",
-      "marketingNone": "Bez marketingových e-mailů"
+      "marketingNone": "Bez marketingových e-mailů",
+      "icos": "Až {n} IČO v salonu",
+      "extraIco": "Potřebujete víc IČO? Každé další IČO jen <b>{price} Kč/měsíc</b>."
     },
     "desk": {
       "title": "Kolik platí nájemce křesla s vlastním IČO?",

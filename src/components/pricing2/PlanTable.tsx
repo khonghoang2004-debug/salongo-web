@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Check } from "lucide-react";
+import { Check, X } from "lucide-react";
 import type { BillingCycle, PlanCode } from "@/lib/app-links";
 import { money, withTotal } from "./format";
 
@@ -11,8 +11,12 @@ export type PlanRow = {
   fit: string;
   staff: string;
   branches: string;
+  /** "Tối đa N IČO cho tiệm" (Basic 2, Pro 5, Premium 10, Platinum 20). */
+  icos: string;
   /** Email marketing per month for the whole plan (from the app's plan row): Basic none, Pro 300, Premium 1 500, Platinum 10 000. */
   marketing: string;
+  /** false = gói không có email marketing (Basic): dòng đó hiện dấu X đỏ thay vì dấu tích xanh. */
+  hasMarketing: boolean;
   monthly: number;
   listMonthly: number | null;
   monthlyDiscountPct: number | null;
@@ -174,10 +178,20 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
 
               <div className="flex flex-1 flex-col px-6 pb-6 pt-5">
                 <ul className="space-y-2.5 text-[15px] leading-snug text-ink/85">
-                  {[r.staff, r.branches, r.marketing].map((line) => (
-                    <li key={line} className="flex gap-2.5">
-                      <Check className="mt-0.5 size-4 shrink-0 text-ink/45" strokeWidth={2.5} aria-hidden />
-                      {line}
+                  {/* Dấu tích xanh = gói có, X đỏ = gói không có (owner 2026-12-04) */}
+                  {[
+                    { text: r.icos, ok: true },
+                    { text: r.staff, ok: true },
+                    { text: r.branches, ok: true },
+                    { text: r.marketing, ok: r.hasMarketing },
+                  ].map((line) => (
+                    <li key={line.text} className={`flex gap-2.5 ${line.ok ? "" : "text-ink/55"}`}>
+                      {line.ok ? (
+                        <Check className="mt-0.5 size-4 shrink-0 text-emerald-600" strokeWidth={2.75} aria-hidden />
+                      ) : (
+                        <X className="mt-0.5 size-4 shrink-0 text-red-600" strokeWidth={2.75} aria-hidden />
+                      )}
+                      {line.text}
                     </li>
                   ))}
                 </ul>

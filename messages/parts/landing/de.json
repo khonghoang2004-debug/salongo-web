@@ -93,7 +93,7 @@
   },
   "pricing": {
     "title": "Klare Preise, alles auf einen Blick",
-    "lead": "Tarif mit eigener IČO für Platzmieter, Salon-Tarife nach Mitarbeitern und Filialen, Kasa zum Einmalpreis.",
+    "lead": "Tarif mit eigener IČO für Platzmieter, Salon-Tarife nach Mitarbeitern, Filialen und IČO (weitere IČO 99 CZK/Monat), Kasa zum Einmalpreis.",
     "month": "Kč/Monat",
     "year": "Kč/Jahr",
     "staff": "{n} Mitarbeiter pro Filiale",
@@ -112,7 +112,8 @@
     "kasa": "SalonGo Kasa",
     "kasaUnit": "Kč einmalig",
     "kasaTier": "Bis {count} IČO, 1 Computer",
-    "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč"
+    "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
+    "icos": "Bis zu {n} IČO pro Salon"
   },
   "website": {
     "title": "Brauchen Sie eine Website für Ihren Salon?",

@@ -1,6 +1,6 @@
 {
   "hero": {
-    "title": "SalonGo pricing,|clear for every plan.",
+    "title": "SalonGo pricing,|one salon, many IČO.",
     "lead": "Every plan includes EET 2.0. Choose by staff, locations and email marketing.",
     "jump": "Jump to",
     "salon": "I own a salon",
@@ -12,7 +12,8 @@
     "renewLead": "Renew on the web. Once you pay, the app updates right away.",
     "renewCta": "Renew plan",
     "kasa": "I only need a till",
-    "kasaPrice": "from {kasa} one-time"
+    "kasaPrice": "from {kasa} one-time",
+    "icoLead": "SalonGo now supports several IČO in one salon. Every plan includes IČO, and each extra IČO is only 99 CZK a month."
   },
   "plans": {
     "title": "How much does salon software cost?",
@@ -52,7 +53,9 @@
     "terms": "Terms of use",
     "fitPLATINUM": "Salon chains, up to 5 locations",
     "marketingPerMonth": "{n} marketing e-mails a month",
-    "marketingNone": "No marketing e-mails"
+    "marketingNone": "No marketing e-mails",
+    "icos": "Up to {n} IČO per salon",
+    "extraIco": "Need more IČO? Each extra IČO is only <b>{price} CZK/month</b>."
   },
   "desk": {
     "title": "What does a chair renter with their own IČO pay?",

@@ -1,6 +1,6 @@
 {
   "hero": {
-    "title": "SalonGo Preise,|klar für jeden Tarif.",
+    "title": "SalonGo Preise,|ein Salon, mehrere IČO.",
     "lead": "EET 2.0 ist in jedem Tarif enthalten. Sie wählen nach Mitarbeitern, Filialen und E-Mail-Marketing.",
     "jump": "Schnellwahl",
     "salon": "Ich habe einen Salon",
@@ -12,7 +12,8 @@
     "renewLead": "Verlängern Sie im Web. Nach der Zahlung ist die App sofort aktuell.",
     "renewCta": "Tarif verlängern",
     "kasa": "Ich brauche nur eine Kasse",
-    "kasaPrice": "ab {kasa} einmalig"
+    "kasaPrice": "ab {kasa} einmalig",
+    "icoLead": "SalonGo unterstützt jetzt mehrere IČO in einem Salon. Jeder Tarif enthält IČO, jede weitere IČO kostet nur 99 CZK im Monat."
   },
   "plans": {
     "title": "Was kostet eine Salonsoftware?",
@@ -52,7 +53,9 @@
     "terms": "Nutzungsbedingungen",
     "fitPLATINUM": "Salonketten, bis zu 5 Filialen",
     "marketingPerMonth": "{n} Marketing-E-Mails im Monat",
-    "marketingNone": "Keine Marketing-E-Mails"
+    "marketingNone": "Keine Marketing-E-Mails",
+    "icos": "Bis zu {n} IČO pro Salon",
+    "extraIco": "Mehr IČO nötig? Jede weitere IČO nur <b>{price} CZK/Monat</b>."
   },
   "desk": {
     "title": "Was zahlen Stuhlmieter mit eigener IČO?",

@@ -2,7 +2,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { Check } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { SIGNUP_URL, appLink, renewLink } from "@/lib/app-links";
-import { maxYearlyDiscount, type SitePlans } from "@/lib/plans";
+import { maxYearlyDiscount, PLAN_EXTRA_ICO_CZK, type SitePlans } from "@/lib/plans";
 import { PlanTable, type PlanRow } from "./PlanTable";
 import { money } from "./format";
 
@@ -20,10 +20,12 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
       code: p.code,
       name,
       fit: t(`fit${p.code}`),
+      icos: t("icos", { n: p.icos }),
       staff: p.staff === null ? t("staffAll") : t("staff", { n: p.staff }),
       branches: p.branches === null ? t("branchesAll") : t("branches", { n: p.branches }),
       // Gói 2026-12: số email marketing / tháng của cả gói (mọi chi nhánh dùng chung), luôn là con số.
       marketing: p.marketing > 0 ? t("marketingPerMonth", { n: money(locale, p.marketing) }) : t("marketingNone"),
+      hasMarketing: p.marketing > 0,
       monthly: p.monthly,
       listMonthly: p.listMonthly,
       monthlyDiscountPct: p.monthlyDiscountPct,
@@ -61,12 +63,19 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
           />
         </div>
 
+        <p className="mt-6 text-[15.5px] text-white/85">
+          {t.rich("extraIco", {
+            price: money(locale, PLAN_EXTRA_ICO_CZK),
+            b: (chunks) => <strong className="font-semibold text-[#e8c766]">{chunks}</strong>,
+          })}
+        </p>
+
         <div className="mt-10 grid gap-4 border-t border-white/10 pt-8 lg:grid-cols-12">
           <h3 className="text-[15px] font-semibold text-white lg:col-span-3">{t("includedTitle")}</h3>
           <ul className="flex flex-wrap gap-x-6 gap-y-2.5 lg:col-span-9">
             {(t.raw("included") as string[]).map((f) => (
               <li key={f} className="flex items-center gap-2 text-[15px] text-white/80">
-                <Check className="size-4 shrink-0 text-[#d4af37]" aria-hidden />
+                <Check className="size-4 shrink-0 text-emerald-400" strokeWidth={2.75} aria-hidden />
                 {f}
               </li>
             ))}

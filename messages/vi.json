@@ -1410,8 +1410,8 @@
       "deskYear": "{price} Kč/năm, trả theo năm",
       "kasa": "SalonGo Kasa",
       "kasaUnit": "Kč một lần",
-      "kasaExtra": "+{price} Kč mỗi IČO thêm",
-      "kasaPacks": "Gói 5, 10, 15 IČO từ {price} Kč"
+      "kasaTier": "Tối đa {count} IČO, 1 máy tính",
+      "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč"
     },
     "website": {
       "title": "Cần website cho tiệm?",
@@ -1450,7 +1450,7 @@
         "tag": "Trả một lần · Windows, macOS",
         "title": "SalonGo Kasa",
         "desc": "Phần mềm tính tiền cài trên máy tính của tiệm. Mua một lần, không phí tháng, mất mạng vẫn bán được.",
-        "price": "{price} một lần",
+        "price": "từ {price} một lần",
         "cta": "Kasa là gì?"
       }
     },
@@ -1776,7 +1776,7 @@
       "renewLead": "Gia hạn trên web. Thanh toán xong, app cập nhật ngay.",
       "renewCta": "Gia hạn gói",
       "kasa": "Tôi chỉ cần máy tính tiền",
-      "kasaPrice": "{kasa} một lần"
+      "kasaPrice": "từ {kasa} một lần"
     },
     "plans": {
       "title": "Phần mềm quản lý salon giá bao nhiêu?",
@@ -1885,7 +1885,7 @@
     },
     "kasa": {
       "eyebrow": "SalonGo Kasa · máy tính tiền trả một lần",
-      "lead": "Phần mềm tính tiền cài trên máy tính của tiệm: tính tiền, in bill, EET 2.0, thu chi. Một mã cho một máy, đã gồm 1 IČO. Không phí tháng."
+      "lead": "Phần mềm tính tiền cài trên máy tính của tiệm: tính tiền, in bill, EET 2.0, thu chi. Một mã cho một máy, giá theo số IČO (tối đa 5, 10 hoặc 15). Không phí tháng."
     }
   },
   "features2": {
@@ -2395,7 +2395,7 @@
   "kasa": {
     "meta": {
       "title": "SalonGo Kasa – phần mềm tính tiền cho tiệm nail, trả một lần",
-      "desc": "Tính tiền, in hoá đơn, EET 2.0, Thu & Chi và doanh thu thợ trên Windows và macOS. Dữ liệu ở máy của tiệm. Trả một lần {price}.",
+      "desc": "Tính tiền, in hoá đơn, EET 2.0, Thu & Chi và doanh thu thợ trên Windows và macOS. Dữ liệu ở máy của tiệm. Trả một lần, từ {price}.",
       "buyTitle": "Mua SalonGo Kasa",
       "downloadTitle": "Tải SalonGo Kasa",
       "thanksTitle": "Cảm ơn bạn đã mua SalonGo Kasa"
@@ -2404,7 +2404,7 @@
       "pill": "Sẵn sàng cho EET 2.0 từ 1.1.2027",
       "title": "SalonGo Kasa,|mua một lần, dùng mãi.",
       "lead": "Phần mềm tính tiền cài trên máy tính của tiệm. Mất mạng vẫn bán được.",
-      "once": "mua một lần, không phí tháng",
+      "once": "tối đa 5 IČO, mua một lần, không phí tháng",
       "platforms": "Windows · macOS",
       "buy": "Mua Kasa",
       "download": "Tải Kasa",
@@ -2470,14 +2470,14 @@
       "q4": "Đổi máy tính mới thì sao?",
       "a4": "Không sao cả. Bạn gọi hoặc nhắn SalonGo, chúng tôi chuyển mã sang máy mới và dữ liệu vẫn giữ nguyên.",
       "q5": "Có phí hằng tháng không?",
-      "a5": "Không có. Bạn trả một lần {price} cho một máy và dùng luôn.",
+      "a5": "Không có. Bạn trả một lần cho một máy (từ {price}) và dùng luôn.",
       "q6": "Một máy dùng được cho nhiều IČO không?",
-      "a6": "Được. Mã kích hoạt gồm 1 IČO, mỗi IČO thêm trên cùng máy là {extra} trả một lần (có gói 5, 10, 15 IČO rẻ hơn). Mỗi IČO có hoá đơn, EET, bảng giá và sổ sách riêng, người giữ IČO đăng nhập bằng PIN của mình."
+      "a6": "Được. Giá theo số IČO trên máy: tối đa 5 IČO {p5}, tối đa 10 IČO {p10}, tối đa 15 IČO {p15}, đều trả một lần. Cần nhiều hơn thì gọi SalonGo để có gói riêng. Mỗi IČO có hoá đơn, EET, bảng giá và sổ sách riêng, người giữ IČO đăng nhập bằng PIN của mình."
     },
     "buy": {
       "title": "Mua SalonGo Kasa",
       "back": "Về trang Kasa",
-      "summary": "1 mã kích hoạt, 1 máy tính · {price}",
+      "summary": "1 mã kích hoạt, 1 máy tính · từ {price}",
       "ico": "IČO (không bắt buộc)",
       "icoPlaceholder": "12345678",
       "lookup": "Tìm",
@@ -2511,7 +2511,7 @@
       "contactWhatsapp": "WhatsApp",
       "contactFacebook": "Facebook",
       "contactEmail": "E-mail",
-      "icoNote": "Cần nhiều IČO trên cùng máy? Mỗi IČO thêm {extra}, có gói 5 / 10 / 15 IČO.",
+      "icoNote": "Giá theo số IČO trên máy: tối đa 5, 10 hoặc 15 IČO. Cần nhiều hơn, gọi SalonGo để có gói riêng.",
       "icoNoteLink": "Xem bảng giá",
       "qr": "Quét mã bằng app ngân hàng: số tài khoản, số tiền và nội dung đã điền sẵn."
     },
@@ -2625,24 +2625,18 @@
     },
     "pricing": {
       "title": "Trả một lần,|không phí tháng.",
-      "lead": "Một mã cho một máy tính, đã gồm 1 IČO. Thợ có IČO riêng thì thêm IČO trên cùng máy.",
-      "mainLabel": "Mã kích hoạt Kasa",
+      "lead": "Một mã cho một máy tính. Giá theo số IČO dùng trên máy đó, trả một lần.",
       "once": "Trả một lần, dùng mãi",
-      "m1": "1 máy tính, 1 IČO",
+      "m1": "1 máy tính, mỗi IČO có PIN và sổ sách riêng",
       "m2": "EET 2.0, in bill, Thu & Chi, doanh thu thợ",
       "m3": "Cập nhật miễn phí, không phí EET",
       "m4": "Chạy cả khi mất mạng",
-      "extraLabel": "Thêm IČO trên cùng máy",
-      "perIco": "/ IČO",
-      "extraText": "Cho thợ hoặc người thuê chỗ có IČO riêng. Mỗi người một mã PIN, hoá đơn và sổ sách riêng.",
-      "packsTitle": "Gói cho tiệm nhiều thợ",
-      "packsLead": "Giá trọn gói gồm mã kích hoạt và các IČO thêm. Càng nhiều IČO, giá mỗi IČO càng rẻ.",
-      "pack": "Tiệm {count} IČO",
-      "packNote": "≈ {price} cho mỗi IČO thêm",
       "note": "Giá cuối cùng, không cộng thêm VAT. Đổi máy tính: SalonGo chuyển mã sang máy mới, dữ liệu giữ nguyên.",
       "buy": "Liên hệ mua",
       "download": "Tải về miễn phí",
-      "eyebrow": "Giá"
+      "eyebrow": "Giá",
+      "tier": "Tối đa {count} IČO",
+      "custom": "Anh chị cần nhiều hơn {max} IČO? <call>Gọi SalonGo {phone}</call> để được hỗ trợ gói riêng."
     }
   },
   "downloads": {

@@ -12,7 +12,7 @@
     "renewLead": "Verlängern Sie im Web. Nach der Zahlung ist die App sofort aktuell.",
     "renewCta": "Tarif verlängern",
     "kasa": "Ich brauche nur eine Kasse",
-    "kasaPrice": "{kasa} einmalig"
+    "kasaPrice": "ab {kasa} einmalig"
   },
   "plans": {
     "title": "Was kostet eine Salonsoftware?",
@@ -121,6 +121,6 @@
   },
   "kasa": {
     "eyebrow": "SalonGo Kasa · Kassensoftware zum Einmalpreis",
-    "lead": "Kassensoftware auf dem Salon-Computer: Kassieren, Belegdruck, EET 2.0, Einnahmen und Ausgaben. Ein Code pro Computer, 1 IČO inklusive. Keine Monatsgebühr."
+    "lead": "Kassensoftware auf dem Salon-Computer: Kassieren, Belegdruck, EET 2.0, Einnahmen und Ausgaben. Ein Code pro Computer, Preis nach Zahl der IČO (bis 5, 10 oder 15). Keine Monatsgebühr."
   }
 }

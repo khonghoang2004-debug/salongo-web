@@ -12,7 +12,7 @@
     "renewLead": "Renew on the web. Once you pay, the app updates right away.",
     "renewCta": "Renew plan",
     "kasa": "I only need a till",
-    "kasaPrice": "{kasa} one-time"
+    "kasaPrice": "from {kasa} one-time"
   },
   "plans": {
     "title": "How much does salon software cost?",
@@ -121,6 +121,6 @@
   },
   "kasa": {
     "eyebrow": "SalonGo Kasa · one-time checkout software",
-    "lead": "Checkout software on the salon's computer: payments, receipt printing, EET 2.0, income and expenses. One code per computer, 1 IČO included. No monthly fee."
+    "lead": "Checkout software on the salon's computer: payments, receipt printing, EET 2.0, income and expenses. One code per computer, priced by the number of IČO (up to 5, 10 or 15). No monthly fee."
   }
 }

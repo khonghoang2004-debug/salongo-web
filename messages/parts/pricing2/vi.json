@@ -12,7 +12,7 @@
     "renewLead": "Gia hạn trên web. Thanh toán xong, app cập nhật ngay.",
     "renewCta": "Gia hạn gói",
     "kasa": "Tôi chỉ cần máy tính tiền",
-    "kasaPrice": "{kasa} một lần"
+    "kasaPrice": "từ {kasa} một lần"
   },
   "plans": {
     "title": "Phần mềm quản lý salon giá bao nhiêu?",
@@ -121,6 +121,6 @@
   },
   "kasa": {
     "eyebrow": "SalonGo Kasa · máy tính tiền trả một lần",
-    "lead": "Phần mềm tính tiền cài trên máy tính của tiệm: tính tiền, in bill, EET 2.0, thu chi. Một mã cho một máy, đã gồm 1 IČO. Không phí tháng."
+    "lead": "Phần mềm tính tiền cài trên máy tính của tiệm: tính tiền, in bill, EET 2.0, thu chi. Một mã cho một máy, giá theo số IČO (tối đa 5, 10 hoặc 15). Không phí tháng."
   }
 }

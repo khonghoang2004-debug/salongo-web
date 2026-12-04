@@ -1410,8 +1410,8 @@
       "deskYear": "{price} Kč/rok, platí se ročně",
       "kasa": "SalonGo Kasa",
       "kasaUnit": "Kč jednorázově",
-      "kasaExtra": "+{price} Kč za každé další IČO",
-      "kasaPacks": "Balíčky 5, 10, 15 IČO od {price} Kč"
+      "kasaTier": "Až {count} IČO, 1 počítač",
+      "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč"
     },
     "website": {
       "title": "Potřebujete web pro salon?",
@@ -1450,7 +1450,7 @@
         "tag": "Jednorázově · Windows, macOS",
         "title": "SalonGo Kasa",
         "desc": "Pokladní software v počítači salonu. Zaplatíte jednou, žádný měsíční poplatek, prodává i bez internetu.",
-        "price": "{price} jednorázově",
+        "price": "od {price} jednorázově",
         "cta": "Co je Kasa?"
       }
     },
@@ -1776,7 +1776,7 @@
       "renewLead": "Tarif prodloužíte na webu. Po zaplacení se aplikace hned aktualizuje.",
       "renewCta": "Prodloužit tarif",
       "kasa": "Stačí mi pokladna",
-      "kasaPrice": "{kasa} jednorázově"
+      "kasaPrice": "od {kasa} jednorázově"
     },
     "plans": {
       "title": "Kolik stojí rezervační systém pro salon?",
@@ -1885,7 +1885,7 @@
     },
     "kasa": {
       "eyebrow": "SalonGo Kasa · pokladna na jednorázovou platbu",
-      "lead": "Pokladní program na počítači salonu: účtování, tisk účtenek, EET 2.0, příjmy a výdaje. Jeden kód na jeden počítač, včetně 1 IČO. Žádný měsíční poplatek."
+      "lead": "Pokladní program na počítači salonu: účtování, tisk účtenek, EET 2.0, příjmy a výdaje. Jeden kód na jeden počítač, cena podle počtu IČO (až 5, 10 nebo 15). Žádný měsíční poplatek."
     }
   },
   "features2": {
@@ -2395,7 +2395,7 @@
   "kasa": {
     "meta": {
       "title": "SalonGo Kasa – pokladna pro nehtová studia, jednorázová platba",
-      "desc": "Pokladna, tisk účtenek, EET 2.0, příjmy a výdaje a tržby zaměstnanců na Windows a macOS. Data zůstávají ve vašem počítači. Jednorázově {price}.",
+      "desc": "Pokladna, tisk účtenek, EET 2.0, příjmy a výdaje a tržby zaměstnanců na Windows a macOS. Data zůstávají ve vašem počítači. Jednorázově od {price}.",
       "buyTitle": "Koupit SalonGo Kasa",
       "downloadTitle": "Stáhnout SalonGo Kasa",
       "thanksTitle": "Děkujeme za nákup SalonGo Kasa"
@@ -2404,7 +2404,7 @@
       "pill": "Připraveno na EET 2.0 od 1. 1. 2027",
       "title": "SalonGo Kasa,|koupíte jednou, máte napořád.",
       "lead": "Pokladna přímo v počítači salonu. Prodává i bez internetu.",
-      "once": "jednorázově, bez měsíčních poplatků",
+      "once": "až 5 IČO, jednorázově, bez měsíčních poplatků",
       "platforms": "Windows · macOS",
       "buy": "Koupit Kasu",
       "download": "Stáhnout Kasu",
@@ -2470,14 +2470,14 @@
       "q4": "Co když vyměním počítač?",
       "a4": "Žádný problém. Zavolejte nebo napište SalonGo, kód přesuneme na nový počítač a data zůstanou.",
       "q5": "Platí se něco měsíčně?",
-      "a5": "Ne. Zaplatíte jednou {price} za jeden počítač a používáte.",
+      "a5": "Ne. Zaplatíte jednou za jeden počítač (od {price}) a používáte.",
       "q6": "Lze na jednom počítači mít více IČO?",
-      "a6": "Ano. Aktivační kód obsahuje 1 IČO, každé další IČO na stejném počítači stojí jednorázově {extra} (balíčky 5, 10 a 15 IČO jsou levnější). Každé IČO má vlastní doklady, EET, ceník a účetnictví, držitel se přihlašuje svým PINem."
+      "a6": "Ano. Cena závisí na počtu IČO na počítači: až 5 IČO {p5}, až 10 IČO {p10}, až 15 IČO {p15}, vše jednorázově. Potřebujete víc? Zavolejte SalonGo a připravíme vám individuální balíček. Každé IČO má vlastní doklady, EET, ceník a účetnictví, držitel se přihlašuje svým PINem."
     },
     "buy": {
       "title": "Koupit SalonGo Kasa",
       "back": "Zpět na Kasu",
-      "summary": "1 aktivační kód, 1 počítač · {price}",
+      "summary": "1 aktivační kód, 1 počítač · od {price}",
       "ico": "IČO (nepovinné)",
       "icoPlaceholder": "12345678",
       "lookup": "Najít",
@@ -2511,7 +2511,7 @@
       "contactWhatsapp": "WhatsApp",
       "contactFacebook": "Facebook",
       "contactEmail": "E-mail",
-      "icoNote": "Více IČO na stejném počítači? Každé další IČO {extra}, balíčky 5 / 10 / 15 IČO.",
+      "icoNote": "Cena podle počtu IČO na počítači: až 5, 10 nebo 15. Potřebujete víc? Zavolejte SalonGo pro individuální balíček.",
       "icoNoteLink": "Ceník",
       "qr": "Naskenujte kód v bankovní aplikaci: účet, částka i zpráva se vyplní samy."
     },
@@ -2625,24 +2625,18 @@
     },
     "pricing": {
       "title": "Zaplatíte jednou,|žádné měsíční poplatky.",
-      "lead": "Jeden kód pro jeden počítač, včetně 1 IČO. Pracují-li u vás lidé na vlastní IČO, přidáte je na stejný počítač.",
-      "mainLabel": "Aktivační kód Kasa",
+      "lead": "Jeden kód pro jeden počítač. Cena podle počtu IČO, která na něm používáte, platíte jednou.",
       "once": "Jednorázově, navždy",
-      "m1": "1 počítač, 1 IČO",
+      "m1": "1 počítač, každé IČO s vlastním PINem a účetnictvím",
       "m2": "EET 2.0, tisk účtenek, příjmy a výdaje, tržby pracovníků",
       "m3": "Aktualizace zdarma, EET bez poplatků",
       "m4": "Funguje i bez internetu",
-      "extraLabel": "Další IČO na stejném počítači",
-      "perIco": "/ IČO",
-      "extraText": "Pro pracovníky nebo nájemce místa na vlastní IČO. Každý má svůj PIN, vlastní doklady a účetnictví.",
-      "packsTitle": "Balíčky pro salony s více pracovníky",
-      "packsLead": "Cena balíčku zahrnuje aktivační kód i další IČO. Čím více IČO, tím nižší cena za jedno.",
-      "pack": "Salon s {count} IČO",
-      "packNote": "≈ {price} za každé další IČO",
       "note": "Konečné ceny, bez DPH navíc (nejsme plátci DPH). Výměna počítače: SalonGo převede kód na nový počítač, data zůstávají.",
       "buy": "Chci koupit",
       "download": "Stáhnout zdarma",
-      "eyebrow": "Cena"
+      "eyebrow": "Cena",
+      "tier": "Až {count} IČO",
+      "custom": "Potřebujete víc než {max} IČO? <call>Zavolejte SalonGo na {phone}</call> a připravíme vám individuální balíček."
     }
   },
   "downloads": {

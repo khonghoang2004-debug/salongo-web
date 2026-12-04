@@ -1410,8 +1410,8 @@
       "deskYear": "{price} Kč/Jahr, jährlich bezahlt",
       "kasa": "SalonGo Kasa",
       "kasaUnit": "Kč einmalig",
-      "kasaExtra": "+{price} Kč je weitere IČO",
-      "kasaPacks": "Pakete mit 5, 10, 15 IČO ab {price} Kč"
+      "kasaTier": "Bis {count} IČO, 1 Computer",
+      "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč"
     },
     "website": {
       "title": "Brauchen Sie eine Website für Ihren Salon?",
@@ -1450,7 +1450,7 @@
         "tag": "Einmalig · Windows, macOS",
         "title": "SalonGo Kasa",
         "desc": "Kassensoftware auf dem Salon-Computer. Einmal zahlen, keine Monatsgebühr, verkauft auch offline.",
-        "price": "{price} einmalig",
+        "price": "ab {price} einmalig",
         "cta": "Was ist Kasa?"
       }
     },
@@ -1776,7 +1776,7 @@
       "renewLead": "Verlängern Sie im Web. Nach der Zahlung ist die App sofort aktuell.",
       "renewCta": "Tarif verlängern",
       "kasa": "Ich brauche nur eine Kasse",
-      "kasaPrice": "{kasa} einmalig"
+      "kasaPrice": "ab {kasa} einmalig"
     },
     "plans": {
       "title": "Was kostet eine Salonsoftware?",
@@ -1885,7 +1885,7 @@
     },
     "kasa": {
       "eyebrow": "SalonGo Kasa · Kassensoftware zum Einmalpreis",
-      "lead": "Kassensoftware auf dem Salon-Computer: Kassieren, Belegdruck, EET 2.0, Einnahmen und Ausgaben. Ein Code pro Computer, 1 IČO inklusive. Keine Monatsgebühr."
+      "lead": "Kassensoftware auf dem Salon-Computer: Kassieren, Belegdruck, EET 2.0, Einnahmen und Ausgaben. Ein Code pro Computer, Preis nach Zahl der IČO (bis 5, 10 oder 15). Keine Monatsgebühr."
     }
   },
   "features2": {
@@ -2395,7 +2395,7 @@
   "kasa": {
     "meta": {
       "title": "SalonGo Kasa – Kasse für Nagelstudios, Einmalkauf",
-      "desc": "Kasse, Belegdruck, EET 2.0, Einnahmen & Ausgaben und Umsatz pro Mitarbeiter unter Windows und macOS. Die Daten bleiben auf Ihrem Computer. Einmalig {price}.",
+      "desc": "Kasse, Belegdruck, EET 2.0, Einnahmen & Ausgaben und Umsatz pro Mitarbeiter unter Windows und macOS. Die Daten bleiben auf Ihrem Computer. Einmalig ab {price}.",
       "buyTitle": "SalonGo Kasa kaufen",
       "downloadTitle": "SalonGo Kasa herunterladen",
       "thanksTitle": "Danke für Ihren Kauf von SalonGo Kasa"
@@ -2404,7 +2404,7 @@
       "pill": "Bereit für EET 2.0 ab 1.1.2027",
       "title": "SalonGo Kasa,|einmal kaufen, dauerhaft nutzen.",
       "lead": "Kassensoftware direkt auf dem Studio-Computer. Verkauft auch ohne Internet.",
-      "once": "einmalig, keine Monatsgebühr",
+      "once": "bis 5 IČO, einmalig, keine Monatsgebühr",
       "platforms": "Windows · macOS",
       "buy": "Kasa kaufen",
       "download": "Kasa herunterladen",
@@ -2470,14 +2470,14 @@
       "q4": "Und wenn ich den Computer wechsle?",
       "a4": "Kein Problem. Rufen Sie SalonGo an oder schreiben Sie uns, wir übertragen den Code auf den neuen Computer und Ihre Daten bleiben.",
       "q5": "Gibt es eine Monatsgebühr?",
-      "a5": "Nein. Sie zahlen einmal {price} pro Computer und das war's.",
+      "a5": "Nein. Sie zahlen einmal pro Computer (ab {price}) und das war's.",
       "q6": "Kann ein Computer mehrere IČO haben?",
-      "a6": "Ja. Der Aktivierungscode enthält 1 IČO; jede weitere IČO auf demselben Computer kostet einmalig {extra} (Pakete mit 5, 10 und 15 IČO sind günstiger). Jede IČO hat eigene Belege, EET, Preisliste und Bücher; der Inhaber meldet sich mit eigener PIN an."
+      "a6": "Ja. Der Preis richtet sich nach der Zahl der IČO auf dem Computer: bis 5 IČO {p5}, bis 10 IČO {p10}, bis 15 IČO {p15}, jeweils einmalig. Mehr nötig? Rufen Sie SalonGo an, wir erstellen ein individuelles Paket. Jede IČO hat eigene Belege, EET, Preisliste und Bücher; der Inhaber meldet sich mit eigener PIN an."
     },
     "buy": {
       "title": "SalonGo Kasa kaufen",
       "back": "Zurück zu Kasa",
-      "summary": "1 Aktivierungscode, 1 Computer · {price}",
+      "summary": "1 Aktivierungscode, 1 Computer · ab {price}",
       "ico": "IČO (optional)",
       "icoPlaceholder": "12345678",
       "lookup": "Suchen",
@@ -2511,7 +2511,7 @@
       "contactWhatsapp": "WhatsApp",
       "contactFacebook": "Facebook",
       "contactEmail": "E-Mail",
-      "icoNote": "Mehrere IČO auf demselben Computer? Jede weitere IČO {extra}, Pakete mit 5 / 10 / 15 IČO.",
+      "icoNote": "Preis nach Zahl der IČO auf dem Computer: bis 5, 10 oder 15. Mehr nötig? Rufen Sie SalonGo für ein individuelles Paket an.",
       "icoNoteLink": "Preise ansehen",
       "qr": "Code in der Banking-App scannen: Konto, Betrag und Verwendungszweck sind schon ausgefüllt."
     },
@@ -2625,24 +2625,18 @@
     },
     "pricing": {
       "title": "Einmal zahlen,|keine Monatsgebühr.",
-      "lead": "Ein Code für einen Computer, inklusive 1 IČO. Selbstständige mit eigener IČO fügen Sie auf demselben Computer hinzu.",
-      "mainLabel": "Kasa Aktivierungscode",
+      "lead": "Ein Code für einen Computer. Der Preis richtet sich nach der Zahl der IČO darauf, einmal bezahlt.",
       "once": "Einmalig, dauerhaft",
-      "m1": "1 Computer, 1 IČO",
+      "m1": "1 Computer, jede IČO mit eigener PIN und eigenen Büchern",
       "m2": "EET 2.0, Belegdruck, Einnahmen & Ausgaben, Mitarbeiterumsatz",
       "m3": "Kostenlose Updates, keine EET-Gebühr",
       "m4": "Funktioniert auch offline",
-      "extraLabel": "Weitere IČO auf demselben Computer",
-      "perIco": "/ IČO",
-      "extraText": "Für Selbstständige oder Platzmieter mit eigener IČO. Jede Person hat eigene PIN, Belege und Bücher.",
-      "packsTitle": "Pakete für Salons mit vielen Mitarbeitern",
-      "packsLead": "Paketpreise enthalten Aktivierungscode und weitere IČO. Je mehr IČO, desto günstiger pro IČO.",
-      "pack": "Salon mit {count} IČO",
-      "packNote": "≈ {price} pro weiterer IČO",
       "note": "Endpreise, keine zusätzliche MwSt. (SalonGo ist nicht umsatzsteuerpflichtig). Neuer Computer: SalonGo überträgt den Code, Ihre Daten bleiben.",
       "buy": "Kontakt zum Kauf",
       "download": "Kostenlos herunterladen",
-      "eyebrow": "Preise"
+      "eyebrow": "Preise",
+      "tier": "Bis {count} IČO",
+      "custom": "Sie brauchen mehr als {max} IČO? <call>Rufen Sie SalonGo an: {phone}</call>, wir erstellen Ihnen ein individuelles Paket."
     }
   },
   "downloads": {

@@ -3,7 +3,7 @@ import { Link } from "@/i18n/navigation";
 import { ArrowRight, ChevronRight } from "lucide-react";
 import { renewLink } from "@/lib/app-links";
 import { deskHeadline, getPlans, maxYearlyDiscount } from "@/lib/plans";
-import { KASA_EXTRA_ICO_CZK, KASA_ICO_PACKS, KASA_PRICE_CZK } from "@/lib/kasa";
+import { KASA_PRICE_CZK, KASA_TIERS } from "@/lib/kasa";
 
 const NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
 
@@ -30,10 +30,9 @@ export async function PriceBoard() {
   const discount = maxYearlyDiscount(p);
 
   // Owner 2026-12-02: everything SalonGo sells on one board — IČO riêng first (sold yearly, shown per month with the
-  // yearly price under it), the salon plans, then Kasa (one-time, extra IČO and bundles). No website offer here.
+  // yearly price under it), the salon plans, then Kasa (one-time, priced by 5 / 10 / 15 IČO). No website offer here.
   const desk = p.desk;
   const deskYearly = deskHeadline(desk);
-  const kasaFrom = Math.min(...KASA_ICO_PACKS.map((k) => KASA_PRICE_CZK + k.extra));
   const rows = [
     {
       key: "DESK",
@@ -64,7 +63,7 @@ export async function PriceBoard() {
     {
       key: "KASA",
       name: t("kasa"),
-      lines: [t("kasaExtra", { price: num(KASA_EXTRA_ICO_CZK) }), t("kasaPacks", { price: num(kasaFrom) })],
+      lines: [t("kasaTier", { count: KASA_TIERS[0].icos }), t("kasaMore", { p10: num(KASA_TIERS[1].price), p15: num(KASA_TIERS[2].price) })],
       href: "/bang-gia#kasa",
       price: KASA_PRICE_CZK,
       list: null as number | null,

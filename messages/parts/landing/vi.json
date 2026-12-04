@@ -111,8 +111,8 @@
     "deskYear": "{price} Kč/năm, trả theo năm",
     "kasa": "SalonGo Kasa",
     "kasaUnit": "Kč một lần",
-    "kasaExtra": "+{price} Kč mỗi IČO thêm",
-    "kasaPacks": "Gói 5, 10, 15 IČO từ {price} Kč"
+    "kasaTier": "Tối đa {count} IČO, 1 máy tính",
+    "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč"
   },
   "website": {
     "title": "Cần website cho tiệm?",
@@ -151,7 +151,7 @@
       "tag": "Trả một lần · Windows, macOS",
       "title": "SalonGo Kasa",
       "desc": "Phần mềm tính tiền cài trên máy tính của tiệm. Mua một lần, không phí tháng, mất mạng vẫn bán được.",
-      "price": "{price} một lần",
+      "price": "từ {price} một lần",
       "cta": "Kasa là gì?"
     }
   },

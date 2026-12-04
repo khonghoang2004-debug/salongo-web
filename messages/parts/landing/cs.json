@@ -111,8 +111,8 @@
     "deskYear": "{price} Kč/rok, platí se ročně",
     "kasa": "SalonGo Kasa",
     "kasaUnit": "Kč jednorázově",
-    "kasaExtra": "+{price} Kč za každé další IČO",
-    "kasaPacks": "Balíčky 5, 10, 15 IČO od {price} Kč"
+    "kasaTier": "Až {count} IČO, 1 počítač",
+    "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč"
   },
   "website": {
     "title": "Potřebujete web pro salon?",
@@ -151,7 +151,7 @@
       "tag": "Jednorázově · Windows, macOS",
       "title": "SalonGo Kasa",
       "desc": "Pokladní software v počítači salonu. Zaplatíte jednou, žádný měsíční poplatek, prodává i bez internetu.",
-      "price": "{price} jednorázově",
+      "price": "od {price} jednorázově",
       "cta": "Co je Kasa?"
     }
   },

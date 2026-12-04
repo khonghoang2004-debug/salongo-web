@@ -12,7 +12,7 @@
     "renewLead": "Tarif prodloužíte na webu. Po zaplacení se aplikace hned aktualizuje.",
     "renewCta": "Prodloužit tarif",
     "kasa": "Stačí mi pokladna",
-    "kasaPrice": "{kasa} jednorázově"
+    "kasaPrice": "od {kasa} jednorázově"
   },
   "plans": {
     "title": "Kolik stojí rezervační systém pro salon?",
@@ -121,6 +121,6 @@
   },
   "kasa": {
     "eyebrow": "SalonGo Kasa · pokladna na jednorázovou platbu",
-    "lead": "Pokladní program na počítači salonu: účtování, tisk účtenek, EET 2.0, příjmy a výdaje. Jeden kód na jeden počítač, včetně 1 IČO. Žádný měsíční poplatek."
+    "lead": "Pokladní program na počítači salonu: účtování, tisk účtenek, EET 2.0, příjmy a výdaje. Jeden kód na jeden počítač, cena podle počtu IČO (až 5, 10 nebo 15). Žádný měsíční poplatek."
   }
 }

@@ -111,8 +111,8 @@
     "deskYear": "{price} Kč/year, paid yearly",
     "kasa": "SalonGo Kasa",
     "kasaUnit": "Kč one-time",
-    "kasaExtra": "+{price} Kč per extra IČO",
-    "kasaPacks": "5, 10, 15 IČO bundles from {price} Kč"
+    "kasaTier": "Up to {count} IČO, 1 computer",
+    "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč"
   },
   "website": {
     "title": "Need a website for your salon?",
@@ -151,7 +151,7 @@
       "tag": "One-time · Windows, macOS",
       "title": "SalonGo Kasa",
       "desc": "Checkout software installed on the salon's computer. Pay once, no monthly fee, keeps selling offline.",
-      "price": "{price} one-time",
+      "price": "from {price} one-time",
       "cta": "What is Kasa?"
     }
   },

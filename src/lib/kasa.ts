@@ -10,16 +10,16 @@
 export const KASA_PRICE_CZK = 4999;
 
 /**
- * Kasa 1.4 (owner 2026-12-01): one computer = one shop; the main code includes 1 IČO, each further IČO on the same
- * computer is a one-time add-on (SalonGo Admin raises the code's IČO number after payment). Bundles for shops with
- * many self-employed nail technicians: `extra` is the price of the extra IČO on top of the main code.
+ * Kasa price tiers (owner 2026-12-04): one computer, one-time price by the most IČO the code holds. These three are the
+ * only prices; a shop needing more than the biggest tier calls SalonGo for a custom package. KASA_PRICE_CZK is the
+ * smallest tier (the "from" price and what card checkout charges).
  */
-export const KASA_EXTRA_ICO_CZK = 999;
-export const KASA_ICO_PACKS = [
-  { icos: 5, extra: 3490 },
-  { icos: 10, extra: 5990 },
-  { icos: 15, extra: 7490 },
+export const KASA_TIERS = [
+  { icos: 5, price: KASA_PRICE_CZK },
+  { icos: 10, price: 6999 },
+  { icos: 15, price: 8999 },
 ] as const;
+export const KASA_MAX_ICOS = KASA_TIERS[KASA_TIERS.length - 1].icos;
 
 /** "4 999 Kč" (vi / cs) or "4 999 CZK" (en / de), as /website/thanh-toan formats prices. Non-breaking space. */
 export function kasaPrice(locale: string, n = KASA_PRICE_CZK): string {
@@ -45,15 +45,20 @@ export const KASA_DOWNLOAD = {
  * "coming soon" instead of payment details (never show a made-up account number).
  */
 export const KASA_BANK = {
-  /** Czech format, e.g. "123456789/0800". TODO: set before launch. */
-  account: "",
-  /** e.g. "CZ65 0800 0000 1920 0014 5399". TODO: set before launch. */
-  iban: "",
+  /** Czech format (Air Bank, owner 2026-12-02). */
+  account: "2332271017/3030",
+  /** Same account as IBAN (printed in groups of 4; the QR uses it without spaces). */
+  iban: "CZ10 3030 0000 0023 3227 1017",
 } as const;
 export const kasaBankReady = () => Boolean(KASA_BANK.account);
 
-/** Message for the payee on the transfer (Czech banks: up to 140 characters). */
-export const kasaTransferMessage = (email: string) => `KASA ${email}`.slice(0, 140);
+/**
+ * Message for the payee, same as in the ready-made QR codes (public/images/kasa/kasa-qr-<amount>.svg, QR Platba / SPD
+ * with ACC + AM + CC + MSG, made once with the qrcode package). The buyer then contacts SalonGo for the activation code.
+ * New account or price → make the QR files again (amounts: each KASA_TIERS price).
+ */
+export const KASA_TRANSFER_MESSAGE = "SALONGO KASA";
+export const kasaQrSrc = (amount: number) => `/images/kasa/kasa-qr-${amount}.svg`;
 
 /** Card payment needs the Stripe secret + publishable key and the Kasa price id (env, set on Vercel). */
 export const kasaCardReady = () =>

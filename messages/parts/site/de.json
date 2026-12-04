@@ -2,7 +2,6 @@
   "nav": {
     "features": "Funktionen",
     "pricing": "Preise",
-    "desk": "Tarif Eigene IČO",
     "kasa": "Kasa",
     "website": "Salon-Website",
     "faq": "Fragen",
@@ -48,10 +47,6 @@
       "features": {
         "title": "Salonsoftware",
         "desc": "Termine, Online-Buchung, Kasse, Lohn"
-      },
-      "desk": {
-        "title": "Tarif Eigene IČO",
-        "desc": "Für Stuhlmieter: Kasse und EET mit eigener IČO"
       },
       "kasa": {
         "title": "SalonGo Kasa",

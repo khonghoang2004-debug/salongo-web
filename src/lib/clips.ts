@@ -1,7 +1,7 @@
 // Đoạn phim ngắn quay từ app hiện tại (không tiếng, không chữ; chú thích nằm trên trang, theo ngôn ngữ).
 // Mỗi đoạn có bản ngang (máy tính) và bản dọc 4:5 (điện thoại), kèm ảnh bìa.
 // Tiếng Séc, Anh, Đức có bản quay riêng trong /media/clips/<ngôn ngữ>/ (app chạy đúng ngôn ngữ đó); tiếng Việt dùng bản gốc.
-export type ClipId = "booking" | "checkout" | "thuchi" | "customers" | "online" | "desk";
+export type ClipId = "booking" | "checkout" | "thuchi" | "customers" | "online";
 export type Clip = { id: ClipId; pc: string; mobile: string; posterPc: string; posterMobile: string };
 
 const CLIP_LOCALES = ["cs", "en", "de"];
@@ -22,7 +22,6 @@ const BASES: [ClipId, string][] = [
   ["thuchi", "thu-chi"],
   ["customers", "customers"],
   ["online", "online-booking"],
-  ["desk", "desk"],
 ];
 
 /** Các đoạn phim cho ngôn ngữ trang. */

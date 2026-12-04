@@ -2,7 +2,6 @@
   "nav": {
     "features": "Features",
     "pricing": "Pricing",
-    "desk": "Own IČO plan",
     "kasa": "Kasa",
     "website": "Salon website",
     "faq": "FAQ",
@@ -48,10 +47,6 @@
       "features": {
         "title": "Salon management software",
         "desc": "Bookings, online booking, checkout, payroll"
-      },
-      "desk": {
-        "title": "Own IČO plan",
-        "desc": "For chair renters: checkout and EET under your own IČO"
       },
       "kasa": {
         "title": "SalonGo Kasa",

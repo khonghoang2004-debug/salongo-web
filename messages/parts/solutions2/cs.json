@@ -93,15 +93,6 @@
       "alt": "Stránka Všechny salony: tržby každé pobočky v SalonGo"
     }
   },
-  "desk": {
-    "nav": "Nájemce křesla, IČO",
-    "title": "Pokladna pro nájemce křesla s vlastním IČO",
-    "lead": "Tarif Vlastní IČO má jen pokladnu, účtenky, příjmy a výdaje a EET na vaše jméno. Majitel salonu vaše tržby nevidí.",
-    "price": "{priceDesk} Kč ročně",
-    "note": "Bez rezervací a mezd. Kdykoli můžete přejít na Basic.",
-    "cta": "Tarif Vlastní IČO",
-    "alt": "Pokladna tarifu Vlastní IČO v telefonu"
-  },
   "faq": {
     "title": "Rychlé odpovědi",
     "items": [
@@ -118,8 +109,8 @@
         "a": "Rezervační stránka je česky, slovensky, německy, anglicky a francouzsky. Vy a personál můžete aplikaci používat vietnamsky."
       },
       {
-        "q": "Jaký tarif potřebuje nájemce křesla?",
-        "a": "Nájemce s vlastním IČO používá tarif Vlastní IČO za {priceDesk} Kč ročně, s EET na vlastní certifikát. Zaměstnanec salonu ho nepotřebuje: majitel ho přidá do účtu salonu."
+        "q": "Jaký tarif potřebuje pracovnice s vlastním IČO?",
+        "a": "Žádný zvláštní: majitel přidá její IČO do tarifu salonu (Basic 2 IČO, Pro 5, Premium 10, Platinum 20; další IČO 99 Kč/měsíc). Zaměstnance stačí přidat do účtu salonu."
       }
     ]
   },

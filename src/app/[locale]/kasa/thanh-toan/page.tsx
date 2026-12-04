@@ -10,7 +10,7 @@ import {
 import { Link } from "@/i18n/navigation";
 import { PageShell } from "@/components/PageShell";
 import { KasaBuyForm } from "@/components/kasa/KasaBuyForm";
-import { KASA_BANK, KASA_EXTRA_ICO_CZK, kasaBankReady, kasaCardReady, kasaPrice } from "@/lib/kasa";
+import { KASA_BANK, kasaBankReady, kasaCardReady, kasaPrice } from "@/lib/kasa";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -41,6 +41,10 @@ const TEXT_KEYS = [
   "message",
   "bankNote",
   "fallback",
+  "qr",
+  "contactCall",
+  "contactWhatsapp",
+  "contactEmail",
 ] as const;
 
 /** Kasa buy page (IČO + ARES, e-mail, consent → card or bank transfer). Never indexed. */
@@ -91,7 +95,7 @@ export default async function KasaBuyPage({ params }: Props) {
             {t("summary", { price })}
           </p>
           <p className="mt-1 text-[14px] text-muted">
-            {t("icoNote", { extra: kasaPrice(locale, KASA_EXTRA_ICO_CZK) })}{" "}
+            {t("icoNote")}{" "}
             <Link href="/kasa#gia" className="x-link">
               {t("icoNoteLink")}
             </Link>
@@ -152,7 +156,6 @@ export default async function KasaBuyPage({ params }: Props) {
                 text={text}
                 consent={consent}
                 locale={locale}
-                price={price}
                 cardReady={kasaCardReady()}
                 bank={
                   kasaBankReady()

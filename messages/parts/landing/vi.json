@@ -11,7 +11,7 @@
     "chipToday": "Hôm nay",
     "chipBookings": "lịch hẹn",
     "chipIncome": "Thu hôm nay",
-    "eyebrow": "Phần mềm quản lý tiệm nail, salon ở Séc"
+    "eyebrow": "Phần mềm quản lý tiệm nail, salon ở Séc và EU"
   },
   "platforms": {
     "label": "Một tài khoản, dùng trên",
@@ -72,10 +72,6 @@
       "online": {
         "title": "Khách tự đặt lịch",
         "desc": "Trang đặt lịch của tiệm trên điện thoại của khách."
-      },
-      "desk": {
-        "title": "Gói IČO riêng",
-        "desc": "Người thuê bàn tính tiền nhanh và xem thu chi của riêng mình."
       }
     },
     "eyebrow": "Xem thực tế"
@@ -84,7 +80,7 @@
     "title": "EET 2.0 bắt buộc từ 1.1.2027. Bạn không cần mua thêm máy.",
     "lead": "Bật EET một lần trong app. Sau đó mỗi lần tính tiền, hoá đơn tự gửi lên sở thuế và in kèm mã FIK.",
     "p1": "Tải chứng chỉ từ DIS+, nhập mật khẩu và mã chỗ bán: xong.",
-    "p2": "Có trong mọi gói, kể cả gói IČO riêng. Không tính thêm tiền.",
+    "p2": "Có trong mọi gói. Không tính thêm tiền.",
     "p3": "Cần giúp lấy chứng chỉ, đội hỗ trợ làm cùng bạn bằng tiếng Việt.",
     "countdown": "Còn {n} ngày",
     "live": "Đang áp dụng",
@@ -93,26 +89,24 @@
   },
   "pricing": {
     "title": "Giá rõ ràng, thấy hết một chỗ",
-    "lead": "Gói IČO riêng cho người thuê bàn, gói salon theo số thợ và chi nhánh, Kasa trả một lần.",
+    "lead": "Gói salon theo số thợ, chi nhánh và IČO (thêm IČO 99 Kč/tháng), Kasa trả một lần.",
     "month": "Kč/tháng",
     "year": "Kč/năm",
     "staff": "{n} thợ mỗi chi nhánh",
     "staffAll": "Không giới hạn thợ",
     "branches": "Tối đa {n} chi nhánh",
     "branchesAll": "Không giới hạn chi nhánh",
-    "desk": "IČO riêng",
-    "deskLine": "1 người, IČO riêng",
     "popular": "Chọn nhiều nhất",
     "trial": "Tiệm mới dùng thử {days} ngày, không cần thẻ.",
     "yearly": "Trả theo năm rẻ hơn đến {discount}%.",
     "all": "Xem bảng giá đầy đủ",
     "mails": "{n} email marketing/tháng",
     "renew": "Gia hạn gói",
-    "deskYear": "{price} Kč/năm, trả theo năm",
     "kasa": "SalonGo Kasa",
     "kasaUnit": "Kč một lần",
-    "kasaExtra": "+{price} Kč mỗi IČO thêm",
-    "kasaPacks": "Gói 5, 10, 15 IČO từ {price} Kč"
+    "kasaTier": "Tối đa {count} IČO, 1 máy tính",
+    "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
+    "icos": "Tiệm tối đa {n} IČO"
   },
   "website": {
     "title": "Cần website cho tiệm?",
@@ -140,18 +134,11 @@
       "price": "từ {from} Kč/tháng",
       "cta": "Xem các gói"
     },
-    "desk": {
-      "tag": "Thuê bao tháng · 1 người",
-      "title": "Gói IČO riêng",
-      "desc": "Cho thợ thuê bàn có IČO riêng: tính tiền, hoá đơn và EET bằng chứng chỉ của chính mình. Chủ tiệm không xem được doanh thu của bạn.",
-      "price": "{priceDesk} Kč/năm",
-      "cta": "Xem gói IČO riêng"
-    },
     "kasa": {
       "tag": "Trả một lần · Windows, macOS",
       "title": "SalonGo Kasa",
       "desc": "Phần mềm tính tiền cài trên máy tính của tiệm. Mua một lần, không phí tháng, mất mạng vẫn bán được.",
-      "price": "{price} một lần",
+      "price": "từ {price} một lần",
       "cta": "Kasa là gì?"
     }
   },

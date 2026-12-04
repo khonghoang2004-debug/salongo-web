@@ -6,7 +6,7 @@ import { kasaPrice } from "@/lib/kasa";
 import { SectionHead } from "./SectionHead";
 
 /**
- * Ba sản phẩm SalonGo cạnh nhau: thuê bao cho chủ tiệm (khối mận, nổi bật), Gói IČO riêng và Kasa (trả một lần).
+ * Hai sản phẩm SalonGo cạnh nhau: thuê bao cho chủ tiệm (khối mận, nổi bật), và Kasa (trả một lần).
  * Điện thoại: xếp dọc, mỗi thẻ có giá và một nút. Máy tính: 3 cột bằng nhau, giá thẳng hàng ở đáy.
  */
 export async function Products() {
@@ -14,7 +14,6 @@ export async function Products() {
   const locale = await getLocale();
   const items = [
     { key: "salon", href: "/bang-gia", dark: true, img: SHOTS.calendar.desktop, price: t("salon.price") },
-    { key: "desk", href: "/goi-ban", dark: false, img: SHOTS.desk.phone, price: t("desk.price") },
     { key: "kasa", href: "/kasa", dark: false, img: SHOTS.checkout.desktop, price: t("kasa.price", { price: kasaPrice(locale) }) },
   ] as const;
 
@@ -22,7 +21,7 @@ export async function Products() {
     <section className="x-section bg-white" aria-labelledby="products-title">
       <div className="x-wrap">
         <SectionHead id="products-title" eyebrow={t("eyebrow")} title={t("title")} className="max-w-[46rem]" />
-        <div data-stagger className="mt-10 grid gap-4 lg:mt-14 lg:grid-cols-3 lg:gap-5 [&>*]:min-w-0">
+        <div data-stagger className="mt-10 grid gap-4 lg:mt-14 lg:grid-cols-2 lg:gap-5 [&>*]:min-w-0">
           {items.map((it) => (
             <article
               key={it.key}
@@ -50,15 +49,15 @@ export async function Products() {
                 </div>
               </div>
               {/* Ảnh hiện trọn vẹn, không cắt */}
-              <div className={`mt-auto px-6 pb-6 sm:px-8 sm:pb-8 ${it.key === "desk" ? "flex justify-center" : ""}`} aria-hidden>
+              <div className="mt-auto px-6 pb-6 sm:px-8 sm:pb-8" aria-hidden>
                 <img
                   src={localizeSrc(it.img, locale)}
                   alt=""
-                  width={it.key === "desk" ? 780 : 2880}
-                  height={it.key === "desk" ? 1688 : 1800}
+                  width={2880}
+                  height={1800}
                   loading="lazy"
                   decoding="async"
-                  className={`block h-auto ${it.key === "desk" ? "w-[46%] max-w-[180px] rounded-[16px]" : "w-full rounded-[12px]"} ${it.dark ? "opacity-95" : "ring-1 ring-black/[0.07]"}`}
+                  className={`block h-auto w-full rounded-[12px] ${it.dark ? "opacity-95" : "ring-1 ring-black/[0.07]"}`}
                 />
               </div>
             </article>

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "SalonGo Kasa – POS for nail salons, one-time purchase",
-    "desc": "Checkout, receipt printing, EET 2.0, income & expenses and staff revenue on Windows and macOS. Your data stays on your computer. One-time {price}.",
+    "desc": "Checkout, receipt printing, EET 2.0, income & expenses and staff revenue on Windows and macOS. Your data stays on your computer. One-time, from {price}.",
     "buyTitle": "Buy SalonGo Kasa",
     "downloadTitle": "Download SalonGo Kasa",
     "thanksTitle": "Thank you for buying SalonGo Kasa"
@@ -10,7 +10,7 @@
     "pill": "Ready for EET 2.0 from 1 Jan 2027",
     "title": "SalonGo Kasa,|buy once, keep for good.",
     "lead": "Checkout software on the salon's own computer. Keeps selling even offline.",
-    "once": "one-time, no monthly fee",
+    "once": "up to 5 IČO, one-time, no monthly fee",
     "platforms": "Windows · macOS",
     "buy": "Buy Kasa",
     "download": "Download Kasa",
@@ -76,14 +76,14 @@
     "q4": "What if I change computers?",
     "a4": "No problem. Call or message SalonGo, we move your code to the new computer and your data stays.",
     "q5": "Is there a monthly fee?",
-    "a5": "No. You pay {price} once per computer and that's it.",
+    "a5": "No. You pay once per computer (from {price}) and that's it.",
     "q6": "Can one computer hold several IČO?",
-    "a6": "Yes. The activation code includes 1 IČO; each extra IČO on the same computer is {extra} one-time (bundles of 5, 10 and 15 IČO cost less). Each IČO has its own receipts, EET, price list and books, and its holder signs in with their own PIN."
+    "a6": "Yes. The price depends on how many IČO the computer holds: up to 5 IČO {p5}, up to 10 IČO {p10}, up to 15 IČO {p15}, all one-time. Need more? Call SalonGo for a custom package. Each IČO has its own receipts, EET, price list and books, and its holder signs in with their own PIN."
   },
   "buy": {
     "title": "Buy SalonGo Kasa",
     "back": "Back to Kasa",
-    "summary": "1 activation code, 1 computer · {price}",
+    "summary": "1 activation code, 1 computer · from {price}",
     "ico": "IČO (optional)",
     "icoPlaceholder": "12345678",
     "lookup": "Find",
@@ -109,7 +109,7 @@
     "amount": "Amount",
     "vs": "Variable symbol",
     "message": "Message",
-    "bankNote": "Once you've paid, download and install Kasa, then contact SalonGo for your activation code.",
+    "bankNote": "Once you've paid, contact SalonGo and we'll send your activation code. You can download and install Kasa first.",
     "fallback": "The payment page could not open. Please try later.",
     "contactLead": "Just call or message SalonGo. Once the payment arrives we send your KASA-… code and help you install.",
     "hours": "We answer in Czech, Vietnamese or English, usually the same day.",
@@ -117,8 +117,9 @@
     "contactWhatsapp": "WhatsApp",
     "contactFacebook": "Facebook",
     "contactEmail": "E-mail",
-    "icoNote": "Several IČO on the same computer? Each extra IČO {extra}, bundles of 5 / 10 / 15 IČO.",
-    "icoNoteLink": "See pricing"
+    "icoNote": "The price depends on the number of IČO on the computer: up to 5, 10 or 15. Need more? Call SalonGo for a custom package.",
+    "icoNoteLink": "See pricing",
+    "qr": "Scan the code in your banking app: account, amount and message are filled in for you."
   },
   "download": {
     "title": "Download SalonGo Kasa",
@@ -185,7 +186,7 @@
     "eyebrow": "How to buy",
     "title": "Buy Kasa|in 3 steps.",
     "s1t": "Order",
-    "s1dOnline": "Click Buy Kasa, enter your e-mail (and IČO if you have one), then pay by card or bank transfer.",
+    "s1dOnline": "Click Buy Kasa, enter your e-mail (and IČO if you have one), pay by bank transfer with the QR code, then contact SalonGo for your activation code.",
     "s1dContact": "Call SalonGo or message us on WhatsApp or Facebook. We answer in Czech or Vietnamese.",
     "s2t": "Download and install Kasa",
     "s2d": "Download Kasa for free and install it on the computer at your front desk. The step-by-step guide is right below.",
@@ -230,23 +231,17 @@
   },
   "pricing": {
     "title": "Pay once,|no monthly fee.",
-    "lead": "One code for one computer, including 1 IČO. People working under their own IČO can be added on the same computer.",
-    "mainLabel": "Kasa activation code",
+    "lead": "One code for one computer. The price depends on how many IČO you use on it, paid once.",
     "once": "One-time, yours for good",
-    "m1": "1 computer, 1 IČO",
+    "m1": "1 computer, each IČO with its own PIN and books",
     "m2": "EET 2.0, receipt printing, income & expenses, staff revenue",
     "m3": "Free updates, no EET fee",
     "m4": "Works offline",
-    "extraLabel": "Extra IČO on the same computer",
-    "perIco": "/ IČO",
-    "extraText": "For technicians or desk renters with their own IČO. Each gets their own PIN, receipts and books.",
-    "packsTitle": "Bundles for shops with many technicians",
-    "packsLead": "Bundle prices include the activation code and the extra IČO. The more IČO, the lower the price per IČO.",
-    "pack": "Shop with {count} IČO",
-    "packNote": "≈ {price} per extra IČO",
     "note": "Final prices, no VAT on top (SalonGo is not a VAT payer). New computer: SalonGo moves the code, your data stays.",
     "buy": "Get in touch to buy",
     "download": "Download for free",
-    "eyebrow": "Pricing"
+    "eyebrow": "Pricing",
+    "tier": "Up to {count} IČO",
+    "custom": "Need more than {max} IČO? <call>Call SalonGo at {phone}</call> for a custom package."
   }
 }

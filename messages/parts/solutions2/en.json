@@ -93,15 +93,6 @@
       "alt": "All salons page: revenue per location in SalonGo"
     }
   },
-  "desk": {
-    "nav": "Own IČO renter, own IČO",
-    "title": "Checkout software for chair renters with their own IČO",
-    "lead": "The Own IČO plan has only checkout, receipts, income and expenses, and EET in your name. The salon owner cannot see your revenue.",
-    "price": "{priceDesk} CZK a year",
-    "note": "No calendar or payroll. Switch to Basic any time you need them.",
-    "cta": "See the Own IČO plan",
-    "alt": "Own IČO plan checkout on a phone"
-  },
   "faq": {
     "title": "Quick answers",
     "items": [
@@ -118,8 +109,8 @@
         "a": "The booking page is in Czech, Slovak, German, English and French. You and your staff can use the app in Vietnamese."
       },
       {
-        "q": "Which plan does a chair renter need?",
-        "a": "Renters with their own IČO use the Own IČO plan, {priceDesk} CZK a year, with EET on their own certificate. Salon employees don't need it: the owner adds them to the salon's account."
+        "q": "Which plan does a technician with their own IČO need?",
+        "a": "No separate plan: the owner adds their IČO to the salon plan (Basic 2 IČO, Pro 5, Premium 10, Platinum 20; extra IČO 99 CZK/month). Salon employees are simply added to the salon's account."
       }
     ]
   },

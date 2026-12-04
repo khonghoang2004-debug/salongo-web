@@ -11,7 +11,7 @@
     "chipToday": "Today",
     "chipBookings": "bookings",
     "chipIncome": "Income today",
-    "eyebrow": "Salon software: booking, POS, EET 2.0"
+    "eyebrow": "Salon software for Czechia and the EU"
   },
   "platforms": {
     "label": "One account, works on",
@@ -72,10 +72,6 @@
       "online": {
         "title": "Online booking",
         "desc": "Your salon's booking page on a client's phone."
-      },
-      "desk": {
-        "title": "Own IČO plan",
-        "desc": "A chair renter rings up a sale and checks their own income and expenses."
       }
     },
     "eyebrow": "See it in action"
@@ -84,7 +80,7 @@
     "title": "EET 2.0 is mandatory from 1 Jan 2027. No extra till needed.",
     "lead": "Switch EET on once in the app. From then on every receipt is reported to the tax office and printed with its FIK code.",
     "p1": "Upload the certificate from DIS+, enter its password and the outlet number. Done.",
-    "p2": "Included in every plan, Own IČO too. No extra fee.",
+    "p2": "Included in every plan. No extra fee.",
     "p3": "Need help getting the certificate? Our support team does it with you.",
     "countdown": "{n} days to go",
     "live": "Now in force",
@@ -93,26 +89,24 @@
   },
   "pricing": {
     "title": "Clear prices, all in one place",
-    "lead": "Own-IČO plan for desk renters, salon plans by staff and locations, Kasa paid once.",
+    "lead": "Salon plans by staff, locations and IČO (extra IČO 99 CZK/month), Kasa paid once.",
     "month": "Kč/month",
     "year": "Kč/year",
     "staff": "{n} staff per location",
     "staffAll": "Unlimited staff",
     "branches": "Up to {n, plural, =1 {1 location} other {# locations}}",
     "branchesAll": "Unlimited locations",
-    "desk": "Own IČO",
-    "deskLine": "1 person, own IČO",
     "popular": "Most chosen",
     "trial": "New salons try it free for {days} days, no card needed.",
     "yearly": "Pay yearly and save up to {discount}%.",
     "all": "See full pricing",
     "mails": "{n} marketing e-mails a month",
     "renew": "Renew your plan",
-    "deskYear": "{price} Kč/year, paid yearly",
     "kasa": "SalonGo Kasa",
     "kasaUnit": "Kč one-time",
-    "kasaExtra": "+{price} Kč per extra IČO",
-    "kasaPacks": "5, 10, 15 IČO bundles from {price} Kč"
+    "kasaTier": "Up to {count} IČO, 1 computer",
+    "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
+    "icos": "Up to {n} IČO per salon"
   },
   "website": {
     "title": "Need a website for your salon?",
@@ -140,18 +134,11 @@
       "price": "from {from} Kč/month",
       "cta": "See plans"
     },
-    "desk": {
-      "tag": "Monthly · 1 person",
-      "title": "Own IČO plan (own IČO)",
-      "desc": "For chair renters with their own IČO: checkout, receipts and EET with your own certificate. The salon owner can't see your revenue.",
-      "price": "{priceDesk} Kč/year",
-      "cta": "See the Own IČO plan"
-    },
     "kasa": {
       "tag": "One-time · Windows, macOS",
       "title": "SalonGo Kasa",
       "desc": "Checkout software installed on the salon's computer. Pay once, no monthly fee, keeps selling offline.",
-      "price": "{price} one-time",
+      "price": "from {price} one-time",
       "cta": "What is Kasa?"
     }
   },

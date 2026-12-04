@@ -1,6 +1,6 @@
 import { MetadataRoute } from "next";
 import { routing } from "@/i18n/routing";
-import { pageUrl } from "@/lib/seo";
+import { hreflangs, pageUrl } from "@/lib/seo";
 
 // Trang được index (mỗi trang có đủ 4 ngôn ngữ). Thêm trang mới: thêm vào đây và vào chân trang/menu.
 // Demo website mẫu (/website/mau/...) cố ý không có ở đây: noindex, chỉ để minh hoạ.
@@ -10,7 +10,6 @@ export const SITEMAP_PATHS = [
   "/phan-mem-quan-ly-salon",
   "/giai-phap",
   "/bang-gia",
-  "/goi-ban",
   "/kasa",
   "/kasa/download",
   "/tai-app",
@@ -32,12 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return routing.locales.flatMap((locale) =>
     SITEMAP_PATHS.map((path) => ({
       url: pageUrl(locale, path),
-      alternates: {
-        languages: {
-          ...Object.fromEntries(routing.locales.map((l) => [l, pageUrl(l, path)])),
-          "x-default": pageUrl(routing.defaultLocale, path),
-        },
-      },
+      alternates: { languages: hreflangs(path) },
     }))
   );
 }

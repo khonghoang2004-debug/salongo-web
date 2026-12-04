@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Check } from "lucide-react";
+import { Building2, Check, TrendingUp, X } from "lucide-react";
 import type { BillingCycle, PlanCode } from "@/lib/app-links";
 import { money, withTotal } from "./format";
 
@@ -11,8 +11,14 @@ export type PlanRow = {
   fit: string;
   staff: string;
   branches: string;
+  /** "Tối đa N IČO cho tiệm" (Basic 2, Pro 5, Premium 10, Platinum 20). */
+  icos: string;
   /** Email marketing per month for the whole plan (from the app's plan row): Basic none, Pro 300, Premium 1 500, Platinum 10 000. */
   marketing: string;
+  /** false = gói không có email marketing (Basic): dòng đó hiện dấu X đỏ thay vì dấu tích xanh. */
+  hasMarketing: boolean;
+  /** Nhãn trên dải màu (Mở rộng / Chuỗi salon, owner 2026-12-04) (Premium, Platinum; owner 2026-12-04); null = không có. */
+  tag: string | null;
   monthly: number;
   listMonthly: number | null;
   monthlyDiscountPct: number | null;
@@ -62,7 +68,8 @@ const TIERS: Record<string, Tier> = {
     sub: "text-white/75",
     frame: "ring-1 ring-black/[0.06]",
     cta: "x-btn-primary",
-    badge: "metal-gold-fill text-[#1a1306]",
+    // Trắng chữ đỏ rượu: khác tag vàng của Premium (owner 2026-12-04)
+    badge: "bg-white text-[#800020] shadow-[0_6px_16px_-8px_rgba(0,0,0,0.6)]",
     metal: false,
   },
   PREMIUM: {
@@ -154,7 +161,14 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
               <div className={`relative px-6 pb-6 pt-6 ${tier.band} ${tier.metal ? "metal-sheen" : ""}`}>
                 <div className="flex items-start justify-between gap-3">
                   <h3 className={`text-[1.55rem] font-semibold leading-tight tracking-[-0.02em] ${tier.title}`}>{r.name}</h3>
-                  {r.highlighted && <span className={`shrink-0 rounded-full px-2.5 py-1 text-[12.5px] font-semibold ${tier.badge}`}>{labels.popular}</span>}
+                  {r.highlighted ? (
+                    <span className={`shrink-0 rounded-full px-2.5 py-1 text-[12.5px] font-semibold ${tier.badge}`}>{labels.popular}</span>
+                  ) : r.tag ? (
+                    <span className={`inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 text-[12.5px] font-semibold shadow-[0_6px_16px_-8px_rgba(0,0,0,0.6)] ${tier.badge}`}>
+                      {r.code === "PLATINUM" ? <Building2 className="size-3.5" strokeWidth={2.5} aria-hidden /> : <TrendingUp className="size-3.5" strokeWidth={2.5} aria-hidden />}
+                      {r.tag}
+                    </span>
+                  ) : null}
                 </div>
                 <p className={`mt-1 text-[14.5px] ${tier.sub}`}>{r.fit}</p>
                 <p className="mt-6 flex flex-wrap items-baseline gap-x-2" aria-live="polite">
@@ -174,10 +188,20 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
 
               <div className="flex flex-1 flex-col px-6 pb-6 pt-5">
                 <ul className="space-y-2.5 text-[15px] leading-snug text-ink/85">
-                  {[r.staff, r.branches, r.marketing].map((line) => (
-                    <li key={line} className="flex gap-2.5">
-                      <Check className="mt-0.5 size-4 shrink-0 text-ink/45" strokeWidth={2.5} aria-hidden />
-                      {line}
+                  {/* Dấu tích xanh = gói có, X đỏ = gói không có (owner 2026-12-04) */}
+                  {[
+                    { text: r.icos, ok: true },
+                    { text: r.staff, ok: true },
+                    { text: r.branches, ok: true },
+                    { text: r.marketing, ok: r.hasMarketing },
+                  ].map((line) => (
+                    <li key={line.text} className={`flex gap-2.5 ${line.ok ? "" : "text-ink/55"}`}>
+                      {line.ok ? (
+                        <Check className="mt-0.5 size-4 shrink-0 text-emerald-600" strokeWidth={2.75} aria-hidden />
+                      ) : (
+                        <X className="mt-0.5 size-4 shrink-0 text-red-600" strokeWidth={2.75} aria-hidden />
+                      )}
+                      {line.text}
                     </li>
                   ))}
                 </ul>

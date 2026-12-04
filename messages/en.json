@@ -263,8 +263,8 @@
     "tagline": "Salon software made for Vietnamese-run salons in Europe."
   },
   "pages": {
-    "homeTitle": "Salon software with booking, POS and Czech EET 2.0",
-    "homeDesc": "Online booking, checkout with Czech EET 2.0, income and expenses, and payroll for nail, hair, lash and beauty salons. From {from} CZK a month, {days}-day free trial.",
+    "homeTitle": "Salon software for Czechia and the EU, with EET 2.0",
+    "homeDesc": "Booking, checkout with Czech EET 2.0, expenses and payroll for nail, hair, lash and beauty salons in Czechia and the EU. From {from} CZK a month, {days}-day free trial.",
     "featuresTitle": "Salon booking app, appointments, checkout, payroll",
     "featuresDesc": "Online booking, staff calendar, checkout, clients, email marketing, revenue reports, payroll and multiple locations in one salon management app.",
     "solutionsTitle": "Solutions for nail and beauty salons",
@@ -1310,7 +1310,7 @@
       "chipToday": "Today",
       "chipBookings": "bookings",
       "chipIncome": "Income today",
-      "eyebrow": "Salon software: booking, POS, EET 2.0"
+      "eyebrow": "Salon software for Czechia and the EU"
     },
     "platforms": {
       "label": "One account, works on",
@@ -1371,10 +1371,6 @@
         "online": {
           "title": "Online booking",
           "desc": "Your salon's booking page on a client's phone."
-        },
-        "desk": {
-          "title": "Own IČO plan",
-          "desc": "A chair renter rings up a sale and checks their own income and expenses."
         }
       },
       "eyebrow": "See it in action"
@@ -1383,7 +1379,7 @@
       "title": "EET 2.0 is mandatory from 1 Jan 2027. No extra till needed.",
       "lead": "Switch EET on once in the app. From then on every receipt is reported to the tax office and printed with its FIK code.",
       "p1": "Upload the certificate from DIS+, enter its password and the outlet number. Done.",
-      "p2": "Included in every plan, Own IČO too. No extra fee.",
+      "p2": "Included in every plan. No extra fee.",
       "p3": "Need help getting the certificate? Our support team does it with you.",
       "countdown": "{n} days to go",
       "live": "Now in force",
@@ -1392,26 +1388,24 @@
     },
     "pricing": {
       "title": "Clear prices, all in one place",
-      "lead": "Own-IČO plan for desk renters, salon plans by staff and locations, Kasa paid once.",
+      "lead": "Salon plans by staff, locations and IČO (extra IČO 99 CZK/month), Kasa paid once.",
       "month": "Kč/month",
       "year": "Kč/year",
       "staff": "{n} staff per location",
       "staffAll": "Unlimited staff",
       "branches": "Up to {n, plural, =1 {1 location} other {# locations}}",
       "branchesAll": "Unlimited locations",
-      "desk": "Own IČO",
-      "deskLine": "1 person, own IČO",
       "popular": "Most chosen",
       "trial": "New salons try it free for {days} days, no card needed.",
       "yearly": "Pay yearly and save up to {discount}%.",
       "all": "See full pricing",
       "mails": "{n} marketing e-mails a month",
       "renew": "Renew your plan",
-      "deskYear": "{price} Kč/year, paid yearly",
       "kasa": "SalonGo Kasa",
       "kasaUnit": "Kč one-time",
-      "kasaExtra": "+{price} Kč per extra IČO",
-      "kasaPacks": "5, 10, 15 IČO bundles from {price} Kč"
+      "kasaTier": "Up to {count} IČO, 1 computer",
+      "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
+      "icos": "Up to {n} IČO per salon"
     },
     "website": {
       "title": "Need a website for your salon?",
@@ -1439,18 +1433,11 @@
         "price": "from {from} Kč/month",
         "cta": "See plans"
       },
-      "desk": {
-        "tag": "Monthly · 1 person",
-        "title": "Own IČO plan (own IČO)",
-        "desc": "For chair renters with their own IČO: checkout, receipts and EET with your own certificate. The salon owner can't see your revenue.",
-        "price": "{priceDesk} Kč/year",
-        "cta": "See the Own IČO plan"
-      },
       "kasa": {
         "tag": "One-time · Windows, macOS",
         "title": "SalonGo Kasa",
         "desc": "Checkout software installed on the salon's computer. Pay once, no monthly fee, keeps selling offline.",
-        "price": "{price} one-time",
+        "price": "from {price} one-time",
         "cta": "What is Kasa?"
       }
     },
@@ -1465,7 +1452,6 @@
     "nav": {
       "features": "Features",
       "pricing": "Pricing",
-      "desk": "Own IČO plan",
       "kasa": "Kasa",
       "website": "Salon website",
       "faq": "FAQ",
@@ -1511,10 +1497,6 @@
         "features": {
           "title": "Salon management software",
           "desc": "Bookings, online booking, checkout, payroll"
-        },
-        "desk": {
-          "title": "Own IČO plan",
-          "desc": "For chair renters: checkout and EET under your own IČO"
         },
         "kasa": {
           "title": "SalonGo Kasa",
@@ -1636,7 +1618,6 @@
       "for3": "Lash & brow",
       "for4": "Spa & beauty",
       "for5": "Barbers",
-      "for6": "Own IČO renters (Own IČO plan)",
       "factsTitle": "What you can count on",
       "fact5": "The app speaks 6 languages: Vietnamese, Czech, Slovak, English, German, French.",
       "fact6": "Works in the browser (phone, iPad) and on Mac and Windows.",
@@ -1671,7 +1652,7 @@
     "k4": "In SalonGo",
     "v4": "Upload the certificate once. Every sale is then reported and the receipt prints with its FIK code.",
     "k5": "Cost",
-    "v5": "Included in every SalonGo plan, the Own IČO plan too. No extra fee.",
+    "v5": "Included in every SalonGo plan. No extra fee.",
     "stepsTitle": "Switch EET on in SalonGo",
     "s1t": "Get the certificate in DIS+",
     "s1d": "Log in to the DIS+ tax portal, create an EET certificate for your outlet and download the file.",
@@ -1681,9 +1662,9 @@
     "s3d": "Each receipt is reported the moment you take payment. The printed receipt carries the FIK code.",
     "faqTitle": "EET 2.0 questions",
     "q1": "Does SalonGo charge extra for EET?",
-    "a1": "No. EET is included in every plan: Basic, Pro, Premium, Platinum and Own IČO.",
-    "q2": "I rent a chair in a salon and have my own IČO. How do I report EET?",
-    "a2": "Use the Own IČO plan with your own EET certificate. Receipts are in your name and the salon owner can't see your revenue.",
+    "a1": "No. EET is included in every plan: Basic, Pro, Premium and Platinum.",
+    "q2": "A technician in my salon has their own IČO. How do they report EET?",
+    "a2": "The owner adds their IČO to the salon plan (every plan includes several IČO). Receipts and EET run under the technician's IČO.",
     "q3": "What if I can't get the certificate myself?",
     "a3": "SalonGo support does it with you by phone or WhatsApp, in Czech or Vietnamese.",
     "q4": "Do I need a till or a special printer?",
@@ -1764,19 +1745,18 @@
   },
   "pricing2": {
     "hero": {
-      "title": "SalonGo pricing,|clear for every plan.",
+      "title": "SalonGo pricing,|one salon, many IČO.",
       "lead": "Every plan includes EET 2.0. Choose by staff, locations and email marketing.",
       "jump": "Jump to",
       "salon": "I own a salon",
       "salonPrice": "from {from} CZK/month",
-      "desk": "I rent a chair, with my own IČO",
-      "deskPrice": "{priceDeskMonthly} CZK/month · {priceDesk} CZK/year",
       "staffHint": "Employed by a salon? You don't need a plan: the owner adds you as staff.",
       "renewTitle": "Already on SalonGo?",
       "renewLead": "Renew on the web. Once you pay, the app updates right away.",
       "renewCta": "Renew plan",
       "kasa": "I only need a till",
-      "kasaPrice": "{kasa} one-time"
+      "kasaPrice": "from {kasa} one-time",
+      "icoLead": "SalonGo now supports several IČO in one salon. Every plan includes IČO, and each extra IČO is only 99 CZK a month."
     },
     "plans": {
       "title": "How much does salon software cost?",
@@ -1816,43 +1796,17 @@
       "terms": "Terms of use",
       "fitPLATINUM": "Salon chains, up to 5 locations",
       "marketingPerMonth": "{n} marketing e-mails a month",
-      "marketingNone": "No marketing e-mails"
-    },
-    "desk": {
-      "title": "What does a chair renter with their own IČO pay?",
-      "lead": "The Own IČO plan: checkout, receipts and EET under your IČO. The salon owner can't see your revenue.",
-      "name": "Own IČO plan",
-      "perMonth": "CZK/month",
-      "perYear": "CZK/year",
-      "approxMonthly": "about {price} CZK a month, paid once a year",
-      "orYearly": "or {total} CZK/year",
-      "trial": "7-day free trial",
-      "expected": "Expected price",
-      "soon": "Coming soon",
-      "soonNote": "The Own IČO plan launches soon. Leave your contact and we'll tell you.",
-      "notify": "Tell me when it launches",
-      "signup": "Create a Own IČO account",
-      "buy": "Buy / renew the Own IČO plan",
-      "more": "About the Own IČO plan",
-      "caption": "Own IČO plan compared with salon plans",
-      "colFeature": "Feature",
-      "colSalon": "Salon plans",
-      "colDesk": "Own IČO plan",
-      "yes": "Yes",
-      "no": "No",
-      "rowCheckout": "Checkout and receipts",
-      "rowEet": "EET 2.0",
-      "rowThuchi": "Income & expenses",
-      "rowCalendar": "Calendar, online booking",
-      "rowTeam": "Staff, payroll",
-      "rowMarketing": "Email marketing",
-      "yearOnly": "= {price} CZK/year · sold yearly only"
+      "marketingNone": "No marketing e-mails",
+      "icos": "Up to {n} IČO per salon",
+      "extraIco": "Need more IČO? Each extra IČO is only <b>{price} CZK/month</b>.",
+      "tagPREMIUM": "Expanding",
+      "tagPLATINUM": "Salon chains"
     },
     "renew": {
       "title": "How do I renew my SalonGo plan?",
       "lead": "On the web. Once you pay, the app updates right away.",
       "s1": "Click Renew plan",
-      "s2": "Sign in with the salon owner or Own IČO account",
+      "s2": "Sign in with the salon owner account",
       "s3": "Check the location, pick a plan and period",
       "s4": "Pay by card or bank transfer",
       "note": "The iPhone app doesn't sell plans. Renew in a browser or the desktop app.",
@@ -1877,15 +1831,15 @@
       "q7": "Can one owner run several locations?",
       "a7": "Yes. One owner account runs every location. A location is a salon added with “Add salon”, with its own clients, services and staff, and it shares your one plan within the plan’s limit (Pro {branchesPro}, Premium {branchesPremium}, Platinum {branchesPlatinum} locations) at no extra cost.",
       "q8": "Does EET cost extra?",
-      "a8": "No. EET 2.0 is in every plan, including Own IČO.",
-      "q9": "I rent a chair in a salon and have my own IČO. Which plan?",
-      "a9": "The Own IČO plan, {priceDesk} CZK/year: checkout, receipts and EET with your own certificate, no calendar. Need appointments? Switch to Basic at any time.",
+      "a8": "No. EET 2.0 is in every plan.",
+      "q9": "A technician in my salon has their own IČO. Which plan?",
+      "a9": "No separate plan needed. The owner adds their IČO to the salon plan: Basic includes 2 IČO, Pro 5, Premium 10, Platinum 20; each extra IČO is 99 CZK/month.",
       "q10": "I'm employed by a salon. Do I need a plan?",
       "a10": "No. The owner adds you as staff in the salon's account."
     },
     "kasa": {
       "eyebrow": "SalonGo Kasa · one-time checkout software",
-      "lead": "Checkout software on the salon's computer: payments, receipt printing, EET 2.0, income and expenses. One code per computer, 1 IČO included. No monthly fee."
+      "lead": "Checkout software on the salon's computer: payments, receipt printing, EET 2.0, income and expenses. One code per computer, priced by the number of IČO (up to 5, 10 or 15). No monthly fee."
     }
   },
   "features2": {
@@ -2013,11 +1967,6 @@
       "devices": {
         "title": "Phone, iPad, Mac, Windows and browser",
         "text": "One account on every device, always the same data. The app speaks 6 languages: Vietnamese, Czech, Slovak, English, German, French."
-      },
-      "desk": {
-        "title": "Own IČO plan for renters",
-        "text": "Your own IČO? Checkout, receipts and EET in your name for {priceDesk} CZK a year.",
-        "link": "See the Own IČO plan"
       }
     },
     "closing": {
@@ -2096,7 +2045,7 @@
         "h": "EET 2.0 from 1 January 2027: what salons need",
         "body": [
           "From 1 January 2027, every cash or card payment in Czechia must be reported to the tax office. With SalonGo you don't need a separate till or extra software.",
-          "Upload the certificate from the DIS+ portal and enter the password and the shop ID in the app. From then on every receipt is sent to EET and printed with its FIK code. EET is in every plan, including the Own IČO plan, at no extra cost."
+          "Upload the certificate from the DIS+ portal and enter the password and the shop ID in the app. From then on every receipt is sent to EET and printed with its FIK code. EET is in every plan at no extra cost."
         ],
         "link": {
           "href": "/eet-2-0",
@@ -2153,7 +2102,7 @@
         "h": "Salon software pricing",
         "body": [
           "Plans differ by staff per location, number of locations and marketing e-mails a month: Basic {priceBasic} CZK/month ({staffBasic} staff, 1 location, no marketing e-mails), Pro {pricePro} CZK/month ({staffPro} staff per location, up to {branchesPro} locations, {mailsPro} e-mails a month), Premium {pricePremium} CZK/month ({staffPremium} staff per location, up to {branchesPremium} locations, {mailsPremium} e-mails a month) and Platinum {pricePlatinum} CZK/month ({staffPlatinum} staff per location, up to {branchesPlatinum} locations, {mailsPlatinum} e-mails a month). All locations share one plan.[[discount: Paying yearly saves {discount}%.]] New salons get a free {days}-day trial, no card needed.",
-          "Own IČO renters with their own IČO use the Own IČO plan, {priceDesk} CZK/year. Plans are bought and renewed in the browser; the iPhone app does not sell plans."
+          "Technicians with their own IČO are added to the salon plan (every plan includes several IČO; extra IČO 99 CZK/month). Plans are bought and renewed in the browser; the iPhone app does not sell plans."
         ],
         "link": {
           "href": "/bang-gia",
@@ -2304,15 +2253,6 @@
         "alt": "All salons page: revenue per location in SalonGo"
       }
     },
-    "desk": {
-      "nav": "Own IČO renter, own IČO",
-      "title": "Checkout software for chair renters with their own IČO",
-      "lead": "The Own IČO plan has only checkout, receipts, income and expenses, and EET in your name. The salon owner cannot see your revenue.",
-      "price": "{priceDesk} CZK a year",
-      "note": "No calendar or payroll. Switch to Basic any time you need them.",
-      "cta": "See the Own IČO plan",
-      "alt": "Own IČO plan checkout on a phone"
-    },
     "faq": {
       "title": "Quick answers",
       "items": [
@@ -2329,8 +2269,8 @@
           "a": "The booking page is in Czech, Slovak, German, English and French. You and your staff can use the app in Vietnamese."
         },
         {
-          "q": "Which plan does a chair renter need?",
-          "a": "Renters with their own IČO use the Own IČO plan, {priceDesk} CZK a year, with EET on their own certificate. Salon employees don't need it: the owner adds them to the salon's account."
+          "q": "Which plan does a technician with their own IČO need?",
+          "a": "No separate plan: the owner adds their IČO to the salon plan (Basic 2 IČO, Pro 5, Premium 10, Platinum 20; extra IČO 99 CZK/month). Salon employees are simply added to the salon's account."
         }
       ]
     },
@@ -2395,7 +2335,7 @@
   "kasa": {
     "meta": {
       "title": "SalonGo Kasa – POS for nail salons, one-time purchase",
-      "desc": "Checkout, receipt printing, EET 2.0, income & expenses and staff revenue on Windows and macOS. Your data stays on your computer. One-time {price}.",
+      "desc": "Checkout, receipt printing, EET 2.0, income & expenses and staff revenue on Windows and macOS. Your data stays on your computer. One-time, from {price}.",
       "buyTitle": "Buy SalonGo Kasa",
       "downloadTitle": "Download SalonGo Kasa",
       "thanksTitle": "Thank you for buying SalonGo Kasa"
@@ -2404,7 +2344,7 @@
       "pill": "Ready for EET 2.0 from 1 Jan 2027",
       "title": "SalonGo Kasa,|buy once, keep for good.",
       "lead": "Checkout software on the salon's own computer. Keeps selling even offline.",
-      "once": "one-time, no monthly fee",
+      "once": "up to 5 IČO, one-time, no monthly fee",
       "platforms": "Windows · macOS",
       "buy": "Buy Kasa",
       "download": "Download Kasa",
@@ -2470,14 +2410,14 @@
       "q4": "What if I change computers?",
       "a4": "No problem. Call or message SalonGo, we move your code to the new computer and your data stays.",
       "q5": "Is there a monthly fee?",
-      "a5": "No. You pay {price} once per computer and that's it.",
+      "a5": "No. You pay once per computer (from {price}) and that's it.",
       "q6": "Can one computer hold several IČO?",
-      "a6": "Yes. The activation code includes 1 IČO; each extra IČO on the same computer is {extra} one-time (bundles of 5, 10 and 15 IČO cost less). Each IČO has its own receipts, EET, price list and books, and its holder signs in with their own PIN."
+      "a6": "Yes. The price depends on how many IČO the computer holds: up to 5 IČO {p5}, up to 10 IČO {p10}, up to 15 IČO {p15}, all one-time. Need more? Call SalonGo for a custom package. Each IČO has its own receipts, EET, price list and books, and its holder signs in with their own PIN."
     },
     "buy": {
       "title": "Buy SalonGo Kasa",
       "back": "Back to Kasa",
-      "summary": "1 activation code, 1 computer · {price}",
+      "summary": "1 activation code, 1 computer · from {price}",
       "ico": "IČO (optional)",
       "icoPlaceholder": "12345678",
       "lookup": "Find",
@@ -2503,7 +2443,7 @@
       "amount": "Amount",
       "vs": "Variable symbol",
       "message": "Message",
-      "bankNote": "Once you've paid, download and install Kasa, then contact SalonGo for your activation code.",
+      "bankNote": "Once you've paid, contact SalonGo and we'll send your activation code. You can download and install Kasa first.",
       "fallback": "The payment page could not open. Please try later.",
       "contactLead": "Just call or message SalonGo. Once the payment arrives we send your KASA-… code and help you install.",
       "hours": "We answer in Czech, Vietnamese or English, usually the same day.",
@@ -2511,8 +2451,9 @@
       "contactWhatsapp": "WhatsApp",
       "contactFacebook": "Facebook",
       "contactEmail": "E-mail",
-      "icoNote": "Several IČO on the same computer? Each extra IČO {extra}, bundles of 5 / 10 / 15 IČO.",
-      "icoNoteLink": "See pricing"
+      "icoNote": "The price depends on the number of IČO on the computer: up to 5, 10 or 15. Need more? Call SalonGo for a custom package.",
+      "icoNoteLink": "See pricing",
+      "qr": "Scan the code in your banking app: account, amount and message are filled in for you."
     },
     "download": {
       "title": "Download SalonGo Kasa",
@@ -2579,7 +2520,7 @@
       "eyebrow": "How to buy",
       "title": "Buy Kasa|in 3 steps.",
       "s1t": "Order",
-      "s1dOnline": "Click Buy Kasa, enter your e-mail (and IČO if you have one), then pay by card or bank transfer.",
+      "s1dOnline": "Click Buy Kasa, enter your e-mail (and IČO if you have one), pay by bank transfer with the QR code, then contact SalonGo for your activation code.",
       "s1dContact": "Call SalonGo or message us on WhatsApp or Facebook. We answer in Czech or Vietnamese.",
       "s2t": "Download and install Kasa",
       "s2d": "Download Kasa for free and install it on the computer at your front desk. The step-by-step guide is right below.",
@@ -2624,24 +2565,18 @@
     },
     "pricing": {
       "title": "Pay once,|no monthly fee.",
-      "lead": "One code for one computer, including 1 IČO. People working under their own IČO can be added on the same computer.",
-      "mainLabel": "Kasa activation code",
+      "lead": "One code for one computer. The price depends on how many IČO you use on it, paid once.",
       "once": "One-time, yours for good",
-      "m1": "1 computer, 1 IČO",
+      "m1": "1 computer, each IČO with its own PIN and books",
       "m2": "EET 2.0, receipt printing, income & expenses, staff revenue",
       "m3": "Free updates, no EET fee",
       "m4": "Works offline",
-      "extraLabel": "Extra IČO on the same computer",
-      "perIco": "/ IČO",
-      "extraText": "For technicians or desk renters with their own IČO. Each gets their own PIN, receipts and books.",
-      "packsTitle": "Bundles for shops with many technicians",
-      "packsLead": "Bundle prices include the activation code and the extra IČO. The more IČO, the lower the price per IČO.",
-      "pack": "Shop with {count} IČO",
-      "packNote": "≈ {price} per extra IČO",
       "note": "Final prices, no VAT on top (SalonGo is not a VAT payer). New computer: SalonGo moves the code, your data stays.",
       "buy": "Get in touch to buy",
       "download": "Download for free",
-      "eyebrow": "Pricing"
+      "eyebrow": "Pricing",
+      "tier": "Up to {count} IČO",
+      "custom": "Need more than {max} IČO? <call>Call SalonGo at {phone}</call> for a custom package."
     }
   },
   "downloads": {

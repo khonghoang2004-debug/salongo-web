@@ -4,7 +4,8 @@ import { Link } from "@/i18n/navigation";
 import { DesktopShot } from "@/components/landing/Shots";
 import { Receipt } from "@/components/landing/Receipt";
 import { SectionHead } from "@/components/landing/SectionHead";
-import { KASA_EXTRA_ICO_CZK, KASA_ICO_PACKS, KASA_PRICE_CZK, kasaBankReady, kasaCardReady, kasaPrice } from "@/lib/kasa";
+import { KASA_MAX_ICOS, KASA_TIERS, kasaBankReady, kasaCardReady, kasaPrice } from "@/lib/kasa";
+import { CONTACT_PHONE } from "@/lib/contact";
 import { HeroFx } from "@/components/landing/HeroFx";
 import { splitTitle } from "@/components/landing/SectionHead";
 
@@ -168,59 +169,56 @@ export async function KasaCompare() {
 }
 
 /**
- * /kasa price section (owner 2026-12-01): one-time main code (1 IČO), extra IČO on the same computer one-time,
- * bundles for shops with many self-employed nail technicians. No monthly fee, no EET fee; prices are final
- * (SalonGo is not a VAT payer).
+ * /kasa price section (owner 2026-12-04): three one-time tiers by the most IČO on one computer (5 / 10 / 15), what
+ * every tier includes, and a call-us line for a custom package above the biggest tier. No monthly fee, no EET fee;
+ * prices are final (SalonGo is not a VAT payer).
  */
 export async function KasaPricing({ id = "gia", eyebrow, lead, tone = "white" }: { id?: string; eyebrow?: string; lead?: string; tone?: "white" | "porcelain" } = {}) {
   const t = await getTranslations("kasa.pricing");
   const locale = await getLocale();
-  const packs = KASA_ICO_PACKS.map((p) => ({
-    icos: p.icos,
-    total: kasaPrice(locale, KASA_PRICE_CZK + p.extra),
-    perIco: kasaPrice(locale, Math.round(p.extra / (p.icos - 1) / 10) * 10),
-  }));
+  const tel = `tel:${CONTACT_PHONE.replace(/\s/g, "")}`;
   return (
     <section id={id} className={`x-section scroll-mt-20 ${tone === "porcelain" ? "bg-porcelain" : "bg-white"}`} aria-labelledby={`${id}-kasa-pricing-title`}>
       <div className="x-wrap max-w-[60rem]">
         <SectionHead id={`${id}-kasa-pricing-title`} eyebrow={eyebrow ?? t("eyebrow")} title={t("title")} lead={lead ?? t("lead")} className="max-w-[46rem]" />
 
-        <div className="mt-8 grid gap-4 md:grid-cols-2">
-          <div className={`flex flex-col rounded-[24px] p-6 ring-1 ring-brand-700/15 ${tone === "porcelain" ? "bg-white" : "bg-porcelain"}`}>
-            <p className="text-[14px] font-semibold uppercase tracking-[0.06em] text-brand-800">{t("mainLabel")}</p>
-            <p className="mt-2 text-[2.4rem] font-semibold leading-none tracking-[-0.03em] text-ink tabular-nums">{kasaPrice(locale)}</p>
-            <p className="mt-1 text-[14px] text-muted">{t("once")}</p>
-            <ul className="mt-5 grid gap-2 text-[15px] text-ink">
-              {(["m1", "m2", "m3", "m4"] as const).map((k) => (
-                <li key={k} className="flex items-start gap-2">
-                  <Check className="mt-0.5 size-4 shrink-0 text-emerald-700" strokeWidth={2.5} aria-hidden />
-                  {t(k)}
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div className="flex flex-col rounded-[24px] bg-white p-6 ring-1 ring-line">
-            <p className="text-[14px] font-semibold uppercase tracking-[0.06em] text-ink/70">{t("extraLabel")}</p>
-            <p className="mt-2 text-[2.4rem] font-semibold leading-none tracking-[-0.03em] text-ink tabular-nums">
-              {kasaPrice(locale, KASA_EXTRA_ICO_CZK)}
-              <span className="ml-1 text-[1rem] font-medium tracking-normal text-muted">{t("perIco")}</span>
-            </p>
-            <p className="mt-1 text-[14px] text-muted">{t("once")}</p>
-            <p className="mt-5 text-[15px] leading-relaxed text-ink/85">{t("extraText")}</p>
-          </div>
-        </div>
-
-        <h3 className="mt-10 text-[1.2rem] font-semibold tracking-[-0.015em] text-ink">{t("packsTitle")}</h3>
-        <p className="mt-1 text-[15px] text-muted">{t("packsLead")}</p>
-        <ul className="mt-4 grid gap-3 sm:grid-cols-3">
-          {packs.map((p) => (
-            <li key={p.icos} className="rounded-2xl bg-white p-5 ring-1 ring-line">
-              <p className="text-[15px] font-semibold text-ink">{t("pack", { count: p.icos })}</p>
-              <p className="mt-2 text-[1.7rem] font-semibold leading-none tracking-[-0.02em] text-ink tabular-nums">{p.total}</p>
-              <p className="mt-1.5 text-[13.5px] text-muted">{t("packNote", { price: p.perIco })}</p>
+        <ul className="mt-8 grid gap-3 sm:grid-cols-3">
+          {KASA_TIERS.map((tier, i) => (
+            <li
+              key={tier.icos}
+              className={`grid grid-cols-[1fr_auto] items-center gap-x-4 rounded-[24px] px-5 py-4 ring-1 sm:flex sm:flex-col sm:items-start sm:p-6 ${
+                i === 0 ? `ring-brand-700/20 ${tone === "porcelain" ? "bg-white" : "bg-porcelain"}` : "bg-white ring-line"
+              }`}
+            >
+              <p className={`text-[14px] font-semibold uppercase tracking-[0.06em] ${i === 0 ? "text-brand-800" : "text-ink/70"}`}>{t("tier", { count: tier.icos })}</p>
+              <p className="row-span-2 whitespace-nowrap text-[1.9rem] font-semibold leading-none tracking-[-0.03em] text-ink tabular-nums sm:mt-2 sm:text-[2.4rem]">
+                {kasaPrice(locale, tier.price)}
+              </p>
+              <p className="mt-0.5 text-[13.5px] text-muted sm:mt-1 sm:text-[14px]">{t("once")}</p>
             </li>
           ))}
         </ul>
+
+        <ul className="mt-6 grid gap-2 text-[15px] text-ink sm:grid-cols-2">
+          {(["m1", "m2", "m3", "m4"] as const).map((k) => (
+            <li key={k} className="flex items-start gap-2">
+              <Check className="mt-0.5 size-4 shrink-0 text-emerald-700" strokeWidth={2.5} aria-hidden />
+              {t(k)}
+            </li>
+          ))}
+        </ul>
+
+        <p className="mt-6 rounded-2xl bg-white px-5 py-4 text-[15.5px] leading-relaxed text-ink ring-1 ring-line">
+          {t.rich("custom", {
+            max: KASA_MAX_ICOS,
+            phone: CONTACT_PHONE,
+            call: (chunks) => (
+              <a href={tel} className="whitespace-nowrap font-semibold text-brand-800 underline underline-offset-4 tabular-nums hover:text-brand-700">
+                {chunks}
+              </a>
+            ),
+          })}
+        </p>
 
         <p className="mt-6 text-[14px] text-muted">{t("note")}</p>
         <div className="mt-6 flex flex-wrap gap-3">

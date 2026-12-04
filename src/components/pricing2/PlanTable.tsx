@@ -68,7 +68,8 @@ const TIERS: Record<string, Tier> = {
     sub: "text-white/75",
     frame: "ring-1 ring-black/[0.06]",
     cta: "x-btn-primary",
-    badge: "metal-gold-fill text-[#1a1306]",
+    // Trắng chữ đỏ rượu: khác tag vàng của Premium (owner 2026-12-04)
+    badge: "bg-white text-[#800020] shadow-[0_6px_16px_-8px_rgba(0,0,0,0.6)]",
     metal: false,
   },
   PREMIUM: {

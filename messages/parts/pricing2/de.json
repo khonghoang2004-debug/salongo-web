@@ -55,7 +55,9 @@
     "marketingPerMonth": "{n} Marketing-E-Mails im Monat",
     "marketingNone": "Keine Marketing-E-Mails",
     "icos": "Bis zu {n} IČO pro Salon",
-    "extraIco": "Mehr IČO nötig? Jede weitere IČO nur <b>{price} CZK/Monat</b>."
+    "extraIco": "Mehr IČO nötig? Jede weitere IČO nur <b>{price} CZK/Monat</b>.",
+    "tagPREMIUM": "Luxus",
+    "tagPLATINUM": "Elite"
   },
   "desk": {
     "title": "Was zahlen Stuhlmieter mit eigener IČO?",

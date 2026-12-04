@@ -26,6 +26,7 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
       // Gói 2026-12: số email marketing / tháng của cả gói (mọi chi nhánh dùng chung), luôn là con số.
       marketing: p.marketing > 0 ? t("marketingPerMonth", { n: money(locale, p.marketing) }) : t("marketingNone"),
       hasMarketing: p.marketing > 0,
+      tag: p.code === "PREMIUM" || p.code === "PLATINUM" ? t(`tag${p.code}`) : null,
       monthly: p.monthly,
       listMonthly: p.listMonthly,
       monthlyDiscountPct: p.monthlyDiscountPct,

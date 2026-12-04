@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Check, X } from "lucide-react";
+import { Check, Crown, Gem, X } from "lucide-react";
 import type { BillingCycle, PlanCode } from "@/lib/app-links";
 import { money, withTotal } from "./format";
 
@@ -17,6 +17,8 @@ export type PlanRow = {
   marketing: string;
   /** false = gói không có email marketing (Basic): dòng đó hiện dấu X đỏ thay vì dấu tích xanh. */
   hasMarketing: boolean;
+  /** Nhãn sang trọng trên dải màu (Premium, Platinum; owner 2026-12-04); null = không có. */
+  tag: string | null;
   monthly: number;
   listMonthly: number | null;
   monthlyDiscountPct: number | null;
@@ -158,7 +160,14 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
               <div className={`relative px-6 pb-6 pt-6 ${tier.band} ${tier.metal ? "metal-sheen" : ""}`}>
                 <div className="flex items-start justify-between gap-3">
                   <h3 className={`text-[1.55rem] font-semibold leading-tight tracking-[-0.02em] ${tier.title}`}>{r.name}</h3>
-                  {r.highlighted && <span className={`shrink-0 rounded-full px-2.5 py-1 text-[12.5px] font-semibold ${tier.badge}`}>{labels.popular}</span>}
+                  {r.highlighted ? (
+                    <span className={`shrink-0 rounded-full px-2.5 py-1 text-[12.5px] font-semibold ${tier.badge}`}>{labels.popular}</span>
+                  ) : r.tag ? (
+                    <span className={`inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 text-[12.5px] font-semibold shadow-[0_6px_16px_-8px_rgba(0,0,0,0.6)] ${tier.badge}`}>
+                      {r.code === "PLATINUM" ? <Gem className="size-3.5" strokeWidth={2.5} aria-hidden /> : <Crown className="size-3.5" strokeWidth={2.5} aria-hidden />}
+                      {r.tag}
+                    </span>
+                  ) : null}
                 </div>
                 <p className={`mt-1 text-[14.5px] ${tier.sub}`}>{r.fit}</p>
                 <p className="mt-6 flex flex-wrap items-baseline gap-x-2" aria-live="polite">

@@ -55,7 +55,9 @@
     "marketingPerMonth": "{n} marketing e-mails a month",
     "marketingNone": "No marketing e-mails",
     "icos": "Up to {n} IČO per salon",
-    "extraIco": "Need more IČO? Each extra IČO is only <b>{price} CZK/month</b>."
+    "extraIco": "Need more IČO? Each extra IČO is only <b>{price} CZK/month</b>.",
+    "tagPREMIUM": "Luxury",
+    "tagPLATINUM": "Ultimate"
   },
   "desk": {
     "title": "What does a chair renter with their own IČO pay?",

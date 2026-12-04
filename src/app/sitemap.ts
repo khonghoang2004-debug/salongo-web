@@ -10,7 +10,6 @@ export const SITEMAP_PATHS = [
   "/phan-mem-quan-ly-salon",
   "/giai-phap",
   "/bang-gia",
-  "/goi-ban",
   "/kasa",
   "/kasa/download",
   "/tai-app",

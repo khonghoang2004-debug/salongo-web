@@ -1,6 +1,6 @@
 // Đoạn phim ngắn quay từ app hiện tại (không tiếng, không chữ; chú thích nằm trên trang, theo ngôn ngữ).
 // Mỗi đoạn có bản ngang (máy tính) và bản dọc 4:5 (điện thoại), kèm ảnh bìa.
-export type ClipId = "booking" | "checkout" | "thuchi" | "customers" | "online" | "desk";
+export type ClipId = "booking" | "checkout" | "thuchi" | "customers" | "online";
 export type Clip = { id: ClipId; pc: string; mobile: string; posterPc: string; posterMobile: string };
 
 const c = (id: ClipId, base: string): Clip => ({
@@ -17,5 +17,4 @@ export const CLIPS: Clip[] = [
   c("thuchi", "thu-chi"),
   c("customers", "customers"),
   c("online", "online-booking"),
-  c("desk", "desk"),
 ];

@@ -11,7 +11,6 @@ export async function PricingHero() {
   const t = await getTranslations("pricing2.hero");
   const locale = await getLocale();
   const jumps = [
-    { href: "#goi-ban", label: t("desk"), price: t("deskPrice") },
     { href: "#salon", label: t("salon"), price: t("salonPrice") },
     { href: "#kasa", label: t("kasa"), price: t("kasaPrice", { kasa: kasaPrice(locale) }) },
   ];

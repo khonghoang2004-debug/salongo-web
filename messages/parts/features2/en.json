@@ -123,11 +123,6 @@
     "devices": {
       "title": "Phone, iPad, Mac, Windows and browser",
       "text": "One account on every device, always the same data. The app speaks 6 languages: Vietnamese, Czech, Slovak, English, German, French."
-    },
-    "desk": {
-      "title": "Own IČO plan for renters",
-      "text": "Your own IČO? Checkout, receipts and EET in your name for {priceDesk} CZK a year.",
-      "link": "See the Own IČO plan"
     }
   },
   "closing": {

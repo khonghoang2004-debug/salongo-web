@@ -9,14 +9,13 @@ const BASE = process.env.BASE_URL ?? "http://localhost:3000";
 const SITE = "https://www.salongo.eu";
 const LOCALES = ["vi", "en", "cs", "de"];
 // Giống SITEMAP_PATHS (src/app/sitemap.ts); test sitemap bên dưới so sánh chính xác hai danh sách
-const PATHS = ["", "/tinh-nang", "/phan-mem-quan-ly-salon", "/giai-phap", "/bang-gia", "/goi-ban", "/kasa", "/kasa/download", "/tai-app", "/eet-2-0", "/ve-salongo", "/faq", "/lien-he", "/website", "/privacy", "/terms", "/cookies", "/dpa", "/website-terms"];
+const PATHS = ["", "/tinh-nang", "/phan-mem-quan-ly-salon", "/giai-phap", "/bang-gia", "/kasa", "/kasa/download", "/tai-app", "/eet-2-0", "/ve-salongo", "/faq", "/lien-he", "/website", "/privacy", "/terms", "/cookies", "/dpa", "/website-terms"];
 // Đường dẫn theo ngôn ngữ, giống pathnames trong src/i18n/routing.ts (cs/en/de dùng từ của chính ngôn ngữ đó)
 const SLUGS = {
   "/tinh-nang": { cs: "/funkce", en: "/features", de: "/funktionen" },
   "/phan-mem-quan-ly-salon": { cs: "/rezervacni-system-pro-salony", en: "/salon-software", de: "/salonsoftware" },
   "/giai-phap": { cs: "/reseni", en: "/solutions", de: "/loesungen" },
   "/bang-gia": { cs: "/cenik", en: "/pricing", de: "/preise" },
-  "/goi-ban": { cs: "/tarif-vlastni-ico", en: "/own-ico-plan", de: "/tarif-eigene-ico" },
   "/kasa/download": { cs: "/kasa/stahnout", en: "/kasa/download", de: "/kasa/herunterladen" },
   "/tai-app": { cs: "/stahnout", en: "/download", de: "/herunterladen" },
   "/ve-salongo": { cs: "/o-nas", en: "/about", de: "/ueber-uns" },

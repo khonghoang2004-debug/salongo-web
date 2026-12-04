@@ -31,7 +31,6 @@ export async function SiteFooter() {
       items: [
         ["/tinh-nang", m("product.features")],
         ["/bang-gia", t("nav.pricing")],
-        ["/goi-ban", m("product.desk")],
         ["/kasa", m("product.kasa")],
         ["/eet-2-0", m("product.eet")],
         ["/tai-app", m("product.download")],

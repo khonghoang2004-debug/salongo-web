@@ -12,7 +12,6 @@ import {
   ArrowRight,
   CalendarSync,
   LayoutGrid,
-  Armchair,
   Calculator,
   ReceiptText,
   Download,
@@ -48,7 +47,6 @@ const GROUPS: Group[] = [
     feature: "product",
     items: [
       { key: "features", href: "/tinh-nang", icon: LayoutGrid },
-      { key: "desk", href: "/goi-ban", icon: Armchair },
       { key: "kasa", href: "/kasa", icon: Calculator },
       { key: "eet", href: "/eet-2-0", icon: ReceiptText },
       { key: "download", href: "/tai-app", icon: Download },

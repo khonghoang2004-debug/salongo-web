@@ -32,11 +32,6 @@ export async function AboutView() {
             {FOR.map((k) => (
               <li key={k} className="rounded-full bg-white/[0.06] px-3 py-1.5 text-[14px] text-white/80 ring-1 ring-white/10">{t(k)}</li>
             ))}
-            <li>
-              <Link href="/goi-ban" className="inline-flex rounded-full border border-[#d4af37]/50 px-3 py-1.5 text-[14px] font-medium text-[#e8c766] hover:bg-white/[0.06]">
-                {t("for6")}
-              </Link>
-            </li>
           </ul>
         </div>
       </header>

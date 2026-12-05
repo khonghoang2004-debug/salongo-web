@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Download, Info, KeyRound, Phone } from "lucide-react";
+import { ArrowRight, Info, KeyRound, MonitorDown, Phone, ShoppingBag } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { PageShell } from "@/components/PageShell";
 import { AppleIcon, WindowsIcon } from "@/components/site/BrandIcons";
+import { HeroFx } from "@/components/landing/HeroFx";
+import { KasaOsCards } from "@/components/kasa/KasaOsCards";
 import { KASA_DOWNLOAD } from "@/lib/kasa";
 import { CONTACT_FACEBOOK, CONTACT_PHONE, CONTACT_WHATSAPP } from "@/lib/contact";
 import { pageMetadata } from "@/lib/seo";
@@ -23,19 +25,29 @@ export default async function KasaDownloadPage({ params, searchParams }: Props) 
   setRequestLocale(locale);
   const t = await getTranslations("kasa.download");
   const d = await getTranslations("downloads");
-  const g = await getTranslations("kasa.nav");
-  const btn =
-    "group flex min-h-[76px] items-center gap-4 rounded-2xl border border-line bg-white px-5 text-left transition-colors hover:border-brand-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-700";
-  const items = [
-    { href: KASA_DOWNLOAD.mac, icon: <AppleIcon className="size-7 shrink-0 text-ink" />, label: t("mac"), file: t("macFile") },
-    { href: KASA_DOWNLOAD.win, icon: <WindowsIcon className="size-6 shrink-0 text-ink" />, label: t("win"), file: t("winFile") },
+  const cards = [
+    { os: "mac" as const, href: KASA_DOWNLOAD.mac, icon: <AppleIcon className="size-8 text-ink" />, title: t("macTitle"), file: t("macFile") },
+    { os: "win" as const, href: KASA_DOWNLOAD.win, icon: <WindowsIcon className="size-7 text-ink" />, title: t("winTitle"), file: t("winFile") },
+  ];
+  const next = [
+    { icon: MonitorDown, title: t("n1t"), desc: t("n1d") },
+    { icon: KeyRound, title: t("n2t"), desc: t("n2d") },
+    { icon: ShoppingBag, title: t("n3t"), desc: t("n3d") },
   ];
   return (
     <PageShell cta={false}>
-      <section className="bg-white py-10 sm:py-14">
-        <div className="x-wrap max-w-[44rem]">
-          <h1 className="x-title !text-[clamp(2rem,1.5rem+2vw,3rem)] text-ink">{t("title")}</h1>
-          <p className="mt-2 text-[16px] text-muted">{t("lead")}</p>
+      {/* Owner 2026-12-05: trang tải phải nhìn là hiểu: logo Kasa, hai nút tải thật to, rồi 3 bước sau khi tải. */}
+      <section className="relative isolate overflow-hidden bg-[#0d070a] pb-14 pt-10 text-white sm:pb-16 sm:pt-14" aria-labelledby="kdl-title">
+        <HeroFx theme="plum" motif="kasa" corners={["right"]} />
+        <div className="x-wrap max-w-[52rem]">
+          <div className="flex items-center gap-4">
+            <img src="/images/kasa-icon.png" alt="" width={64} height={64} className="size-14 rounded-[16px] shadow-[0_10px_30px_-10px_rgba(0,0,0,0.6)] sm:size-16" />
+            <span className="rounded-full border border-white/15 bg-white/[0.06] px-3 py-1 text-[13px] text-white/80">{t("pill")}</span>
+          </div>
+          <h1 id="kdl-title" className="x-display mt-6 text-white !text-[clamp(2.4rem,1.6rem+3vw,3.8rem)]">
+            {t("title")}
+          </h1>
+          <p className="x-lead mt-3 !text-white/70">{t("pick")}</p>
 
           {soon ? (
             <p role="status" className="mt-6 flex items-start gap-2 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-[15px] text-amber-900">
@@ -49,70 +61,70 @@ export default async function KasaDownloadPage({ params, searchParams }: Props) 
             </p>
           ) : null}
 
-          <ul className="mt-8 grid gap-3">
-            {items.map((it) => (
-              <li key={it.href}>
-                <a href={it.href} className={btn} rel="nofollow">
-                  {it.icon}
-                  <span className="min-w-0 flex-1">
-                    <span className="block text-[16px] font-semibold text-ink">{it.label}</span>
-                    <span className="block text-[13.5px] text-muted">{it.file}</span>
-                  </span>
-                  <Download className="size-4 shrink-0 text-ink/40 transition-colors group-hover:text-brand-700" aria-hidden />
-                </a>
+          <div className="mt-9">
+            <KasaOsCards cards={cards} yours={t("yours")} get={t("get")} />
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-white py-12 sm:py-16" aria-labelledby="kdl-next">
+        <div className="x-wrap max-w-[52rem]">
+          <h2 id="kdl-next" className="x-title !text-[clamp(1.6rem,1.3rem+1.2vw,2.2rem)] text-ink">
+            {t("nextTitle")}
+          </h2>
+          <ol className="mt-6 grid gap-3 sm:grid-cols-3">
+            {next.map((s, i) => (
+              <li key={s.title} className="rounded-[20px] border border-line bg-white p-5">
+                <span className="flex items-center gap-3">
+                  <span className="grid size-9 shrink-0 place-items-center rounded-full bg-[#800020] text-[15px] font-semibold text-white tabular-nums">{i + 1}</span>
+                  <s.icon className="size-5 text-[#800020]/70" aria-hidden />
+                </span>
+                <p className="mt-4 text-[17px] font-semibold leading-snug text-ink">{s.title}</p>
+                <p className="mt-1.5 text-[14.5px] leading-relaxed text-muted">{s.desc}</p>
               </li>
             ))}
-          </ul>
+          </ol>
 
-          {/* Owner 2026-11-26: after downloading, the customer contacts SalonGo for the activation code. */}
-          <div className="mt-6 rounded-2xl bg-porcelain p-4 sm:p-5">
-            <p className="flex items-start gap-2 text-[16px] font-semibold text-brand-800">
-              <KeyRound className="mt-1 size-4 shrink-0" aria-hidden />
-              {t("afterTitle")}
-            </p>
-            <p className="mt-1.5 pl-6 text-[14.5px] leading-relaxed text-brand-800/80">{t("afterText")}</p>
-            <ul className="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-[minmax(0,1.7fr)_1fr_1fr]">
-              <li className="col-span-2 sm:col-span-1">
-                <a href={`tel:${CONTACT_PHONE.replace(/\s/g, "")}`} className="x-btn-primary !min-h-[48px] w-full !justify-center gap-2 text-[15px]">
+          {/* Owner 2026-11-26: sau khi tải, khách liên hệ SalonGo để lấy mã kích hoạt (không tự gửi e-mail). */}
+          <div className="mt-6 rounded-[20px] bg-[#17090f] p-5 text-white sm:flex sm:items-center sm:gap-6 sm:p-6">
+            <div className="min-w-0 flex-1">
+              <p className="flex items-center gap-2 text-[17px] font-semibold">
+                <KeyRound className="size-4 text-[#d4af37]" aria-hidden />
+                {t("contactTitle")}
+              </p>
+              <p className="mt-1 text-[14.5px] text-white/65">{t("contactText")}</p>
+            </div>
+            <ul className="mt-4 grid grid-cols-2 gap-2 sm:mt-0 sm:flex sm:shrink-0">
+              <li className="col-span-2">
+                <a href={`tel:${CONTACT_PHONE.replace(/\s/g, "")}`} className="x-btn-onDark !min-h-[48px] w-full !justify-center gap-2 whitespace-nowrap text-[15px]">
                   <Phone className="size-4" aria-hidden />
-                  <span className="truncate">
-                    {t("call")} {CONTACT_PHONE}
-                  </span>
+                  {t("call")} {CONTACT_PHONE}
                 </a>
               </li>
               <li>
-                <a href={CONTACT_WHATSAPP} target="_blank" rel="noopener noreferrer" className="x-btn-light !min-h-[48px] w-full !justify-center text-[15px]">
+                <a href={CONTACT_WHATSAPP} target="_blank" rel="noopener noreferrer" className="x-btn-ghostDark !min-h-[48px] w-full !justify-center text-[15px]">
                   {t("whatsapp")}
                 </a>
               </li>
               <li>
-                <a href={CONTACT_FACEBOOK} target="_blank" rel="noopener noreferrer" className="x-btn-light !min-h-[48px] w-full !justify-center text-[15px]">
+                <a href={CONTACT_FACEBOOK} target="_blank" rel="noopener noreferrer" className="x-btn-ghostDark !min-h-[48px] w-full !justify-center text-[15px]">
                   {t("facebook")}
                 </a>
               </li>
             </ul>
           </div>
 
-          <h2 className="mt-10 text-[1.15rem] font-semibold tracking-[-0.015em] text-ink">{t("steps")}</h2>
-          <ol className="mt-3 border-t border-ink/80">
-            {(["s1", "s2", "s3", "s4"] as const).map((k, i) => (
-              <li key={k} className="grid grid-cols-[2rem_minmax(0,1fr)] gap-x-3 border-b border-line py-4">
-                <span className="text-[1.3rem] font-semibold leading-none tracking-[-0.03em] text-ink/25 tabular-nums" aria-hidden>
-                  {i + 1}
-                </span>
-                <p className="text-[15.5px] leading-snug text-ink">{t(k)}</p>
-              </li>
-            ))}
-          </ol>
-          <Link href="/kasa#huong-dan" className="x-link mt-5">
-            {g("guide")}
-          </Link>
-
-          <p className="mt-8 text-[15px] text-muted">
-            {t("noKey")}{" "}
-            <Link href="/kasa/thanh-toan" className="x-link">
-              {t("buy")}
+          <p className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-[15px] text-muted">
+            <Link href="/kasa#huong-dan" className="x-link inline-flex items-center gap-1">
+              {t("guide")}
+              <ArrowRight className="size-3.5" aria-hidden />
             </Link>
+            <span>
+              {t("noKey")}{" "}
+              <Link href="/kasa/thanh-toan" className="x-link">
+                {t("buy")}
+              </Link>
+            </span>
           </p>
         </div>
       </section>

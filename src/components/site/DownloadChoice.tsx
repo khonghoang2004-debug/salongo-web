@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
-import { ChevronDown, Download } from "lucide-react";
+import { ChevronDown } from "lucide-react";
 
 export type DownloadChoiceLabels = {
   /** "Tải cho macOS" */
@@ -71,12 +71,13 @@ export function DownloadChoice({
         >
           <p className="px-3 pb-1 pt-1.5 text-[13px] font-semibold text-ink/60">{labels.title}</p>
           {[
-            { href: salongoHref, name: labels.salongo, desc: labels.salongoDesc },
-            { href: kasaHref, name: labels.kasa, desc: labels.kasaDesc },
+            { href: salongoHref, name: labels.salongo, desc: labels.salongoDesc, logo: "/salongo-logo.svg", pad: "p-1.5" },
+            { href: kasaHref, name: labels.kasa, desc: labels.kasaDesc, logo: "/images/kasa-icon.png", pad: "" },
           ].map((o) => (
             <a key={o.href} href={o.href} role="menuitem" rel="nofollow" className={option} onClick={() => setOpen(false)}>
-              <span className="mt-0.5 grid size-8 shrink-0 place-items-center rounded-lg bg-[#800020] text-white">
-                <Download className="size-4" aria-hidden />
+              {/* Logo của từng app (owner 2026-12-05) để khách phân biệt SalonGo và Kasa ngay */}
+              <span className={`grid size-10 shrink-0 place-items-center overflow-hidden rounded-[10px] bg-white ring-1 ring-black/10 ${o.pad}`}>
+                <img src={o.logo} alt="" width={40} height={40} className="size-full object-contain" />
               </span>
               <span className="min-w-0">
                 <span className="block text-[15px] font-semibold leading-snug">{o.name}</span>

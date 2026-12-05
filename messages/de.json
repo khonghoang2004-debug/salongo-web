@@ -1566,6 +1566,16 @@
       "productFeature": "{days} Tage kostenlos, ohne Karte",
       "productFeatureCta": "Konto erstellen",
       "more": "Mehr"
+    },
+    "download": {
+      "mac": "Für {os} laden",
+      "win": "Für {os} laden",
+      "title": "Welche App brauchen Sie?",
+      "salongo": "SalonGo",
+      "salongoDesc": "Salonverwaltung: Termine, Kasse, Lohn",
+      "kasa": "SalonGo Kasa",
+      "kasaDesc": "Kassensoftware, einmaliger Kauf",
+      "latest": "Immer die neueste Version."
     }
   },
   "pages2": {
@@ -2458,23 +2468,30 @@
     "download": {
       "title": "SalonGo Kasa herunterladen",
       "lead": "Kostenloser Download. Nach der Installation SalonGo kontaktieren und den Aktivierungscode erhalten.",
-      "mac": "Mac",
-      "win": "Windows",
       "macFile": ".dmg · Mac mit Apple-Chip (M1–M4) und Intel · macOS 11 oder neuer",
       "winFile": ".exe · Windows 10 und 11",
-      "steps": "In 4 Schritten installiert",
-      "s1": "Installationsprogramm für Mac oder Windows herunterladen und die Datei öffnen.",
-      "s2": "Mac: Kasa in den Ordner Programme ziehen. Windows: auf Installieren klicken.",
-      "s3": "SalonGo kontaktieren und den Aktivierungscode erhalten.",
       "noKey": "Noch keinen Aktivierungscode?",
       "buy": "SalonGo kontaktieren",
       "soon": "Das Installationsprogramm wird gerade aktualisiert. Schreiben Sie SalonGo, wir senden Ihnen den Link sofort.",
-      "s4": "Kasa öffnen, Aktivierungscode eingeben und eine PIN festlegen. Salonname und IČO können warten.",
-      "afterTitle": "Nach dem Download SalonGo kontaktieren, um den Aktivierungscode zu erhalten",
-      "afterText": "Der Code sieht so aus: KASA-XXXX-XXXX-XXXX-XXXX, ein Code = ein Computer. Rufen Sie an oder schreiben Sie uns, wir senden den Code und helfen bei der Installation.",
       "call": "Anrufen",
       "whatsapp": "WhatsApp",
-      "facebook": "Facebook"
+      "facebook": "Facebook",
+      "pill": "Kostenloser Download · Immer die neueste Version",
+      "pick": "Wählen Sie den Computer Ihres Salons.",
+      "macTitle": "Für macOS laden",
+      "winTitle": "Für Windows laden",
+      "yours": "Ihr Computer",
+      "get": "Herunterladen",
+      "nextTitle": "Nach dem Download: 3 Schritte",
+      "n1t": "Kasa installieren",
+      "n1d": "Mac: Kasa in den Ordner Programme ziehen. Windows: die .exe-Datei öffnen und auf Installieren klicken.",
+      "n2t": "Aktivierungscode holen",
+      "n2d": "SalonGo anrufen oder schreiben. Der Code sieht so aus: KASA-XXXX-XXXX-XXXX-XXXX, ein Code pro Computer.",
+      "n3t": "Kasa öffnen und verkaufen",
+      "n3d": "Code eingeben und eine PIN festlegen. Salonname und IČO können warten.",
+      "contactTitle": "Aktivierungscode erhalten",
+      "contactText": "Wir senden den Code und helfen telefonisch bei der Installation.",
+      "guide": "Bebilderte Installationsanleitung"
     },
     "thanks": {
       "title": "Danke!",

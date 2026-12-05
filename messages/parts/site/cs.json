@@ -116,5 +116,15 @@
     "productFeature": "{days} dní zdarma, bez platební karty",
     "productFeatureCta": "Založit účet",
     "more": "Více"
+  },
+  "download": {
+    "mac": "Stáhnout pro {os}",
+    "win": "Stáhnout pro {os}",
+    "title": "Kterou aplikaci chcete?",
+    "salongo": "SalonGo",
+    "salongoDesc": "Řízení salonu: rezervace, pokladna, mzdy",
+    "kasa": "SalonGo Kasa",
+    "kasaDesc": "Pokladní program, jednorázový nákup",
+    "latest": "Vždy nejnovější verze."
   }
 }

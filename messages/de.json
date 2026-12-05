@@ -1566,6 +1566,16 @@
       "productFeature": "{days} Tage kostenlos, ohne Karte",
       "productFeatureCta": "Konto erstellen",
       "more": "Mehr"
+    },
+    "download": {
+      "mac": "Für {os} laden",
+      "win": "Für {os} laden",
+      "title": "Welche App brauchen Sie?",
+      "salongo": "SalonGo",
+      "salongoDesc": "Salonverwaltung: Termine, Kasse, Lohn",
+      "kasa": "SalonGo Kasa",
+      "kasaDesc": "Kassensoftware, einmaliger Kauf",
+      "latest": "Immer die neueste Version."
     }
   },
   "pages2": {

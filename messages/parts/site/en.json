@@ -116,5 +116,15 @@
     "productFeature": "{days}-day free trial, no card needed",
     "productFeatureCta": "Create an account",
     "more": "Learn more"
+  },
+  "download": {
+    "mac": "Download for {os}",
+    "win": "Download for {os}",
+    "title": "Which app do you need?",
+    "salongo": "SalonGo",
+    "salongoDesc": "Salon management: bookings, checkout, payroll",
+    "kasa": "SalonGo Kasa",
+    "kasaDesc": "Checkout software, one-time purchase",
+    "latest": "Always the latest version."
   }
 }

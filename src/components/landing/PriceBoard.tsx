@@ -84,7 +84,7 @@ export async function PriceBoard() {
               <li key={r.key} className="border-b border-line last:border-0">
                 {/* Cả dòng bấm được: mở đúng gói trên trang Bảng giá (IČO riêng → trang Gói IČO riêng) */}
                 <Link href={r.href} className="group -mx-3 block rounded-xl px-3 py-5 transition-colors hover:bg-[#FAFAF9] sm:py-6">
-                <div className="flex items-baseline gap-3">
+                <div className="flex flex-wrap items-baseline gap-x-3 sm:flex-nowrap">
                   <span className={`size-3 shrink-0 translate-y-[-1px] self-center rounded-full ${SWATCH[r.key] ?? SWATCH.BASIC}`} aria-hidden />
                   <span className="text-[1.25rem] font-semibold tracking-[-0.02em] text-ink">{r.name}</span>
                   {r.hot && <span className="whitespace-nowrap rounded-full bg-[#800020] px-2.5 py-0.5 text-[12.5px] font-semibold text-white">{t("popular")}</span>}

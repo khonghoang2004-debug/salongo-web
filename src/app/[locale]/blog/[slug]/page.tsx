@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = v.seoTitle ?? v.title;
   const image = { url: `${siteConfig.url}${siteConfig.ogImage}`, width: 1200, height: 630, alt: title };
   return {
-    title,
+    title: { absolute: title }, // no " | SalonGo": Google cuts titles after about 60 characters
     description: v.description,
     alternates: { canonical: url, languages: postHreflangs(post) },
     openGraph: {

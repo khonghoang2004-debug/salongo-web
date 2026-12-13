@@ -2,7 +2,7 @@ import type { Post } from "./types";
 
 export const eetOff: Post = {
   id: "eet-off",
-  published: "2026-12-02",
+  published: "2026-12-13",
   versions: {
     vi: {
       slug: "eet-off-co-nen-chon",

@@ -92,6 +92,10 @@
         "title": "Objednat web",
         "desc": "Od 4 999 Kč za web s 5 stránkami"
       },
+      "hosting": {
+        "title": "Hosting a správa webu",
+        "desc": "Od 299 Kč měsíčně vč. domény a SSL"
+      },
       "terms": {
         "title": "Podmínky tvorby webu",
         "desc": "Rozsah, platba, práva"

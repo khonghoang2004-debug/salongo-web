@@ -92,6 +92,10 @@
         "title": "Order a website",
         "desc": "From 4 999 Kč for a 5-page website"
       },
+      "hosting": {
+        "title": "Website hosting & care",
+        "desc": "From 299 Kč a month, domain and SSL included"
+      },
       "terms": {
         "title": "Website service terms",
         "desc": "Scope, payment, rights"

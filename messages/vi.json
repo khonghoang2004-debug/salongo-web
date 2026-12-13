@@ -1541,6 +1541,10 @@
           "title": "Đặt làm website",
           "desc": "Từ 4 999 Kč cho website 5 trang"
         },
+        "hosting": {
+          "title": "Hosting & bảo trì website",
+          "desc": "Từ 299 Kč/tháng, gồm tên miền và SSL"
+        },
         "terms": {
           "title": "Điều khoản làm website",
           "desc": "Phạm vi, thanh toán, quyền sử dụng"

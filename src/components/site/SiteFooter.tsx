@@ -42,6 +42,7 @@ export async function SiteFooter() {
       items: [
         ["/website", m("studio.templates")],
         ["/website#lien-he", m("studio.contact")],
+        ["/website#hosting", m("studio.hosting")],
       ],
     },
     {

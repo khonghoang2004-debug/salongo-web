@@ -27,6 +27,7 @@ import {
   Info,
   Mail,
   Newspaper,
+  Server,
   type LucideIcon,
 } from "lucide-react";
 import { AppleIcon, WindowsIcon } from "@/components/site/BrandIcons";
@@ -72,6 +73,7 @@ const ALL_GROUPS: Group[] = [
     items: [
       { key: "templates", href: "/website", icon: LayoutTemplate },
       { key: "contact", href: "/website#lien-he", icon: PenLine },
+      { key: "hosting", href: "/website#hosting", icon: Server },
       { key: "terms", href: "/website-terms", icon: FileText },
     ],
   },

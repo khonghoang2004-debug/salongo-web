@@ -112,7 +112,7 @@ export function LocaleSwitcher() {
       <button
         type="button"
         onClick={() => setOpen(!open)}
-        className="grid size-10 shrink-0 place-items-center rounded-full border border-line bg-white transition-colors hover:border-ink sm:size-11"
+        className="grid size-10 max-[389px]:size-9 shrink-0 place-items-center rounded-full border border-line bg-white transition-colors hover:border-ink sm:size-11"
         aria-expanded={open}
         aria-haspopup="listbox"
         aria-label={`Language: ${current.label}`}

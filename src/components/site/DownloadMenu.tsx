@@ -12,8 +12,8 @@ type DownloadApp = { name: string; desc: string; logo: string; padLogo?: boolean
 
 const TRIGGER = {
   dark: "min-h-[44px] gap-2 border-white/25 px-4 text-[14px] text-white hover:border-white/60",
-  /* Thanh đầu trang: điện thoại là nút tròn chỉ có biểu tượng, chỗ rộng thì có chữ */
-  nav: "size-10 justify-center gap-2 border-line bg-white text-[15px] text-ink hover:border-ink sm:size-11 sm:w-auto sm:px-4 xl:px-3.5",
+  /* Thanh đầu trang: luôn ghi chữ (owner 2026-12-13); điện thoại bỏ biểu tượng cho vừa hàng */
+  nav: "h-10 justify-center gap-2 border-line bg-white px-2.5 text-[13px] text-ink hover:border-ink max-[409px]:px-2 min-[460px]:px-3 sm:h-11 sm:px-4 sm:text-[15px] xl:px-3.5",
 };
 const PANEL = {
   hero: "absolute left-0 top-full mt-2",
@@ -86,8 +86,8 @@ export function DownloadMenu({ place, className = "" }: { place: "hero" | "foote
         aria-label={label}
         className={`inline-flex items-center whitespace-nowrap rounded-full border font-medium transition-colors ${TRIGGER[inNav ? "nav" : "dark"]}`}
       >
-        <Download className={inNav ? "size-[18px]" : "size-4"} strokeWidth={inNav ? 1.75 : 2} aria-hidden />
-        <span className={inNav ? "hidden sm:inline" : undefined}>{label}</span>
+        <Download className={inNav ? "hidden size-[18px] sm:block" : "size-4"} strokeWidth={inNav ? 1.75 : 2} aria-hidden />
+        {label}
         {!inNav && <ChevronDown className={`size-3.5 text-white/70 transition-transform ${open ? "rotate-180" : ""}`} aria-hidden />}
       </button>
       {open && (

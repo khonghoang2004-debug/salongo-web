@@ -92,11 +92,11 @@ const ALL_GROUPS: Group[] = [
 
 export function Logo({ onDark = false }: { onDark?: boolean }) {
   return (
-    <span className="inline-flex items-center gap-2">
+    <span className="inline-flex items-center gap-2 max-[459px]:gap-1.5">
       <span className={onDark ? "flex size-8 items-center justify-center rounded-full bg-white" : "contents"}>
-        <img src={siteConfig.logo} alt="" width={32} height={32} className={onDark ? "size-6" : "size-8"} />
+        <img src={siteConfig.logo} alt="" width={32} height={32} className={onDark ? "size-6" : "size-8 max-[459px]:size-7"} />
       </span>
-      <span className={`text-[1.3rem] font-semibold tracking-[-0.035em] ${onDark ? "text-white" : "text-ink"}`}>{siteConfig.name}</span>
+      <span className={`text-[1.3rem] font-semibold tracking-[-0.035em] max-[459px]:text-[1.15rem] ${onDark ? "text-white" : "text-ink"}`}>{siteConfig.name}</span>
     </span>
   );
 }
@@ -189,7 +189,7 @@ export function SiteNav() {
         }`}
       >
         <div ref={navRef} onMouseLeave={hoverClose} className="relative">
-          <div className="x-wrap flex h-14 items-center gap-2 sm:h-16 sm:gap-4 xl:h-[72px] xl:gap-5">
+          <div className="x-wrap flex h-14 items-center gap-1 max-sm:!px-4 sm:h-16 sm:gap-4 xl:h-[72px] xl:gap-5">
             <Link href="/" aria-label={siteConfig.name} className="shrink-0 rounded-lg">
               <Logo />
             </Link>
@@ -215,16 +215,16 @@ export function SiteNav() {
               </ul>
             </nav>
 
-            <div className="ml-auto flex items-center gap-1 min-[420px]:gap-1.5 sm:gap-2 xl:gap-1.5">
+            <div className="ml-auto flex items-center gap-1 min-[460px]:gap-1.5 sm:gap-2 xl:gap-1.5">
               <a href={appLink(LOGIN_URL, locale)} className="hidden h-10 items-center whitespace-nowrap rounded-[10px] px-2.5 text-[15px] text-ink/70 transition-colors hover:text-ink md:inline-flex">
                 {t("nav.login")}
               </a>
               <LocaleSwitcher />
-              {/* Dưới 390 px không đủ chỗ: nút tải app vẫn có trong menu và đầu trang chủ */}
-              <div className="max-[389px]:hidden" onMouseEnter={hoverClose}>
+              {/* Dưới 375 px không đủ chỗ: nút tải app vẫn có trong menu và đầu trang chủ */}
+              <div className="max-[374px]:hidden" onMouseEnter={hoverClose}>
                 <DownloadMenu place="nav" />
               </div>
-              <a href={signup} className="x-btn-primary !min-h-10 !rounded-full !px-3 text-[13px] max-[359px]:!hidden min-[420px]:!px-4 min-[420px]:text-[14px] xl:!px-4 sm:!min-h-11 sm:!px-5 sm:text-[15px]">
+              <a href={signup} className="x-btn-primary !min-h-10 !rounded-full !px-2.5 text-[13px] max-[409px]:!px-2 max-[359px]:!hidden min-[460px]:!px-3 xl:!px-4 sm:!min-h-11 sm:!px-5 sm:text-[15px]">
                 <span className="sm:hidden">{t("nav.ctaShort")}</span>
                 <span className="hidden sm:inline">{t("nav.cta")}</span>
               </a>

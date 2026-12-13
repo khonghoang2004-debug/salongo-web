@@ -126,9 +126,6 @@
     "more": "Více"
   },
   "download": {
-    "mac": "Stáhnout pro {os}",
-    "win": "Stáhnout pro {os}",
-    "title": "Kterou aplikaci chcete?",
     "salongo": "SalonGo",
     "salongoDesc": "Řízení salonu: rezervace, pokladna, mzdy",
     "kasa": "SalonGo Kasa",

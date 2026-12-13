@@ -106,7 +106,7 @@ export async function SiteFooter() {
             <ShieldCheck className="size-4 shrink-0 text-[#9BD3B4]" aria-hidden />
             {t("footer.gdpr")}
           </p>
-          <DownloadBadges tone="dark" compact labels={{ mac: t("nav.mac"), win: t("nav.windows"), ios: t("nav.appStoreShort") }} />
+          <DownloadBadges up />
         </div>
 
         <div className="mt-6 text-[14px] leading-relaxed text-white/45">

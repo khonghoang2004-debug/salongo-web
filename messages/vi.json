@@ -1575,9 +1575,6 @@
       "more": "Xem thêm"
     },
     "download": {
-      "mac": "Tải cho {os}",
-      "win": "Tải cho {os}",
-      "title": "Bạn muốn tải bản nào?",
       "salongo": "SalonGo",
       "salongoDesc": "Quản lý salon: lịch hẹn, tính tiền, lương thợ",
       "kasa": "SalonGo Kasa",

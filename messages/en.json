@@ -1575,9 +1575,6 @@
       "more": "Learn more"
     },
     "download": {
-      "mac": "Download for {os}",
-      "win": "Download for {os}",
-      "title": "Which app do you need?",
       "salongo": "SalonGo",
       "salongoDesc": "Salon management: bookings, checkout, payroll",
       "kasa": "SalonGo Kasa",

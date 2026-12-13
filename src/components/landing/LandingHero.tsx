@@ -13,7 +13,6 @@ import { HeroFx } from "./HeroFx";
  */
 export async function LandingHero() {
   const t = await getTranslations("landing.hero");
-  const nav = await getTranslations("site.nav");
   const locale = await getLocale();
   return (
     <section className="relative isolate overflow-hidden bg-[#22000a] text-white" aria-labelledby="hero-h1">
@@ -48,12 +47,7 @@ export async function LandingHero() {
                 <ArrowRight className="size-3.5 shrink-0 text-white/40" aria-hidden />
               </Link>
             </div>
-            <DownloadBadges
-              tone="dark"
-              compact
-              className="mt-4"
-              labels={{ mac: nav("mac"), win: nav("windows"), ios: nav("appStoreShort") }}
-            />
+            <DownloadBadges className="mt-5" />
           </div>
         </div>
 

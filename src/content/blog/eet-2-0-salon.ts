@@ -60,7 +60,7 @@ export const eet20Salon: Post = {
         },
         {
           t: "p",
-          text: "Mô hình thuê bàn rất hay gặp ở tiệm nail người Việt. Mỗi thợ cần phần mềm gửi được EET bằng IČO của chính mình. SalonGo có [gói IČO riêng](/goi-ban) cho đúng trường hợp này: hoá đơn đứng tên thợ, chủ tiệm không xem được doanh thu của thợ.",
+          text: "Mô hình thuê bàn rất hay gặp ở tiệm nail người Việt. Mỗi thợ cần phần mềm gửi được EET bằng IČO của chính mình. SalonGo hỗ trợ nhiều IČO trong cùng một tiệm: chủ tiệm thêm IČO của thợ vào gói salon, hoá đơn đứng tên và IČO của thợ, EET gửi bằng chứng chỉ của thợ. Số IČO có sẵn trong từng gói xem ở [Bảng giá](/bang-gia).",
         },
 
         { t: "h2", id: "eet-off", text: "Ai được miễn? Chế độ EET OFF" },
@@ -182,7 +182,7 @@ export const eet20Salon: Post = {
         },
         {
           t: "p",
-          text: "Pro nájemce křesla má SalonGo [tarif Vlastní IČO](/goi-ban): účtenky na jméno nájemce, majitel salonu jeho tržby nevidí.",
+          text: "SalonGo podporuje více IČO v jednom salonu: majitel přidá IČO nájemce do tarifu salonu, účtenky jsou na jméno a IČO nájemce a EET se odesílá jeho certifikátem. Kolik IČO který tarif obsahuje, najdete v [ceníku](/bang-gia).",
         },
 
         { t: "h2", id: "eet-off", text: "Kdo evidovat nemusí: EET OFF" },

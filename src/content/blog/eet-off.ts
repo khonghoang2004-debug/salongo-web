@@ -79,7 +79,7 @@ export const eetOff: Post = {
         },
         {
           t: "p",
-          text: "SalonGo có [gói IČO riêng](/goi-ban) cho thợ thuê bàn, có sẵn EET 2.0. So giá các gói ở [Bảng giá](/bang-gia). Tổng quan về EET: [EET 2.0 cho tiệm nail, salon tóc](/blog/eet-2-0-tiem-nail-salon).",
+          text: "Với SalonGo, thợ thuê bàn không cần gói riêng: chủ tiệm thêm IČO của thợ vào gói salon, EET 2.0 có sẵn. Giá và số IČO từng gói xem ở [Bảng giá](/bang-gia). Tổng quan về EET: [EET 2.0 cho tiệm nail, salon tóc](/blog/eet-2-0-tiem-nail-salon).",
         },
         {
           t: "note",
@@ -166,7 +166,7 @@ export const eetOff: Post = {
         },
         {
           t: "p",
-          text: "Nájemce křesla, který už platby zadává do aplikace s EET 2.0, má evidenci prakticky bez práce navíc; přirážka by pro něj byla 16 800 Kč ročně za nic. Pro nájemce má SalonGo [tarif Vlastní IČO](/goi-ban) s EET v ceně, srovnání tarifů najdete v [ceníku](/bang-gia). Přehled EET: [EET 2.0 pro kadeřnictví a nehtová studia](/blog/eet-2-0-kadernictvi-nehtove-studio).",
+          text: "Nájemce křesla, který už platby zadává do aplikace s EET 2.0, má evidenci prakticky bez práce navíc; přirážka by pro něj byla 16 800 Kč ročně za nic. V SalonGo nájemce nepotřebuje zvláštní tarif: majitel přidá jeho IČO do tarifu salonu a EET je v ceně. Ceny a počet IČO v tarifech najdete v [ceníku](/bang-gia). Přehled EET: [EET 2.0 pro kadeřnictví a nehtová studia](/blog/eet-2-0-kadernictvi-nehtove-studio).",
         },
         {
           t: "note",

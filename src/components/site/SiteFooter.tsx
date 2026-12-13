@@ -9,7 +9,7 @@ import { LOGIN_URL, SIGNUP_URL, appLink, renewLink } from "@/lib/app-links";
 import { LEGAL_DOCS, OPERATOR } from "@/lib/legal";
 import { getLegalPack } from "@/content/legal";
 import { Logo } from "./SiteNav";
-import { DownloadBadges } from "./DownloadBadges";
+import { DownloadMenu } from "./DownloadMenu";
 
 const link = "inline-flex min-h-10 items-center py-1.5 text-[15px] leading-snug text-white/70 transition-colors hover:text-white focus-visible:!outline-white";
 const head = "text-[12.5px] font-semibold uppercase tracking-[0.14em] text-white/45";
@@ -106,7 +106,7 @@ export async function SiteFooter() {
             <ShieldCheck className="size-4 shrink-0 text-[#9BD3B4]" aria-hidden />
             {t("footer.gdpr")}
           </p>
-          <DownloadBadges up />
+          <DownloadMenu place="footer" />
         </div>
 
         <div className="mt-6 text-[14px] leading-relaxed text-white/45">

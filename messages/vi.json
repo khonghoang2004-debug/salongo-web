@@ -1468,7 +1468,8 @@
       "mac": "macOS",
       "appStore": "iPhone, iPad (App Store)",
       "trialLine": "{days} ngày miễn phí, không cần thẻ",
-      "appStoreShort": "App Store"
+      "appStoreShort": "App Store",
+      "downloadShort": "Tải app"
     },
     "footer": {
       "tagline": "Phần mềm quản lý và website cho tiệm nail, tóc, mi và spa ở châu Âu.",

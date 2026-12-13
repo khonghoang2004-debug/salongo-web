@@ -19,7 +19,8 @@
     "mac": "macOS",
     "appStore": "iPhone, iPad (App Store)",
     "trialLine": "{days} dní zdarma, bez platební karty",
-    "appStoreShort": "App Store"
+    "appStoreShort": "App Store",
+    "downloadShort": "Stáhnout"
   },
   "footer": {
     "tagline": "Software a weby pro nehtová, kadeřnická, řasová a kosmetická studia v Evropě.",

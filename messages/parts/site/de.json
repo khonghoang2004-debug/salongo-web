@@ -19,7 +19,8 @@
     "mac": "macOS",
     "appStore": "iPhone, iPad (App Store)",
     "trialLine": "{days} Tage kostenlos, ohne Karte",
-    "appStoreShort": "App Store"
+    "appStoreShort": "App Store",
+    "downloadShort": "Download"
   },
   "footer": {
     "tagline": "Software und Websites für Nagel-, Friseur-, Wimpern- und Kosmetiksalons in Europa.",

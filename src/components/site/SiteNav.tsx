@@ -34,10 +34,11 @@ import { AppleIcon, WindowsIcon } from "@/components/site/BrandIcons";
 import { siteConfig } from "@/lib/metadata";
 import { DOWNLOAD_LINKS, LOGIN_URL, SIGNUP_URL, appLink, renewLink } from "@/lib/app-links";
 import { BLOG_LOCALES } from "@/lib/blog-locales";
+import { DownloadMenu } from "./DownloadMenu";
 
 const LocaleSwitcher = dynamic(() => import("../LocaleSwitcher").then((m) => m.LocaleSwitcher), {
   ssr: false,
-  loading: () => <div className="h-10 w-[60px] shrink-0 rounded-full border border-line xl:h-11 xl:w-[76px]" />,
+  loading: () => <div className="size-10 shrink-0 rounded-full border border-line sm:size-11" />,
 });
 
 /** locales: chỉ hiện ở các ngôn ngữ này (vd blog chỉ có vi / cs) */
@@ -188,7 +189,7 @@ export function SiteNav() {
         }`}
       >
         <div ref={navRef} onMouseLeave={hoverClose} className="relative">
-          <div className="x-wrap flex h-14 items-center gap-2 sm:h-16 sm:gap-4 xl:h-[72px] xl:gap-8">
+          <div className="x-wrap flex h-14 items-center gap-2 sm:h-16 sm:gap-4 xl:h-[72px] xl:gap-5">
             <Link href="/" aria-label={siteConfig.name} className="shrink-0 rounded-lg">
               <Logo />
             </Link>
@@ -203,7 +204,7 @@ export function SiteNav() {
                     href="/bang-gia"
                     onMouseEnter={hoverClose}
                     aria-current={isActive("/bang-gia") ? "page" : undefined}
-                    className={`inline-flex h-10 items-center whitespace-nowrap rounded-[10px] px-3 text-[15px] transition-colors ${
+                    className={`inline-flex h-10 items-center whitespace-nowrap rounded-[10px] px-2.5 text-[14.5px] transition-colors ${
                       isActive("/bang-gia") ? "font-medium text-ink" : "text-ink/70 hover:text-ink"
                     }`}
                   >
@@ -214,17 +215,16 @@ export function SiteNav() {
               </ul>
             </nav>
 
-            <div className="ml-auto flex items-center gap-0.5 min-[380px]:gap-1.5 sm:gap-2">
-              <a href={appLink(LOGIN_URL, locale)} className="hidden h-10 items-center whitespace-nowrap rounded-[10px] px-3 text-[15px] text-ink/70 transition-colors hover:text-ink md:inline-flex">
+            <div className="ml-auto flex items-center gap-1 min-[420px]:gap-1.5 sm:gap-2 xl:gap-1.5">
+              <a href={appLink(LOGIN_URL, locale)} className="hidden h-10 items-center whitespace-nowrap rounded-[10px] px-2.5 text-[15px] text-ink/70 transition-colors hover:text-ink md:inline-flex">
                 {t("nav.login")}
               </a>
-              <div className="hidden xl:block">
-                <LocaleSwitcher compact />
+              <LocaleSwitcher />
+              {/* Dưới 390 px không đủ chỗ: nút tải app vẫn có trong menu và đầu trang chủ */}
+              <div className="max-[389px]:hidden" onMouseEnter={hoverClose}>
+                <DownloadMenu place="nav" />
               </div>
-              <div className="xl:hidden">
-                <LocaleSwitcher tight />
-              </div>
-              <a href={signup} className="x-btn-primary !min-h-10 !px-2.5 text-[13px] max-[359px]:!hidden min-[380px]:!px-4 min-[380px]:text-[14px] sm:!min-h-11 sm:!px-5 sm:text-[15px]">
+              <a href={signup} className="x-btn-primary !min-h-10 !rounded-full !px-3 text-[13px] max-[359px]:!hidden min-[420px]:!px-4 min-[420px]:text-[14px] xl:!px-4 sm:!min-h-11 sm:!px-5 sm:text-[15px]">
                 <span className="sm:hidden">{t("nav.ctaShort")}</span>
                 <span className="hidden sm:inline">{t("nav.cta")}</span>
               </a>
@@ -338,7 +338,7 @@ export function SiteNav() {
           aria-expanded={isOpen}
           onMouseEnter={() => hoverOpen(g.key)}
           onClick={() => setPanel(isOpen ? null : g.key)}
-          className={`inline-flex h-10 items-center gap-1 whitespace-nowrap rounded-[10px] px-3 text-[15px] transition-colors ${
+          className={`inline-flex h-10 items-center gap-1 whitespace-nowrap rounded-[10px] px-2.5 text-[14.5px] transition-colors ${
             isOpen || groupActive(g) ? "text-ink" : "text-ink/70 hover:text-ink"
           } ${groupActive(g) ? "font-medium" : ""}`}
         >

@@ -1468,7 +1468,8 @@
       "mac": "macOS",
       "appStore": "iPhone, iPad (App Store)",
       "trialLine": "{days} days free, no card needed",
-      "appStoreShort": "App Store"
+      "appStoreShort": "App Store",
+      "downloadShort": "Download"
     },
     "footer": {
       "tagline": "Management software and websites for nail, hair, lash and beauty salons in Europe.",

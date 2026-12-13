@@ -3,7 +3,7 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { SIGNUP_URL, appLink } from "@/lib/app-links";
 import { DesktopShot, PhoneShot } from "./Shots";
-import { DownloadBadges } from "@/components/site/DownloadBadges";
+import { DownloadMenu } from "@/components/site/DownloadMenu";
 import { splitTitle } from "./SectionHead";
 import { HeroFx } from "./HeroFx";
 
@@ -47,7 +47,7 @@ export async function LandingHero() {
                 <ArrowRight className="size-3.5 shrink-0 text-white/40" aria-hidden />
               </Link>
             </div>
-            <DownloadBadges className="mt-5" />
+            <DownloadMenu place="hero" className="mt-5" />
           </div>
         </div>
 

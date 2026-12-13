@@ -106,20 +106,33 @@ export function DownloadMenu({ place, className = "" }: { place: "hero" | "foote
                   <span className="block text-[13.5px] leading-snug text-muted">{a.desc}</span>
                 </span>
               </div>
-              <div className="mt-3 grid grid-cols-3 gap-2">
-                {a.links.map((l) => (
-                  <a
-                    key={l.os}
-                    href={l.href}
-                    aria-label={`${a.name}, ${l.label}`}
-                    onClick={() => setOpen(false)}
-                    {...(l.os === "ios" ? { target: "_blank", rel: "noopener noreferrer" } : { rel: "nofollow" })}
-                    className="inline-flex min-h-[40px] items-center justify-center gap-1.5 whitespace-nowrap rounded-[10px] border border-line px-1 text-[13px] font-medium transition-colors hover:border-ink/40"
-                  >
-                    {l.os === "win" ? <WindowsIcon className="size-3.5" /> : <AppleIcon className="size-4" />}
-                    {l.label}
-                  </a>
-                ))}
+              {/* Máy tính bên trái, điện thoại bên phải, ngăn bằng một vạch (owner 2026-12-13) */}
+              <div className="mt-3.5 grid grid-cols-[2fr_1fr]">
+                {[
+                  { key: "computer", links: a.links.filter((l) => l.os !== "ios") },
+                  { key: "phone", links: a.links.filter((l) => l.os === "ios") },
+                ]
+                  .filter((g) => g.links.length > 0)
+                  .map((g) => (
+                    <div key={g.key} className={g.key === "phone" ? "border-l border-line pl-3" : "pr-3"}>
+                      <p className="text-[12.5px] font-medium text-muted">{t(`download.${g.key}` as never)}</p>
+                      <div className={`mt-1.5 grid gap-2 ${g.key === "phone" ? "" : "grid-cols-2"}`}>
+                        {g.links.map((l) => (
+                          <a
+                            key={l.os}
+                            href={l.href}
+                            aria-label={`${a.name}, ${l.label}`}
+                            onClick={() => setOpen(false)}
+                            {...(l.os === "ios" ? { target: "_blank", rel: "noopener noreferrer" } : { rel: "nofollow" })}
+                            className="inline-flex min-h-[40px] items-center justify-center gap-1.5 whitespace-nowrap rounded-[10px] border border-line px-1 text-[13px] font-medium transition-colors hover:border-ink/40"
+                          >
+                            {l.os === "win" ? <WindowsIcon className="size-3.5" /> : <AppleIcon className="size-4" />}
+                            {l.label}
+                          </a>
+                        ))}
+                      </div>
+                    </div>
+                  ))}
               </div>
             </div>
           ))}

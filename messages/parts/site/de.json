@@ -127,6 +127,8 @@
     "more": "Mehr"
   },
   "download": {
+    "computer": "Computer",
+    "phone": "Handy",
     "salongo": "SalonGo",
     "salongoDesc": "Salonverwaltung: Termine, Kasse, Lohn",
     "kasa": "SalonGo Kasa",

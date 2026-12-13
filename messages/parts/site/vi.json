@@ -127,6 +127,8 @@
     "more": "Xem thêm"
   },
   "download": {
+    "computer": "Máy tính",
+    "phone": "Điện thoại",
     "salongo": "SalonGo",
     "salongoDesc": "Quản lý salon: lịch hẹn, tính tiền, lương thợ",
     "kasa": "SalonGo Kasa",

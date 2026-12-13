@@ -1576,6 +1576,8 @@
       "more": "Learn more"
     },
     "download": {
+      "computer": "Computer",
+      "phone": "Phone",
       "salongo": "SalonGo",
       "salongoDesc": "Salon management: bookings, checkout, payroll",
       "kasa": "SalonGo Kasa",

@@ -1576,6 +1576,8 @@
       "more": "Více"
     },
     "download": {
+      "computer": "Počítač",
+      "phone": "Telefon",
       "salongo": "SalonGo",
       "salongoDesc": "Řízení salonu: rezervace, pokladna, mzdy",
       "kasa": "SalonGo Kasa",

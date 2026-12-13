@@ -26,9 +26,9 @@ type Props = { params: Promise<{ locale: string; slug: string }> };
 
 const OG_LOCALE = { vi: "vi_VN", cs: "cs_CZ" } as const;
 
-export function generateStaticParams({ params }: { params: { locale: string } }) {
-  if (!isBlogLocale(params.locale)) return [];
-  return postsFor(params.locale).map(({ v }) => ({ slug: v.slug }));
+// Trả đủ locale + slug: dựa vào params của layout cha thì bản build không tạo bài nào (dev vẫn chạy, production 404).
+export function generateStaticParams() {
+  return BLOG_LOCALES.flatMap((locale) => postsFor(locale).map(({ v }) => ({ locale, slug: v.slug })));
 }
 
 export const dynamicParams = false;

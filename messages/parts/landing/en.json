@@ -1,7 +1,7 @@
 {
   "hero": {
     "eet": "Ready for 1 January 2027",
-    "title": "A refined salon|starts with how it's run.",
+    "title": "Salon software|for Czechia and the EU",
     "lead": "Appointments, online booking, EET 2.0 checkout and staff pay in one elegant app. For nail, hair, lash and beauty salons.",
     "cta": "Try free for {days} days",
     "secondary": "See pricing",
@@ -10,8 +10,7 @@
     "altPhone": "SalonGo checkout screen on a phone",
     "chipToday": "Today",
     "chipBookings": "bookings",
-    "chipIncome": "Income today",
-    "eyebrow": "Salon software for Czechia and the EU"
+    "chipIncome": "Income today"
   },
   "platforms": {
     "label": "One account, works on",

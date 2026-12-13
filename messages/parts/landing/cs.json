@@ -1,7 +1,7 @@
 {
   "hero": {
     "eet": "Připraveno na 1. 1. 2027",
-    "title": "Prémiový salon|začíná dobrou správou.",
+    "title": "Rezervační systém a pokladna|pro salony v Česku a EU",
     "lead": "Rezervace, online objednávky, pokladna s EET 2.0 a mzdy v jedné elegantní aplikaci. Pro nehty, vlasy, řasy i kosmetiku.",
     "cta": "Vyzkoušet {days} dní zdarma",
     "secondary": "Ceník",
@@ -10,8 +10,7 @@
     "altPhone": "Pokladna SalonGo na telefonu",
     "chipToday": "Dnes",
     "chipBookings": "rezervací",
-    "chipIncome": "Tržba dnes",
-    "eyebrow": "Rezervační systém a pokladna pro salony v Česku a EU"
+    "chipIncome": "Tržba dnes"
   },
   "platforms": {
     "label": "Jeden účet, funguje na",

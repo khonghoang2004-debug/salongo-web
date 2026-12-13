@@ -1,7 +1,7 @@
 {
   "hero": {
     "eet": "Bereit für den 1. 1. 2027",
-    "title": "Ein edler Salon|beginnt mit guter Organisation.",
+    "title": "Salonsoftware|für Tschechien und die EU",
     "lead": "Termine, Online-Buchung, Kasse mit EET 2.0 und Löhne in einer eleganten App. Für Nagel-, Friseur-, Wimpern- und Kosmetikstudios.",
     "cta": "{days} Tage kostenlos testen",
     "secondary": "Preise ansehen",
@@ -10,8 +10,7 @@
     "altPhone": "SalonGo-Kasse auf dem Smartphone",
     "chipToday": "Heute",
     "chipBookings": "Termine",
-    "chipIncome": "Einnahmen heute",
-    "eyebrow": "Salonsoftware für Tschechien und die EU"
+    "chipIncome": "Einnahmen heute"
   },
   "platforms": {
     "label": "Ein Konto, läuft auf",

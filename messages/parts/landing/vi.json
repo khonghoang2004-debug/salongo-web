@@ -1,7 +1,7 @@
 {
   "hero": {
     "eet": "Sẵn sàng cho ngày 1.1.2027",
-    "title": "Salon sang trọng|bắt đầu từ cách quản lý.",
+    "title": "Phần mềm quản lý|tiệm nail, salon ở Séc và EU",
     "lead": "Lịch hẹn, đặt lịch online, tính tiền có EET 2.0 và lương thợ trong một app tinh gọn. Cho tiệm nail, tóc, mi và spa.",
     "cta": "Dùng thử {days} ngày miễn phí",
     "secondary": "Xem bảng giá",
@@ -10,8 +10,7 @@
     "altPhone": "Màn tính tiền của SalonGo trên điện thoại",
     "chipToday": "Hôm nay",
     "chipBookings": "lịch hẹn",
-    "chipIncome": "Thu hôm nay",
-    "eyebrow": "Phần mềm quản lý tiệm nail, salon ở Séc và EU"
+    "chipIncome": "Thu hôm nay"
   },
   "platforms": {
     "label": "Một tài khoản, dùng trên",

@@ -123,11 +123,6 @@
     "devices": {
       "title": "Handy, iPad, Mac, Windows und Browser",
       "text": "Ein Konto auf allen Geräten, immer dieselben Daten. Die App spricht 6 Sprachen: Vietnamesisch, Tschechisch, Slowakisch, Englisch, Deutsch, Französisch."
-    },
-    "desk": {
-      "title": "Tarif Eigene IČO für Stuhlmieter",
-      "text": "Eigene IČO? Kasse, Belege und EET auf Ihren Namen für {priceDesk} CZK im Jahr.",
-      "link": "Zum Tarif Eigene IČO"
     }
   },
   "closing": {

@@ -23,8 +23,13 @@ export type SitePlan = {
   branches: number | null;
   /** Email marketing mỗi tháng cho cả gói (mọi chi nhánh dùng chung); 0 = gói không có. Không có "không giới hạn". */
   marketing: number;
+  /** Số IČO tối đa của tiệm trong gói (app hỗ trợ nhiều IČO, chủ chốt 04/12/2026); thêm IČO: PLAN_EXTRA_ICO_CZK mỗi IČO. */
+  icos: number;
   highlighted: boolean;
 };
+
+/** Giá mỗi IČO thêm ngoài số IČO có trong gói salon (CZK / tháng, chủ chốt 04/12/2026). */
+export const PLAN_EXTRA_ICO_CZK = 99;
 
 /**
  * Gói "Bàn" (mã DESK trong app): cho người thuê bàn / ghế trong salon có IČO riêng. Chỉ tính tiền, hoá đơn,
@@ -90,8 +95,12 @@ const fb = (code: PlanCode, monthly: number, staff: number | null, branches: num
   staff,
   branches,
   marketing,
+  icos: FALLBACK_ICOS[code],
   highlighted,
 });
+
+/** IČO tối đa theo gói khi app chưa gửi số (maxIcos): Basic 2, Pro 5, Premium 10, Platinum 20 (chủ chốt 04/12/2026). */
+const FALLBACK_ICOS: Record<PlanCode, number> = { BASIC: 2, PRO: 5, PREMIUM: 10, PLATINUM: 20 };
 
 /** Email marketing / tháng theo gói khi app chưa gửi số (app cũ): như gói 2026-12. */
 const FALLBACK_MARKETING: Record<PlanCode, number> = { BASIC: 0, PRO: 300, PREMIUM: 1500, PLATINUM: 10000 };
@@ -166,7 +175,8 @@ export function mapPlansResponse(json: unknown): SitePlans | null {
     if (staff === undefined || branches === undefined) return null;
     const mk = raw.marketingEmailsPerMonth;
     const marketing = typeof mk === "number" && Number.isInteger(mk) && mk >= 0 ? mk : FALLBACK_MARKETING[code as PlanCode];
-    plans.push({ code: code as PlanCode, ...price, staff, branches, marketing, highlighted: raw.isPopular === true });
+    const icos = posInt(raw.maxIcos) ? raw.maxIcos : FALLBACK_ICOS[code as PlanCode];
+    plans.push({ code: code as PlanCode, ...price, staff, branches, marketing, icos, highlighted: raw.isPopular === true });
   }
   if (plans.length === 0) return null;
   plans.sort((a, b) => CODES.indexOf(a.code) - CODES.indexOf(b.code));

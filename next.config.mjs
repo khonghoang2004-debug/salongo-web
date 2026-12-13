@@ -115,6 +115,17 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // Gói IČO riêng (trang /goi-ban) đã bỏ 04/12/2026: tiệm thêm IČO vào gói salon → về Bảng giá của cùng ngôn ngữ
+      ...[
+        ["vi", "/goi-ban", "/bang-gia"],
+        ["cs", "/tarif-vlastni-ico", "/cenik"],
+        ["en", "/own-ico-plan", "/pricing"],
+        ["de", "/tarif-eigene-ico", "/preise"],
+        ["cs", "/goi-ban", "/cenik"],
+        ["en", "/goi-ban", "/pricing"],
+        ["de", "/goi-ban", "/preise"],
+      ].map(([l, from, to]) => ({ source: `/${l}${from}`, destination: `/${l}${to}#salon`, permanent: true })),
+      { source: "/goi-ban", destination: "/vi/bang-gia#salon", permanent: true },
       // Short hosting links the owner sends to customers: salongo.eu/hosting-999 (or /cs/hosting-999) opens the
       // in-page checkout of that exact plan (299 / 2999 = Hosting month / year, 999 / 9999 = + content edits).
       ...Object.entries(HOSTING_SHORT).flatMap(([price, q]) => [

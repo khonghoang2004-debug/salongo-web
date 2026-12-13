@@ -10,16 +10,16 @@
 export const KASA_PRICE_CZK = 4999;
 
 /**
- * Kasa 1.4 (owner 2026-12-01): one computer = one shop; the main code includes 1 IČO, each further IČO on the same
- * computer is a one-time add-on (SalonGo Admin raises the code's IČO number after payment). Bundles for shops with
- * many self-employed nail technicians: `extra` is the price of the extra IČO on top of the main code.
+ * Kasa price tiers (owner 2026-12-04): one computer, one-time price by the most IČO the code holds. These three are the
+ * only prices; a shop needing more than the biggest tier calls SalonGo for a custom package. KASA_PRICE_CZK is the
+ * smallest tier (the "from" price and what card checkout charges).
  */
-export const KASA_EXTRA_ICO_CZK = 999;
-export const KASA_ICO_PACKS = [
-  { icos: 5, extra: 3490 },
-  { icos: 10, extra: 5990 },
-  { icos: 15, extra: 7490 },
+export const KASA_TIERS = [
+  { icos: 5, price: KASA_PRICE_CZK },
+  { icos: 10, price: 6999 },
+  { icos: 15, price: 8999 },
 ] as const;
+export const KASA_MAX_ICOS = KASA_TIERS[KASA_TIERS.length - 1].icos;
 
 /** "4 999 Kč" (vi / cs) or "4 999 CZK" (en / de), as /website/thanh-toan formats prices. Non-breaking space. */
 export function kasaPrice(locale: string, n = KASA_PRICE_CZK): string {
@@ -55,7 +55,7 @@ export const kasaBankReady = () => Boolean(KASA_BANK.account);
 /**
  * Message for the payee, same as in the ready-made QR codes (public/images/kasa/kasa-qr-<amount>.svg, QR Platba / SPD
  * with ACC + AM + CC + MSG, made once with the qrcode package). The buyer then contacts SalonGo for the activation code.
- * New account or price → make the QR files again (amounts: KASA_PRICE_CZK and KASA_PRICE_CZK + each pack's extra).
+ * New account or price → make the QR files again (amounts: each KASA_TIERS price).
  */
 export const KASA_TRANSFER_MESSAGE = "SALONGO KASA";
 export const kasaQrSrc = (amount: number) => `/images/kasa/kasa-qr-${amount}.svg`;

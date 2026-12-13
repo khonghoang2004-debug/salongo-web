@@ -40,7 +40,6 @@ export default async function Home({ params }: Props) {
   const tVid = await getTranslations({ locale, namespace: "landing.videos" });
   const tFaq = await getTranslations({ locale, namespace: "homeFaq" });
   const org = `${base}/#organization`;
-  const tPricing = await getTranslations({ locale, namespace: "pricing2" });
   const plans = await getPlans();
   const kasaUrl = seoPageUrl(locale, "/kasa");
   const kasaId = `${kasaUrl}#app`;
@@ -128,8 +127,8 @@ export default async function Home({ params }: Props) {
           "Reports and exports",
           "Multiple locations in one account",
         ],
-        // Giá đúng như bảng giá (lấy từ app): gói salon theo tháng, gói IČO riêng theo năm
-        offers: subscriptionOffers(plans, seoPageUrl(locale, "/bang-gia"), { plan: (c) => PLAN_NAMES[c as keyof typeof PLAN_NAMES], desk: tPricing("desk.name") }),
+        // Giá đúng như bảng giá (lấy từ app): gói salon theo tháng
+        offers: subscriptionOffers(plans, seoPageUrl(locale, "/bang-gia"), { plan: (c) => PLAN_NAMES[c as keyof typeof PLAN_NAMES] }),
       },
       // SalonGo Kasa: phần mềm thu ngân offline, mua một lần (cùng @id với JSON-LD trên trang /kasa)
       {

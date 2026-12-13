@@ -7,7 +7,7 @@ import { FaqList } from "@/components/pricing2/FaqList";
 import { pageMetadata, pageUrl } from "@/lib/seo";
 import { siteConfig } from "@/lib/metadata";
 import { jsonLdString } from "@/lib/json-ld";
-import { KASA_EXTRA_ICO_CZK, KASA_ICO_PACKS, KASA_PRICE_CZK, kasaPrice } from "@/lib/kasa";
+import { KASA_TIERS, kasaPrice } from "@/lib/kasa";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -27,8 +27,8 @@ export default async function KasaPage({ params }: Props) {
   setRequestLocale(locale);
   const t = await getTranslations("kasa");
   const price = kasaPrice(locale);
-  const extra = kasaPrice(locale, KASA_EXTRA_ICO_CZK);
-  const faq = FAQ.map((i) => ({ q: t(`faq.q${i}`), a: t(`faq.a${i}`, { price, extra }) }));
+  const [p5, p10, p15] = KASA_TIERS.map((tier) => kasaPrice(locale, tier.price));
+  const faq = FAQ.map((i) => ({ q: t(`faq.q${i}`), a: t(`faq.a${i}`, { price, p5, p10, p15 }) }));
   const url = pageUrl(locale, PATH);
 
   const jsonLd = {
@@ -45,12 +45,10 @@ export default async function KasaPage({ params }: Props) {
         inLanguage: locale,
         publisher: { "@type": "Organization", name: siteConfig.name, url: siteConfig.url },
         offers: [
-          { "@type": "Offer", name: t("pricing.mainLabel"), price: KASA_PRICE_CZK, priceCurrency: "CZK", url: pageUrl(locale, `${PATH}/thanh-toan`), availability: "https://schema.org/InStock" },
-          { "@type": "Offer", name: t("pricing.extraLabel"), price: KASA_EXTRA_ICO_CZK, priceCurrency: "CZK", url: pageUrl(locale, `${PATH}/thanh-toan`), availability: "https://schema.org/InStock" },
-          ...KASA_ICO_PACKS.map((p) => ({
+          ...KASA_TIERS.map((tier) => ({
             "@type": "Offer",
-            name: t("pricing.pack", { count: p.icos }),
-            price: KASA_PRICE_CZK + p.extra,
+            name: `SalonGo Kasa · ${t("pricing.tier", { count: tier.icos })}`,
+            price: tier.price,
             priceCurrency: "CZK",
             url: pageUrl(locale, `${PATH}/thanh-toan`),
             availability: "https://schema.org/InStock",

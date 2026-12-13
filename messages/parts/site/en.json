@@ -2,7 +2,6 @@
   "nav": {
     "features": "Features",
     "pricing": "Pricing",
-    "desk": "Own IČO plan",
     "kasa": "Kasa",
     "website": "Salon website",
     "faq": "FAQ",
@@ -48,10 +47,6 @@
       "features": {
         "title": "Salon management software",
         "desc": "Bookings, online booking, checkout, payroll"
-      },
-      "desk": {
-        "title": "Own IČO plan",
-        "desc": "For chair renters: checkout and EET under your own IČO"
       },
       "kasa": {
         "title": "SalonGo Kasa",
@@ -125,5 +120,15 @@
     "productFeature": "{days}-day free trial, no card needed",
     "productFeatureCta": "Create an account",
     "more": "Learn more"
+  },
+  "download": {
+    "mac": "Download for {os}",
+    "win": "Download for {os}",
+    "title": "Which app do you need?",
+    "salongo": "SalonGo",
+    "salongoDesc": "Salon management: bookings, checkout, payroll",
+    "kasa": "SalonGo Kasa",
+    "kasaDesc": "Checkout software, one-time purchase",
+    "latest": "Always the latest version."
   }
 }

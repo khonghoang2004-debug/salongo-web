@@ -9,7 +9,21 @@ const BASE = process.env.BASE_URL ?? "http://localhost:3000";
 const SITE = "https://www.salongo.eu";
 const LOCALES = ["vi", "en", "cs", "de"];
 // Giống SITEMAP_PATHS (src/app/sitemap.ts); test sitemap bên dưới so sánh chính xác hai danh sách
-const PATHS = ["", "/tinh-nang", "/phan-mem-quan-ly-salon", "/giai-phap", "/bang-gia", "/goi-ban", "/kasa", "/kasa/download", "/tai-app", "/eet-2-0", "/ve-salongo", "/faq", "/lien-he", "/website", "/privacy", "/terms", "/cookies", "/dpa", "/website-terms"];
+const PATHS = ["", "/tinh-nang", "/phan-mem-quan-ly-salon", "/giai-phap", "/bang-gia", "/kasa", "/kasa/download", "/tai-app", "/eet-2-0", "/ve-salongo", "/faq", "/lien-he", "/website", "/privacy", "/terms", "/cookies", "/dpa", "/website-terms"];
+// Đường dẫn theo ngôn ngữ, giống pathnames trong src/i18n/routing.ts (cs/en/de dùng từ của chính ngôn ngữ đó)
+const SLUGS = {
+  "/tinh-nang": { cs: "/funkce", en: "/features", de: "/funktionen" },
+  "/phan-mem-quan-ly-salon": { cs: "/rezervacni-system-pro-salony", en: "/salon-software", de: "/salonsoftware" },
+  "/giai-phap": { cs: "/reseni", en: "/solutions", de: "/loesungen" },
+  "/bang-gia": { cs: "/cenik", en: "/pricing", de: "/preise" },
+  "/kasa/download": { cs: "/kasa/stahnout", en: "/kasa/download", de: "/kasa/herunterladen" },
+  "/tai-app": { cs: "/stahnout", en: "/download", de: "/herunterladen" },
+  "/ve-salongo": { cs: "/o-nas", en: "/about", de: "/ueber-uns" },
+  "/lien-he": { cs: "/kontakt", en: "/contact", de: "/kontakt" },
+  "/website": { cs: "/tvorba-webu", en: "/website", de: "/website" },
+};
+/** "/cs" + đường dẫn của trang đó bằng tiếng Séc ("/bang-gia" → "/cs/cenik"). */
+const loc = (l, p) => `/${l}${SLUGS[p]?.[l] ?? p}`;
 const PRIMARY = { headers: { host: "www.salongo.eu" } };
 // Đổi header Host chỉ có ý nghĩa với server chạy local (trên Vercel, Host chọn project khác)
 const LOCAL = /^http:\/\/(localhost|127\.0\.0\.1)/.test(BASE);
@@ -34,12 +48,12 @@ const attr = (html, re) => (html.match(re) || [])[1];
 test("sitemap: mọi trang × 4 ngôn ngữ, URL tuyệt đối www, hreflang đủ, không lastmod giả", async () => {
   const xml = await (await get("/sitemap.xml", PRIMARY)).text();
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-  const expected = LOCALES.flatMap((l) => PATHS.map((p) => `${SITE}/${l}${p}`));
+  const expected = LOCALES.flatMap((l) => PATHS.map((p) => SITE + loc(l, p)));
   assert.deepEqual([...locs].sort(), [...expected].sort());
   assert.equal(xml.includes("<lastmod>"), false);
   for (const block of xml.split("<url>").slice(1)) {
     const langs = [...block.matchAll(/hreflang="([^"]+)"/g)].map((m) => m[1]);
-    assert.deepEqual(langs.sort(), [...LOCALES, "x-default"].sort());
+    assert.deepEqual(langs.sort(), [...LOCALES, "sk", "x-default"].sort());
   }
 });
 
@@ -53,22 +67,25 @@ test("robots.txt: cho phép thu thập, chỉ sitemap của www", async () => {
 test("mỗi trang: 200, canonical tự trỏ về chính nó, hreflang hai chiều, lang đúng, một H1, không noindex", async () => {
   for (const l of LOCALES) {
     for (const p of PATHS) {
-      const res = await get(`/${l}${p}`, PRIMARY);
-      assert.equal(res.status, 200, `/${l}${p}`);
-      assert.equal(res.headers.get("x-robots-tag"), null, `/${l}${p} x-robots-tag`);
-      assert.doesNotMatch(res.headers.get("link") ?? "", /hreflang/, `/${l}${p} Link header hreflang`);
+      const u = loc(l, p);
+      const res = await get(u, PRIMARY);
+      assert.equal(res.status, 200, u);
+      assert.equal(res.headers.get("x-robots-tag"), null, `${u} x-robots-tag`);
+      assert.doesNotMatch(res.headers.get("link") ?? "", /hreflang/, `${u} Link header hreflang`);
       const html = await res.text();
       const h = html.split("</head>")[0];
-      assert.equal(attr(h, /<link rel="canonical" href="([^"]+)"/), `${SITE}/${l}${p}`, `/${l}${p} canonical`);
+      assert.equal(attr(h, /<link rel="canonical" href="([^"]+)"/), SITE + u, `${u} canonical`);
       for (const other of LOCALES) {
-        assert.equal(attr(h, new RegExp(`hrefLang="${other}" href="([^"]+)"`)), `${SITE}/${other}${p}`, `/${l}${p} hreflang ${other}`);
+        assert.equal(attr(h, new RegExp(`hrefLang="${other}" href="([^"]+)"`)), SITE + loc(other, p), `${u} hreflang ${other}`);
       }
-      assert.equal(attr(h, /hrefLang="x-default" href="([^"]+)"/), `${SITE}/vi${p}`);
+      // sk → bản tiếng Séc (chưa có tiếng Slovakia), x-default → tiếng Anh (src/lib/seo.ts)
+      assert.equal(attr(h, /hrefLang="sk" href="([^"]+)"/), SITE + loc("cs", p), `${u} hreflang sk`);
+      assert.equal(attr(h, /hrefLang="x-default" href="([^"]+)"/), SITE + loc("en", p), `${u} x-default`);
       assert.equal(attr(html, /<html[^>]*\slang="([^"]+)"/), l);
       assert.doesNotMatch(h, /<meta name="robots" content="[^"]*noindex/);
-      assert.equal((html.match(/<h1[\s>]/g) || []).length, 1, `/${l}${p} h1`);
-      assert.ok(attr(h, /<title>([^<]+)<\/title>/), `/${l}${p} title`);
-      assert.ok(attr(h, /<meta name="description" content="([^"]+)"/), `/${l}${p} description`);
+      assert.equal((html.match(/<h1[\s>]/g) || []).length, 1, `${u} h1`);
+      assert.ok(attr(h, /<title>([^<]+)<\/title>/), `${u} title`);
+      assert.ok(attr(h, /<meta name="description" content="([^"]+)"/), `${u} description`);
     }
   }
 });
@@ -77,7 +94,7 @@ test("tiêu đề và mô tả không trùng nhau trong cùng ngôn ngữ", asyn
   for (const l of LOCALES) {
     const titles = new Set(), descs = new Set();
     for (const p of PATHS) {
-      const h = await head(`/${l}${p}`);
+      const h = await head(loc(l, p));
       titles.add(attr(h, /<title>([^<]+)<\/title>/));
       descs.add(attr(h, /<meta name="description" content="([^"]+)"/));
     }
@@ -130,7 +147,7 @@ test("domain khác www.salongo.eu (vd. *.vercel.app) nhận X-Robots-Tag: noinde
 
 test("trang Về SalonGo có link trong trang (không còn mồ côi)", async () => {
   const html = await (await get("/cs", PRIMARY)).text();
-  assert.match(html, /href="\/cs\/ve-salongo"/);
+  assert.match(html, /href="\/cs\/o-nas"/);
 });
 
 test("demo website mẫu: noindex, không canonical, không có trong sitemap", async () => {

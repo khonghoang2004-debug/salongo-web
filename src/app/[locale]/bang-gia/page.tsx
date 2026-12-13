@@ -4,7 +4,6 @@ import { KasaPricing } from "@/components/kasa/KasaSections";
 import { PageShell } from "@/components/PageShell";
 import { PricingHero } from "@/components/pricing2/PricingHero";
 import { SalonPlans, PLAN_NAMES } from "@/components/pricing2/SalonPlans";
-import { DeskBand } from "@/components/pricing2/DeskBand";
 import { RenewPanel } from "@/components/pricing2/RenewPanel";
 import { FaqList } from "@/components/pricing2/FaqList";
 import { SIGNUP_URL, appLink } from "@/lib/app-links";
@@ -53,7 +52,7 @@ export default async function PricingPage({ params }: Props) {
         description: tPages("pricingDesc"),
         brand: { "@type": "Brand", name: siteConfig.name },
         offers: [
-          ...subscriptionOffers(data, url, { plan: (c) => PLAN_NAMES[c as keyof typeof PLAN_NAMES], desk: t("desk.name") }),
+          ...subscriptionOffers(data, url, { plan: (c) => PLAN_NAMES[c as keyof typeof PLAN_NAMES] }),
           kasaOffer(pageUrl(locale, "/kasa")),
         ],
       },
@@ -65,7 +64,6 @@ export default async function PricingPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }} />
       <PricingHero />
       <SalonPlans data={data} />
-      <DeskBand desk={data.desk} />
       {/* Kasa trả một lần, giá + gói 5/10/15 IČO thấy ngay (owner 2026-12-02); website (Web Studio) không bán ở trang này */}
       <KasaPricing id="kasa" eyebrow={t("kasa.eyebrow")} lead={t("kasa.lead")} tone="porcelain" />
       <RenewPanel />

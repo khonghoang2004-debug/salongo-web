@@ -2,8 +2,8 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { ArrowRight, ChevronRight } from "lucide-react";
 import { renewLink } from "@/lib/app-links";
-import { deskHeadline, getPlans, maxYearlyDiscount } from "@/lib/plans";
-import { KASA_EXTRA_ICO_CZK, KASA_ICO_PACKS, KASA_PRICE_CZK } from "@/lib/kasa";
+import { getPlans, maxYearlyDiscount } from "@/lib/plans";
+import { KASA_PRICE_CZK, KASA_TIERS } from "@/lib/kasa";
 
 const NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
 
@@ -17,7 +17,6 @@ const SWATCH: Record<string, string> = {
   PRO: "bg-[linear-gradient(135deg,#3d0414,#b0284f)]",
   PREMIUM: "metal-gold-fill ring-1 ring-black/40",
   PLATINUM: "metal-platinum-fill ring-1 ring-[#2a0c4e]/50",
-  DESK: "bg-[linear-gradient(135deg,#0f3b3a,#0f766e)]",
   KASA: "bg-[linear-gradient(135deg,#7a5a14,#d4af37)]",
 };
 
@@ -29,27 +28,15 @@ export async function PriceBoard() {
   const num = (n: number) => new Intl.NumberFormat(tag, { maximumFractionDigits: 0 }).format(n);
   const discount = maxYearlyDiscount(p);
 
-  // Owner 2026-12-02: everything SalonGo sells on one board — IČO riêng first (sold yearly, shown per month with the
-  // yearly price under it), the salon plans, then Kasa (one-time, extra IČO and bundles). No website offer here.
-  const desk = p.desk;
-  const deskYearly = deskHeadline(desk);
-  const kasaFrom = Math.min(...KASA_ICO_PACKS.map((k) => KASA_PRICE_CZK + k.extra));
+  // Owner 2026-12-02: everything SalonGo sells on one board — the salon plans (each with its IČO; the separate
+  // IČO riêng plan was dropped 2026-12-04), then Kasa (one-time, priced by 5 / 10 / 15 IČO). No website offer here.
   const rows = [
-    {
-      key: "DESK",
-      name: t("desk"),
-      lines: desk.yearlyOnly ? [t("deskLine"), t("deskYear", { price: num(deskYearly) })] : [t("deskLine")],
-      href: "/goi-ban",
-      price: desk.yearlyOnly ? Math.round(deskYearly / 12) : deskYearly,
-      list: desk.yearlyOnly ? null : desk.listMonthly,
-      hot: false,
-      unit: t("month"),
-    },
     ...p.plans.map((pl) => ({
       key: pl.code,
       name: NAMES[pl.code],
       // Mỗi giới hạn một dòng riêng cho dễ đọc (owner 2026-12-01)
       lines: [
+        t("icos", { n: pl.icos }),
         pl.staff === null ? t("staffAll") : t("staff", { n: pl.staff }),
         pl.branches === null ? t("branchesAll") : t("branches", { n: pl.branches }),
         // Gói 2026-12: email marketing / tháng của cả gói (Basic không có → không ghi).
@@ -64,7 +51,7 @@ export async function PriceBoard() {
     {
       key: "KASA",
       name: t("kasa"),
-      lines: [t("kasaExtra", { price: num(KASA_EXTRA_ICO_CZK) }), t("kasaPacks", { price: num(kasaFrom) })],
+      lines: [t("kasaTier", { count: KASA_TIERS[0].icos }), t("kasaMore", { p10: num(KASA_TIERS[1].price), p15: num(KASA_TIERS[2].price) })],
       href: "/bang-gia#kasa",
       price: KASA_PRICE_CZK,
       list: null as number | null,
@@ -100,7 +87,7 @@ export async function PriceBoard() {
                 <div className="flex items-baseline gap-3">
                   <span className={`size-3 shrink-0 translate-y-[-1px] self-center rounded-full ${SWATCH[r.key] ?? SWATCH.BASIC}`} aria-hidden />
                   <span className="text-[1.25rem] font-semibold tracking-[-0.02em] text-ink">{r.name}</span>
-                  {r.hot && <span className="metal-gold-fill whitespace-nowrap rounded-full px-2.5 py-0.5 text-[12.5px] font-semibold text-[#1a1306]">{t("popular")}</span>}
+                  {r.hot && <span className="whitespace-nowrap rounded-full bg-[#800020] px-2.5 py-0.5 text-[12.5px] font-semibold text-white">{t("popular")}</span>}
                   <span className="mx-1 hidden flex-1 translate-y-[-4px] border-b-2 border-dotted border-ink/15 sm:block" aria-hidden />
                   <span className="ml-auto whitespace-nowrap text-right sm:ml-0">
                     {r.list !== null && r.list > r.price && <s className="mr-2 text-[15px] tabular-nums text-muted">{num(r.list)}</s>}

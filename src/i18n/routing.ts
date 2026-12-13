@@ -17,7 +17,6 @@ const pathnames = {
   },
   "/giai-phap": { vi: "/giai-phap", cs: "/reseni", en: "/solutions", de: "/loesungen" },
   "/bang-gia": { vi: "/bang-gia", cs: "/cenik", en: "/pricing", de: "/preise" },
-  "/goi-ban": { vi: "/goi-ban", cs: "/tarif-vlastni-ico", en: "/own-ico-plan", de: "/tarif-eigene-ico" },
   "/kasa": "/kasa",
   "/kasa/download": { vi: "/kasa/download", cs: "/kasa/stahnout", en: "/kasa/download", de: "/kasa/herunterladen" },
   "/tai-app": { vi: "/tai-app", cs: "/stahnout", en: "/download", de: "/herunterladen" },

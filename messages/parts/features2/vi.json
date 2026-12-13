@@ -123,11 +123,6 @@
     "devices": {
       "title": "Điện thoại, iPad, Mac, Windows và trình duyệt",
       "text": "Một tài khoản trên mọi máy, dữ liệu luôn giống nhau. App có 6 ngôn ngữ: Việt, Séc, Slovakia, Anh, Đức, Pháp."
-    },
-    "desk": {
-      "title": "Gói IČO riêng cho thợ thuê bàn",
-      "text": "Có IČO riêng? Tính tiền, hoá đơn và EET đứng tên bạn, {priceDesk} Kč/năm.",
-      "link": "Xem gói IČO riêng"
     }
   },
   "closing": {

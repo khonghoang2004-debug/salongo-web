@@ -93,15 +93,6 @@
       "alt": "Seite Alle Salons: Umsatz je Filiale in SalonGo"
     }
   },
-  "desk": {
-    "nav": "Stuhlmieter, eigene IČO",
-    "title": "Kassensoftware für Stuhlmieter mit eigener IČO",
-    "lead": "Der Tarif Eigene IČO hat nur Kasse, Belege, Einnahmen und Ausgaben und EET auf Ihren Namen. Der Salonbesitzer sieht Ihren Umsatz nicht.",
-    "price": "{priceDesk} CZK im Jahr",
-    "note": "Ohne Termine und Lohnabrechnung. Wechsel zu Basic jederzeit möglich.",
-    "cta": "Zum Tarif Eigene IČO",
-    "alt": "Kasse im Tarif Eigene IČO auf dem Handy"
-  },
   "faq": {
     "title": "Kurz gefragt",
     "items": [
@@ -118,8 +109,8 @@
         "a": "Die Buchungsseite gibt es auf Tschechisch, Slowakisch, Deutsch, Englisch und Französisch. Sie und Ihr Team nutzen die App auf Wunsch auf Vietnamesisch."
       },
       {
-        "q": "Welchen Tarif braucht ein Stuhlmieter?",
-        "a": "Mieter mit eigener IČO nutzen den Tarif Eigene IČO für {priceDesk} CZK im Jahr, mit EET über das eigene Zertifikat. Angestellte des Salons brauchen ihn nicht: der Inhaber fügt sie dem Salonkonto hinzu."
+        "q": "Welchen Tarif braucht eine Mitarbeiterin mit eigener IČO?",
+        "a": "Keinen eigenen: der Inhaber fügt ihre IČO dem Salon-Tarif hinzu (Basic 2 IČO, Pro 5, Premium 10, Platinum 20; weitere IČO 99 CZK/Monat). Angestellte werden einfach dem Salonkonto hinzugefügt."
       }
     ]
   },

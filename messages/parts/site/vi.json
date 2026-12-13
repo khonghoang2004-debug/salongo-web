@@ -2,7 +2,6 @@
   "nav": {
     "features": "Tính năng",
     "pricing": "Bảng giá",
-    "desk": "Gói IČO riêng",
     "kasa": "Kasa",
     "website": "Làm website",
     "faq": "Hỏi đáp",
@@ -48,10 +47,6 @@
       "features": {
         "title": "Phần mềm quản lý salon",
         "desc": "Lịch hẹn, đặt lịch online, tính tiền, lương thợ"
-      },
-      "desk": {
-        "title": "Gói IČO riêng",
-        "desc": "Cho thợ thuê bàn: tính tiền và EET bằng IČO của bạn"
       },
       "kasa": {
         "title": "SalonGo Kasa",
@@ -125,5 +120,15 @@
     "productFeature": "Dùng thử {days} ngày, không cần thẻ",
     "productFeatureCta": "Mở tài khoản",
     "more": "Xem thêm"
+  },
+  "download": {
+    "mac": "Tải cho {os}",
+    "win": "Tải cho {os}",
+    "title": "Bạn muốn tải bản nào?",
+    "salongo": "SalonGo",
+    "salongoDesc": "Quản lý salon: lịch hẹn, tính tiền, lương thợ",
+    "kasa": "SalonGo Kasa",
+    "kasaDesc": "Phần mềm tính tiền, mua một lần",
+    "latest": "Luôn tải bản mới nhất."
   }
 }

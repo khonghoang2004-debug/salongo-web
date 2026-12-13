@@ -4,7 +4,7 @@ import { useCallback, useRef, useState, type ReactNode } from "react";
 import { loadStripe } from "@stripe/stripe-js";
 import { EmbeddedCheckout, EmbeddedCheckoutProvider } from "@stripe/react-stripe-js";
 import { CreditCard, Landmark, Loader2, Lock, Search } from "lucide-react";
-import { isEmail, isValidIco, KASA_ICO_PACKS, KASA_PRICE_CZK, KASA_TRANSFER_MESSAGE, kasaPrice, kasaQrSrc, normalizeIco, type KasaCompany } from "@/lib/kasa";
+import { isEmail, isValidIco, KASA_PRICE_CZK, KASA_TIERS, KASA_TRANSFER_MESSAGE, kasaPrice, kasaQrSrc, normalizeIco, type KasaCompany } from "@/lib/kasa";
 import { CONTACT_EMAIL, CONTACT_PHONE, CONTACT_WHATSAPP } from "@/lib/contact";
 
 const stripePromise = process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY ? loadStripe(process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY) : null;
@@ -135,9 +135,9 @@ export function KasaBuyForm({
           </>
         ) : (
           <>
-            {/* Gói: 1 IČO (giá chính) hoặc gói 5 / 10 / 15 IČO; mỗi gói có mã QR làm sẵn với đúng số tiền */}
-            <div className="mt-6 grid grid-cols-4 gap-2" role="radiogroup" aria-label={text.amount}>
-              {[{ icos: 1, total: KASA_PRICE_CZK }, ...KASA_ICO_PACKS.map((p) => ({ icos: p.icos, total: KASA_PRICE_CZK + p.extra }))].map((p) => (
+            {/* Gói tối đa 5 / 10 / 15 IČO (owner 2026-12-04); mỗi gói có mã QR làm sẵn với đúng số tiền */}
+            <div className="mt-6 grid grid-cols-3 gap-2" role="radiogroup" aria-label={text.amount}>
+              {KASA_TIERS.map((p) => ({ icos: p.icos, total: p.price })).map((p) => (
                 <button
                   key={p.total}
                   type="button"

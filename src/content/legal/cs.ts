@@ -194,6 +194,7 @@ export const cs: LegalPack = {
             "Celková odpovědnost SalonGo za škodu z této smlouvy je omezena na částku, kterou Zákazník zaplatil SalonGo za posledních 12 měsíců před událostí, nejvýše však na 10 000 Kč.",
             "Omezení podle tohoto článku se nepoužijí na škodu způsobenou úmyslně nebo z hrubé nedbalosti, na újmu na přirozených právech člověka ani v jiných případech, kdy zákon omezení nepřipouští (§ 2898 občanského zákoníku).",
             "Zákazník nahradí SalonGo škodu a náklady, které SalonGo vzniknou z nároků třetích osob (např. klientů nebo zaměstnanců Salonu) v důsledku porušení právních předpisů nebo těchto Podmínek Zákazníkem.",
+            "SalonGo je softwarový nástroj. Vztah mezi provozovatelem salonu a pracovníky (pracovní poměr, smlouvy o poskytování služeb, pracovníci s vlastním IČO působící v salonu) a veškeré daňové, pojistné, evidenční (EET) a účetní povinnosti z něj vyplývající určují a nesou výhradně provozovatel salonu a pracovníci. SalonGo neposuzuje, zda je takové uspořádání v souladu se zákonem (např. riziko švarcsystému), a nenese za něj odpovědnost.",
           ],
         },
         {

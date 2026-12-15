@@ -191,6 +191,7 @@ export const vi: LegalPack = {
             "Tổng trách nhiệm bồi thường của SalonGo theo hợp đồng này không vượt quá số tiền Khách hàng đã trả cho SalonGo trong 12 tháng trước sự việc, và tối đa 10 000 Kč.",
             "Các giới hạn trên không áp dụng cho thiệt hại do cố ý hoặc do cẩu thả nghiêm trọng, thiệt hại về quyền tự nhiên của con người, và các trường hợp khác mà luật không cho phép giới hạn (§ 2898 Bộ luật Dân sự Séc).",
             "Khách hàng bồi thường cho SalonGo thiệt hại và chi phí phát sinh từ yêu cầu của bên thứ ba (ví dụ khách hoặc nhân viên của Salon) do Khách hàng vi phạm pháp luật hoặc Điều khoản này.",
+            "SalonGo là công cụ phần mềm. Quan hệ giữa chủ tiệm và thợ (hợp đồng lao động, hợp đồng dịch vụ, thợ có IČO riêng làm việc trong tiệm), cùng mọi nghĩa vụ về thuế, bảo hiểm, EET và kế toán phát sinh từ quan hệ đó, do chủ tiệm và thợ tự quyết định và tự chịu trách nhiệm. SalonGo không đánh giá tính hợp pháp của cách hợp tác này (ví dụ rủi ro \"švarcsystém\") và không chịu trách nhiệm về nó.",
           ],
         },
         {

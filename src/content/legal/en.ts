@@ -191,6 +191,7 @@ export const en: LegalPack = {
             "SalonGo's total liability under this contract is limited to the amount the Customer paid SalonGo in the 12 months before the event, and in any case to no more than CZK 10,000.",
             "These limitations do not apply to damage caused intentionally or by gross negligence, harm to a person's natural rights, or other cases where the law does not allow limitation (Section 2898 of the Czech Civil Code).",
             "The Customer will indemnify SalonGo for damage and costs arising from third-party claims (e.g. the Salon's clients or staff) resulting from the Customer's breach of law or these Terms.",
+            "SalonGo is a software tool. The relationship between the salon owner and the stylists (employment, service contracts, stylists with their own IČO working in the salon), and every tax, insurance, EET and accounting obligation arising from it, is decided by and the sole responsibility of the salon owner and the stylists. SalonGo does not assess whether such an arrangement is lawful (for example the risk of disguised employment, \"švarcsystém\") and is not responsible for it.",
           ],
         },
         {

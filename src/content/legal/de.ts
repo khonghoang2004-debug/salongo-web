@@ -191,6 +191,7 @@ export const de: LegalPack = {
             "Die Gesamthaftung von SalonGo aus diesem Vertrag ist auf den Betrag begrenzt, den der Kunde SalonGo in den 12 Monaten vor dem Ereignis gezahlt hat, höchstens jedoch 10 000 CZK.",
             "Diese Beschränkungen gelten nicht für vorsätzlich oder grob fahrlässig verursachte Schäden, für Verletzungen natürlicher Persönlichkeitsrechte und in anderen Fällen, in denen das Gesetz keine Beschränkung zulässt (§ 2898 tschechisches Bürgerliches Gesetzbuch).",
             "Der Kunde stellt SalonGo von Schäden und Kosten aus Ansprüchen Dritter (z. B. Kunden oder Mitarbeiter des Salons) frei, die aus Rechts- oder Bedingungsverstößen des Kunden entstehen.",
+            "SalonGo ist ein Software-Werkzeug. Das Verhältnis zwischen dem Salonbetreiber und den Mitarbeitenden (Arbeitsverhältnis, Dienstleistungsverträge, Mitarbeitende mit eigener IČO, die im Salon tätig sind) sowie alle daraus folgenden Steuer-, Versicherungs-, EET- und Buchhaltungspflichten bestimmen und verantworten allein der Salonbetreiber und die Mitarbeitenden. SalonGo prüft nicht, ob eine solche Gestaltung rechtmäßig ist (z. B. das Risiko der Scheinselbstständigkeit, „švarcsystém“), und haftet dafür nicht.",
           ],
         },
         {

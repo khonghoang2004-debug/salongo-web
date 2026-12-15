@@ -16,6 +16,8 @@ type Props = { params: Promise<{ locale: string }> };
 
 const TEXT_KEYS = [
   "ico",
+  "waiver",
+  "tier",
   "icoPlaceholder",
   "lookup",
   "looking",

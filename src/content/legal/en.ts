@@ -180,7 +180,7 @@ export const en: LegalPack = {
             "The Customer may terminate the contract at any time by cancelling the plan and deleting the account in the app, or by email.",
             "SalonGo may terminate the contract without giving reasons with 30 days' notice, in which case it refunds the proportional part of the paid period.",
             "SalonGo may terminate the contract or suspend access with immediate effect if the Customer materially breaches the Terms (especially section 10), fails to pay after a reminder, or if required by law or a public authority.",
-            "After termination, or after 90 days without a paid plan, the Customer may request a data export within 30 days. SalonGo then deletes the data; backups are cleared within a further 90 days at the latest. Records that must be kept by law are kept for the statutory period.",
+            "After termination, or after 90 days without a paid plan, the Customer may request a data export within 30 days. SalonGo then deletes the data without undue delay, at the latest within 60 days; backups are cleared within a further 90 days at the latest. Records that must be kept by law are kept for the statutory period.",
           ],
         },
         {
@@ -217,6 +217,7 @@ export const en: LegalPack = {
             "The parties assume the risk of a change in circumstances (Section 1765(2) of the Civil Code). Between businesses, Sections 1799 and 1800 of the Civil Code on adhesion contracts do not apply.",
             "The limitation period for the Customer's claims against SalonGo is 1 year, unless the law provides otherwise.",
             "Communication is electronic (email, app). If any provision is invalid, the others remain in force.",
+            "This version applies to contracts concluded from its effective date. For contracts concluded earlier it takes effect on 20 January 2027 under section 16; changes required by law (in particular sections 12a and 12c) apply from the effective date of the relevant legislation.",
           ],
         },
       ],
@@ -458,6 +459,7 @@ export const en: LegalPack = {
           heading: "1. Scope",
           body: [
             "These terms govern the contract for work between the SalonGo Operator (contractor) and a salon (client) for building the salon's website. The SalonGo Terms of Service apply additionally.",
+            "The service is intended for businesses. By ordering, the client confirms that it orders in the course of its business; consumer protection provisions therefore do not apply.",
           ],
         },
         {
@@ -579,6 +581,7 @@ export const en: LegalPack = {
             "The contract is concluded when the price is paid by card on {site} or when a bank transfer is received. SalonGo then sends the Licensee the activation code.",
             "The price is paid once and depends on how many IČO can be used in Kasa on one computer (package up to 5, 10 or 15 IČO), according to the price list at {site}/kasa at the time of order. Larger packages are agreed individually.",
             "There is no monthly or yearly fee for using Kasa, and the Licensee is not required to buy paid maintenance or support.",
+            "Kasa is a till program for businesses. A buyer who provides an IČO acts in the course of their business, and consumer protection provisions do not apply to them.",
           ],
         },
         {
@@ -594,7 +597,7 @@ export const en: LegalPack = {
           body: [
             "Kasa is activated once online with the activation code. Activation sends the code, a hash of the computer identifier, the computer name, the app version and the operating system; no other data from the computer is sent.",
             "After activation Kasa can be used without an internet connection. Internet is needed to send EET data, download updates and move the licence.",
-            "If SalonGo's activation service is unavailable, an activated Kasa keeps working and the data stays on the Licensee's computer. Should SalonGo cease operating, it will publish in advance how to activate Kasa on a new computer without the activation service.",
+            "If SalonGo's activation service is unavailable, an activated Kasa keeps working and the data stays on the Licensee's computer. Should SalonGo cease operating, it will use reasonable efforts to publish in advance how to activate Kasa on a new computer without the activation service.",
           ],
         },
         {
@@ -638,7 +641,8 @@ export const en: LegalPack = {
           heading: "10. Defects, complaints and withdrawal",
           body: [
             "Report a defect (Kasa does not work as described) to {email}. SalonGo fixes it by a correction or update within a reasonable time. If it cannot be fixed, the Licensee is entitled to a reasonable discount or may withdraw from the contract and get the price back.",
-            "If the Licensee is a consumer, they have the rights for defective digital content under Sections 2389a et seq. of the Civil Code and may withdraw from the contract without giving a reason within 14 days of its conclusion; SalonGo then refunds the price within 14 days and deactivates the activation code. Consumers may turn to the Czech Trade Inspection Authority (www.coi.cz) for out-of-court dispute resolution.",
+            "If the Licensee is a consumer, they have the rights for defective digital content under Sections 2389a et seq. of the Civil Code and may withdraw from the contract without giving a reason within 14 days of its conclusion, except in the case described in the next paragraph; SalonGo then refunds the price within 14 days and deactivates the activation code. Consumers may turn to the Czech Trade Inspection Authority (www.coi.cz) for out-of-court dispute resolution.",
+            "When ordering, the buyer expressly asks SalonGo to send the activation code before the withdrawal period ends and acknowledges that a consumer thereby loses the right of withdrawal once the code is sent (Section 1837(l) of the Civil Code). SalonGo confirms the contract, including this consent, by email.",
             "Outside the cases in this article and in the law, the price paid is not refunded.",
           ],
         },

@@ -180,7 +180,7 @@ export const vi: LegalPack = {
             "Khách hàng có thể chấm dứt hợp đồng bất cứ lúc nào bằng cách huỷ gói và xoá tài khoản trong app hoặc gửi email.",
             "SalonGo có thể chấm dứt hợp đồng không cần nêu lý do với thời hạn báo trước 30 ngày. Khi đó SalonGo hoàn phần tương ứng của kỳ đã trả.",
             "SalonGo có thể chấm dứt hoặc khoá truy cập ngay nếu Khách hàng vi phạm nghiêm trọng Điều khoản (nhất là Điều 10), không trả tiền dù đã được nhắc, hoặc khi pháp luật hay cơ quan nhà nước yêu cầu.",
-            "Sau khi chấm dứt hợp đồng hoặc sau 90 ngày không có gói trả phí, Khách hàng có 30 ngày để yêu cầu xuất dữ liệu. Sau đó SalonGo xoá dữ liệu; bản sao lưu được xoá chậm nhất trong 90 ngày tiếp theo. Chứng từ và dữ liệu mà luật buộc phải giữ thì được giữ trong thời hạn luật định.",
+            "Sau khi chấm dứt hợp đồng hoặc sau 90 ngày không có gói trả phí, Khách hàng có 30 ngày để yêu cầu xuất dữ liệu. Sau đó SalonGo xoá dữ liệu không chậm trễ, chậm nhất trong 60 ngày; bản sao lưu được xoá chậm nhất trong 90 ngày tiếp theo. Chứng từ và dữ liệu mà luật buộc phải giữ thì được giữ trong thời hạn luật định.",
           ],
         },
         {
@@ -217,6 +217,7 @@ export const vi: LegalPack = {
             "Các bên tự chịu rủi ro khi hoàn cảnh thay đổi (§ 1765 khoản 2 Bộ luật Dân sự). Giữa những người kinh doanh không áp dụng § 1799 và § 1800 Bộ luật Dân sự về hợp đồng theo mẫu.",
             "Thời hiệu cho các yêu cầu của Khách hàng đối với SalonGo là 1 năm, trừ khi luật quy định khác.",
             "Liên lạc bằng phương tiện điện tử (email, app). Nếu một điều khoản vô hiệu, các điều khoản khác vẫn có hiệu lực.",
+            "Bản này áp dụng cho hợp đồng ký từ ngày có hiệu lực. Với hợp đồng ký trước đó, bản này có hiệu lực từ ngày 20/1/2027 theo thủ tục tại Điều 16; các thay đổi do luật bắt buộc (nhất là Điều 12a và 12c) áp dụng từ ngày văn bản luật tương ứng có hiệu lực.",
           ],
         },
       ],
@@ -460,6 +461,7 @@ export const vi: LegalPack = {
           heading: "1. Phạm vi áp dụng",
           body: [
             "Điều khoản này áp dụng cho hợp đồng làm sản phẩm (smlouva o dílo) giữa Người vận hành SalonGo (bên làm) và salon (bên đặt) để làm website cho salon. Điều khoản dịch vụ SalonGo áp dụng bổ sung.",
+            "Dịch vụ dành cho người kinh doanh. Khi đặt hàng, bên đặt xác nhận đặt cho hoạt động kinh doanh của mình; vì vậy các quy định bảo vệ người tiêu dùng không áp dụng.",
           ],
         },
         {
@@ -581,6 +583,7 @@ export const vi: LegalPack = {
             "Hợp đồng hình thành khi bạn trả tiền bằng thẻ trên {site} hoặc khi tiền chuyển khoản về tài khoản. Sau đó SalonGo gửi mã kích hoạt cho bạn.",
             "Giá trả một lần, theo số IČO dùng trong Kasa trên một máy tính (gói tối đa 5, 10 hoặc 15 IČO), theo bảng giá tại {site}/kasa lúc đặt mua. Gói lớn hơn được thoả thuận riêng.",
             "Không có phí tháng hay phí năm để dùng Kasa, và Bên nhận giấy phép không bắt buộc mua bảo trì hay hỗ trợ có phí.",
+            "Kasa là phần mềm thu ngân dành cho người kinh doanh. Người mua có ghi IČO được coi là mua cho hoạt động kinh doanh của mình, và các quy định bảo vệ người tiêu dùng không áp dụng cho họ.",
           ],
         },
         {
@@ -596,7 +599,7 @@ export const vi: LegalPack = {
           body: [
             "Kasa kích hoạt một lần qua mạng bằng mã kích hoạt. Khi kích hoạt, Kasa gửi mã, dấu vân tay (hash) mã định danh máy, tên máy, phiên bản app và hệ điều hành; không gửi dữ liệu nào khác trên máy.",
             "Sau khi kích hoạt, Kasa dùng được cả khi không có mạng. Cần mạng để gửi EET, tải cập nhật và chuyển giấy phép.",
-            "Nếu dịch vụ kích hoạt của SalonGo gặp sự cố, Kasa đã kích hoạt vẫn chạy và dữ liệu vẫn nằm trên máy của bạn. Nếu SalonGo ngừng hoạt động, SalonGo sẽ công bố trước cách kích hoạt Kasa trên máy mới mà không cần dịch vụ kích hoạt.",
+            "Nếu dịch vụ kích hoạt của SalonGo gặp sự cố, Kasa đã kích hoạt vẫn chạy và dữ liệu vẫn nằm trên máy của bạn. Nếu SalonGo ngừng hoạt động, SalonGo sẽ cố gắng hợp lý để công bố trước cách kích hoạt Kasa trên máy mới mà không cần dịch vụ kích hoạt.",
           ],
         },
         {
@@ -640,7 +643,8 @@ export const vi: LegalPack = {
           heading: "10. Lỗi, khiếu nại và rút khỏi hợp đồng",
           body: [
             "Báo lỗi của Kasa (Kasa không chạy như mô tả) qua {email}. SalonGo sửa bằng bản sửa lỗi hoặc cập nhật trong thời hạn hợp lý. Nếu không sửa được, Bên nhận giấy phép được giảm giá hợp lý hoặc có thể rút khỏi hợp đồng và được hoàn tiền.",
-            "Nếu Bên nhận giấy phép là người tiêu dùng, họ có quyền theo § 2389a và tiếp theo của Bộ luật Dân sự đối với nội dung số bị lỗi, và có thể rút khỏi hợp đồng không cần lý do trong 14 ngày kể từ khi ký kết; khi đó SalonGo hoàn tiền trong 14 ngày và vô hiệu hoá mã kích hoạt. Người tiêu dùng có thể nhờ Cơ quan Thanh tra Thương mại Séc (www.coi.cz) giải quyết tranh chấp ngoài toà án.",
+            "Nếu Bên nhận giấy phép là người tiêu dùng, họ có quyền theo § 2389a và tiếp theo của Bộ luật Dân sự đối với nội dung số bị lỗi, và có thể rút khỏi hợp đồng không cần lý do trong 14 ngày kể từ khi ký kết, trừ trường hợp ở đoạn sau; khi đó SalonGo hoàn tiền trong 14 ngày và vô hiệu hoá mã kích hoạt. Người tiêu dùng có thể nhờ Cơ quan Thanh tra Thương mại Séc (www.coi.cz) giải quyết tranh chấp ngoài toà án.",
+            "Khi đặt mua, người mua yêu cầu rõ ràng SalonGo gửi mã kích hoạt ngay, trước khi hết hạn rút khỏi hợp đồng, và xác nhận đã biết rằng người tiêu dùng mất quyền rút khỏi hợp đồng sau khi nhận mã (§ 1837 điểm l Bộ luật Dân sự). SalonGo xác nhận hợp đồng, kèm sự đồng ý này, qua email.",
             "Ngoài các trường hợp theo điều này và theo luật, tiền đã trả không được hoàn lại.",
           ],
         },

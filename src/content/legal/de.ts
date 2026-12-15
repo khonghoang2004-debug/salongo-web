@@ -180,7 +180,7 @@ export const de: LegalPack = {
             "Der Kunde kann den Vertrag jederzeit durch Kündigung des Tarifs und Löschen des Kontos in der App oder per E-Mail beenden.",
             "SalonGo kann den Vertrag ohne Angabe von Gründen mit einer Frist von 30 Tagen kündigen und erstattet dann den anteiligen Betrag des bezahlten Zeitraums.",
             "SalonGo kann den Vertrag fristlos beenden oder den Zugang sperren, wenn der Kunde die Bedingungen wesentlich verletzt (insbesondere Abschnitt 10), trotz Mahnung nicht zahlt oder wenn Gesetz oder Behörde dies verlangen.",
-            "Nach Vertragsende oder nach 90 Tagen ohne bezahlten Tarif kann der Kunde innerhalb von 30 Tagen einen Datenexport verlangen. Danach löscht SalonGo die Daten; Sicherungen werden spätestens innerhalb weiterer 90 Tage bereinigt. Gesetzlich aufzubewahrende Unterlagen werden für die gesetzliche Frist aufbewahrt.",
+            "Nach Vertragsende oder nach 90 Tagen ohne bezahlten Tarif kann der Kunde innerhalb von 30 Tagen einen Datenexport verlangen. Danach löscht SalonGo die Daten unverzüglich, spätestens innerhalb von 60 Tagen; Sicherungen werden spätestens innerhalb weiterer 90 Tage bereinigt. Gesetzlich aufzubewahrende Unterlagen werden für die gesetzliche Frist aufbewahrt.",
           ],
         },
         {
@@ -217,6 +217,7 @@ export const de: LegalPack = {
             "Die Parteien übernehmen die Gefahr veränderter Umstände (§ 1765 Abs. 2 BGB-CZ). Zwischen Unternehmern finden §§ 1799 und 1800 BGB-CZ über Formularverträge keine Anwendung.",
             "Die Verjährungsfrist für Ansprüche des Kunden gegen SalonGo beträgt 1 Jahr, soweit gesetzlich nichts anderes bestimmt ist.",
             "Die Kommunikation erfolgt elektronisch (E-Mail, App). Ist eine Bestimmung unwirksam, bleiben die übrigen wirksam.",
+            "Diese Fassung gilt für Verträge, die ab ihrem Inkrafttreten geschlossen werden. Für früher geschlossene Verträge tritt sie am 20. 1. 2027 nach Abschnitt 16 in Kraft; gesetzlich vorgeschriebene Änderungen (insbesondere Abschnitte 12a und 12c) gelten ab dem Inkrafttreten der jeweiligen Vorschrift.",
           ],
         },
       ],
@@ -458,6 +459,7 @@ export const de: LegalPack = {
           heading: "1. Geltungsbereich",
           body: [
             "Diese Bedingungen regeln den Werkvertrag zwischen dem Betreiber von SalonGo (Auftragnehmer) und einem Salon (Auftraggeber) über die Erstellung der Salon-Website. Ergänzend gelten die AGB von SalonGo.",
+            "Der Dienst richtet sich an Unternehmer. Mit der Bestellung bestätigt der Auftraggeber, dass er im Rahmen seiner gewerblichen Tätigkeit bestellt; Verbraucherschutzvorschriften finden daher keine Anwendung.",
           ],
         },
         {
@@ -579,6 +581,7 @@ export const de: LegalPack = {
             "Der Vertrag kommt mit der Zahlung per Karte auf {site} oder mit dem Eingang einer Überweisung zustande. SalonGo sendet dem Lizenznehmer danach den Aktivierungscode.",
             "Der Preis wird einmal gezahlt und richtet sich danach, wie viele IČO in Kasa auf einem Computer genutzt werden können (Paket bis 5, 10 oder 15 IČO), gemäß der Preisliste unter {site}/kasa zum Zeitpunkt der Bestellung. Größere Pakete werden individuell vereinbart.",
             "Für die Nutzung von Kasa fällt keine monatliche oder jährliche Gebühr an, und der Lizenznehmer muss keine kostenpflichtige Wartung oder Unterstützung kaufen.",
+            "Kasa ist ein Kassenprogramm für Unternehmer. Ein Käufer, der eine IČO angibt, handelt im Rahmen seiner gewerblichen Tätigkeit; Verbraucherschutzvorschriften finden auf ihn keine Anwendung.",
           ],
         },
         {
@@ -594,7 +597,7 @@ export const de: LegalPack = {
           body: [
             "Kasa wird einmal online mit dem Aktivierungscode aktiviert. Dabei werden der Code, ein Hash der Computerkennung, der Computername, die App-Version und das Betriebssystem übermittelt; andere Daten des Computers werden nicht gesendet.",
             "Nach der Aktivierung kann Kasa ohne Internetverbindung genutzt werden. Internet ist für die EET-Meldung, Updates und die Übertragung der Lizenz nötig.",
-            "Ist der Aktivierungsdienst von SalonGo nicht verfügbar, funktioniert ein aktiviertes Kasa weiter und die Daten bleiben auf dem Computer des Lizenznehmers. Sollte SalonGo den Betrieb einstellen, veröffentlicht SalonGo vorher, wie Kasa ohne den Aktivierungsdienst auf einem neuen Computer aktiviert werden kann.",
+            "Ist der Aktivierungsdienst von SalonGo nicht verfügbar, funktioniert ein aktiviertes Kasa weiter und die Daten bleiben auf dem Computer des Lizenznehmers. Sollte SalonGo den Betrieb einstellen, wird SalonGo sich in angemessenem Umfang bemühen, vorher zu veröffentlichen, wie Kasa ohne den Aktivierungsdienst auf einem neuen Computer aktiviert werden kann.",
           ],
         },
         {
@@ -638,7 +641,8 @@ export const de: LegalPack = {
           heading: "10. Mängel, Reklamation und Rücktritt",
           body: [
             "Melden Sie einen Mangel (Kasa funktioniert nicht wie beschrieben) an {email}. SalonGo behebt ihn durch eine Korrektur oder ein Update in angemessener Frist. Lässt er sich nicht beheben, hat der Lizenznehmer Anspruch auf einen angemessenen Preisnachlass oder kann vom Vertrag zurücktreten und erhält den Preis zurück.",
-            "Ist der Lizenznehmer Verbraucher, hat er die Rechte bei mangelhaften digitalen Inhalten nach §§ 2389a ff. des Bürgerlichen Gesetzbuchs und kann innerhalb von 14 Tagen nach Vertragsschluss ohne Angabe von Gründen zurücktreten; SalonGo erstattet dann den Preis innerhalb von 14 Tagen und deaktiviert den Aktivierungscode. Verbraucher können sich zur außergerichtlichen Streitbeilegung an die Tschechische Handelsinspektion (www.coi.cz) wenden.",
+            "Ist der Lizenznehmer Verbraucher, hat er die Rechte bei mangelhaften digitalen Inhalten nach §§ 2389a ff. des Bürgerlichen Gesetzbuchs und kann innerhalb von 14 Tagen nach Vertragsschluss ohne Angabe von Gründen zurücktreten, außer im Fall des folgenden Absatzes; SalonGo erstattet dann den Preis innerhalb von 14 Tagen und deaktiviert den Aktivierungscode. Verbraucher können sich zur außergerichtlichen Streitbeilegung an die Tschechische Handelsinspektion (www.coi.cz) wenden.",
+            "Bei der Bestellung verlangt der Käufer ausdrücklich, dass SalonGo den Aktivierungscode vor Ablauf der Rücktrittsfrist sendet, und nimmt zur Kenntnis, dass ein Verbraucher damit nach Zusendung des Codes sein Rücktrittsrecht verliert (§ 1837 Buchst. l des Bürgerlichen Gesetzbuchs). SalonGo bestätigt den Vertrag einschließlich dieser Zustimmung per E-Mail.",
             "Außerhalb der Fälle dieses Artikels und des Gesetzes wird der gezahlte Preis nicht erstattet.",
           ],
         },

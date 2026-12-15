@@ -100,7 +100,7 @@
     "card": "Card",
     "bank": "Bank transfer",
     "next": "Continue",
-    "fillFirst": "Enter your e-mail and accept the terms",
+    "fillFirst": "Fill in your email and tick both boxes",
     "soon": "Coming soon. Please check back in a few days.",
     "secure": "Secure payment by Stripe",
     "edit": "Edit details",
@@ -119,7 +119,9 @@
     "contactEmail": "E-mail",
     "icoNote": "The price depends on the number of IČO on the computer: up to 5, 10 or 15. Need more? Call SalonGo for a custom package.",
     "icoNoteLink": "See pricing",
-    "qr": "Scan the code in your banking app: account, amount and message are filled in for you."
+    "qr": "Scan the code in your banking app: account, amount and message are filled in for you.",
+    "waiver": "I ask for the activation code to be sent right after payment. I acknowledge that, if I buy as a consumer, I lose my 14-day right of withdrawal once the code is sent.",
+    "tier": "Package"
   },
   "download": {
     "title": "Download SalonGo Kasa",

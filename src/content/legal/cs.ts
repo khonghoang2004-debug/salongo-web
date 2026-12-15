@@ -183,7 +183,7 @@ export const cs: LegalPack = {
             "Zákazník může smlouvu kdykoli ukončit zrušením tarifu a smazáním účtu v aplikaci nebo e-mailem.",
             "SalonGo může smlouvu vypovědět bez udání důvodu s výpovědní dobou 30 dní. V takovém případě vrátí poměrnou část již zaplaceného období.",
             "SalonGo může smlouvu ukončit nebo přístup pozastavit s okamžitou účinností, pokud Zákazník podstatně poruší Podmínky, zejména článek 10, neplatí ani po upozornění, nebo pokud to vyžaduje právní předpis či orgán veřejné moci.",
-            "Po ukončení smlouvy nebo po 90 dnech bez zaplaceného tarifu může Zákazník po dobu 30 dní požádat o export dat. Poté SalonGo data smaže; ze záloh jsou odstraněna nejpozději do 90 dalších dní. Doklady a údaje, které musí SalonGo uchovávat podle zákona, se uchovávají po zákonnou dobu.",
+            "Po ukončení smlouvy nebo po 90 dnech bez zaplaceného tarifu může Zákazník po dobu 30 dní požádat o export dat. Poté SalonGo data bez zbytečného odkladu smaže, nejpozději do 60 dní; ze záloh jsou odstraněna nejpozději do 90 dalších dní. Doklady a údaje, které musí SalonGo uchovávat podle zákona, se uchovávají po zákonnou dobu.",
           ],
         },
         {
@@ -220,6 +220,7 @@ export const cs: LegalPack = {
             "Strany na sebe přebírají nebezpečí změny okolností (§ 1765 odst. 2 občanského zákoníku). Mezi podnikateli se nepoužijí § 1799 a § 1800 občanského zákoníku o smlouvách uzavíraných adhezním způsobem.",
             "Promlčecí lhůta pro nároky Zákazníka vůči SalonGo činí 1 rok, pokud zákon nestanoví jinak.",
             "Komunikace probíhá elektronicky (e-mail, aplikace). Je-li některé ustanovení neplatné, ostatní ustanovení zůstávají v platnosti.",
+            "Toto znění platí pro smlouvy uzavřené ode dne jeho účinnosti. Pro smlouvy uzavřené dříve nabývá účinnosti dne 20. 1. 2027 postupem podle článku 16; změny, které vyžaduje zákon (zejména články 12a a 12c), se uplatní od účinnosti příslušného předpisu.",
           ],
         },
       ],
@@ -463,6 +464,7 @@ export const cs: LegalPack = {
           heading: "1. O co jde",
           body: [
             "Tyto podmínky upravují smlouvu o dílo, kterou uzavírá Provozovatel SalonGo (zhotovitel) se salonem (objednatel) na vytvoření webových stránek salonu. Doplňkově platí Obchodní podmínky SalonGo.",
+            "Služba je určena podnikatelům. Objednáním objednatel potvrzuje, že objednává v rámci své podnikatelské činnosti; ustanovení na ochranu spotřebitele se proto nepoužijí.",
           ],
         },
         {
@@ -584,6 +586,7 @@ export const cs: LegalPack = {
             "Smlouva vzniká zaplacením ceny kartou na {site} nebo připsáním bankovního převodu. SalonGo poté Nabyvateli zašle aktivační kód.",
             "Cena se platí jednou a řídí se počtem IČO, která lze v Kase na jednom počítači používat (balíček do 5, 10 nebo 15 IČO), podle ceníku na {site}/kasa v okamžiku objednávky. Větší balíček se sjednává individuálně.",
             "Za užívání Kasy se neplatí žádný měsíční ani roční poplatek a Nabyvatel není povinen kupovat placenou údržbu ani podporu.",
+            "Kasa je pokladní program pro podnikatele. Kupující, který uvede IČO, jedná v rámci svého podnikání a ustanovení na ochranu spotřebitele se na něj nepoužijí.",
           ],
         },
         {
@@ -599,7 +602,7 @@ export const cs: LegalPack = {
           body: [
             "Kasa se aktivuje jednou online aktivačním kódem. Při aktivaci se odesílá kód, otisk (hash) identifikátoru počítače, označení počítače, verze aplikace a operační systém; jiná data z počítače se neodesílají.",
             "Po aktivaci se Kasa používá i bez připojení k internetu. Internet je potřeba pro odesílání EET, stažení aktualizací a přenos licence.",
-            "Pokud by aktivační služba SalonGo byla nedostupná, již aktivovaná Kasa funguje dál a data zůstávají v počítači Nabyvatele. Kdyby SalonGo ukončil činnost, zveřejní předem postup, jak Kasu aktivovat na novém počítači bez aktivační služby.",
+            "Pokud by aktivační služba SalonGo byla nedostupná, již aktivovaná Kasa funguje dál a data zůstávají v počítači Nabyvatele. Kdyby SalonGo ukončil činnost, vynaloží přiměřené úsilí, aby předem zveřejnil postup, jak Kasu aktivovat na novém počítači bez aktivační služby.",
           ],
         },
         {
@@ -643,7 +646,8 @@ export const cs: LegalPack = {
           heading: "10. Vady, reklamace a odstoupení",
           body: [
             "Vadu Kasy (Kasa nefunguje podle popisu) oznamte na {email}. SalonGo ji odstraní opravou nebo aktualizací v přiměřené lhůtě. Nelze-li vadu odstranit, má Nabyvatel právo na přiměřenou slevu nebo může od smlouvy odstoupit a dostane cenu zpět.",
-            "Je-li Nabyvatel spotřebitelem, má práva z vadného plnění digitálního obsahu podle § 2389a a násl. občanského zákoníku a může od smlouvy odstoupit bez udání důvodu do 14 dnů od jejího uzavření; SalonGo pak vrátí cenu do 14 dnů a aktivační kód zneplatní. Spotřebitel se může obrátit na Českou obchodní inspekci (www.coi.cz) k mimosoudnímu řešení sporu.",
+            "Je-li Nabyvatel spotřebitelem, má práva z vadného plnění digitálního obsahu podle § 2389a a násl. občanského zákoníku a může od smlouvy odstoupit bez udání důvodu do 14 dnů od jejího uzavření, nejde-li o případ podle následujícího odstavce; SalonGo pak vrátí cenu do 14 dnů a aktivační kód zneplatní. Spotřebitel se může obrátit na Českou obchodní inspekci (www.coi.cz) k mimosoudnímu řešení sporu.",
+            "Při objednávce kupující výslovně žádá, aby mu SalonGo zaslal aktivační kód ještě před uplynutím lhůty pro odstoupení, a bere na vědomí, že spotřebitel tím po zaslání kódu právo odstoupit od smlouvy ztrácí (§ 1837 písm. l) občanského zákoníku). SalonGo kupujícímu potvrdí uzavření smlouvy včetně tohoto souhlasu e-mailem.",
             "Mimo případy podle tohoto článku a zákona se zaplacená cena nevrací.",
           ],
         },

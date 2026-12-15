@@ -16,7 +16,7 @@ type Props = { params: Promise<{ locale: string }> };
 
 const SUMMARY = ["1", "2", "3", "4", "5"] as const;
 const STEPS = ["1", "2", "3"] as const;
-const QS = ["1", "2", "3", "4"] as const;
+const QS = ["1", "2", "3", "4", "5", "6", "7"] as const;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;

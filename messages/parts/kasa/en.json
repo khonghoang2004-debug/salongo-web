@@ -95,7 +95,7 @@
     "company": "Company / name",
     "address": "Registered address",
     "email": "E-mail (so SalonGo can contact you)",
-    "consent": "I agree to the <terms>Terms</terms> and the <privacy>Privacy Policy</privacy>.",
+    "consent": "I agree to the <terms>SalonGo Kasa Licence Terms</terms>. How we process data is explained in the <privacy>Privacy Policy</privacy>.",
     "pay": "Payment",
     "card": "Card",
     "bank": "Bank transfer",

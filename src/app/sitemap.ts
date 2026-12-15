@@ -24,6 +24,7 @@ export const SITEMAP_PATHS = [
   "/cookies",
   "/dpa",
   "/website-terms",
+  "/kasa-terms",
 ];
 
 // Không ghi lastmod / changefreq / priority: Google bỏ qua changefreq, priority, và chỉ tin lastmod khi nó

@@ -32,11 +32,11 @@
     "checkout": {
       "nav": "Checkout and EET",
       "title": "Salon checkout with Czech EET 2.0",
-      "lead": "Pick the service, the staff member and how the client pays, and the receipt is done. Turn on EET once, then every receipt is sent to the tax office by itself.",
+      "lead": "Pick the service, the staff member and how the client pays, and the receipt is done. Turn on EET once, then every in-person payment is sent to the tax office by itself.",
       "points": [
         "Cash, card or bank transfer by QR code with the amount filled in",
         "Tips recorded separately for staff",
-        "80 mm receipts with the FIK code",
+        "80 mm receipts, EET code (POK) optional",
         "EET 2.0 is mandatory from 1 Jan 2027 and included in every plan"
       ],
       "alt": "SalonGo checkout: services, staff member and payment method",

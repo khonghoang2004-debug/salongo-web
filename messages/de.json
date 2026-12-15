@@ -1376,7 +1376,7 @@
     },
     "eet": {
       "title": "EET 2.0 ist ab 1.1.2027 Pflicht. Eine extra Kasse brauchen Sie nicht.",
-      "lead": "EET einmal in der App einschalten. Danach wird jeder Beleg ans Finanzamt gemeldet und mit FIK-Code gedruckt.",
+      "lead": "EET einmal in der App einschalten. Danach wird jede Zahlung im Salon (bar, Karte, QR) ans Finanzamt gemeldet und SalonGo speichert den Bestätigungscode POK.",
       "p1": "Zertifikat aus DIS+ hochladen, Passwort und Betriebsstättennummer eingeben. Fertig.",
       "p2": "In jedem Tarif enthalten. Ohne Aufpreis.",
       "p3": "Hilfe beim Zertifikat? Unser Support macht es mit Ihnen zusammen.",
@@ -1656,18 +1656,18 @@
   "eet2": {
     "crumb": "EET 2.0",
     "title": "EET 2.0 ab 1.1.2027,|einmal einschalten, fertig.",
-    "lead": "Ab 1. Januar 2027 geht jeder Beleg in Tschechien ans Finanzamt. Mit SalonGo brauchen Sie keine Kasse: EET einmal einschalten, die App meldet selbst.",
+    "lead": "Ab 1. Januar 2027 müssen Zahlungen, die Kunden persönlich im Salon leisten (bar, mit Karte am Terminal oder per QR-Code an der Kasse), dem Finanzamt gemeldet werden. Mit SalonGo brauchen Sie keine Kasse: EET einmal einschalten, die App meldet selbst.",
     "countdown": "Noch {n} Tage",
     "live": "In Kraft",
     "summaryTitle": "Kurz gesagt",
     "k1": "Ab wann",
     "v1": "Ab 1. Januar 2027.",
     "k2": "Für wen",
-    "v2": "Betriebe mit Bar- oder Kartenzahlung, auch Nagel-, Friseur-, Wimpern- und Kosmetikstudios sowie Stuhlmieter mit eigener IČO.",
+    "v2": "Unternehmer, die Zahlungen persönlich in ihrem Betrieb annehmen (bar, Karte, QR an der Kasse), auch Nagel-, Friseur-, Wimpern- und Kosmetikstudios sowie Stuhlmieter mit eigener IČO. Überweisungen auf Rechnung und Online-Zahlungen aus der Ferne werden nicht gemeldet.",
     "k3": "Was Sie brauchen",
     "v3": "Ein EET-Zertifikat aus dem DIS+-Portal des Finanzamts, sein Passwort und die Nummer der Betriebsstätte.",
     "k4": "In SalonGo",
-    "v4": "Zertifikat einmal hochladen. Danach wird jeder Verkauf gemeldet und der Beleg mit FIK-Code gedruckt.",
+    "v4": "Zertifikat einmal hochladen. Jede meldepflichtige Zahlung wird dann automatisch gemeldet und SalonGo speichert den Bestätigungscode (POK).",
     "k5": "Kosten",
     "v5": "In jedem SalonGo-Tarif enthalten. Ohne Aufpreis.",
     "stepsTitle": "EET in SalonGo einschalten",
@@ -1676,7 +1676,7 @@
     "s2t": "In SalonGo hochladen",
     "s2d": "In den EET-Einstellungen Datei wählen, Passwort und Betriebsstättennummer eingeben. Name und IČO liest die App aus dem Zertifikat.",
     "s3t": "Wie gewohnt kassieren",
-    "s3d": "Jeder Beleg wird beim Kassieren sofort gemeldet. Der gedruckte Beleg trägt den FIK-Code.",
+    "s3d": "Eine meldepflichtige Zahlung geht beim Kassieren sofort ans Finanzamt. Ohne Internet verkaufen Sie weiter, SalonGo meldet sie später nach, spätestens innerhalb von 48 Stunden. Der POK-Code muss nicht auf dem Beleg stehen; in SalonGo entscheiden Sie, ob er gedruckt wird.",
     "faqTitle": "Fragen zur EET 2.0",
     "q1": "Kostet EET bei SalonGo extra?",
     "a1": "Nein. EET ist in jedem Tarif enthalten: Basic, Pro, Premium und Platinum.",
@@ -1685,10 +1685,17 @@
     "q3": "Was, wenn ich das Zertifikat nicht selbst bekomme?",
     "a3": "Der SalonGo-Support macht es mit Ihnen per Telefon oder WhatsApp, auf Tschechisch oder Vietnamesisch.",
     "q4": "Brauche ich eine Kasse oder einen speziellen Drucker?",
-    "a4": "Keine Kasse. SalonGo läuft auf Computer, iPad und Handy. Für gedruckte Belege reicht ein 80-mm-Thermodrucker.",
+    "a4": "Keine Kasse. SalonGo läuft auf Computer, iPad und Handy. EET 2.0 verlangt keinen gedruckten Beleg; geben Sie einen, wenn der Kunde ihn möchte. Für gedruckte Belege reicht ein 80-mm-Thermodrucker.",
     "note": "Allgemeine Informationen, keine Steuerberatung. Klären Sie den konkreten Fall Ihres Salons mit Ihrer Buchhaltung oder dem Finanzamt.",
     "cta": "Testen und EET einschalten",
-    "ask": "Fragen zur EET"
+    "ask": "Fragen zur EET",
+    "q5": "Müssen Überweisungen gemeldet werden?",
+    "a5": "Nicht immer. EET 2.0 betrifft Kontaktzahlungen, also Zahlungen bei persönlichem Kontakt im Betrieb: bar, Karte am Terminal, QR-Code an der Kasse. Eine Rechnung per Überweisung oder eine Online-Vorauszahlung ohne persönlichen Kontakt wird in der Regel nicht gemeldet. Verkauf und Einlösung von Gutscheinen folgen je nach Gutscheinart eigenen Regeln; in den EET-Einstellungen wählen Sie, welche Gutscheine der Salon annimmt.",
+    "q6": "Was, wenn das Internet ausfällt?",
+    "a6": "Sie verkaufen weiter. Antwortet das Finanzamt nicht innerhalb der eingestellten Antwortzeit (mindestens 2 Sekunden), speichert SalonGo die Zahlung und sendet sie erneut, sobald die Verbindung wieder da ist, spätestens 48 Stunden nach der Zahlung. Dieselbe Zahlung wird nie doppelt gesendet, und die App zeigt, was noch wartet.",
+    "q7": "Muss der EET-Code auf dem Beleg stehen?",
+    "a7": "Nein. Das Gesetz Nr. 180/2026 Slg. verlangt weder einen gedruckten Beleg noch einen Code darauf. SalonGo speichert den POK-Code zu jeder Zahlung und druckt ihn nur, wenn Sie das einschalten. Erstattungen und Korrekturen werden als negativer Umsatz gemeldet.",
+    "receipt": "Beleg mit EET-Bestätigungscode (Beispiel)"
   },
   "desk2": {
     "hero": {
@@ -1817,14 +1824,7 @@
       "icos": "Bis zu {n} IČO pro Salon",
       "extraIco": "Mehr IČO nötig? Jede weitere IČO nur <b>{price} CZK/Monat</b>.",
       "tagPREMIUM": "Expansion",
-      "tagPLATINUM": "Salonketten",
-      "fitDESK": "Kleiner Salon mit einer IČO",
-      "perYear": "CZK/Jahr",
-      "yearOnly": "Nur jährliche Zahlung",
-      "saveYear": "{total} CZK/Jahr gespart",
-      "switchYear": "Jährlich zahlen, {total} CZK sparen",
-      "monthShort": "Monat",
-      "yearShort": "Jahr"
+      "tagPLATINUM": "Salonketten"
     },
     "renew": {
       "title": "Wie verlängere ich meinen Tarif?",
@@ -1900,11 +1900,11 @@
       "checkout": {
         "nav": "Kasse und EET",
         "title": "Salonkasse mit EET 2.0",
-        "lead": "Leistung, Mitarbeiterin und Zahlungsart wählen, und der Beleg ist fertig. EET einmal einschalten, dann geht jeder Beleg von selbst ans Finanzamt.",
+        "lead": "Leistung, Mitarbeiterin und Zahlungsart wählen, und der Beleg ist fertig. EET einmal einschalten, dann geht jede Zahlung im Salon von selbst ans Finanzamt.",
         "points": [
           "Bar, Karte oder Überweisung per QR-Code mit fertigem Betrag",
           "Trinkgeld getrennt für die Mitarbeiterin",
-          "Belege im 80-mm-Format mit FIK-Code",
+          "Belege im 80-mm-Format, EET-Code (POK) optional",
           "EET 2.0 ist in Tschechien ab 1. 1. 2027 Pflicht, in jedem Tarif enthalten"
         ],
         "alt": "Kasse in SalonGo: Leistungen, Mitarbeiterin und Zahlungsart",
@@ -2069,7 +2069,7 @@
         "h": "EET 2.0 ab 1. 1. 2027: was Salons in Tschechien brauchen",
         "body": [
           "Ab 1. 1. 2027 muss in Tschechien jede Bar- oder Kartenzahlung an das Finanzamt gemeldet werden. Mit SalonGo brauchen Sie keine Registrierkasse und keine Zusatzsoftware.",
-          "Laden Sie das Zertifikat aus dem DIS+-Portal hoch und geben Sie Passwort und Kennung der Verkaufsstelle ein. Danach geht jeder Beleg an EET und wird mit FIK-Code gedruckt. EET ist in jedem Tarif ohne Aufpreis enthalten."
+          "Laden Sie das Zertifikat aus dem DIS+-Portal hoch und geben Sie Passwort und Betriebsstättennummer ein. Danach wird jede Zahlung im Salon an EET gemeldet und SalonGo speichert den Bestätigungscode (POK); er muss nicht auf dem Beleg stehen. EET ist in jedem Tarif ohne Aufpreis enthalten."
         ],
         "link": {
           "href": "/eet-2-0",
@@ -2162,7 +2162,7 @@
       },
       {
         "q": "Unterstützt SalonGo EET 2.0?",
-        "a": "Ja. EET einmal mit dem Zertifikat aus DIS+ einschalten, danach geht jeder Beleg von selbst an das Finanzamt. EET ist in jedem Tarif ohne Aufpreis enthalten."
+        "a": "Ja. EET einmal mit dem Zertifikat aus DIS+ einschalten, danach geht jede Zahlung im Salon (bar, Karte, QR) von selbst an das Finanzamt. EET ist in jedem Tarif ohne Aufpreis enthalten."
       },
       {
         "q": "Muss ich etwas installieren?",
@@ -2354,7 +2354,8 @@
     "thanksBack": "Zurück zum Web Studio",
     "payTitle": "Hosting bezahlen",
     "payBack": "Zurück zu den Tarifen",
-    "payFallback": "Das Zahlungsformular konnte nicht laden. Hier klicken, um bei Stripe zu zahlen."
+    "payFallback": "Das Zahlungsformular konnte nicht laden. Hier klicken, um bei Stripe zu zahlen.",
+    "payTerms": "Mit der Zahlung bestellen Sie Hosting gemäß den <terms>Bedingungen für Website-Erstellung und Hosting</terms>: Der Tarif verlängert sich automatisch und ist jederzeit kündbar. Wie wir Daten verarbeiten, steht in der <privacy>Datenschutzerklärung</privacy>."
   },
   "kasa": {
     "meta": {
@@ -2453,7 +2454,7 @@
       "company": "Firma / Name",
       "address": "Sitz",
       "email": "E-Mail (damit SalonGo Sie kontaktieren kann)",
-      "consent": "Ich stimme den <terms>AGB</terms> und der <privacy>Datenschutzerklärung</privacy> zu.",
+      "consent": "Ich stimme den <terms>Lizenzbedingungen SalonGo Kasa</terms> zu. Wie wir Daten verarbeiten, steht in der <privacy>Datenschutzerklärung</privacy>.",
       "pay": "Zahlung",
       "card": "Karte",
       "bank": "Überweisung",

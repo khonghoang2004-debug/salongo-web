@@ -77,7 +77,7 @@
   },
   "eet": {
     "title": "EET 2.0 bắt buộc từ 1.1.2027. Bạn không cần mua thêm máy.",
-    "lead": "Bật EET một lần trong app. Sau đó mỗi lần tính tiền, hoá đơn tự gửi lên sở thuế và in kèm mã FIK.",
+    "lead": "Bật EET một lần trong app. Sau đó mỗi khoản khách trả tại tiệm (tiền mặt, thẻ, QR) tự gửi lên sở thuế và SalonGo lưu mã xác nhận POK.",
     "p1": "Tải chứng chỉ từ DIS+, nhập mật khẩu và mã chỗ bán: xong.",
     "p2": "Có trong mọi gói. Không tính thêm tiền.",
     "p3": "Cần giúp lấy chứng chỉ, đội hỗ trợ làm cùng bạn bằng tiếng Việt.",

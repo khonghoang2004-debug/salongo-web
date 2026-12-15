@@ -1376,7 +1376,7 @@
     },
     "eet": {
       "title": "EET 2.0 je povinná od 1. 1. 2027. Žádnou pokladnu navíc nekupujete.",
-      "lead": "EET zapnete v aplikaci jednou. Pak se každá účtenka sama odešle finanční správě a vytiskne se s kódem FIK.",
+      "lead": "EET zapnete v aplikaci jednou. Pak se každá platba v provozovně (hotovost, karta, QR) sama odešle finanční správě a SalonGo uloží potvrzovací kód POK.",
       "p1": "Nahrajete certifikát z DIS+, zadáte heslo a číslo provozovny. Hotovo.",
       "p2": "Je v každém tarifu. Bez příplatku.",
       "p3": "Potřebujete pomoct s certifikátem? Podpora to udělá s vámi.",
@@ -1656,18 +1656,18 @@
   "eet2": {
     "crumb": "EET 2.0",
     "title": "EET 2.0 od 1. 1. 2027,|zapnete jednou a hotovo.",
-    "lead": "Od 1. 1. 2027 se každá účtenka posílá finanční správě. Se SalonGo nekupujete pokladnu: EET zapnete jednou a aplikace posílá sama.",
+    "lead": "Od 1. 1. 2027 se evidují platby, které klient zaplatí osobně v provozovně: hotově, kartou na terminálu nebo QR kódem u pokladny. Se SalonGo nekupujete pokladnu: EET zapnete jednou a aplikace odesílá sama.",
     "countdown": "Zbývá {n} dní",
     "live": "Platí",
     "summaryTitle": "Ve zkratce",
     "k1": "Od kdy",
     "v1": "Od 1. 1. 2027.",
     "k2": "Koho se týká",
-    "v2": "Provozoven, které přijímají hotovost nebo karty, včetně nehtových studií, kadeřnictví, řas, kosmetiky a nájemců křesla s vlastním IČO.",
+    "v2": "Podnikatelů, kteří přijímají platby osobně v provozovně (hotovost, karta, QR u pokladny), včetně nehtových studií, kadeřnictví, řas, kosmetiky a nájemců křesla s vlastním IČO. Platby převodem na fakturu nebo online na dálku se neevidují.",
     "k3": "Co připravit",
     "v3": "Certifikát EET z portálu DIS+ finanční správy, jeho heslo a označení provozovny.",
     "k4": "V SalonGo",
-    "v4": "Certifikát nahrajete jednou. Při každé platbě se účtenka sama odešle a vytiskne s kódem FIK.",
+    "v4": "Certifikát nahrajete jednou. Každá evidovaná platba se sama odešle a SalonGo uloží potvrzovací kód (POK).",
     "k5": "Cena",
     "v5": "Je v každém tarifu SalonGo. Bez příplatku.",
     "stepsTitle": "Jak zapnout EET v SalonGo",
@@ -1676,7 +1676,7 @@
     "s2t": "Nahrajte certifikát do SalonGo",
     "s2d": "V nastavení EET vyberte soubor, zadejte heslo a označení provozovny. Jméno a IČO aplikace načte z certifikátu.",
     "s3t": "Markujte jako obvykle",
-    "s3d": "Každá účtenka se odešle finanční správě hned při platbě. Vytištěná účtenka obsahuje kód FIK.",
+    "s3d": "Evidovaná platba se odešle finanční správě hned při zaplacení. Bez internetu se prodává dál a SalonGo ji odešle dodatečně, nejpozději do 48 hodin. Kód POK na účtence být nemusí; v SalonGo ho můžete tisknout nebo vypnout.",
     "faqTitle": "Otázky k EET 2.0",
     "q1": "Platí se v SalonGo za EET zvlášť?",
     "a1": "Ne. EET je v každém tarifu: Basic, Pro, Premium i Platinum.",
@@ -1685,10 +1685,17 @@
     "q3": "Co když si certifikát nezvládnu získat sám?",
     "a3": "Podpora SalonGo to udělá s vámi po telefonu nebo přes WhatsApp, česky nebo vietnamsky.",
     "q4": "Musím kupovat pokladnu nebo zvláštní tiskárnu?",
-    "a4": "Pokladnu ne. SalonGo běží na počítači, iPadu i telefonu. Pro tištěné účtenky stačí termotiskárna 80 mm.",
+    "a4": "Pokladnu ne. SalonGo běží na počítači, iPadu i telefonu. EET 2.0 tisk účtenek nevyžaduje; účtenku vydáte, když o ni klient požádá. Pro tištěné účtenky stačí termotiskárna 80 mm.",
     "note": "Jde o obecné informace, ne o daňové poradenství. Konkrétní případ svého salonu proberte s účetní nebo finančním úřadem.",
     "cta": "Vyzkoušet a zapnout EET",
-    "ask": "Zeptat se na EET"
+    "ask": "Zeptat se na EET",
+    "q5": "Musí se do EET posílat i platby převodem?",
+    "a5": "Ne vždy. EET 2.0 se týká kontaktních plateb, tedy plateb při osobním kontaktu v provozovně: hotovost, karta na terminálu, QR kód u pokladny. Převod na fakturu nebo platba online předem bez osobního kontaktu se obvykle neevidují. Prodej a uplatnění poukazů má zvláštní pravidla podle druhu poukazu; v nastavení EET vyberete, které poukazy salon přijímá.",
+    "q6": "Co když vypadne internet?",
+    "a6": "Prodáváte dál. Pokud finanční správa neodpoví do nastavené doby (nejméně 2 sekundy), SalonGo platbu uloží a odešle ji znovu, jakmile je spojení zpět, nejpozději do 48 hodin od zaplacení. Stejnou platbu neodešle dvakrát a v aplikaci vidíte, co ještě čeká.",
+    "q7": "Musí být na účtence kód EET?",
+    "a7": "Ne. Zákon č. 180/2026 Sb. nevyžaduje tisk účtenky ani kódu na ní. SalonGo kód POK ukládá u každé platby a na účtenku ho tiskne, jen když to máte zapnuté. Vrácení peněz nebo oprava se evidují jako záporná tržba.",
+    "receipt": "Účtenka s potvrzovacím kódem EET (ukázka)"
   },
   "desk2": {
     "hero": {
@@ -1817,14 +1824,7 @@
       "icos": "Až {n} IČO v salonu",
       "extraIco": "Potřebujete víc IČO? Každé další IČO jen <b>{price} Kč/měsíc</b>.",
       "tagPREMIUM": "Rozšíření",
-      "tagPLATINUM": "Řetězce salonů",
-      "fitDESK": "Malý salon s jedním IČO",
-      "perYear": "Kč/rok",
-      "yearOnly": "Platí se jen ročně",
-      "saveYear": "Ušetříte {total} Kč/rok",
-      "switchYear": "Ročně ušetříte {total} Kč",
-      "monthShort": "Měsíc",
-      "yearShort": "Rok"
+      "tagPLATINUM": "Řetězce salonů"
     },
     "renew": {
       "title": "Jak prodloužit tarif SalonGo?",
@@ -1900,11 +1900,11 @@
       "checkout": {
         "nav": "Pokladna a EET",
         "title": "Pokladna pro salon s EET 2.0",
-        "lead": "Vyberete službu, pracovníka a způsob platby a účtenka je hotová. EET zapnete jednou, pak se každá účtenka odešle finanční správě sama.",
+        "lead": "Vyberete službu, pracovníka a způsob platby a účtenka je hotová. EET zapnete jednou, pak se každá platba v provozovně odešle finanční správě sama.",
         "points": [
           "Hotovost, karta nebo převod přes QR kód s vyplněnou částkou",
           "Spropitné zvlášť pro pracovníka",
-          "Tisk účtenek 80 mm s kódem FIK",
+          "Tisk účtenek 80 mm, kód EET (POK) volitelně",
           "EET 2.0 je povinná od 1. 1. 2027, v každém tarifu"
         ],
         "alt": "Pokladna SalonGo: služby, pracovník a způsob platby",
@@ -2069,7 +2069,7 @@
         "h": "EET 2.0 v salonu: co je potřeba od 1. 1. 2027",
         "body": [
           "Od 1. 1. 2027 se každá platba hotově nebo kartou musí evidovat u finanční správy. Se SalonGo nepotřebujete pokladnu ani další software.",
-          "V aplikaci nahrajete certifikát z portálu DIS+, zadáte heslo a označení evidenční jednotky. Pak se každá účtenka odešle do EET a vytiskne s kódem FIK. EET je v každém tarifu bez příplatku."
+          "V aplikaci nahrajete certifikát z portálu DIS+, zadáte heslo a označení evidenční jednotky. Pak se každá platba v provozovně odešle do EET a SalonGo uloží potvrzovací kód (POK); na účtenku ho tisknout nemusíte. EET je v každém tarifu bez příplatku."
         ],
         "link": {
           "href": "/eet-2-0",
@@ -2162,7 +2162,7 @@
       },
       {
         "q": "Umí SalonGo EET 2.0?",
-        "a": "Ano. EET zapnete jednou certifikátem z DIS+, pak se každá účtenka odešle finanční správě sama. EET je v každém tarifu bez příplatku."
+        "a": "Ano. EET zapnete jednou certifikátem z DIS+, pak se každá platba přijatá v provozovně (hotovost, karta, QR) odešle finanční správě sama. EET je v každém tarifu bez příplatku."
       },
       {
         "q": "Musím něco instalovat?",
@@ -2354,7 +2354,8 @@
     "thanksBack": "Zpět na Web Studio",
     "payTitle": "Platba za hosting",
     "payBack": "Zpět na tarify",
-    "payFallback": "Platbu se nepodařilo načíst. Klikněte sem a zaplaťte na Stripe."
+    "payFallback": "Platbu se nepodařilo načíst. Klikněte sem a zaplaťte na Stripe.",
+    "payTerms": "Zaplacením objednáváte hosting podle <terms>Podmínek tvorby a hostingu webových stránek</terms>: tarif se automaticky obnovuje a zrušit ho můžete kdykoli. Jak zpracováváme údaje, popisují <privacy>Zásady ochrany osobních údajů</privacy>."
   },
   "kasa": {
     "meta": {
@@ -2453,7 +2454,7 @@
       "company": "Firma / jméno",
       "address": "Sídlo",
       "email": "E-mail (abychom vás mohli kontaktovat)",
-      "consent": "Souhlasím s <terms>obchodními podmínkami</terms> a <privacy>zásadami ochrany osobních údajů</privacy>.",
+      "consent": "Souhlasím s <terms>Licenčními podmínkami SalonGo Kasa</terms>. Jak zpracováváme údaje, popisují <privacy>Zásady ochrany osobních údajů</privacy>.",
       "pay": "Způsob platby",
       "card": "Kartou",
       "bank": "Převodem",

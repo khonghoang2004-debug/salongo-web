@@ -66,7 +66,7 @@
       "h": "EET 2.0 ab 1. 1. 2027: was Salons in Tschechien brauchen",
       "body": [
         "Ab 1. 1. 2027 muss in Tschechien jede Bar- oder Kartenzahlung an das Finanzamt gemeldet werden. Mit SalonGo brauchen Sie keine Registrierkasse und keine Zusatzsoftware.",
-        "Laden Sie das Zertifikat aus dem DIS+-Portal hoch und geben Sie Passwort und Kennung der Verkaufsstelle ein. Danach geht jeder Beleg an EET und wird mit FIK-Code gedruckt. EET ist in jedem Tarif ohne Aufpreis enthalten."
+        "Laden Sie das Zertifikat aus dem DIS+-Portal hoch und geben Sie Passwort und Betriebsstättennummer ein. Danach wird jede Zahlung im Salon an EET gemeldet und SalonGo speichert den Bestätigungscode (POK); er muss nicht auf dem Beleg stehen. EET ist in jedem Tarif ohne Aufpreis enthalten."
       ],
       "link": {
         "href": "/eet-2-0",
@@ -159,7 +159,7 @@
     },
     {
       "q": "Unterstützt SalonGo EET 2.0?",
-      "a": "Ja. EET einmal mit dem Zertifikat aus DIS+ einschalten, danach geht jeder Beleg von selbst an das Finanzamt. EET ist in jedem Tarif ohne Aufpreis enthalten."
+      "a": "Ja. EET einmal mit dem Zertifikat aus DIS+ einschalten, danach geht jede Zahlung im Salon (bar, Karte, QR) von selbst an das Finanzamt. EET ist in jedem Tarif ohne Aufpreis enthalten."
     },
     {
       "q": "Muss ich etwas installieren?",

@@ -77,7 +77,7 @@
   },
   "eet": {
     "title": "EET 2.0 is mandatory from 1 Jan 2027. No extra till needed.",
-    "lead": "Switch EET on once in the app. From then on every receipt is reported to the tax office and printed with its FIK code.",
+    "lead": "Switch EET on once in the app. From then on every payment taken in person (cash, card, QR) is sent to the tax office and SalonGo stores its POK confirmation code.",
     "p1": "Upload the certificate from DIS+, enter its password and the outlet number. Done.",
     "p2": "Included in every plan. No extra fee.",
     "p3": "Need help getting the certificate? Our support team does it with you.",

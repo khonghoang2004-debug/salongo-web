@@ -67,7 +67,7 @@ export default async function KasaBuyPage({ params }: Props) {
     "font-medium text-brand-700 underline decoration-brand-700/30 underline-offset-4 hover:decoration-brand-700";
   const consent = t.rich("consent", {
     terms: (c) => (
-      <Link href="/terms" target="_blank" className={linkCls}>
+      <Link href="/kasa-terms" target="_blank" className={linkCls}>
         {c}
       </Link>
     ),

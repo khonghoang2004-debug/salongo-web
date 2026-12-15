@@ -30,6 +30,7 @@ export const cs: LegalPack = {
           heading: "1. Úvodní ustanovení",
           body: [
             "Tyto obchodní podmínky (dále „Podmínky“) upravují užívání softwaru SalonGo – webové aplikace {app}, mobilních a desktopových aplikací a webu {site} (dále „Služba“).",
+            "Pro pokladní program SalonGo Kasa (jednorázová licence pro počítač) platí samostatné Licenční podmínky SalonGo Kasa. Ustanovení těchto Podmínek o předplatném (zkušební doba, tarify, automatické prodloužení, omezení přístupu) se na Kasu nepoužijí.",
             "Službu provozuje {operator}, uvedený v rámečku Provozovatel výše (dále „Provozovatel“ nebo „SalonGo“).",
             "Součástí smlouvy jsou také Zpracovatelská smlouva (DPA), Zásady ochrany osobních údajů a aktuální ceník zobrazený v aplikaci. Pro objednávku webových stránek platí zvláštní Podmínky tvorby webových stránek.",
             "Kontaktní místo pro uživatele i pro orgány veřejné moci podle čl. 11 a 12 nařízení (EU) 2022/2065 (DSA) je e-mail {email}. Komunikujeme česky, vietnamsky a anglicky.",
@@ -140,6 +141,34 @@ export const cs: LegalPack = {
           ],
         },
         {
+          heading: "12a. EET 2.0 – evidence tržeb",
+          body: [
+            "Služba umožňuje Salonu evidovat tržby podle zákona č. 180/2026 Sb., o evidenci tržeb. Povinnost evidovat tržby má Salon jako poplatník; SalonGo je technický nástroj a údaje zpracovává pro Salon.",
+            "Salon zadá údaje poplatníka a evidenční jednotky, nahraje pokladní certifikát s heslem, nebo zapne automatickou obnovu certifikátu přes rozhraní CA EET. Salon odpovídá za správnost těchto údajů, za platnost certifikátu a za rozhodnutí, které platby jsou evidovanou tržbou (např. druhy poukazů, platby převodem). Každé IČO používá vlastní certifikát.",
+            "SalonGo ukládá certifikát a heslo šifrovaně (AES-256-GCM, šifrovací klíč je uložen odděleně od databáze), nikdy je nezobrazuje ani nevrací do aplikace a používá je jen k podpisu datových zpráv Salonu a k obnově certifikátu, pokud ji Salon zapne. Certifikát mohou nahrát, vyměnit a odebrat jen majitelé Salonu; každý takový krok se zapisuje do auditního záznamu. Po odebrání nebo výměně se klíčový materiál smaže.",
+            "SalonGo odešle údaje o tržbě bezprostředně po platbě. Neodpoví-li správce daně v mezní době odezvy (nejméně 2 sekundy), prodej pokračuje a SalonGo údaje odešle znovu, aby byly zaslány nejpozději do 48 hodin od uskutečnění tržby (§ 20 zákona). Stejnou tržbu neodešle dvakrát. Stav odeslání a potvrzovací kód (POK) jsou vidět v aplikaci; na neodeslané tržby a končící certifikát aplikace upozorňuje.",
+            "Tisk potvrzovacího kódu na účtence je volitelný; zákon jej ani tisk účtenky nevyžaduje. Vrácení a opravy se evidují jako záporná tržba (§ 8 zákona). Odeslané záznamy nelze ve Službě měnit ani mazat.",
+            "Testovací režim (Playground) slouží jen k ověření nastavení a nemá daňové účinky.",
+            "SalonGo neodpovídá za nedostupnost systémů Finanční správy, za neplatný nebo zneplatněný certifikát ani za nesprávné údaje zadané Salonem. Pokud tržba z příčin na straně SalonGo nebyla odeslána včas, SalonGo to Salonu bez odkladu oznámí a poskytne součinnost při nápravě.",
+          ],
+        },
+        {
+          heading: "12b. Poukazy, věrnostní programy a kupóny",
+          body: [
+            "Dárkové poukazy, věrnostní karty, kupóny, členství a body vydává Salon svým klientům vlastním jménem. SalonGo je pouze eviduje.",
+            "Podmínky poukazů a programů (hodnota nebo služba, platnost, převoditelnost, vrácení) stanoví Salon a odpovídá za ně vůči klientům, včetně daňového zacházení a evidence tržeb při prodeji a uplatnění poukazu.",
+            "SalonGo vede zůstatky a historii pohybů a umožňuje jejich export. Salon by měl platnost a podmínky uvést na poukazu nebo při jeho prodeji.",
+          ],
+        },
+        {
+          heading: "12c. Export dat a přechod k jinému poskytovateli",
+          body: [
+            "Salon si může kdykoli bezplatně exportovat svá data v běžných strojově čitelných formátech (CSV, XLSX), zejména seznam klientů, tržby a doklady, záznamy EET, poukazy a jejich zůstatky a podklady ke mzdám. Data jednotlivého klienta lze exportovat pro vyřízení jeho žádosti podle GDPR. Data, pro která aplikace export nenabízí, předá SalonGo na žádost.",
+            "Podle nařízení (EU) 2023/2854 (Data Act) může Salon požádat o přechod k jinému poskytovateli nebo do vlastní infrastruktury. Výpovědní doba pro tento účel je nejvýše 2 měsíce. Poté SalonGo během přechodného období nejvýše 30 dní předá exportovatelná data a metadata ve strukturovaném, běžně používaném a strojově čitelném formátu a zachová provoz Služby. Data zůstanou k vyzvednutí nejméně 30 dní; poté je SalonGo smaže podle článku 14.",
+            "Za export ani za přechod k jinému poskytovateli SalonGo neúčtuje žádné poplatky.",
+          ],
+        },
+        {
           heading: "13. Duševní vlastnictví",
           body: [
             "Software, design, texty, loga, šablony a další součásti Služby jsou chráněny právem duševního vlastnictví a patří SalonGo nebo jeho poskytovatelům.",
@@ -233,6 +262,11 @@ export const cs: LegalPack = {
             "- jméno, e-mail, telefon, rezervace a členství u salonů – správa účtu a rezervací – plnění smlouvy – do zrušení účtu; rezervace samotné uchovává salon jako správce.",
             "Aplikace a zabezpečení:",
             "- identifikátor zařízení pro oznámení (push), verze aplikace, chybová hlášení, bezpečnostní záznamy – provoz, zabezpečení a oprava chyb – oprávněný zájem a plnění smlouvy – záznamy nejvýše 90 dní, déle jen při řešení incidentu.",
+            "Nákup SalonGo Kasa, objednávka hostingu nebo webu:",
+            "- jméno nebo firma, IČO, e-mail, fakturační adresa a údaje o platbě (údaje o kartě zpracovává jen Stripe) – uzavření a plnění smlouvy, vydání aktivačního kódu a dokladu – plnění smlouvy a zákonná povinnost (účetnictví) – doklady 10 let, ostatní po dobu smlouvy a 3 roky poté,",
+            "- zadané IČO dohledáváme ve veřejném registru ARES, aby se doplnil název a adresa.",
+            "Aktivace SalonGo Kasa:",
+            "- aktivační kód, otisk (hash) identifikátoru počítače, označení počítače, verze aplikace a operační systém, čas aktivace – ověření licence a přenos na nový počítač – plnění smlouvy – po dobu trvání licence. Data, která kupující vede v Kase (doklady, klienti, zaměstnanci), zůstávají v jeho počítači.",
             "Uvedení údajů pro účet a platby je nutné k uzavření smlouvy; bez nich nelze Službu poskytovat. Ostatní údaje jsou dobrovolné.",
           ],
         },
@@ -243,8 +277,10 @@ export const cs: LegalPack = {
             "Web {site}:",
             "- Vercel Inc. (USA) – hosting webu, servery v EU (region Frankfurt),",
             "- GitHub Inc. (USA) – stahování desktopové aplikace (tlačítko ke stažení přesměruje na GitHub).",
-            "Web sám neodesílá e-maily, nepřijímá platby a nemá vlastní databázi.",
-            "Aplikace SalonGo ({app}, mobilní a desktopová aplikace): platí zásady ochrany osobních údajů aplikace na {app}/legal/privacy včetně aktuálního seznamu zpracovatelů (např. Vercel Inc. – hosting, Stripe Payments Europe Ltd. – platby kartou, které probíhají jen v aplikaci, Resend – odesílání e-mailů).",
+            "- Stripe Payments Europe, Ltd. (Irsko) – platby kartou za SalonGo Kasa a hosting přímo na webu (platební formulář Stripe); údaje o kartě získává jen Stripe,",
+            "- Ministerstvo financí ČR (ARES) – dohledání IČO zadaného v objednávce (předáváme jen IČO).",
+            "Web nemá vlastní databázi. Údaje z objednávek Kasy a hostingu jsou uloženy u Stripe a v systému licencí aplikace SalonGo (servery v EU).",
+            "Aplikace SalonGo ({app}, mobilní a desktopová aplikace): platí zásady ochrany osobních údajů aplikace na {app}/legal/privacy včetně aktuálního seznamu zpracovatelů (např. Vercel Inc. – hosting, Stripe Payments Europe Ltd. – platby kartou za tarify SalonGo, Resend – odesílání e-mailů).",
             "Dále účetním a daňovým poradcům, právním zástupcům a orgánům veřejné moci, pokud to ukládá zákon.",
             "Pokud nás kontaktujete přes WhatsApp, Facebook nebo Instagram, je společnost Meta pro tyto služby samostatným správcem podle svých podmínek.",
           ],
@@ -295,7 +331,8 @@ export const cs: LegalPack = {
           heading: "2. Co používáme na webu {site}",
           body: [
             "- NEXT_LOCALE – zapamatuje zvolený jazyk webu – nezbytná – do zavření prohlížeče nebo nejvýše 1 rok.",
-            "Web nepoužívá analytické, reklamní ani sledovací cookies a nenačítá obsah třetích stran, který by cookies nastavoval. Proto nežádáme o souhlas: nezbytné cookies lze podle § 89 odst. 3 zákona č. 127/2005 Sb. používat bez souhlasu.",
+            "- cookies Stripe (např. __stripe_mid, __stripe_sid) – jen na platebních stránkách Kasy a hostingu, kde se načítá platební formulář Stripe; zabezpečení platby a prevence podvodů – nezbytné pro platbu, kterou si vyžádáte – nejvýše 1 rok.",
+            "Web nepoužívá analytické, reklamní ani sledovací cookies a ostatní stránky nenačítají obsah třetích stran, který by cookies nastavoval. Nezbytné cookies lze podle § 89 odst. 3 zákona č. 127/2005 Sb. používat bez souhlasu, proto lištu se souhlasem nezobrazujeme.",
             "Odkazy na Facebook, Instagram a WhatsApp jsou obyčejné odkazy. Cookies těchto služeb se nastaví až po jejich otevření a řídí se jejich pravidly.",
           ],
         },
@@ -340,6 +377,7 @@ export const cs: LegalPack = {
             "Subjekty údajů: klienti Salonu, zaměstnanci a spolupracovníci Salonu.",
             "Údaje: jméno, telefon, e-mail, datum narození, historie rezervací a služeb, platby a doklady, poznámky, fotografie, údaje o věrnostních programech; u zaměstnanců také role, tržby, provize, mzdy a spropitné.",
             "Zvláštní kategorie (např. údaje o zdraví jako alergie) jen tehdy, když je Salon zadá. Salon odpovídá za to, že má pro ně právní titul podle čl. 9 GDPR.",
+            "Pro evidenci tržeb (EET 2.0): pokladní certifikát poplatníka a heslo k němu, DIČ, označení evidenční jednotky, údaje o evidovaných tržbách a potvrzovací kódy. Certifikát se ukládá šifrovaně a používá se jen k evidenci tržeb Salonu.",
           ],
         },
         {
@@ -367,6 +405,11 @@ export const cs: LegalPack = {
             "- Google Ireland Ltd. / Firebase Cloud Messaging – push oznámení,",
             "- Functional Software Inc. (Sentry) – hlášení chyb,",
             "- Stripe Payments Europe Ltd. – platby (pokud Salon platby přes Službu využívá).",
+            "- Upstash, Inc. – Redis pro omezení pokusů a krátkodobou mezipaměť (EU, Frankfurt),",
+            "- Apple Inc. – Apple Push Notification service, push oznámení na iPhone a iPad,",
+            "- Cloudflare, Inc. – ochrana veřejného rezervačního formuláře proti botům (Turnstile),",
+            "- Google LLC (Google Wallet) a Apple Inc. (Apple Wallet) – jen pokud si klient věrnostní kartu sám přidá do peněženky v telefonu,",
+            "- GitHub, Inc. – uložení šifrovaných záloh databáze (šifrováno před odesláním, klíč GitHub nemá).",
             "Aktuální seznam zpracovatelů aplikace je také v zásadách ochrany osobních údajů aplikace: {app}/legal/privacy.",
             "O plánovaném přidání nebo výměně dalšího zpracovatele informuje Zpracovatel Salon e-mailem nebo v aplikaci nejméně 14 dní předem. Salon může z oprávněných důvodů vznést námitku; pokud se strany nedohodnou, může Salon smlouvu vypovědět a obdrží poměrnou část zaplaceného období.",
             "Zpracovatel ukládá dalším zpracovatelům stejné povinnosti ochrany údajů a odpovídá za jejich plnění.",
@@ -391,12 +434,14 @@ export const cs: LegalPack = {
           body: [
             "Zpracovatel poskytne Salonu přiměřenou součinnost při posouzení vlivu (DPIA) a předchozí konzultaci s dozorovým úřadem.",
             "Zpracovatel poskytne informace potřebné k doložení plnění této DPA. Kontrolu (audit) lze provést po písemném oznámení nejméně 30 dní předem, nejvýše jednou ročně, v pracovní době, bez narušení provozu a bez přístupu k datům jiných salonů; náklady nese Salon, pokud kontrola neodhalí podstatné porušení.",
+            "Omezení předchozího oznámení a četnosti kontroly neplatí, pokud kontrolu nařídí dozorový úřad nebo jiný orgán veřejné moci, nebo pokud došlo k porušení zabezpečení osobních údajů Salonu; kontrolu lze pak provést v nezbytném rozsahu bez zbytečného odkladu.",
           ],
         },
         {
           heading: "10. Ukončení: vrácení a výmaz",
           body: [
             "Po ukončení smlouvy může Salon do 30 dní exportovat data nebo požádat o jejich předání v běžném strojově čitelném formátu. Poté Zpracovatel údaje smaže; ze záloh budou odstraněny nejpozději do 90 dalších dní, ledaže právní předpis vyžaduje jejich uchování.",
+            "Salon si zvolí, zda data chce vrátit (export), nebo smazat. Vyžaduje-li uchování právní předpis (např. záznamy o evidovaných tržbách nebo účetní doklady), Zpracovatel je uchová jen po zákonnou dobu a jen pro tento účel. Pro přechod k jinému poskytovateli platí článek 12c Obchodních podmínek.",
           ],
         },
         {
@@ -410,9 +455,9 @@ export const cs: LegalPack = {
     },
 
     websiteTerms: {
-      title: "Podmínky tvorby webových stránek",
+      title: "Podmínky tvorby a hostingu webových stránek",
       description:
-        "Podmínky nabídky webových stránek (od {price}, až {pages} stránek): rozsah, platba, termíny, úpravy, převzetí, práva k webu a hosting.",
+        "Podmínky tvorby webových stránek (od {price}, až {pages} stránek) a hostingu: rozsah, platba, termíny, úpravy, převzetí, práva k webu, doména, obnovování a ukončení hostingu.",
       sections: [
         {
           heading: "1. O co jde",
@@ -444,7 +489,7 @@ export const cs: LegalPack = {
           body: [
             "Cena je od {price} jednorázově za tvorbu webu. Konečnou cenu sdělíme a odsouhlasíme před zahájením práce.",
             "Cena se platí předem, po potvrzení objednávky, způsobem uvedeným v potvrzení. Práce začnou po připsání platby a doručení podkladů.",
-            "Doménu a hosting nabízí SalonGo samostatně za cenu uvedenou v individuální nabídce.",
+            "Hosting, doménu a správu webu nabízí SalonGo v tarifech podle článků 11 a 12.",
           ],
         },
         {
@@ -491,13 +536,135 @@ export const cs: LegalPack = {
           heading: "10. Právní údaje na webu salonu",
           body: [
             "Za právní náležitosti webu salonu odpovídá objednatel jako jeho provozovatel – zejména za údaje o podnikateli (jméno, IČO, sídlo), informace o zpracování osobních údajů a cookies. SalonGo do webu vloží texty a údaje, které objednatel dodá.",
-            "Pokud salon ukončí užívání SalonGo, tlačítko online rezervace přestane fungovat. Web zůstává objednateli; pokud jej hostuje SalonGo, řídí se hosting samostatnou dohodou.",
+            "Pokud salon ukončí užívání SalonGo, tlačítko online rezervace přestane fungovat. Web zůstává objednateli podle článku 8; hosting se řídí články 11 a 12.",
           ],
         },
         {
-          heading: "11. Závěr",
+          heading: "11. Hosting a správa webu",
+          body: [
+            "Hosting objednaný na {site}/website se sjednává jako předplatné v tarifu Hosting nebo Hosting + úpravy obsahu, měsíčně nebo ročně, za cenu uvedenou u tarifu v okamžiku objednávky.",
+            "Tarif Hosting zahrnuje doménu .cz pro salon, provoz webu a certifikát HTTPS. Tarif Hosting + úpravy obsahu navíc zahrnuje úpravy textů, fotek, cen a služeb na požádání, vyřízené zpravidla týž pracovní den. Úpravy nezahrnují nové stránky, nový design ani nové funkce.",
+            "Platí se předem kartou přes Stripe. Tarif se automaticky obnovuje o stejné období a platba se strhne z karty, dokud objednatel obnovení nezruší. Zrušit lze kdykoli ve Správě platby nebo e-mailem na {email}; web běží do konce zaplaceného období. Zaplacené období se nevrací, ledaže hosting nebyl z příčin na straně SalonGo dostupný déle než 7 po sobě jdoucích dní.",
+            "Neprojde-li platba, Stripe ji zopakuje a objednatele upozorní. Po 14 dnech bez platby může SalonGo web pozastavit; po zaplacení jej znovu zprovozní.",
+            "Změnu ceny SalonGo oznámí e-mailem nejméně 30 dní předem; nová cena platí od nejbližšího dalšího období a objednatel může obnovení předtím zrušit.",
+            "Za obsah webu odpovídá objednatel; pro nahlašování nezákonného obsahu platí článek 11 Obchodních podmínek SalonGo. Osobní údaje návštěvníků webu (např. technické záznamy serveru) zpracovává SalonGo pro objednatele jako zpracovatel; přiměřeně platí Zpracovatelská smlouva (DPA).",
+          ],
+        },
+        {
+          heading: "12. Doména a ukončení hostingu",
+          body: [
+            "Doména se registruje na objednatele jako držitele, pokud se strany písemně nedohodnou jinak. Po dobu hostingu ji SalonGo spravuje a prodlužuje. Po ukončení hostingu SalonGo na žádost bezplatně předá údaje potřebné k převodu domény k jinému registrátorovi.",
+            "Po skončení zaplaceného období může SalonGo web vypnout. Na žádost podanou do 30 dní poté předá objednateli texty a fotografie, které objednatel dodal; předání zdrojového kódu se řídí článkem 8.",
+          ],
+        },
+        {
+          heading: "13. Závěr",
           body: [
             "Smlouva se řídí právem České republiky, zejména § 2586 a násl. občanského zákoníku. Ostatní otázky upravují Obchodní podmínky SalonGo.",
+          ],
+        },
+      ],
+    },
+
+    kasaTerms: {
+      title: "Licenční podmínky SalonGo Kasa",
+      description:
+        "Podmínky jednorázové licence pokladního programu SalonGo Kasa: rozsah licence, počítač a počet IČO, aktivace, přenos na nový počítač, aktualizace, EET 2.0, podpora, vady, data a zálohy.",
+      sections: [
+        {
+          heading: "1. Úvodní ustanovení",
+          body: [
+            "Tyto licenční podmínky upravují poskytnutí licence k pokladnímu programu SalonGo Kasa pro počítače s Windows a macOS (dále „Kasa“) mezi Provozovatelem uvedeným výše (dále „SalonGo“) a kupujícím (dále „Nabyvatel“). Licenční smlouva se řídí § 2358 a násl. občanského zákoníku.",
+            "Kasa je samostatný produkt placený jednou. Ustanovení Obchodních podmínek SalonGo o předplatném (zkušební doba, tarify, automatické prodloužení, omezení přístupu při neplacení) se na Kasu nepoužijí. Pro kontakt a nahlašování obsahu platí Obchodní podmínky přiměřeně.",
+          ],
+        },
+        {
+          heading: "2. Uzavření smlouvy a cena",
+          body: [
+            "Smlouva vzniká zaplacením ceny kartou na {site} nebo připsáním bankovního převodu. SalonGo poté Nabyvateli zašle aktivační kód.",
+            "Cena se platí jednou a řídí se počtem IČO, která lze v Kase na jednom počítači používat (balíček do 5, 10 nebo 15 IČO), podle ceníku na {site}/kasa v okamžiku objednávky. Větší balíček se sjednává individuálně.",
+            "Za užívání Kasy se neplatí žádný měsíční ani roční poplatek a Nabyvatel není povinen kupovat placenou údržbu ani podporu.",
+          ],
+        },
+        {
+          heading: "3. Rozsah licence",
+          body: [
+            "SalonGo poskytuje Nabyvateli nevýhradní licenci bez časového omezení užívat Kasu pro jeho podnikání.",
+            "Jeden aktivační kód platí pro jeden počítač. Na tomto počítači lze spravovat tolik IČO, kolik obsahuje zakoupený balíček; každé IČO má vlastní doklady, evidenci tržeb a PIN. Pro další počítač je třeba další kód.",
+            "Nabyvatel nesmí Kasu kopírovat jinak než pro zálohu, upravovat, dekompilovat (s výjimkou případů, které dovoluje zákon), pronajímat ani poskytovat třetím osobám. Převod licence na jiného podnikatele (např. při prodeji provozovny) lze sjednat se SalonGo.",
+          ],
+        },
+        {
+          heading: "4. Aktivace a provoz bez internetu",
+          body: [
+            "Kasa se aktivuje jednou online aktivačním kódem. Při aktivaci se odesílá kód, otisk (hash) identifikátoru počítače, označení počítače, verze aplikace a operační systém; jiná data z počítače se neodesílají.",
+            "Po aktivaci se Kasa používá i bez připojení k internetu. Internet je potřeba pro odesílání EET, stažení aktualizací a přenos licence.",
+            "Pokud by aktivační služba SalonGo byla nedostupná, již aktivovaná Kasa funguje dál a data zůstávají v počítači Nabyvatele. Kdyby SalonGo ukončil činnost, zveřejní předem postup, jak Kasu aktivovat na novém počítači bez aktivační služby.",
+          ],
+        },
+        {
+          heading: "5. Přenos na nový počítač",
+          body: [
+            "Při výměně počítače SalonGo na žádost bezplatně uvolní kód ze starého počítače a Nabyvatel jej aktivuje na novém. Data se přenesou obnovou ze zálohy (článek 9).",
+            "SalonGo může přenos odmítnout při zjevném zneužití, například při střídavém užívání jednoho kódu na více počítačích.",
+          ],
+        },
+        {
+          heading: "6. Aktualizace",
+          body: [
+            "Opravy chyb a bezpečnostní aktualizace poskytuje SalonGo zdarma.",
+            "Úpravy nutné k tomu, aby Kasa odpovídala zákonu č. 180/2026 Sb. o evidenci tržeb a technické specifikaci Finanční správy, poskytuje SalonGo zdarma po dobu, po kterou Kasu prodává, nejméně však 2 roky od zakoupení licence.",
+            "Nové funkce mohou být součástí bezplatných aktualizací nebo se mohou nabízet zvlášť. Nabyvatel je nemusí kupovat a funkce, které má, mu zůstávají.",
+          ],
+        },
+        {
+          heading: "7. EET 2.0 v Kase",
+          body: [
+            "Povinnost evidovat tržby má Nabyvatel jako poplatník. Kasa odesílá údaje o kontaktních platbách jeho pokladním certifikátem; každé IČO používá vlastní certifikát.",
+            "Bez připojení se prodává dál a Kasa neodeslané tržby odešle po obnovení spojení; Nabyvatel dbá, aby byl počítač do 48 hodin od tržby připojen k internetu (§ 20 zákona č. 180/2026 Sb.). Tisk potvrzovacího kódu (POK) na účtence je volitelný.",
+            "Nabyvatel odpovídá za správnost údajů poplatníka, za platnost certifikátu a za rozhodnutí, které platby se evidují.",
+          ],
+        },
+        {
+          heading: "8. Podpora",
+          body: [
+            "SalonGo poskytuje bezplatnou podporu e-mailem, telefonem a přes WhatsApp, česky a vietnamsky, zejména s instalací, aktivací, přenosem na nový počítač a nastavením EET.",
+            "Podpora nezahrnuje správu počítače, tiskáren a sítě Nabyvatele ani účetní a daňové poradenství.",
+          ],
+        },
+        {
+          heading: "9. Data, zálohy a obnova",
+          body: [
+            "Data Kasy (doklady, tržby, ceník, zaměstnanci, klienti) jsou uložena v počítači Nabyvatele. SalonGo k nim nemá přístup a nemůže je obnovit. Správcem osobních údajů v Kase je Nabyvatel.",
+            "Kasa umožňuje automatickou denní zálohu na USB disk nebo do synchronizované složky (např. Google Drive). Nabyvatel odpovídá za zapnutí záloh, jejich kontrolu a za uchování dokladů po dobu stanovenou zákonem.",
+          ],
+        },
+        {
+          heading: "10. Vady, reklamace a odstoupení",
+          body: [
+            "Vadu Kasy (Kasa nefunguje podle popisu) oznamte na {email}. SalonGo ji odstraní opravou nebo aktualizací v přiměřené lhůtě. Nelze-li vadu odstranit, má Nabyvatel právo na přiměřenou slevu nebo může od smlouvy odstoupit a dostane cenu zpět.",
+            "Je-li Nabyvatel spotřebitelem, má práva z vadného plnění digitálního obsahu podle § 2389a a násl. občanského zákoníku a může od smlouvy odstoupit bez udání důvodu do 14 dnů od jejího uzavření; SalonGo pak vrátí cenu do 14 dnů a aktivační kód zneplatní. Spotřebitel se může obrátit na Českou obchodní inspekci (www.coi.cz) k mimosoudnímu řešení sporu.",
+            "Mimo případy podle tohoto článku a zákona se zaplacená cena nevrací.",
+          ],
+        },
+        {
+          heading: "11. Odpovědnost",
+          body: [
+            "SalonGo neodpovídá za ušlý zisk, za škodu způsobenou nesprávnými údaji, neplatným certifikátem, chybějícími zálohami, poruchou počítače nebo nedostupností systémů Finanční správy.",
+            "Celková odpovědnost SalonGo je omezena na cenu licence. Omezení se nepoužije na škodu způsobenou úmyslně nebo z hrubé nedbalosti, na újmu na přirozených právech člověka ani vůči spotřebiteli v rozsahu, v jakém to zákon nepřipouští.",
+          ],
+        },
+        {
+          heading: "12. Osobní údaje",
+          body: [
+            "Údaje kupujícího a údaje z aktivace zpracovává SalonGo jako správce podle Zásad ochrany osobních údajů na {site}/cs/privacy.",
+          ],
+        },
+        {
+          heading: "13. Závěrečná ustanovení",
+          body: [
+            "Smlouva se řídí právem České republiky. Překlady těchto podmínek slouží pro informaci; při rozporu má přednost česká verze.",
+            "Změna těchto podmínek nezhorší práva z licence, která byla poskytnuta dříve.",
           ],
         },
       ],

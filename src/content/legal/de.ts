@@ -27,6 +27,7 @@ export const de: LegalPack = {
           heading: "1. Allgemeines",
           body: [
             "Diese Bedingungen (die „Bedingungen“) regeln die Nutzung der Software SalonGo: Web-App {app}, Mobil- und Desktop-Apps und Website {site} (der „Dienst“).",
+            "Für das Kassenprogramm SalonGo Kasa (einmalige Lizenz für einen Computer) gelten die gesonderten Lizenzbedingungen SalonGo Kasa. Die Abo-Bestimmungen dieser Bedingungen (Testzeitraum, Tarife, automatische Verlängerung, Zugangsbeschränkung) gelten für Kasa nicht.",
             "Der Dienst wird von {operator} betrieben, siehe Kasten Betreiber oben (der „Betreiber“ oder „SalonGo“).",
             "Bestandteil des Vertrags sind auch der Auftragsverarbeitungsvertrag (AVV/DPA), die Datenschutzerklärung und die aktuelle Preisliste in der App. Für Website-Aufträge gelten gesonderte Bedingungen.",
             "Zentrale Kontaktstelle für Nutzer und Behörden nach Art. 11 und 12 der Verordnung (EU) 2022/2065 (DSA) ist {email}. Wir kommunizieren auf Tschechisch, Vietnamesisch und Englisch.",
@@ -137,6 +138,34 @@ export const de: LegalPack = {
           ],
         },
         {
+          heading: "12a. EET 2.0 – Umsatzmeldung",
+          body: [
+            "Der Dienst ermöglicht dem Salon die Umsatzmeldung nach dem Gesetz Nr. 180/2026 Slg. über die Umsatzerfassung. Die Pflicht zur Meldung trägt der Salon als Steuerpflichtiger; SalonGo ist ein technisches Werkzeug und verarbeitet die Daten für den Salon.",
+            "Der Salon gibt die Daten des Steuerpflichtigen und der Betriebsstätte ein und lädt sein Kassenzertifikat mit Passwort hoch oder schaltet die automatische Zertifikatserneuerung über die Schnittstelle der CA EET ein. Der Salon ist für die Richtigkeit dieser Daten, die Gültigkeit des Zertifikats und die Entscheidung verantwortlich, welche Zahlungen meldepflichtig sind (z. B. Gutscheinarten, Überweisungen). Jede IČO nutzt ein eigenes Zertifikat.",
+            "SalonGo speichert Zertifikat und Passwort verschlüsselt (AES-256-GCM, der Schlüssel liegt getrennt von der Datenbank), zeigt sie nie an, gibt sie nie an die App zurück und nutzt sie nur zum Signieren der Datennachrichten des Salons und zur Erneuerung des Zertifikats, wenn der Salon sie einschaltet. Nur Inhaber des Salons können das Zertifikat hochladen, ersetzen und entfernen; jeder solche Schritt wird im Audit-Protokoll festgehalten. Beim Entfernen oder Ersetzen wird das Schlüsselmaterial gelöscht.",
+            "SalonGo sendet die Umsatzdaten sofort nach der Zahlung. Antwortet die Steuerverwaltung nicht innerhalb der Antwortzeit (mindestens 2 Sekunden), geht der Verkauf weiter und SalonGo sendet die Daten erneut, sodass sie spätestens 48 Stunden nach dem Umsatz übermittelt sind (§ 20 des Gesetzes). Derselbe Umsatz wird nie doppelt gesendet. Sendestatus und Bestätigungscode (POK) sind in der App sichtbar; die App warnt vor nicht gesendeten Umsätzen und ablaufenden Zertifikaten.",
+            "Der Druck des Bestätigungscodes auf dem Beleg ist optional; das Gesetz verlangt weder den Code noch einen gedruckten Beleg. Erstattungen und Korrekturen werden als negativer Umsatz gemeldet (§ 8 des Gesetzes). Gesendete Datensätze können im Dienst weder geändert noch gelöscht werden.",
+            "Der Testmodus (Playground) dient nur der Prüfung der Einrichtung und hat keine steuerliche Wirkung.",
+            "SalonGo haftet nicht für Ausfälle der Systeme der Finanzverwaltung, für ein ungültiges oder widerrufenes Zertifikat oder für falsche Angaben des Salons. Wurde ein Umsatz aus Gründen auf Seiten von SalonGo nicht rechtzeitig gesendet, informiert SalonGo den Salon unverzüglich und hilft bei der Behebung.",
+          ],
+        },
+        {
+          heading: "12b. Gutscheine, Treueprogramme und Coupons",
+          body: [
+            "Geschenkgutscheine, Treuekarten, Coupons, Mitgliedschaften und Punkte gibt der Salon in eigenem Namen an seine Kunden aus. SalonGo erfasst sie nur.",
+            "Die Bedingungen der Gutscheine und Programme (Wert oder Leistung, Gültigkeit, Übertragbarkeit, Erstattung) legt der Salon fest und haftet dafür gegenüber seinen Kunden, einschließlich der steuerlichen Behandlung und der Umsatzmeldung bei Verkauf und Einlösung.",
+            "SalonGo führt Salden und Verlauf und ermöglicht deren Export. Der Salon sollte Gültigkeit und Bedingungen auf dem Gutschein oder beim Verkauf angeben.",
+          ],
+        },
+        {
+          heading: "12c. Datenexport und Anbieterwechsel",
+          body: [
+            "Der Salon kann seine Daten jederzeit kostenlos in gängigen maschinenlesbaren Formaten (CSV, XLSX) exportieren, insbesondere Kundenliste, Umsätze und Belege, EET-Datensätze, Gutscheine und Salden sowie Lohndaten. Die Daten eines einzelnen Kunden lassen sich zur Bearbeitung seiner DSGVO-Anfrage exportieren. Daten, für die die App keinen Export bietet, stellt SalonGo auf Anfrage bereit.",
+            "Nach der Verordnung (EU) 2023/2854 (Data Act) kann der Salon den Wechsel zu einem anderen Anbieter oder in die eigene Infrastruktur verlangen. Die Kündigungsfrist dafür beträgt höchstens 2 Monate. Danach übergibt SalonGo innerhalb eines Übergangszeitraums von höchstens 30 Tagen die exportierbaren Daten und Metadaten in einem strukturierten, gängigen und maschinenlesbaren Format und hält den Dienst in Betrieb. Die Daten bleiben mindestens 30 Tage abrufbar; danach löscht SalonGo sie nach Artikel 14.",
+            "Für Datenexport und Anbieterwechsel berechnet SalonGo keine Gebühren.",
+          ],
+        },
+        {
           heading: "13. Geistiges Eigentum",
           body: [
             "Software, Design, Texte, Logos, Vorlagen und andere Bestandteile des Dienstes sind urheber- bzw. schutzrechtlich geschützt und gehören SalonGo oder seinen Lizenzgebern.",
@@ -230,6 +259,11 @@ export const de: LegalPack = {
             "- Name, E-Mail, Telefon, Buchungen und Mitgliedschaften bei Salons – Konto- und Buchungsverwaltung – Vertragserfüllung – bis zur Löschung des Kontos; die Buchungen selbst speichert der Salon als Verantwortlicher.",
             "Apps und Sicherheit:",
             "- Gerätekennung für Push-Mitteilungen, App-Version, Fehlerberichte, Sicherheitsprotokolle – Betrieb, Sicherheit und Fehlerbehebung – berechtigtes Interesse und Vertragserfüllung – Protokolle höchstens 90 Tage, länger nur bei Vorfällen.",
+            "Kauf von SalonGo Kasa, Bestellung von Hosting oder einer Website:",
+            "- Name oder Firma, IČO, E-Mail, Rechnungsadresse und Zahlungsdaten (Kartendaten verarbeitet nur Stripe) – Abschluss und Erfüllung des Vertrags, Ausstellung des Aktivierungscodes und des Belegs – Vertragserfüllung und rechtliche Pflicht (Buchhaltung) – Belege 10 Jahre, sonst für die Vertragsdauer und 3 Jahre danach,",
+            "- eine eingegebene IČO schlagen wir im öffentlichen Register ARES nach, um Name und Adresse zu ergänzen.",
+            "Aktivierung von SalonGo Kasa:",
+            "- Aktivierungscode, Hash der Computerkennung, Computername, App-Version und Betriebssystem, Aktivierungszeit – Prüfung der Lizenz und Übertragung auf einen neuen Computer – Vertragserfüllung – für die Dauer der Lizenz. Daten, die der Käufer in Kasa führt (Belege, Kunden, Mitarbeiter), bleiben auf seinem Computer.",
             "Konto- und Zahlungsdaten sind für den Vertragsschluss erforderlich; ohne sie können wir den Dienst nicht erbringen. Alle anderen Angaben sind freiwillig.",
           ],
         },
@@ -240,8 +274,10 @@ export const de: LegalPack = {
             "Website {site}:",
             "- Vercel Inc. (USA) – Hosting der Website, Server in der EU (Region Frankfurt),",
             "- GitHub Inc. (USA) – Download der Desktop-App (der Download-Button leitet zu GitHub weiter).",
-            "Die Website selbst versendet keine E-Mails, nimmt keine Zahlungen entgegen und hat keine eigene Datenbank.",
-            "SalonGo-App ({app}, Mobil- und Desktop-App): Es gilt die Datenschutzerklärung der App unter {app}/legal/privacy mit der aktuellen Liste der Auftragsverarbeiter (z. B. Vercel Inc. – Hosting, Stripe Payments Europe Ltd. – Kartenzahlungen, die nur in der App erfolgen, Resend – E-Mail-Versand).",
+            "- Stripe Payments Europe, Ltd. (Irland) – Kartenzahlungen für SalonGo Kasa und Hosting direkt auf der Website (Stripe-Zahlungsformular); Kartendaten erhält nur Stripe,",
+            "- Finanzministerium der Tschechischen Republik (ARES) – Abfrage der in einer Bestellung eingegebenen IČO (es wird nur die IČO übermittelt).",
+            "Die Website hat keine eigene Datenbank. Bestelldaten zu Kasa und Hosting werden bei Stripe und im Lizenzsystem der SalonGo-App (Server in der EU) gespeichert.",
+            "SalonGo-App ({app}, Mobil- und Desktop-App): Es gilt die Datenschutzerklärung der App unter {app}/legal/privacy mit der aktuellen Liste der Auftragsverarbeiter (z. B. Vercel Inc. – Hosting, Stripe Payments Europe Ltd. – Kartenzahlungen für SalonGo-Tarife, Resend – E-Mail-Versand).",
             "Außerdem Buchhalter, Steuerberater, Rechtsanwälte und Behörden, soweit gesetzlich vorgeschrieben.",
             "Wenn Sie uns über WhatsApp, Facebook oder Instagram kontaktieren, ist Meta nach eigenen Bedingungen eigenständiger Verantwortlicher.",
           ],
@@ -290,7 +326,8 @@ export const de: LegalPack = {
           heading: "2. Was wir auf {site} verwenden",
           body: [
             "- NEXT_LOCALE – merkt sich die gewählte Sprache – notwendig – bis zum Schließen des Browsers oder höchstens 1 Jahr.",
-            "Die Website verwendet keine Analyse-, Werbe- oder Tracking-Cookies und lädt keine Inhalte Dritter, die Cookies setzen. Daher fragen wir nicht nach Einwilligung: Notwendige Cookies dürfen nach § 89 Abs. 3 Gesetz Nr. 127/2005 Slg. ohne Einwilligung verwendet werden.",
+            "- Stripe-Cookies (z. B. __stripe_mid, __stripe_sid) – nur auf den Zahlungsseiten für Kasa und Hosting, auf denen das Stripe-Zahlungsformular lädt; Zahlungssicherheit und Betrugsprävention – erforderlich für eine von Ihnen angeforderte Zahlung – höchstens 1 Jahr.",
+            "Die Website verwendet keine Analyse-, Werbe- oder Tracking-Cookies, und andere Seiten laden keine Inhalte Dritter, die Cookies setzen. Nach § 89 Abs. 3 des Gesetzes Nr. 127/2005 Slg. dürfen notwendige Cookies ohne Einwilligung verwendet werden, daher zeigen wir kein Einwilligungsbanner.",
             "Links zu Facebook, Instagram und WhatsApp sind einfache Links. Deren Cookies werden erst beim Öffnen und nach deren Regeln gesetzt.",
           ],
         },
@@ -335,6 +372,7 @@ export const de: LegalPack = {
             "Betroffene: Kunden, Mitarbeiter und freie Mitarbeiter des Salons.",
             "Daten: Name, Telefon, E-Mail, Geburtsdatum, Buchungs- und Leistungshistorie, Zahlungen und Belege, Notizen, Fotos, Treuedaten; bei Mitarbeitern zudem Rolle, Umsatz, Provision, Lohn und Trinkgeld.",
             "Besondere Kategorien (z. B. Gesundheitsdaten wie Allergien) nur, wenn der Salon sie eingibt. Der Salon ist für eine Rechtsgrundlage nach Art. 9 DSGVO verantwortlich.",
+            "Für die Umsatzmeldung (EET 2.0): das Kassenzertifikat des Steuerpflichtigen und sein Passwort, DIČ, Kennung der Betriebsstätte, gemeldete Umsatzdaten und Bestätigungscodes. Das Zertifikat wird verschlüsselt gespeichert und nur für die Umsatzmeldung des Salons verwendet.",
           ],
         },
         {
@@ -362,6 +400,11 @@ export const de: LegalPack = {
             "- Google Ireland Ltd. / Firebase Cloud Messaging – Push-Mitteilungen,",
             "- Functional Software Inc. (Sentry) – Fehlerberichte,",
             "- Stripe Payments Europe Ltd. – Zahlungen (falls der Salon Zahlungen über den Dienst nutzt).",
+            "- Upstash, Inc. – Redis für Ratenbegrenzung und kurzfristigen Cache (EU, Frankfurt),",
+            "- Apple Inc. – Apple Push Notification service, Push-Benachrichtigungen an iPhone und iPad,",
+            "- Cloudflare, Inc. – Bot-Schutz für das öffentliche Buchungsformular (Turnstile),",
+            "- Google LLC (Google Wallet) und Apple Inc. (Apple Wallet) – nur wenn ein Kunde eine Treuekarte selbst zur Wallet auf seinem Handy hinzufügt,",
+            "- GitHub, Inc. – Speicherung verschlüsselter Datenbanksicherungen (vor dem Hochladen verschlüsselt; GitHub hat keinen Schlüssel).",
             "Die aktuelle Liste der Auftragsverarbeiter der App steht auch in der Datenschutzerklärung der App: {app}/legal/privacy.",
             "Über die Hinzunahme oder den Austausch eines Unterauftragsverarbeiters informiert der Auftragsverarbeiter mindestens 14 Tage vorher per E-Mail oder in der App. Der Salon kann aus berechtigten Gründen widersprechen; kommt keine Einigung zustande, kann der Salon kündigen und erhält den anteiligen Betrag des bezahlten Zeitraums.",
             "Der Auftragsverarbeiter verpflichtet Unterauftragsverarbeiter zu gleichwertigem Datenschutz und haftet für deren Einhaltung.",
@@ -386,12 +429,14 @@ export const de: LegalPack = {
           body: [
             "Der Auftragsverarbeiter unterstützt den Salon angemessen bei Datenschutz-Folgenabschätzungen (DSFA) und vorherigen Konsultationen der Aufsichtsbehörde.",
             "Der Auftragsverarbeiter stellt die zum Nachweis der Einhaltung erforderlichen Informationen bereit. Kontrollen (Audits) sind mit 30 Tagen schriftlicher Vorankündigung, höchstens einmal jährlich, zu Geschäftszeiten, ohne Betriebsstörung und ohne Zugriff auf Daten anderer Salons möglich; die Kosten trägt der Salon, sofern keine wesentliche Verletzung festgestellt wird.",
+            "Die Beschränkungen zur Vorankündigung und Häufigkeit gelten nicht, wenn eine Aufsichtsbehörde oder eine andere Behörde die Prüfung anordnet oder wenn eine Verletzung des Schutzes personenbezogener Daten des Salons vorliegt; die Prüfung kann dann im erforderlichen Umfang unverzüglich erfolgen.",
           ],
         },
         {
           heading: "10. Vertragsende: Rückgabe und Löschung",
           body: [
             "Nach Vertragsende kann der Salon seine Daten innerhalb von 30 Tagen exportieren oder in einem gängigen maschinenlesbaren Format anfordern. Danach löscht der Auftragsverarbeiter die Daten; Sicherungen werden spätestens innerhalb weiterer 90 Tage bereinigt, sofern keine gesetzliche Aufbewahrungspflicht besteht.",
+            "Der Salon wählt, ob seine Daten zurückgegeben (Export) oder gelöscht werden. Verlangt ein Gesetz die Aufbewahrung (z. B. EET-Umsatzdatensätze oder Buchungsbelege), bewahrt der Auftragsverarbeiter sie nur für die gesetzliche Frist und nur zu diesem Zweck auf. Für den Anbieterwechsel gilt Artikel 12c der Nutzungsbedingungen.",
           ],
         },
         {
@@ -405,9 +450,9 @@ export const de: LegalPack = {
     },
 
     websiteTerms: {
-      title: "Bedingungen für die Website-Erstellung",
+      title: "Bedingungen für Website-Erstellung und Hosting",
       description:
-        "Bedingungen des Website-Angebots (ab {price}, bis zu {pages} Seiten): Umfang, Zahlung, Fristen, Korrekturen, Abnahme, Rechte und Hosting.",
+        "Bedingungen für die Website-Erstellung (ab {price}, bis zu {pages} Seiten) und das Hosting: Umfang, Zahlung, Fristen, Änderungen, Abnahme, Rechte an der Website, Domain, Verlängerung und Ende des Hostings.",
       sections: [
         {
           heading: "1. Geltungsbereich",
@@ -439,7 +484,7 @@ export const de: LegalPack = {
           body: [
             "Der Preis beträgt einmalig ab {price} für die Erstellung der Website. Der Endpreis wird vor Beginn der Arbeit genannt und vereinbart.",
             "Der Preis ist nach Bestätigung der Bestellung im Voraus zu zahlen, wie in der Bestätigung angegeben. Die Arbeit beginnt nach Zahlungseingang und Erhalt aller Unterlagen.",
-            "Domain und Hosting bietet SalonGo gesondert zum Preis eines individuellen Angebots an.",
+            "Hosting, Domain und Websitepflege bietet SalonGo in den Tarifen nach Artikel 11 und 12 an.",
           ],
         },
         {
@@ -486,13 +531,135 @@ export const de: LegalPack = {
           heading: "10. Rechtliche Angaben auf der Salon-Website",
           body: [
             "Als Betreiber der Website ist der Salon für deren rechtliche Angaben verantwortlich, insbesondere Unternehmensdaten (Name, IČO, Sitz), Datenschutz- und Cookie-Hinweise. SalonGo fügt die vom Auftraggeber gelieferten Texte und Angaben ein.",
-            "Beendet der Salon die Nutzung von SalonGo, funktioniert der Online-Buchungsbutton nicht mehr. Die Website verbleibt beim Auftraggeber; hostet SalonGo sie, gilt für das Hosting eine gesonderte Vereinbarung.",
+            "Beendet der Salon die Nutzung von SalonGo, funktioniert der Online-Buchungsbutton nicht mehr. Die Website bleibt dem Auftraggeber nach Artikel 8; für das Hosting gelten die Artikel 11 und 12.",
           ],
         },
         {
-          heading: "11. Schlussbestimmungen",
+          heading: "11. Hosting und Websitepflege",
+          body: [
+            "Das unter {site}/website bestellte Hosting ist ein Abonnement im Tarif Hosting oder Hosting + Inhaltsänderungen, monatlich oder jährlich, zum beim Tarif angegebenen Preis zum Zeitpunkt der Bestellung.",
+            "Der Tarif Hosting umfasst eine .cz-Domain für den Salon, den Betrieb der Website und ein HTTPS-Zertifikat. Der Tarif Hosting + Inhaltsänderungen umfasst zusätzlich Änderungen an Texten, Fotos, Preisen und Leistungen auf Anfrage, in der Regel am selben Arbeitstag. Änderungen umfassen keine neuen Seiten, kein neues Design und keine neuen Funktionen.",
+            "Bezahlt wird im Voraus per Karte über Stripe. Der Tarif verlängert sich automatisch um denselben Zeitraum und die Karte wird belastet, bis der Auftraggeber die Verlängerung kündigt. Eine Kündigung ist jederzeit in der Zahlungsverwaltung oder per E-Mail an {email} möglich; die Website läuft bis zum Ende des bezahlten Zeitraums. Der bezahlte Zeitraum wird nicht erstattet, es sei denn, das Hosting war aus Gründen auf Seiten von SalonGo länger als 7 aufeinanderfolgende Tage nicht verfügbar.",
+            "Schlägt eine Zahlung fehl, versucht Stripe es erneut und benachrichtigt den Auftraggeber. Nach 14 Tagen ohne Zahlung kann SalonGo die Website sperren; nach Zahlung ist sie wieder online.",
+            "Eine Preisänderung kündigt SalonGo mindestens 30 Tage vorher per E-Mail an; der neue Preis gilt ab dem nächsten Zeitraum und der Auftraggeber kann die Verlängerung vorher kündigen.",
+            "Für den Inhalt der Website ist der Auftraggeber verantwortlich; für Meldungen rechtswidriger Inhalte gilt Artikel 11 der SalonGo-Nutzungsbedingungen. Personenbezogene Daten der Website-Besucher (z. B. Serverprotokolle) verarbeitet SalonGo für den Auftraggeber als Auftragsverarbeiter; der Auftragsverarbeitungsvertrag (AVV) gilt entsprechend.",
+          ],
+        },
+        {
+          heading: "12. Domain und Ende des Hostings",
+          body: [
+            "Die Domain wird auf den Auftraggeber als Inhaber registriert, sofern die Parteien nichts anderes schriftlich vereinbaren. Während des Hostings verwaltet und verlängert SalonGo sie. Nach Ende des Hostings stellt SalonGo auf Anfrage kostenlos die für den Transfer der Domain zu einem anderen Registrar nötigen Angaben bereit.",
+            "Nach Ablauf des bezahlten Zeitraums kann SalonGo die Website abschalten. Auf Anfrage innerhalb von 30 Tagen danach gibt SalonGo die vom Auftraggeber gelieferten Texte und Fotos zurück; die Übergabe des Quellcodes richtet sich nach Artikel 8.",
+          ],
+        },
+        {
+          heading: "13. Schlussbestimmungen",
           body: [
             "Es gilt tschechisches Recht, insbesondere §§ 2586 ff. des Bürgerlichen Gesetzbuchs. Im Übrigen gelten die AGB von SalonGo.",
+          ],
+        },
+      ],
+    },
+
+    kasaTerms: {
+      title: "Lizenzbedingungen SalonGo Kasa",
+      description:
+        "Bedingungen der einmaligen Lizenz für das Kassenprogramm SalonGo Kasa: Lizenzumfang, Computer und Anzahl der IČO, Aktivierung, Umzug auf einen neuen Computer, Updates, EET 2.0, Support, Mängel, Daten und Sicherungen.",
+      sections: [
+        {
+          heading: "1. Einleitung",
+          body: [
+            "Diese Lizenzbedingungen regeln die Lizenz für das Kassenprogramm SalonGo Kasa für Windows- und macOS-Computer („Kasa“) zwischen dem oben genannten Betreiber („SalonGo“) und dem Käufer („Lizenznehmer“). Der Lizenzvertrag richtet sich nach §§ 2358 ff. des tschechischen Bürgerlichen Gesetzbuchs.",
+            "Kasa ist ein eigenständiges, einmal bezahltes Produkt. Die Abo-Bestimmungen der SalonGo-Nutzungsbedingungen (Testzeitraum, Tarife, automatische Verlängerung, Zugangsbeschränkung bei Nichtzahlung) gelten für Kasa nicht. Für Kontakt und Meldung von Inhalten gelten die Nutzungsbedingungen entsprechend.",
+          ],
+        },
+        {
+          heading: "2. Vertrag und Preis",
+          body: [
+            "Der Vertrag kommt mit der Zahlung per Karte auf {site} oder mit dem Eingang einer Überweisung zustande. SalonGo sendet dem Lizenznehmer danach den Aktivierungscode.",
+            "Der Preis wird einmal gezahlt und richtet sich danach, wie viele IČO in Kasa auf einem Computer genutzt werden können (Paket bis 5, 10 oder 15 IČO), gemäß der Preisliste unter {site}/kasa zum Zeitpunkt der Bestellung. Größere Pakete werden individuell vereinbart.",
+            "Für die Nutzung von Kasa fällt keine monatliche oder jährliche Gebühr an, und der Lizenznehmer muss keine kostenpflichtige Wartung oder Unterstützung kaufen.",
+          ],
+        },
+        {
+          heading: "3. Umfang der Lizenz",
+          body: [
+            "SalonGo gewährt dem Lizenznehmer eine nicht ausschließliche, zeitlich unbegrenzte Lizenz zur Nutzung von Kasa für sein Unternehmen.",
+            "Ein Aktivierungscode gilt für einen Computer. Auf diesem Computer können so viele IČO verwaltet werden, wie das gekaufte Paket enthält; jede IČO hat eigene Belege, eigene Umsatzmeldung und eine eigene PIN. Für einen weiteren Computer ist ein weiterer Code nötig.",
+            "Der Lizenznehmer darf Kasa nur zur Sicherung kopieren, nicht verändern oder dekompilieren (außer soweit gesetzlich erlaubt), nicht vermieten und nicht Dritten überlassen. Die Übertragung der Lizenz auf ein anderes Unternehmen (z. B. beim Verkauf des Salons) kann mit SalonGo vereinbart werden.",
+          ],
+        },
+        {
+          heading: "4. Aktivierung und Offline-Nutzung",
+          body: [
+            "Kasa wird einmal online mit dem Aktivierungscode aktiviert. Dabei werden der Code, ein Hash der Computerkennung, der Computername, die App-Version und das Betriebssystem übermittelt; andere Daten des Computers werden nicht gesendet.",
+            "Nach der Aktivierung kann Kasa ohne Internetverbindung genutzt werden. Internet ist für die EET-Meldung, Updates und die Übertragung der Lizenz nötig.",
+            "Ist der Aktivierungsdienst von SalonGo nicht verfügbar, funktioniert ein aktiviertes Kasa weiter und die Daten bleiben auf dem Computer des Lizenznehmers. Sollte SalonGo den Betrieb einstellen, veröffentlicht SalonGo vorher, wie Kasa ohne den Aktivierungsdienst auf einem neuen Computer aktiviert werden kann.",
+          ],
+        },
+        {
+          heading: "5. Umzug auf einen neuen Computer",
+          body: [
+            "Beim Austausch des Computers gibt SalonGo den Code auf Anfrage kostenlos vom alten Computer frei, und der Lizenznehmer aktiviert ihn auf dem neuen. Die Daten werden durch Wiederherstellen einer Sicherung übertragen (Artikel 9).",
+            "SalonGo kann den Umzug bei offensichtlichem Missbrauch ablehnen, etwa bei abwechselnder Nutzung eines Codes auf mehreren Computern.",
+          ],
+        },
+        {
+          heading: "6. Updates",
+          body: [
+            "Fehlerbehebungen und Sicherheitsupdates stellt SalonGo kostenlos bereit.",
+            "Änderungen, die nötig sind, damit Kasa dem Gesetz Nr. 180/2026 Slg. über die Umsatzerfassung und der technischen Spezifikation der Finanzverwaltung entspricht, stellt SalonGo kostenlos bereit, solange SalonGo Kasa verkauft, mindestens aber 2 Jahre ab dem Kauf der Lizenz.",
+            "Neue Funktionen können Teil kostenloser Updates sein oder gesondert angeboten werden. Der Lizenznehmer muss sie nicht kaufen und behält die Funktionen, die er hat.",
+          ],
+        },
+        {
+          heading: "7. EET 2.0 in Kasa",
+          body: [
+            "Die Pflicht zur Umsatzmeldung trägt der Lizenznehmer als Steuerpflichtiger. Kasa sendet die Daten der Kontaktzahlungen mit seinem Kassenzertifikat; jede IČO nutzt ein eigenes Zertifikat.",
+            "Offline wird weiter verkauft und Kasa sendet nicht gemeldete Umsätze, sobald die Verbindung wieder besteht; der Lizenznehmer sorgt dafür, dass der Computer innerhalb von 48 Stunden nach dem Umsatz online ist (§ 20 des Gesetzes Nr. 180/2026 Slg.). Der Druck des Bestätigungscodes (POK) auf dem Beleg ist optional.",
+            "Der Lizenznehmer ist für die Daten des Steuerpflichtigen, die Gültigkeit des Zertifikats und die Entscheidung verantwortlich, welche Zahlungen gemeldet werden.",
+          ],
+        },
+        {
+          heading: "8. Support",
+          body: [
+            "SalonGo bietet kostenlosen Support per E-Mail, Telefon und WhatsApp auf Tschechisch und Vietnamesisch, insbesondere bei Installation, Aktivierung, Umzug auf einen neuen Computer und EET-Einrichtung.",
+            "Der Support umfasst nicht die Verwaltung von Computer, Druckern und Netzwerk des Lizenznehmers und keine Buchhaltungs- oder Steuerberatung.",
+          ],
+        },
+        {
+          heading: "9. Daten, Sicherungen und Wiederherstellung",
+          body: [
+            "Die Daten von Kasa (Belege, Umsätze, Preisliste, Mitarbeiter, Kunden) liegen auf dem Computer des Lizenznehmers. SalonGo hat keinen Zugriff darauf und kann sie nicht wiederherstellen. Verantwortlicher für personenbezogene Daten in Kasa ist der Lizenznehmer.",
+            "Kasa bietet eine automatische tägliche Sicherung auf einen USB-Datenträger oder in einen synchronisierten Ordner (z. B. Google Drive). Der Lizenznehmer ist für das Einschalten und Prüfen der Sicherungen und für die gesetzliche Aufbewahrung der Belege verantwortlich.",
+          ],
+        },
+        {
+          heading: "10. Mängel, Reklamation und Rücktritt",
+          body: [
+            "Melden Sie einen Mangel (Kasa funktioniert nicht wie beschrieben) an {email}. SalonGo behebt ihn durch eine Korrektur oder ein Update in angemessener Frist. Lässt er sich nicht beheben, hat der Lizenznehmer Anspruch auf einen angemessenen Preisnachlass oder kann vom Vertrag zurücktreten und erhält den Preis zurück.",
+            "Ist der Lizenznehmer Verbraucher, hat er die Rechte bei mangelhaften digitalen Inhalten nach §§ 2389a ff. des Bürgerlichen Gesetzbuchs und kann innerhalb von 14 Tagen nach Vertragsschluss ohne Angabe von Gründen zurücktreten; SalonGo erstattet dann den Preis innerhalb von 14 Tagen und deaktiviert den Aktivierungscode. Verbraucher können sich zur außergerichtlichen Streitbeilegung an die Tschechische Handelsinspektion (www.coi.cz) wenden.",
+            "Außerhalb der Fälle dieses Artikels und des Gesetzes wird der gezahlte Preis nicht erstattet.",
+          ],
+        },
+        {
+          heading: "11. Haftung",
+          body: [
+            "SalonGo haftet nicht für entgangenen Gewinn oder für Schäden durch falsche Angaben, ein ungültiges Zertifikat, fehlende Sicherungen, einen Computerdefekt oder Ausfälle der Systeme der Finanzverwaltung.",
+            "Die Gesamthaftung von SalonGo ist auf den Lizenzpreis begrenzt. Diese Begrenzung gilt nicht für vorsätzlich oder grob fahrlässig verursachte Schäden, für Verletzungen natürlicher Persönlichkeitsrechte und gegenüber Verbrauchern, soweit das Gesetz sie nicht zulässt.",
+          ],
+        },
+        {
+          heading: "12. Personenbezogene Daten",
+          body: [
+            "SalonGo verarbeitet Käufer- und Aktivierungsdaten als Verantwortlicher gemäß der Datenschutzerklärung unter {site}/de/privacy.",
+          ],
+        },
+        {
+          heading: "13. Schlussbestimmungen",
+          body: [
+            "Der Vertrag unterliegt tschechischem Recht. Übersetzungen dienen der Information; bei Abweichungen gilt die tschechische Fassung.",
+            "Eine Änderung dieser Bedingungen schmälert nicht die Rechte aus einer früher erteilten Lizenz.",
           ],
         },
       ],

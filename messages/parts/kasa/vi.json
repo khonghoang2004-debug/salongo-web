@@ -95,7 +95,7 @@
     "company": "Tên công ty / người kinh doanh",
     "address": "Địa chỉ",
     "email": "E-mail (để SalonGo liên hệ với bạn)",
-    "consent": "Tôi đồng ý với <terms>Điều khoản</terms> và <privacy>Chính sách bảo mật</privacy>.",
+    "consent": "Tôi đồng ý với <terms>Điều kiện giấy phép SalonGo Kasa</terms>. Cách chúng tôi xử lý dữ liệu được nêu trong <privacy>Chính sách quyền riêng tư</privacy>.",
     "pay": "Cách trả",
     "card": "Thẻ",
     "bank": "Chuyển khoản",

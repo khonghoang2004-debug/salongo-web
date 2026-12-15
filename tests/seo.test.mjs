@@ -9,7 +9,7 @@ const BASE = process.env.BASE_URL ?? "http://localhost:3000";
 const SITE = "https://www.salongo.eu";
 const LOCALES = ["vi", "en", "cs", "de"];
 // Giống SITEMAP_PATHS (src/app/sitemap.ts); test sitemap bên dưới so sánh chính xác hai danh sách
-const PATHS = ["", "/tinh-nang", "/phan-mem-quan-ly-salon", "/giai-phap", "/bang-gia", "/kasa", "/kasa/download", "/tai-app", "/eet-2-0", "/ve-salongo", "/faq", "/lien-he", "/website", "/privacy", "/terms", "/cookies", "/dpa", "/website-terms"];
+const PATHS = ["", "/tinh-nang", "/phan-mem-quan-ly-salon", "/giai-phap", "/bang-gia", "/kasa", "/kasa/download", "/tai-app", "/eet-2-0", "/ve-salongo", "/faq", "/lien-he", "/website", "/privacy", "/terms", "/cookies", "/dpa", "/website-terms", "/kasa-terms"];
 // Đường dẫn theo ngôn ngữ, giống pathnames trong src/i18n/routing.ts (cs/en/de dùng từ của chính ngôn ngữ đó)
 const SLUGS = {
   "/tinh-nang": { cs: "/funkce", en: "/features", de: "/funktionen" },
@@ -187,7 +187,7 @@ const VI_ONLY = /[ăắằẳẵặđơớờởỡợưứừửữựạảấ
 const headings = (html) =>
   [...html.matchAll(/<h([12])[^>]*>([\s\S]*?)<\/h\1>/g)].map((m) => m[2].replace(/<[^>]+>/g, "").replace(/&[a-z#0-9]+;/g, " ").trim());
 test("cs/en/de: tiêu đề H1/H2 đã dịch (không còn tiếng Việt)", async () => {
-  for (const p of PATHS.filter((x) => !["/privacy", "/terms", "/cookies", "/dpa", "/website-terms"].includes(x))) {
+  for (const p of PATHS.filter((x) => !["/privacy", "/terms", "/cookies", "/dpa", "/website-terms", "/kasa-terms"].includes(x))) {
     const vi = headings(await (await get(`/vi${p}`, PRIMARY)).text());
     for (const l of ["cs", "en", "de"]) {
       const hs = headings(await (await get(`/${l}${p}`, PRIMARY)).text());

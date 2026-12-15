@@ -1404,8 +1404,7 @@
       "kasaUnit": "Kč jednorázově",
       "kasaTier": "Až {count} IČO, 1 počítač",
       "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
-      "icos": "Až {n} IČO v salonu",
-      "staffSolo": "1 člověk (vy)"
+      "icos": "Až {n} IČO v salonu"
     },
     "website": {
       "title": "Potřebujete web pro salon?",
@@ -1819,8 +1818,7 @@
       "extraIco": "Potřebujete víc IČO? Každé další IČO jen <b>{price} Kč/měsíc</b>.",
       "tagPREMIUM": "Rozšíření",
       "tagPLATINUM": "Řetězce salonů",
-      "fitDESK": "Salon pro jednoho, jedno IČO",
-      "staffSolo": "1 člověk (vy)",
+      "fitDESK": "Malý salon s jedním IČO",
       "perYear": "Kč/rok",
       "yearOnly": "Platí se jen ročně"
     },

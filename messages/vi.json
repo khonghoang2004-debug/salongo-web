@@ -1404,8 +1404,7 @@
       "kasaUnit": "Kč một lần",
       "kasaTier": "Tối đa {count} IČO, 1 máy tính",
       "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
-      "icos": "Tiệm tối đa {n} IČO",
-      "staffSolo": "1 người (chính bạn)"
+      "icos": "Tiệm tối đa {n} IČO"
     },
     "website": {
       "title": "Cần website cho tiệm?",
@@ -1819,8 +1818,7 @@
       "extraIco": "Cần thêm IČO? Mỗi IČO thêm chỉ <b>{price} Kč/tháng</b>.",
       "tagPREMIUM": "Mở rộng",
       "tagPLATINUM": "Chuỗi salon",
-      "fitDESK": "Tiệm 1 người, 1 IČO",
-      "staffSolo": "1 người (chính bạn)",
+      "fitDESK": "Tiệm nhỏ 1 IČO, tới 3 thợ",
       "perYear": "Kč/năm",
       "yearOnly": "Chỉ trả theo năm"
     },

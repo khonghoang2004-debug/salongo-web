@@ -3,7 +3,7 @@
  * Nguồn: GET https://app.salongo.eu/api/public/plans?currency=CZK. Lỗi / chưa có endpoint → FALLBACK_PLANS.
  */
 
-/** DESK = gói Studio (chủ chốt 15/12/2026): tiệm 1 người, 1 IČO, đủ tính năng, chỉ bán theo năm 999 Kč. */
+/** DESK = gói Studio (chủ chốt 15/12/2026): tiệm nhỏ 1 IČO, tối đa 3 thợ, đủ tính năng, chỉ bán theo năm 999 Kč. */
 export type PlanCode = "DESK" | "BASIC" | "PRO" | "PREMIUM" | "PLATINUM";
 
 export type SitePlan = {
@@ -103,11 +103,11 @@ const fb = (code: PlanCode, monthly: number, staff: number | null, branches: num
   yearlyOnly: false,
 });
 
-/** Studio (DESK) từ giá của app: 1 người, 1 chi nhánh, 1 IČO, không email marketing. */
+/** Studio (DESK) từ giá của app: 3 thợ, 1 chi nhánh, 1 IČO, không email marketing. */
 const studioPlan = (price: Omit<DeskPlan, "live" | "yearlyOnly">, yearlyOnly: boolean): SitePlan => ({
   code: "DESK",
   ...price,
-  staff: 1,
+  staff: 3,
   branches: 1,
   marketing: 0,
   icos: 1,

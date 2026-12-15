@@ -55,7 +55,7 @@ test("giá dự phòng = bảng giá hiện tại trên web", () => {
   assert.equal(FALLBACK_PLANS.source, "fallback");
   assert.equal(FALLBACK_PLANS.trialDays, 14);
   assert.deepEqual(FALLBACK_PLANS.plans.map((p) => [p.code, p.monthly, p.yearly, p.staff, p.branches, p.highlighted]), [
-    ["DESK", 83.25, 999, 1, 1, false],
+    ["DESK", 83.25, 999, 3, 1, false],
     ["BASIC", 199, 2149, 3, 1, false],
     ["PRO", 599, 6469, 8, 2, true],
     ["PREMIUM", 999, 10789, 15, 3, false],
@@ -133,7 +133,7 @@ test("gói Studio (DESK, 15/12/2026): là gói đầu tiên trong bảng, chỉ 
   const studio = { code: "DESK", name: "Studio", isPopular: false, monthlyPriceCents: 8325, yearlyPriceCents: 99900, yearlyDiscountPct: null, maxStaff: 1, maxLocations: 1, yearlyOnly: true, kind: "desk" };
   const r = mapPlansResponse({ ...ok, plans: [...ok.plans, studio] });
   assert.deepEqual(r.plans.map((p) => p.code), ["DESK", "BASIC", "PRO", "PREMIUM"]);
-  assert.deepEqual(r.plans[0], { code: "DESK", monthly: 83.25, listMonthly: null, monthlyDiscountPct: null, yearly: 999, yearlyDiscountPct: null, staff: 1, branches: 1, marketing: 0, icos: 1, highlighted: false, yearlyOnly: true });
+  assert.deepEqual(r.plans[0], { code: "DESK", monthly: 83.25, listMonthly: null, monthlyDiscountPct: null, yearly: 999, yearlyDiscountPct: null, staff: 3, branches: 1, marketing: 0, icos: 1, highlighted: false, yearlyOnly: true });
   assert.equal(r.desk.live, true);
   assert.equal(planTokens(r, "vi").priceDesk, "999");
   // "giá từ … / tháng" chỉ tính gói có giá tháng

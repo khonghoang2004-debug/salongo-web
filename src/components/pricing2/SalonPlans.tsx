@@ -21,7 +21,7 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
       name,
       fit: t(`fit${p.code}`),
       icos: t("icos", { n: p.icos }),
-      staff: p.code === "DESK" ? t("staffSolo") : p.staff === null ? t("staffAll") : t("staff", { n: p.staff }),
+      staff: p.staff === null ? t("staffAll") : t("staff", { n: p.staff }),
       branches: p.branches === null ? t("branchesAll") : t("branches", { n: p.branches }),
       // Gói 2026-12: số email marketing / tháng của cả gói (mọi chi nhánh dùng chung), luôn là con số.
       marketing: p.marketing > 0 ? t("marketingPerMonth", { n: money(locale, p.marketing) }) : t("marketingNone"),

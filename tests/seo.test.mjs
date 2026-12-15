@@ -47,11 +47,17 @@ const attr = (html, re) => (html.match(re) || [])[1];
 
 test("sitemap: mọi trang × 4 ngôn ngữ, URL tuyệt đối www, hreflang đủ, không lastmod giả", async () => {
   const xml = await (await get("/sitemap.xml", PRIMARY)).text();
-  const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  const all = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  // Bài blog chỉ có ở một số ngôn ngữ (src/lib/blog.ts), hreflang riêng: kiểm tra riêng bên dưới
+  const isBlog = (u) => /^https:\/\/www\.salongo\.eu\/[a-z]{2}\/blog(\/|$)/.test(u);
+  const locs = all.filter((u) => !isBlog(u));
   const expected = LOCALES.flatMap((l) => PATHS.map((p) => SITE + loc(l, p)));
   assert.deepEqual([...locs].sort(), [...expected].sort());
-  assert.equal(xml.includes("<lastmod>"), false);
+  assert.ok(all.some(isBlog), "sitemap có trang blog");
   for (const block of xml.split("<url>").slice(1)) {
+    // Bài blog có ngày đăng thật nên được có lastmod; các trang khác không ghi lastmod giả
+    if (isBlog(attr(block, /<loc>([^<]+)<\/loc>/))) continue;
+    assert.equal(block.includes("<lastmod>"), false);
     const langs = [...block.matchAll(/hreflang="([^"]+)"/g)].map((m) => m[1]);
     assert.deepEqual(langs.sort(), [...LOCALES, "sk", "x-default"].sort());
   }

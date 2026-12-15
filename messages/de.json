@@ -1404,7 +1404,8 @@
       "kasaUnit": "Kč einmalig",
       "kasaTier": "Bis {count} IČO, 1 Computer",
       "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
-      "icos": "Bis zu {n} IČO pro Salon"
+      "icos": "Bis zu {n} IČO pro Salon",
+      "staffSolo": "1 Person (Sie)"
     },
     "website": {
       "title": "Brauchen Sie eine Website für Ihren Salon?",
@@ -1817,7 +1818,11 @@
       "icos": "Bis zu {n} IČO pro Salon",
       "extraIco": "Mehr IČO nötig? Jede weitere IČO nur <b>{price} CZK/Monat</b>.",
       "tagPREMIUM": "Expansion",
-      "tagPLATINUM": "Salonketten"
+      "tagPLATINUM": "Salonketten",
+      "fitDESK": "Ein-Personen-Salon, eine IČO",
+      "staffSolo": "1 Person (Sie)",
+      "perYear": "CZK/Jahr",
+      "yearOnly": "Nur jährliche Zahlung"
     },
     "renew": {
       "title": "Wie verlängere ich meinen Tarif?",

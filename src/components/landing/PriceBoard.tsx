@@ -5,7 +5,7 @@ import { renewLink } from "@/lib/app-links";
 import { getPlans, maxYearlyDiscount } from "@/lib/plans";
 import { KASA_PRICE_CZK, KASA_TIERS } from "@/lib/kasa";
 
-const NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
+const NAMES = { DESK: "Studio", BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
 
 /**
  * Bảng giá kiểu bảng giá dịch vụ treo ở tiệm: tên gói, giới hạn, đường chấm, giá. Giá lấy từ app (GET /api/public/plans),
@@ -13,6 +13,7 @@ const NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Plati
  */
 /** Chấm màu từng gói, cùng màu thẻ gói trong app và trên trang Bảng giá. */
 const SWATCH: Record<string, string> = {
+  DESK: "bg-[linear-gradient(135deg,#0f3d3a,#2f8f83)]",
   BASIC: "bg-[linear-gradient(135deg,#1f2937,#9ca3af)]",
   PRO: "bg-[linear-gradient(135deg,#3d0414,#b0284f)]",
   PREMIUM: "metal-gold-fill ring-1 ring-black/40",
@@ -37,16 +38,17 @@ export async function PriceBoard() {
       // Mỗi giới hạn một dòng riêng cho dễ đọc (owner 2026-12-01)
       lines: [
         t("icos", { n: pl.icos }),
-        pl.staff === null ? t("staffAll") : t("staff", { n: pl.staff }),
+        pl.code === "DESK" ? t("staffSolo") : pl.staff === null ? t("staffAll") : t("staff", { n: pl.staff }),
         pl.branches === null ? t("branchesAll") : t("branches", { n: pl.branches }),
         // Gói 2026-12: email marketing / tháng của cả gói (Basic không có → không ghi).
         ...(pl.marketing > 0 ? [t("mails", { n: num(pl.marketing) })] : []),
       ],
       href: `/bang-gia#plan-${pl.code.toLowerCase()}`,
-      price: pl.monthly,
-      list: pl.listMonthly,
+      // Studio chỉ bán theo năm (999 Kč/năm): giá năm, đơn vị "Kč/năm".
+      price: pl.yearlyOnly && pl.yearly !== null ? pl.yearly : pl.monthly,
+      list: pl.yearlyOnly ? null : pl.listMonthly,
       hot: pl.highlighted,
-      unit: t("month"),
+      unit: pl.yearlyOnly ? t("year") : t("month"),
     })),
     {
       key: "KASA",

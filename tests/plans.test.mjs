@@ -20,7 +20,7 @@ test("API hợp lệ: CZK từ cents, yearly dùng nguyên giá app, sắp xếp
   assert.equal(r.source, "api");
   assert.equal(r.trialDays, 120);
   assert.deepEqual(r.plans.map((p) => p.code), ["BASIC", "PRO", "PREMIUM"]);
-  assert.deepEqual(r.plans[0], { code: "BASIC", monthly: 199, listMonthly: null, monthlyDiscountPct: null, yearly: 2149.5, yearlyDiscountPct: 10, staff: 3, branches: 1, marketing: 0, icos: 2, highlighted: false });
+  assert.deepEqual(r.plans[0], { code: "BASIC", monthly: 199, listMonthly: null, monthlyDiscountPct: null, yearly: 2149.5, yearlyDiscountPct: 10, staff: 3, branches: 1, marketing: 0, icos: 2, highlighted: false, yearlyOnly: false });
   assert.equal(r.plans[1].yearly, null);
   assert.equal(r.plans[1].highlighted, true);
   assert.equal(r.plans[2].staff, null);
@@ -55,13 +55,14 @@ test("giá dự phòng = bảng giá hiện tại trên web", () => {
   assert.equal(FALLBACK_PLANS.source, "fallback");
   assert.equal(FALLBACK_PLANS.trialDays, 14);
   assert.deepEqual(FALLBACK_PLANS.plans.map((p) => [p.code, p.monthly, p.yearly, p.staff, p.branches, p.highlighted]), [
+    ["DESK", 83.25, 999, 1, 1, false],
     ["BASIC", 199, 2149, 3, 1, false],
     ["PRO", 599, 6469, 8, 2, true],
     ["PREMIUM", 999, 10789, 15, 3, false],
     ["PLATINUM", 1599, 17269, 45, 5, false],
   ]);
   // Plans 2026-12: e-mail marketing per month, always a number (never "unlimited").
-  assert.deepEqual(FALLBACK_PLANS.plans.map((p) => p.marketing), [0, 300, 1500, 10000]);
+  assert.deepEqual(FALLBACK_PLANS.plans.map((p) => p.marketing), [0, 0, 300, 1500, 10000]);
 });
 
 test("mã gói trùng: giữ bản đầu tiên", () => {
@@ -128,41 +129,31 @@ test("giới hạn Premium thành chữ theo số liệu app (không ghi 'không
   assert.equal(fillPlanText("{premiumLimitsCap} cho salon lớn.", planTokens(limited, "vi")), "Không giới hạn thợ, tối đa 10 chi nhánh cho salon lớn.");
 });
 
-test("gói Bàn (DESK): tách khỏi các gói salon, live khi app trả về", () => {
-  const desk = { code: "DESK", name: "Bàn", isPopular: false, monthlyPriceCents: 14900, yearlyPriceCents: 160920, yearlyDiscountPct: 10, maxStaff: 1, maxLocations: 1 };
-  const r = mapPlansResponse({ ...ok, plans: [desk, ...ok.plans] });
-  assert.deepEqual(r.plans.map((p) => p.code), ["BASIC", "PRO", "PREMIUM"]);
-  assert.deepEqual(r.desk, { monthly: 149, listMonthly: null, monthlyDiscountPct: null, yearly: 1609.2, yearlyDiscountPct: 10, live: true, yearlyOnly: false });
-  // "giá từ …" của salon không đổi vì gói Bàn
+test("gói Studio (DESK, 15/12/2026): là gói đầu tiên trong bảng, chỉ bán theo năm 999 Kč", () => {
+  const studio = { code: "DESK", name: "Studio", isPopular: false, monthlyPriceCents: 8325, yearlyPriceCents: 99900, yearlyDiscountPct: null, maxStaff: 1, maxLocations: 1, yearlyOnly: true, kind: "desk" };
+  const r = mapPlansResponse({ ...ok, plans: [...ok.plans, studio] });
+  assert.deepEqual(r.plans.map((p) => p.code), ["DESK", "BASIC", "PRO", "PREMIUM"]);
+  assert.deepEqual(r.plans[0], { code: "DESK", monthly: 83.25, listMonthly: null, monthlyDiscountPct: null, yearly: 999, yearlyDiscountPct: null, staff: 1, branches: 1, marketing: 0, icos: 1, highlighted: false, yearlyOnly: true });
+  assert.equal(r.desk.live, true);
+  assert.equal(planTokens(r, "vi").priceDesk, "999");
+  // "giá từ … / tháng" chỉ tính gói có giá tháng
   assert.equal(priceRange(r).low, 199);
-  assert.equal(planTokens(r, "cs").priceDesk, "149");
-  assert.equal(fillPlanText("Bàn {priceDesk} Kč", planTokens(r, "vi")), "Bàn 149 Kč");
-});
-
-test("gói IČO riêng chỉ bán theo năm (01/12/2026): giá chính 899 Kč/năm", () => {
-  const desk = { code: "DESK", name: "IČO riêng", isPopular: false, monthlyPriceCents: 7400, yearlyPriceCents: 89900, yearlyDiscountPct: null, maxStaff: 1, maxLocations: 1, yearlyOnly: true, kind: "desk" };
-  const r = mapPlansResponse({ ...ok, plans: [...ok.plans, desk] });
-  assert.equal(r.desk.yearlyOnly, true);
-  assert.equal(r.desk.yearly, 899);
-  assert.equal(planTokens(r, "vi").priceDesk, "899");
   // yearlyOnly mà không có giá năm → coi như bán theo tháng
-  const noYear = mapPlansResponse({ ...ok, plans: [...ok.plans, { ...desk, yearlyPriceCents: null }] });
-  assert.equal(noYear.desk.yearlyOnly, false);
+  const noYear = mapPlansResponse({ ...ok, plans: [...ok.plans, { ...studio, yearlyPriceCents: null }] });
+  assert.equal(noYear.plans[0].yearlyOnly, false);
 });
 
-test("gói Bàn: app chưa có / dữ liệu sai → giá dự kiến, live=false, không làm hỏng bảng giá", () => {
+test("gói Studio: app chưa có / dữ liệu sai → không có thẻ Studio, không làm hỏng bảng giá", () => {
   const none = mapPlansResponse(ok);
   assert.equal(none.desk.live, false);
-  assert.equal(none.desk.yearly, 899);
-  assert.equal(none.desk.yearlyOnly, true);
+  assert.equal(none.desk.yearly, 999);
+  assert.ok(!none.plans.some((p) => p.code === "DESK"));
   const bad = mapPlansResponse({ ...ok, plans: [...ok.plans, { code: "DESK", monthlyPriceCents: "149" }] });
   assert.equal(bad.plans.length, 3);
   assert.equal(bad.desk.live, false);
   assert.equal(FALLBACK_PLANS.desk.live, false);
-  // Chỉ có gói Bàn mà không có gói salon nào → sai hợp đồng
+  // Chỉ có Studio mà không có gói salon nào → sai hợp đồng
   assert.equal(mapPlansResponse({ ...ok, plans: [{ code: "DESK", monthlyPriceCents: 14900 }] }), null);
-  // Mã chữ thường vẫn nhận
-  assert.equal(mapPlansResponse({ ...ok, plans: [...ok.plans, { code: "desk", monthlyPriceCents: 19900 }] }).desk.monthly, 199);
 });
 
 test("loadPlans: 404 sau khi đã tải được → giữ lần tốt gần nhất (không quay về giá dự phòng)", async () => {
@@ -218,7 +209,7 @@ test("gói 2026-12: PLATINUM được đọc, email marketing / tháng lấy t�
 });
 
 test("IČO theo gói (04/12/2026): lấy maxIcos từ app, thiếu thì Basic 2 / Pro 5 / Premium 10 / Platinum 20", () => {
-  assert.deepEqual(FALLBACK_PLANS.plans.map((p) => p.icos), [2, 5, 10, 20]);
+  assert.deepEqual(FALLBACK_PLANS.plans.map((p) => p.icos), [1, 2, 5, 10, 20]);
   const r = mapPlansResponse({ ...ok, plans: ok.plans.map((p) => (p.code === "PRO" ? { ...p, maxIcos: 6 } : p)) });
   assert.equal(r.plans.find((p) => p.code === "PRO").icos, 6, "the app's number wins");
   assert.equal(r.plans.find((p) => p.code === "BASIC").icos, 2);

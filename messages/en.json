@@ -1404,7 +1404,8 @@
       "kasaUnit": "Kč one-time",
       "kasaTier": "Up to {count} IČO, 1 computer",
       "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
-      "icos": "Up to {n} IČO per salon"
+      "icos": "Up to {n} IČO per salon",
+      "staffSolo": "1 person (you)"
     },
     "website": {
       "title": "Need a website for your salon?",
@@ -1817,7 +1818,11 @@
       "icos": "Up to {n} IČO per salon",
       "extraIco": "Need more IČO? Each extra IČO is only <b>{price} CZK/month</b>.",
       "tagPREMIUM": "Expanding",
-      "tagPLATINUM": "Salon chains"
+      "tagPLATINUM": "Salon chains",
+      "fitDESK": "One-person salon, one IČO",
+      "staffSolo": "1 person (you)",
+      "perYear": "CZK/year",
+      "yearOnly": "Billed yearly only"
     },
     "renew": {
       "title": "How do I renew my SalonGo plan?",

@@ -1404,7 +1404,8 @@
       "kasaUnit": "Kč một lần",
       "kasaTier": "Tối đa {count} IČO, 1 máy tính",
       "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
-      "icos": "Tiệm tối đa {n} IČO"
+      "icos": "Tiệm tối đa {n} IČO",
+      "staffSolo": "1 người (chính bạn)"
     },
     "website": {
       "title": "Cần website cho tiệm?",
@@ -1817,7 +1818,11 @@
       "icos": "Tiệm tối đa {n} IČO",
       "extraIco": "Cần thêm IČO? Mỗi IČO thêm chỉ <b>{price} Kč/tháng</b>.",
       "tagPREMIUM": "Mở rộng",
-      "tagPLATINUM": "Chuỗi salon"
+      "tagPLATINUM": "Chuỗi salon",
+      "fitDESK": "Tiệm 1 người, 1 IČO",
+      "staffSolo": "1 người (chính bạn)",
+      "perYear": "Kč/năm",
+      "yearOnly": "Chỉ trả theo năm"
     },
     "renew": {
       "title": "Gia hạn gói SalonGo thế nào?",

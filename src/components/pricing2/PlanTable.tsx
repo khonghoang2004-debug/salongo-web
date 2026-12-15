@@ -23,6 +23,8 @@ export type PlanRow = {
   listMonthly: number | null;
   monthlyDiscountPct: number | null;
   yearly: number | null;
+  /** Studio: chỉ bán theo năm, giá hiện là tổng năm, link luôn là kỳ năm. */
+  yearlyOnly?: boolean;
   highlighted: boolean;
   trialAria: string;
   renewAria: string;
@@ -39,6 +41,10 @@ export type PlanTableLabels = {
   billedYearly: string;
   orYearly: string;
   monthOnly: string;
+  /** "Kč/năm" */
+  perYear: string;
+  /** "Chỉ trả theo năm" */
+  yearOnly: string;
   popular: string;
   trial: string;
   renew: string;
@@ -51,6 +57,16 @@ export type PlanTableLabels = {
  */
 type Tier = { band: string; title: string; price: string; sub: string; frame: string; cta: string; badge: string; metal: boolean };
 const TIERS: Record<string, Tier> = {
+  DESK: {
+    band: "bg-[linear-gradient(135deg,#0b2e2b_0%,#0f3d3a_55%,#2f8f83_100%)]",
+    title: "text-white",
+    price: "text-white",
+    sub: "text-white/75",
+    frame: "ring-1 ring-black/[0.06]",
+    cta: "x-btn bg-[#0f3d3a] text-white hover:bg-[#0b2e2b]",
+    badge: "bg-white text-ink",
+    metal: false,
+  },
   BASIC: {
     band: "bg-[linear-gradient(135deg,#1f2937_0%,#4b5563_55%,#9ca3af_100%)]",
     title: "text-white",
@@ -125,6 +141,8 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
   const [cycle, setCycle] = useState<BillingCycle>("month");
   const anyYearly = rows.some((r) => r.yearly !== null);
   const listRef = useShineOnce<HTMLUListElement>();
+  // 5 thẻ (Studio + 4 gói salon) trên một hàng ở màn rộng: giá nhỏ hơn một chút để không xuống dòng.
+  const five = rows.length >= 5;
 
   return (
     <div>
@@ -150,16 +168,17 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
         </div>
       )}
 
-      <ul ref={listRef} className={`mt-8 grid gap-4 sm:grid-cols-2 ${rows.length >= 4 ? "xl:grid-cols-4" : "lg:grid-cols-3"}`}>
+      <ul ref={listRef} className={`mt-8 grid gap-4 sm:grid-cols-2 ${rows.length >= 5 ? "lg:grid-cols-3 xl:grid-cols-5" : rows.length >= 4 ? "xl:grid-cols-4" : "lg:grid-cols-3"}`}>
         {rows.map((r) => {
           const tier = tierOf(r.code);
-          const yearOn = cycle === "year" && r.yearly !== null;
-          const shown = yearOn ? r.yearly! / 12 : r.monthly;
+          const yearOnly = !!r.yearlyOnly && r.yearly !== null;
+          const yearOn = yearOnly || (cycle === "year" && r.yearly !== null);
+          const shown = yearOnly ? r.yearly! : yearOn ? r.yearly! / 12 : r.monthly;
           const effectiveCycle: BillingCycle = yearOn ? "year" : "month";
           return (
             <li key={r.code} id={`plan-${r.code.toLowerCase()}`} data-tier={r.code.toLowerCase()} {...(tier.metal ? { "data-metal": "" } : {})} className={`flex min-w-0 scroll-mt-24 flex-col overflow-hidden rounded-[20px] bg-white transition-shadow target:shadow-[0_0_0_3px_#e8c766,0_24px_60px_-20px_rgba(212,175,55,0.55)] ${tier.frame}`}>
               <div className={`relative px-6 pb-6 pt-6 ${tier.band} ${tier.metal ? "metal-sheen" : ""}`}>
-                <div className="flex items-start justify-between gap-3">
+                <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-1.5">
                   <h3 className={`text-[1.55rem] font-semibold leading-tight tracking-[-0.02em] ${tier.title}`}>{r.name}</h3>
                   {r.highlighted ? (
                     <span className={`shrink-0 rounded-full px-2.5 py-1 text-[12.5px] font-semibold ${tier.badge}`}>{labels.popular}</span>
@@ -173,11 +192,13 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
                 <p className={`mt-1 text-[14.5px] ${tier.sub}`}>{r.fit}</p>
                 <p className="mt-6 flex flex-wrap items-baseline gap-x-2" aria-live="polite">
                   {!yearOn && r.listMonthly !== null && <s className={`text-[1.05rem] tabular-nums ${tier.sub}`}>{money(locale, r.listMonthly)}</s>}
-                  <span className={`text-[2.6rem] font-semibold leading-none tracking-[-0.04em] tabular-nums ${tier.price}`}>{money(locale, shown, yearOn ? 0 : 2)}</span>
-                  <span className={`text-[14px] ${tier.sub}`}>{labels.perMonth}</span>
+                  <span className={`text-[2.6rem] font-semibold leading-none tracking-[-0.04em] tabular-nums ${five ? "xl:text-[2.15rem]" : ""} ${tier.price}`}>{money(locale, shown, yearOn ? 0 : 2)}</span>
+                  <span className={`text-[14px] ${tier.sub}`}>{yearOnly ? labels.perYear : labels.perMonth}</span>
                 </p>
                 <p className={`mt-2 min-h-[1.25rem] text-[13.5px] tabular-nums ${tier.sub}`}>
-                  {yearOn
+                  {yearOnly
+                    ? labels.yearOnly
+                    : yearOn
                     ? withTotal(labels.billedYearly, money(locale, r.yearly!))
                     : r.yearly !== null
                       ? withTotal(labels.orYearly, money(locale, r.yearly))

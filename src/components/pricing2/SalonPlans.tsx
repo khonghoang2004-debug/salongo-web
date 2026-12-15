@@ -6,7 +6,7 @@ import { maxYearlyDiscount, PLAN_EXTRA_ICO_CZK, type SitePlans } from "@/lib/pla
 import { PlanTable, type PlanRow } from "./PlanTable";
 import { money } from "./format";
 
-export const PLAN_NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
+export const PLAN_NAMES = { DESK: "Studio", BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
 
 /** Các gói salon (giá, giới hạn, email marketing / tháng từ app qua getPlans) + một dòng "gói nào cũng có". */
 export async function SalonPlans({ data }: { data: SitePlans }) {
@@ -21,7 +21,7 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
       name,
       fit: t(`fit${p.code}`),
       icos: t("icos", { n: p.icos }),
-      staff: p.staff === null ? t("staffAll") : t("staff", { n: p.staff }),
+      staff: p.code === "DESK" ? t("staffSolo") : p.staff === null ? t("staffAll") : t("staff", { n: p.staff }),
       branches: p.branches === null ? t("branchesAll") : t("branches", { n: p.branches }),
       // Gói 2026-12: số email marketing / tháng của cả gói (mọi chi nhánh dùng chung), luôn là con số.
       marketing: p.marketing > 0 ? t("marketingPerMonth", { n: money(locale, p.marketing) }) : t("marketingNone"),
@@ -31,6 +31,7 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
       listMonthly: p.listMonthly,
       monthlyDiscountPct: p.monthlyDiscountPct,
       yearly: p.yearly,
+      yearlyOnly: p.yearlyOnly,
       highlighted: p.highlighted,
       trialAria: t("trialAria", { plan: name }),
       renewAria: t("renewAria", { plan: name }),
@@ -57,6 +58,8 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
               billedYearly: t.raw("billedYearly") as string,
               orYearly: t.raw("orYearly") as string,
               monthOnly: t("monthOnly"),
+              perYear: t("perYear"),
+              yearOnly: t("yearOnly"),
               popular: t("popular"),
               trial: t("trial"),
               renew: t("renew"),

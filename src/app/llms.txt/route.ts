@@ -85,7 +85,7 @@ const limits = (p: SitePlan) => {
   return `up to ${p.icos} IČO per salon, ${staff}, ${branches} on one shared plan, ${mails}`;
 };
 
-const NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
+const NAMES = { DESK: "Studio", BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
 
 
 export async function GET() {
@@ -93,6 +93,7 @@ export async function GET() {
   const lines = plans.plans.map((p) => {
     const list = p.listMonthly ? ` (regular price ${p.listMonthly}, now ${p.monthlyDiscountPct}% off)` : "";
     const yearly = p.yearly ? `; yearly ${p.yearly} CZK` : "";
+    if (p.yearlyOnly && p.yearly) return `- ${NAMES[p.code]}: ${p.yearly} CZK per year only (no monthly price), for a one-person salon: ${limits(p)}.`;
     return `- ${NAMES[p.code]} ${p.monthly}${list}${yearly}: ${limits(p)}.`;
   });
   const discount = Math.max(0, ...plans.plans.map((p) => p.yearlyDiscountPct ?? 0));

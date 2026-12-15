@@ -7,7 +7,7 @@ import { KASA_PRICE_CZK } from "@/lib/kasa";
  * - gói salon: giá mỗi tháng (unitCode MON),
  * - Kasa: mua một lần (không có UnitPriceSpecification).
  */
-type Unit = "MON";
+type Unit = "MON" | "ANN";
 
 function recurring(name: string, price: number, url: string, unit: Unit) {
   return {
@@ -29,7 +29,11 @@ function recurring(name: string, price: number, url: string, unit: Unit) {
 
 /** Các gói salon SalonGo, giá theo tháng (gói IČO riêng đã bỏ 04/12/2026: tiệm thêm IČO vào gói salon). */
 export function subscriptionOffers(data: SitePlans, url: string, names: { plan: (code: string) => string }) {
-  return data.plans.map((p) => recurring(`${siteConfig.name} ${names.plan(p.code)}`, p.monthly, url, "MON"));
+  // Studio chỉ bán theo năm: Offer giá năm (unitCode ANN).
+  return data.plans.map((p) =>
+    p.yearlyOnly && p.yearly !== null
+      ? recurring(`${siteConfig.name} ${names.plan(p.code)}`, p.yearly, url, "ANN")
+      : recurring(`${siteConfig.name} ${names.plan(p.code)}`, p.monthly, url, "MON"));
 }
 
 /** Kasa: mua một lần, giá đúng số đang thu qua thẻ (src/lib/kasa.ts). */

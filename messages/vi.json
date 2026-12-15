@@ -1820,7 +1820,11 @@
       "tagPLATINUM": "Chuỗi salon",
       "fitDESK": "Tiệm nhỏ 1 IČO, tới 3 thợ",
       "perYear": "Kč/năm",
-      "yearOnly": "Chỉ trả theo năm"
+      "yearOnly": "Chỉ trả theo năm",
+      "saveYear": "Tiết kiệm {total} Kč/năm",
+      "switchYear": "Trả theo năm, tiết kiệm {total} Kč",
+      "monthShort": "Tháng",
+      "yearShort": "Năm"
     },
     "renew": {
       "title": "Gia hạn gói SalonGo thế nào?",

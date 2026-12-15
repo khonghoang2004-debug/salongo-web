@@ -1820,7 +1820,11 @@
       "tagPLATINUM": "Salon chains",
       "fitDESK": "Small salon with one IČO",
       "perYear": "CZK/year",
-      "yearOnly": "Billed yearly only"
+      "yearOnly": "Billed yearly only",
+      "saveYear": "Save {total} CZK/year",
+      "switchYear": "Pay yearly, save {total} CZK",
+      "monthShort": "Month",
+      "yearShort": "Year"
     },
     "renew": {
       "title": "How do I renew my SalonGo plan?",

@@ -1820,7 +1820,11 @@
       "tagPLATINUM": "Řetězce salonů",
       "fitDESK": "Malý salon s jedním IČO",
       "perYear": "Kč/rok",
-      "yearOnly": "Platí se jen ročně"
+      "yearOnly": "Platí se jen ročně",
+      "saveYear": "Ušetříte {total} Kč/rok",
+      "switchYear": "Ročně ušetříte {total} Kč",
+      "monthShort": "Měsíc",
+      "yearShort": "Rok"
     },
     "renew": {
       "title": "Jak prodloužit tarif SalonGo?",

@@ -1481,21 +1481,43 @@
       "eyebrow": "Novinky v SalonGo",
       "title": "Udržte si stálé klienty|přímo v aplikaci.",
       "badge": "Nové",
-      "cardAlt": "Věrnostní karta salonu v telefonu klienta",
       "items": {
         "loyalty": {
           "title": "Věrnostní karta",
-          "desc": "Razítka za návštěvu nebo body za útratu. Klient vidí kartu v telefonu, salon může použít i NFC karty."
+          "desc": "Klienti se vracejí častěji, když se každá návštěva počítá.",
+          "points": [
+            "Razítka za návštěvu, nebo body podle útraty.",
+            "Za plnou kartu odměna: sleva v Kč, sleva v % nebo služba zdarma. Volitelně dárek k narozeninám a úrovně členství.",
+            "Body se připisují samy při placení, bez kroku navíc.",
+            "Klient vidí kartu v telefonu. Salon může použít NFC karty: přiložit a klient je načtený.",
+            "14 vzorů karty v barvách salonu."
+          ],
+          "alt": "Věrnostní karta salonu v telefonu klienta"
         },
         "vouchers": {
           "title": "Dárkové poukazy",
-          "desc": "Prodej poukazů, tisk a přehled, kolik mají klienti ještě k dispozici."
+          "desc": "Prodávejte poukazy jako dárek na svátky, narozeniny i MDŽ.",
+          "points": [
+            "Poukaz na částku nebo na konkrétní službu, s platností nebo bez.",
+            "Tištěný poukaz, nebo pěkný poukaz e-mailem s hotovým přáním.",
+            "Při placení zvolíte Poukaz: odečítá se postupně a hned vidíte zůstatek.",
+            "Zadáte i staré poukazy prodané před SalonGo."
+          ],
+          "alt": "Dárkový poukaz, který klient dostane e-mailem"
         },
         "reviews": {
           "title": "Recenze Google",
-          "desc": "Po návštěvě dostane klient e-mail s prosbou o hodnocení salonu na Googlu."
+          "desc": "Víc dobrých recenzí na Googlu přivede nové klienty.",
+          "points": [
+            "Večer po návštěvě pošle SalonGo poděkování a prosbu o recenzi. Čas odeslání si zvolíte.",
+            "Tlačítko v e-mailu otevře rovnou okno pro recenzi vašeho salonu na Googlu.",
+            "Bez obtěžování: nejvýš 3× na klienta, s odstupem 30–90 dní. Kdo už na Google přešel, toho se neptáme.",
+            "Vidíte, kolik e-mailů odešlo a kolik klientů kliklo na Google."
+          ],
+          "alt": "E-mail s prosbou o recenzi na Googlu"
         }
-      }
+      },
+      "pro": "Od tarifu Pro"
     }
   },
   "site": {

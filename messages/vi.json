@@ -1481,21 +1481,43 @@
       "eyebrow": "Mới trong SalonGo",
       "title": "Giữ chân khách quen,|ngay trong app.",
       "badge": "Mới",
-      "cardAlt": "Thẻ tích điểm của tiệm trên điện thoại khách",
       "items": {
         "loyalty": {
           "title": "Thẻ tích điểm",
-          "desc": "Thẻ đóng dấu hoặc tích điểm theo tiền. Khách xem thẻ trên điện thoại, tiệm có thể dùng thẻ NFC."
+          "desc": "Khách quay lại nhiều hơn khi mỗi lần đến đều được ghi nhận.",
+          "points": [
+            "Thẻ đóng dấu theo lần đến, hoặc điểm theo số tiền khách trả.",
+            "Đủ dấu được quà: giảm tiền, giảm % hoặc miễn phí một dịch vụ. Thêm quà sinh nhật và hạng thành viên nếu muốn.",
+            "Tự tích khi tính tiền, không thêm bước nào.",
+            "Khách xem thẻ trên điện thoại. Tiệm có thể dùng thẻ NFC: chạm là ra khách.",
+            "14 mẫu hoa văn, đổi màu theo tiệm."
+          ],
+          "alt": "Thẻ tích điểm của tiệm trên điện thoại khách"
         },
         "vouchers": {
           "title": "Voucher quà tặng",
-          "desc": "Bán voucher, in phiếu và biết khách còn giữ bao nhiêu tiền."
+          "desc": "Bán voucher làm quà cho dịp lễ, sinh nhật, 8/3.",
+          "points": [
+            "Voucher theo số tiền hoặc theo một dịch vụ, có hoặc không có hạn dùng.",
+            "Đưa phiếu giấy in sẵn, hoặc gửi email voucher đẹp kèm lời chúc có sẵn.",
+            "Lúc tính tiền chọn Voucher: trừ dần, biết ngay phiếu còn bao nhiêu.",
+            "Nhập cả phiếu cũ đã bán trước khi dùng SalonGo."
+          ],
+          "alt": "Email voucher quà tặng khách nhận được"
         },
         "reviews": {
           "title": "Đánh giá Google",
-          "desc": "Sau buổi làm, khách nhận email mời đánh giá tiệm trên Google."
+          "desc": "Nhiều đánh giá tốt trên Google giúp khách mới tìm thấy tiệm.",
+          "points": [
+            "Tối hôm đó, SalonGo tự gửi email cảm ơn và mời khách đánh giá. Tiệm chọn giờ gửi.",
+            "Nút trong email mở thẳng ô viết đánh giá Google của tiệm.",
+            "Không làm phiền khách: mỗi người tối đa 3 lần, cách nhau 30–90 ngày. Khách đã sang Google thì không hỏi nữa.",
+            "Xem số email đã gửi và số khách đã bấm sang Google."
+          ],
+          "alt": "Email mời đánh giá Google khách nhận được"
         }
-      }
+      },
+      "pro": "Có từ gói Pro"
     }
   },
   "site": {

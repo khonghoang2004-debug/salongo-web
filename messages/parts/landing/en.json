@@ -182,20 +182,42 @@
     "eyebrow": "New in SalonGo",
     "title": "Keep your regulars coming back,|right in the app.",
     "badge": "New",
-    "cardAlt": "The salon's loyalty card on a client's phone",
     "items": {
       "loyalty": {
         "title": "Loyalty card",
-        "desc": "Stamps per visit or points per spend. Clients see their card on their phone; the salon can also use NFC cards."
+        "desc": "Clients come back more often when every visit counts.",
+        "points": [
+          "Stamps per visit, or points per amount spent.",
+          "A full card earns a reward: money off, a % discount or a free service. Add birthday gifts and member tiers if you like.",
+          "Stamps are added at checkout, no extra step.",
+          "Clients see their card on their phone. The salon can use NFC cards: tap and the client is up.",
+          "14 card patterns in your salon's colours."
+        ],
+        "alt": "The salon's loyalty card on a client's phone"
       },
       "vouchers": {
         "title": "Gift vouchers",
-        "desc": "Sell vouchers, print them and see how much clients still have left."
+        "desc": "Sell vouchers as gifts for holidays and birthdays.",
+        "points": [
+          "A voucher for an amount or for one service, with or without an expiry date.",
+          "Hand over a printed voucher, or email a beautiful one with a ready-made greeting.",
+          "At checkout choose Voucher: it is used up step by step and you see what is left.",
+          "Add old vouchers sold before SalonGo too."
+        ],
+        "alt": "The gift voucher email a client receives"
       },
       "reviews": {
         "title": "Google reviews",
-        "desc": "After the visit, the client gets an email inviting them to review your salon on Google."
+        "desc": "More good reviews on Google bring new clients to your door.",
+        "points": [
+          "The evening after the visit, SalonGo emails a thank-you and asks for a review. You pick the time.",
+          "The button in the email opens your salon's Google review box directly.",
+          "No nagging: at most 3 times per client, 30–90 days apart. Once a client has gone to Google, we stop asking.",
+          "See how many emails went out and how many clients clicked through to Google."
+        ],
+        "alt": "The Google review invitation a client receives"
       }
-    }
+    },
+    "pro": "From the Pro plan"
   }
 }

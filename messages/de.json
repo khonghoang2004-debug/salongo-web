@@ -1481,21 +1481,43 @@
       "eyebrow": "Neu in SalonGo",
       "title": "Stammkunden halten,|direkt in der App.",
       "badge": "Neu",
-      "cardAlt": "Die Treuekarte des Salons auf dem Handy der Kundin",
       "items": {
         "loyalty": {
           "title": "Treuekarte",
-          "desc": "Stempel pro Besuch oder Punkte pro Umsatz. Kunden sehen ihre Karte auf dem Handy, der Salon kann auch NFC-Karten nutzen."
+          "desc": "Kunden kommen öfter wieder, wenn jeder Besuch zählt.",
+          "points": [
+            "Stempel pro Besuch oder Punkte nach Umsatz.",
+            "Volle Karte, volle Belohnung: Rabatt in Kč, Rabatt in % oder eine Leistung gratis. Auf Wunsch Geburtstagsgeschenk und Mitgliedsstufen.",
+            "Wird beim Kassieren automatisch gutgeschrieben, ohne Extraschritt.",
+            "Kunden sehen ihre Karte auf dem Handy. Der Salon kann NFC-Karten nutzen: antippen und der Kunde ist da.",
+            "14 Kartenmuster in den Farben Ihres Salons."
+          ],
+          "alt": "Die Treuekarte des Salons auf dem Handy der Kundin"
         },
         "vouchers": {
           "title": "Geschenkgutscheine",
-          "desc": "Gutscheine verkaufen, drucken und sehen, wie viel Guthaben noch offen ist."
+          "desc": "Gutscheine als Geschenk zu Feiertagen und Geburtstagen verkaufen.",
+          "points": [
+            "Gutschein über einen Betrag oder eine Leistung, mit oder ohne Ablaufdatum.",
+            "Gedruckter Gutschein oder ein schöner Gutschein per E-Mail mit fertigem Glückwunsch.",
+            "Beim Kassieren Gutschein wählen: wird schrittweise eingelöst, das Restguthaben sehen Sie sofort.",
+            "Auch alte Gutscheine von vor SalonGo erfassen."
+          ],
+          "alt": "Die Gutschein-E-Mail, die der Kunde bekommt"
         },
         "reviews": {
           "title": "Google-Bewertungen",
-          "desc": "Nach dem Besuch bekommt der Kunde eine E-Mail mit der Bitte um eine Google-Bewertung."
+          "desc": "Mehr gute Google-Bewertungen bringen neue Kunden.",
+          "points": [
+            "Am Abend nach dem Besuch schickt SalonGo ein Dankeschön mit der Bitte um eine Bewertung. Die Uhrzeit wählen Sie.",
+            "Der Button in der E-Mail öffnet direkt das Bewertungsfenster Ihres Salons auf Google.",
+            "Ohne Nerven: höchstens 3-mal pro Kunde, im Abstand von 30–90 Tagen. Wer schon bei Google war, wird nicht mehr gefragt.",
+            "Sie sehen, wie viele E-Mails rausgingen und wie viele Kunden zu Google geklickt haben."
+          ],
+          "alt": "Die E-Mail mit der Bitte um eine Google-Bewertung"
         }
-      }
+      },
+      "pro": "Ab Tarif Pro"
     }
   },
   "site": {

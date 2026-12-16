@@ -1424,20 +1424,30 @@
     },
     "products": {
       "eyebrow": "Produkte",
-      "title": "Drei Wege zu SalonGo.|Wählen Sie Ihren.",
+      "title": "SalonGo gibt es in 2 Varianten.|Wählen Sie Ihre.",
       "salon": {
         "tag": "Monatlich · Cloud",
         "title": "SalonGo für Salonbesitzer",
         "desc": "Kalender, Online-Buchung, Kasse, EET, Löhne und mehrere Filialen.",
         "price": "ab {from} Kč/Monat",
-        "cta": "Tarife ansehen"
+        "cta": "Tarife ansehen",
+        "points": [
+          "Termine und Online-Buchung",
+          "Kasse mit EET 2.0, Lohnabrechnung",
+          "Ein oder mehrere Standorte, auf jedem Gerät"
+        ]
       },
       "kasa": {
         "tag": "Einmalig · Windows, macOS",
         "title": "SalonGo Kasa",
         "desc": "Kassensoftware auf dem Salon-Computer. Einmal zahlen, keine Monatsgebühr, verkauft auch offline.",
         "price": "ab {price} einmalig",
-        "cta": "Was ist Kasa?"
+        "cta": "Was ist Kasa?",
+        "points": [
+          "Einmal zahlen, keine Monatsgebühr",
+          "Verkauft auch ohne Internet",
+          "EET 2.0 und Belege direkt an der Kasse"
+        ]
       }
     },
     "studio": {
@@ -1445,6 +1455,47 @@
       "title": "Eine Website für Ihren Salon,|in Ihrem eigenen Stil.",
       "lead": "Wählen Sie eine von {count} Salon-Vorlagen. Texte, Fotos und Domain richten wir für Sie ein.",
       "scroll": "Seitlich wischen für mehr Vorlagen"
+    },
+    "why": {
+      "label": "Warum SalonGo",
+      "items": {
+        "support": {
+          "title": "Support auf Tschechisch und Vietnamesisch",
+          "desc": "Antwort innerhalb von 24 Stunden, vom ersten Tag an."
+        },
+        "eet": {
+          "title": "EET 2.0 inklusive",
+          "desc": "In jedem Tarif, ohne zusätzliches Gerät."
+        },
+        "data": {
+          "title": "Daten in der EU",
+          "desc": "Server in Frankfurt (Deutschland), DSGVO-konform."
+        },
+        "devices": {
+          "title": "Auf jedem Gerät",
+          "desc": "iPhone, iPad, Mac, Windows und im Browser."
+        }
+      }
+    },
+    "whatsNew": {
+      "eyebrow": "Neu in SalonGo",
+      "title": "Stammkunden halten,|direkt in der App.",
+      "badge": "Neu",
+      "cardAlt": "Die Treuekarte des Salons auf dem Handy der Kundin",
+      "items": {
+        "loyalty": {
+          "title": "Treuekarte",
+          "desc": "Stempel pro Besuch oder Punkte pro Umsatz. Kunden sehen ihre Karte auf dem Handy, der Salon kann auch NFC-Karten nutzen."
+        },
+        "vouchers": {
+          "title": "Geschenkgutscheine",
+          "desc": "Gutscheine verkaufen, drucken und sehen, wie viel Guthaben noch offen ist."
+        },
+        "reviews": {
+          "title": "Google-Bewertungen",
+          "desc": "Nach dem Besuch bekommt der Kunde eine E-Mail mit der Bitte um eine Google-Bewertung."
+        }
+      }
     }
   },
   "site": {

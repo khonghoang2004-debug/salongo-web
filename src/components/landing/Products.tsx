@@ -1,20 +1,20 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { ArrowRight, Check } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import { SHOTS, localizeSrc } from "@/lib/media";
 import { kasaPrice } from "@/lib/kasa";
 import { SectionHead } from "./SectionHead";
 
 /**
  * Hai sản phẩm SalonGo cạnh nhau: thuê bao cho chủ tiệm (khối mận, nổi bật), và Kasa (trả một lần).
- * Điện thoại: xếp dọc, mỗi thẻ có giá và một nút. Máy tính: 3 cột bằng nhau, giá thẳng hàng ở đáy.
+ * Không có ảnh chụp app (owner 2026-12-16: trang chủ bớt ảnh): icon app, 3 ý chính, giá và một nút.
+ * Điện thoại: xếp dọc. Máy tính: 2 cột bằng nhau, giá thẳng hàng ở đáy.
  */
 export async function Products() {
   const t = await getTranslations("landing.products");
   const locale = await getLocale();
   const items = [
-    { key: "salon", href: "/bang-gia", dark: true, img: SHOTS.calendar.desktop, price: t("salon.price") },
-    { key: "kasa", href: "/kasa", dark: false, img: SHOTS.checkout.desktop, price: t("kasa.price", { price: kasaPrice(locale) }) },
+    { key: "salon", href: "/bang-gia", dark: true, logo: "/salongo-logo.svg", price: t("salon.price") },
+    { key: "kasa", href: "/kasa", dark: false, logo: "/images/kasa-icon.png", price: t("kasa.price", { price: kasaPrice(locale) }) },
   ] as const;
 
   return (
@@ -30,13 +30,24 @@ export async function Products() {
               }`}
             >
               <div className="flex flex-1 flex-col p-6 sm:p-8">
-                <p className={`text-[13px] font-medium uppercase tracking-[0.12em] ${it.dark ? "text-[#e8c766]" : "text-brand-700"}`}>
-                  {t(`${it.key}.tag`)}
-                </p>
-                <h3 className="mt-3 text-[1.85rem] font-medium leading-[1.12] tracking-[-0.02em] [font-family:var(--font-serif)]">
+                <div className="flex items-center gap-3">
+                  <img src={it.logo} alt="" width={44} height={44} className={`size-11 shrink-0 rounded-[12px] ${it.dark ? "bg-white p-1.5" : "shadow-sm"}`} />
+                  <p className={`text-[13px] font-medium uppercase tracking-[0.12em] ${it.dark ? "text-[#e8c766]" : "text-brand-700"}`}>
+                    {t(`${it.key}.tag`)}
+                  </p>
+                </div>
+                <h3 className="mt-5 text-[1.85rem] font-medium leading-[1.12] tracking-[-0.02em] [font-family:var(--font-serif)]">
                   {t(`${it.key}.title`)}
                 </h3>
                 <p className={`mt-3 text-[1.0313rem] leading-relaxed ${it.dark ? "text-white/75" : "text-ink/70"}`}>{t(`${it.key}.desc`)}</p>
+                <ul className="mt-5 space-y-2.5">
+                  {(t.raw(`${it.key}.points`) as string[]).map((pt) => (
+                    <li key={pt} className={`flex gap-2.5 text-[15.5px] leading-snug ${it.dark ? "text-white/85" : "text-ink/80"}`}>
+                      <Check className={`mt-0.5 size-4 shrink-0 ${it.dark ? "text-[#e8c766]" : "text-brand-700"}`} aria-hidden />
+                      {pt}
+                    </li>
+                  ))}
+                </ul>
                 <div className="mt-auto pt-7">
                   <p className={`flex items-center gap-2 text-[1.15rem] font-semibold tabular-nums tracking-[-0.01em] ${it.dark ? "text-white" : "text-ink"}`}>
                     <Check className={`size-4 ${it.dark ? "text-[#9BD3B4]" : "text-[#2F5E47]"}`} aria-hidden />
@@ -47,18 +58,6 @@ export async function Products() {
                     <ArrowRight className="size-4" aria-hidden />
                   </Link>
                 </div>
-              </div>
-              {/* Ảnh hiện trọn vẹn, không cắt */}
-              <div className="mt-auto px-6 pb-6 sm:px-8 sm:pb-8" aria-hidden>
-                <img
-                  src={localizeSrc(it.img, locale)}
-                  alt=""
-                  width={2880}
-                  height={1800}
-                  loading="lazy"
-                  decoding="async"
-                  className={`block h-auto w-full rounded-[12px] ${it.dark ? "opacity-95" : "ring-1 ring-black/[0.07]"}`}
-                />
               </div>
             </article>
           ))}

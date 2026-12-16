@@ -125,20 +125,30 @@
   },
   "products": {
     "eyebrow": "Products",
-    "title": "Three ways to use SalonGo.|Pick the one that fits.",
+    "title": "SalonGo comes in 2 options.|Pick the one that fits.",
     "salon": {
       "tag": "Monthly · Cloud",
       "title": "SalonGo for salon owners",
       "desc": "Calendar, online booking, checkout, EET, payroll and multiple locations.",
       "price": "from {from} Kč/month",
-      "cta": "See plans"
+      "cta": "See plans",
+      "points": [
+        "Calendar and online booking",
+        "Checkout with EET 2.0, staff payroll",
+        "One or many branches, on every device"
+      ]
     },
     "kasa": {
       "tag": "One-time · Windows, macOS",
       "title": "SalonGo Kasa",
       "desc": "Checkout software installed on the salon's computer. Pay once, no monthly fee, keeps selling offline.",
       "price": "from {price} one-time",
-      "cta": "What is Kasa?"
+      "cta": "What is Kasa?",
+      "points": [
+        "Pay once, no monthly fee",
+        "Keeps selling when the internet is down",
+        "EET 2.0 and receipts right at the counter"
+      ]
     }
   },
   "studio": {
@@ -146,5 +156,46 @@
     "title": "A website for your salon,|in your own style.",
     "lead": "Pick one of {count} salon templates. We set up the text, photos and domain for you.",
     "scroll": "Swipe to see more templates"
+  },
+  "why": {
+    "label": "Why SalonGo",
+    "items": {
+      "support": {
+        "title": "Support in Czech and Vietnamese",
+        "desc": "Answers within 24 hours, with you from day one."
+      },
+      "eet": {
+        "title": "EET 2.0 included",
+        "desc": "In every plan, no extra device to buy."
+      },
+      "data": {
+        "title": "Data in the EU",
+        "desc": "Servers in Frankfurt (Germany), GDPR compliant."
+      },
+      "devices": {
+        "title": "Works on every device",
+        "desc": "iPhone, iPad, Mac, Windows and the browser."
+      }
+    }
+  },
+  "whatsNew": {
+    "eyebrow": "New in SalonGo",
+    "title": "Keep your regulars coming back,|right in the app.",
+    "badge": "New",
+    "cardAlt": "The salon's loyalty card on a client's phone",
+    "items": {
+      "loyalty": {
+        "title": "Loyalty card",
+        "desc": "Stamps per visit or points per spend. Clients see their card on their phone; the salon can also use NFC cards."
+      },
+      "vouchers": {
+        "title": "Gift vouchers",
+        "desc": "Sell vouchers, print them and see how much clients still have left."
+      },
+      "reviews": {
+        "title": "Google reviews",
+        "desc": "After the visit, the client gets an email inviting them to review your salon on Google."
+      }
+    }
   }
 }

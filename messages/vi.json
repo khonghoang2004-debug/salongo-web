@@ -1424,20 +1424,30 @@
     },
     "products": {
       "eyebrow": "Sản phẩm",
-      "title": "Ba cách dùng SalonGo.|Chọn cách hợp với tiệm.",
+      "title": "SalonGo có 2 lựa chọn.|Chọn cách hợp với tiệm.",
       "salon": {
         "tag": "Thuê bao tháng · Cloud",
         "title": "SalonGo cho chủ tiệm",
         "desc": "Lịch hẹn, đặt lịch online, tính tiền, EET, lương thợ và nhiều chi nhánh.",
         "price": "từ {from} Kč/tháng",
-        "cta": "Xem các gói"
+        "cta": "Xem các gói",
+        "points": [
+          "Lịch hẹn và khách tự đặt online",
+          "Tính tiền có EET 2.0, tính lương thợ",
+          "Một hay nhiều chi nhánh, mọi thiết bị"
+        ]
       },
       "kasa": {
         "tag": "Trả một lần · Windows, macOS",
         "title": "SalonGo Kasa",
         "desc": "Phần mềm tính tiền cài trên máy tính của tiệm. Mua một lần, không phí tháng, mất mạng vẫn bán được.",
         "price": "từ {price} một lần",
-        "cta": "Kasa là gì?"
+        "cta": "Kasa là gì?",
+        "points": [
+          "Trả một lần, không phí tháng",
+          "Mất mạng vẫn tính tiền được",
+          "Có EET 2.0, in hoá đơn ngay tại quầy"
+        ]
       }
     },
     "studio": {
@@ -1445,6 +1455,47 @@
       "title": "Website riêng cho tiệm,|đúng phong cách của bạn.",
       "lead": "Chọn một trong {count} mẫu thiết kế cho salon, chúng tôi làm xong nội dung, hình ảnh và tên miền.",
       "scroll": "Kéo ngang để xem thêm mẫu"
+    },
+    "why": {
+      "label": "Vì sao chọn SalonGo",
+      "items": {
+        "support": {
+          "title": "Hỗ trợ tiếng Việt và tiếng Séc",
+          "desc": "Trả lời trong 24 giờ, làm cùng bạn từ ngày đầu."
+        },
+        "eet": {
+          "title": "EET 2.0 có sẵn",
+          "desc": "Có trong mọi gói, không cần mua thêm máy."
+        },
+        "data": {
+          "title": "Dữ liệu ở EU",
+          "desc": "Máy chủ ở Frankfurt (Đức), theo GDPR."
+        },
+        "devices": {
+          "title": "Dùng trên mọi máy",
+          "desc": "iPhone, iPad, Mac, Windows và trình duyệt."
+        }
+      }
+    },
+    "whatsNew": {
+      "eyebrow": "Mới trong SalonGo",
+      "title": "Giữ chân khách quen,|ngay trong app.",
+      "badge": "Mới",
+      "cardAlt": "Thẻ tích điểm của tiệm trên điện thoại khách",
+      "items": {
+        "loyalty": {
+          "title": "Thẻ tích điểm",
+          "desc": "Thẻ đóng dấu hoặc tích điểm theo tiền. Khách xem thẻ trên điện thoại, tiệm có thể dùng thẻ NFC."
+        },
+        "vouchers": {
+          "title": "Voucher quà tặng",
+          "desc": "Bán voucher, in phiếu và biết khách còn giữ bao nhiêu tiền."
+        },
+        "reviews": {
+          "title": "Đánh giá Google",
+          "desc": "Sau buổi làm, khách nhận email mời đánh giá tiệm trên Google."
+        }
+      }
     }
   },
   "site": {

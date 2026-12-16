@@ -1424,20 +1424,30 @@
     },
     "products": {
       "eyebrow": "Produkty",
-      "title": "Tři způsoby, jak používat SalonGo.|Vyberte ten svůj.",
+      "title": "SalonGo nabízí 2 možnosti.|Vyberte tu svou.",
       "salon": {
         "tag": "Měsíčně · Cloud",
         "title": "SalonGo pro majitele salonu",
         "desc": "Kalendář, online rezervace, pokladna, EET, mzdy a více poboček.",
         "price": "od {from} Kč/měsíc",
-        "cta": "Tarify"
+        "cta": "Tarify",
+        "points": [
+          "Rezervace a online objednávky",
+          "Pokladna s EET 2.0 a mzdy",
+          "Jedna i více poboček, na všech zařízeních"
+        ]
       },
       "kasa": {
         "tag": "Jednorázově · Windows, macOS",
         "title": "SalonGo Kasa",
         "desc": "Pokladní software v počítači salonu. Zaplatíte jednou, žádný měsíční poplatek, prodává i bez internetu.",
         "price": "od {price} jednorázově",
-        "cta": "Co je Kasa?"
+        "cta": "Co je Kasa?",
+        "points": [
+          "Platíte jednou, žádný měsíční poplatek",
+          "Prodává i bez internetu",
+          "EET 2.0 a tisk účtenek přímo na pokladně"
+        ]
       }
     },
     "studio": {
@@ -1445,6 +1455,47 @@
       "title": "Web pro váš salon,|ve vašem stylu.",
       "lead": "Vyberte si z {count} šablon pro salony. Texty, fotky i doménu připravíme za vás.",
       "scroll": "Posuňte do strany pro další šablony"
+    },
+    "why": {
+      "label": "Proč SalonGo",
+      "items": {
+        "support": {
+          "title": "Podpora česky i vietnamsky",
+          "desc": "Odpovíme do 24 hodin a pomůžeme od prvního dne."
+        },
+        "eet": {
+          "title": "EET 2.0 v ceně",
+          "desc": "V každém tarifu, bez nákupu dalšího zařízení."
+        },
+        "data": {
+          "title": "Data v EU",
+          "desc": "Servery ve Frankfurtu (Německo), podle GDPR."
+        },
+        "devices": {
+          "title": "Na všech zařízeních",
+          "desc": "iPhone, iPad, Mac, Windows i v prohlížeči."
+        }
+      }
+    },
+    "whatsNew": {
+      "eyebrow": "Novinky v SalonGo",
+      "title": "Udržte si stálé klienty|přímo v aplikaci.",
+      "badge": "Nové",
+      "cardAlt": "Věrnostní karta salonu v telefonu klienta",
+      "items": {
+        "loyalty": {
+          "title": "Věrnostní karta",
+          "desc": "Razítka za návštěvu nebo body za útratu. Klient vidí kartu v telefonu, salon může použít i NFC karty."
+        },
+        "vouchers": {
+          "title": "Dárkové poukazy",
+          "desc": "Prodej poukazů, tisk a přehled, kolik mají klienti ještě k dispozici."
+        },
+        "reviews": {
+          "title": "Recenze Google",
+          "desc": "Po návštěvě dostane klient e-mail s prosbou o hodnocení salonu na Googlu."
+        }
+      }
     }
   },
   "site": {

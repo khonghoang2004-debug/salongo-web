@@ -10,9 +10,9 @@ import { DeviceDesktop, DevicePhone } from "./Shots";
 import { SectionHead } from "./SectionHead";
 import { Honeycomb } from "@/components/site/Decor";
 
-// Mẫu lớn trong khung máy tính + iPhone; dải bên dưới cuộn ngang qua 10 mẫu đầu của thư viện
+// Mẫu lớn trong khung máy tính + iPhone; bên dưới 4 mẫu khác (owner 2026-12-16: bớt ảnh), còn lại ở /website
 const HERO_PICK = "aurel-beauty";
-const STRIP = 10;
+const STRIP = 4;
 
 /**
  * SalonGo Web Studio trên trang chủ: một khối mận đậm lớn như trang sản phẩm riêng (Web Studio là mảng chính của SalonGo,
@@ -67,18 +67,17 @@ export async function WebStudioSection() {
             </Link>
           </div>
 
-          {/* Dải mẫu: kéo ngang trên điện thoại, cuộn ngang bằng trackpad trên máy tính */}
+          {/* 4 mẫu: 2 cột trên điện thoại, 4 cột trên máy tính */}
           <div className="relative border-t border-white/10 pb-7 pt-6 sm:pb-9">
-            <div className="flex items-center justify-between gap-4 px-6 sm:px-10 lg:px-16">
-              <p className="text-[14px] text-white/55">{s("scroll")}</p>
+            <div className="flex items-center justify-end gap-4 px-6 sm:px-10 lg:px-16">
               <Link href="/website" className="inline-flex min-h-11 shrink-0 items-center gap-1.5 text-[15px] font-medium text-white underline decoration-white/30 underline-offset-[5px] hover:decoration-white">
                 {t("allTemplates", { count: TEMPLATE_COUNT_LABEL })}
                 <ArrowRight className="size-4" aria-hidden />
               </Link>
             </div>
-            <ul className="mt-4 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-6 px-6 pb-2 [scrollbar-width:none] sm:scroll-px-10 sm:px-10 lg:scroll-px-16 lg:px-16 [&::-webkit-scrollbar]:hidden">
+            <ul className="mt-4 grid grid-cols-2 gap-4 px-6 sm:px-10 lg:grid-cols-4 lg:px-16">
               {strip.map((tpl) => (
-                <li key={tpl.slug} className="w-[72%] max-w-[300px] shrink-0 snap-start sm:w-[42%] lg:w-[23%]">
+                <li key={tpl.slug} className="min-w-0">
                   <Link
                     href={`/website/mau/${tpl.slug}`}
                     className="group block rounded-[14px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-4 focus-visible:ring-offset-plum"

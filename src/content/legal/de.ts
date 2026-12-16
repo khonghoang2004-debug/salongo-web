@@ -218,7 +218,6 @@ export const de: LegalPack = {
             "Die Parteien übernehmen die Gefahr veränderter Umstände (§ 1765 Abs. 2 BGB-CZ). Zwischen Unternehmern finden §§ 1799 und 1800 BGB-CZ über Formularverträge keine Anwendung.",
             "Die Verjährungsfrist für Ansprüche des Kunden gegen SalonGo beträgt 1 Jahr, soweit gesetzlich nichts anderes bestimmt ist.",
             "Die Kommunikation erfolgt elektronisch (E-Mail, App). Ist eine Bestimmung unwirksam, bleiben die übrigen wirksam.",
-            "Diese Fassung gilt für Verträge, die ab ihrem Inkrafttreten geschlossen werden. Für früher geschlossene Verträge tritt sie am 20. 1. 2027 nach Abschnitt 16 in Kraft; gesetzlich vorgeschriebene Änderungen (insbesondere Abschnitte 12a und 12c) gelten ab dem Inkrafttreten der jeweiligen Vorschrift.",
           ],
         },
       ],

@@ -221,7 +221,6 @@ export const cs: LegalPack = {
             "Strany na sebe přebírají nebezpečí změny okolností (§ 1765 odst. 2 občanského zákoníku). Mezi podnikateli se nepoužijí § 1799 a § 1800 občanského zákoníku o smlouvách uzavíraných adhezním způsobem.",
             "Promlčecí lhůta pro nároky Zákazníka vůči SalonGo činí 1 rok, pokud zákon nestanoví jinak.",
             "Komunikace probíhá elektronicky (e-mail, aplikace). Je-li některé ustanovení neplatné, ostatní ustanovení zůstávají v platnosti.",
-            "Toto znění platí pro smlouvy uzavřené ode dne jeho účinnosti. Pro smlouvy uzavřené dříve nabývá účinnosti dne 20. 1. 2027 postupem podle článku 16; změny, které vyžaduje zákon (zejména články 12a a 12c), se uplatní od účinnosti příslušného předpisu.",
           ],
         },
       ],

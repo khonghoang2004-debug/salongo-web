@@ -218,7 +218,6 @@ export const en: LegalPack = {
             "The parties assume the risk of a change in circumstances (Section 1765(2) of the Civil Code). Between businesses, Sections 1799 and 1800 of the Civil Code on adhesion contracts do not apply.",
             "The limitation period for the Customer's claims against SalonGo is 1 year, unless the law provides otherwise.",
             "Communication is electronic (email, app). If any provision is invalid, the others remain in force.",
-            "This version applies to contracts concluded from its effective date. For contracts concluded earlier it takes effect on 20 January 2027 under section 16; changes required by law (in particular sections 12a and 12c) apply from the effective date of the relevant legislation.",
           ],
         },
       ],

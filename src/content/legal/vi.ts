@@ -218,7 +218,6 @@ export const vi: LegalPack = {
             "Các bên tự chịu rủi ro khi hoàn cảnh thay đổi (§ 1765 khoản 2 Bộ luật Dân sự). Giữa những người kinh doanh không áp dụng § 1799 và § 1800 Bộ luật Dân sự về hợp đồng theo mẫu.",
             "Thời hiệu cho các yêu cầu của Khách hàng đối với SalonGo là 1 năm, trừ khi luật quy định khác.",
             "Liên lạc bằng phương tiện điện tử (email, app). Nếu một điều khoản vô hiệu, các điều khoản khác vẫn có hiệu lực.",
-            "Bản này áp dụng cho hợp đồng ký từ ngày có hiệu lực. Với hợp đồng ký trước đó, bản này có hiệu lực từ ngày 20/1/2027 theo thủ tục tại Điều 16; các thay đổi do luật bắt buộc (nhất là Điều 12a và 12c) áp dụng từ ngày văn bản luật tương ứng có hiệu lực.",
           ],
         },
       ],

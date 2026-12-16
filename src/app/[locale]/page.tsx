@@ -5,8 +5,8 @@ import { getTranslations } from "next-intl/server";
 import { PageShell } from "@/components/PageShell";
 import { LandingHero } from "@/components/landing/LandingHero";
 import { WebStudioSection } from "@/components/landing/WebStudioSection";
-import { Platforms } from "@/components/landing/Platforms";
-import { FeatureGrid } from "@/components/landing/FeatureGrid";
+import { WhyBand } from "@/components/landing/WhyBand";
+import { WhatsNew } from "@/components/landing/WhatsNew";
 import { ClipSection } from "@/components/landing/ClipSection";
 import { Products } from "@/components/landing/Products";
 import { EetBand } from "@/components/landing/EetBand";
@@ -174,9 +174,9 @@ export default async function Home({ params }: Props) {
       />
       <PageShell>
         <LandingHero />
-        <Platforms />
-        <FeatureGrid />
+        <WhyBand />
         <ClipSection />
+        <WhatsNew />
         <Products />
         <EetBand />
         <PriceBoard />

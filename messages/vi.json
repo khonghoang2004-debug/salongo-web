@@ -1424,20 +1424,30 @@
     },
     "products": {
       "eyebrow": "Sản phẩm",
-      "title": "Ba cách dùng SalonGo.|Chọn cách hợp với tiệm.",
+      "title": "SalonGo có 2 lựa chọn.|Chọn cách hợp với tiệm.",
       "salon": {
         "tag": "Thuê bao tháng · Cloud",
         "title": "SalonGo cho chủ tiệm",
         "desc": "Lịch hẹn, đặt lịch online, tính tiền, EET, lương thợ và nhiều chi nhánh.",
         "price": "từ {from} Kč/tháng",
-        "cta": "Xem các gói"
+        "cta": "Xem các gói",
+        "points": [
+          "Lịch hẹn và khách tự đặt online",
+          "Tính tiền có EET 2.0, tính lương thợ",
+          "Một hay nhiều chi nhánh, mọi thiết bị"
+        ]
       },
       "kasa": {
         "tag": "Trả một lần · Windows, macOS",
         "title": "SalonGo Kasa",
         "desc": "Phần mềm tính tiền cài trên máy tính của tiệm. Mua một lần, không phí tháng, mất mạng vẫn bán được.",
         "price": "từ {price} một lần",
-        "cta": "Kasa là gì?"
+        "cta": "Kasa là gì?",
+        "points": [
+          "Trả một lần, không phí tháng",
+          "Mất mạng vẫn tính tiền được",
+          "Có EET 2.0, in hoá đơn ngay tại quầy"
+        ]
       }
     },
     "studio": {
@@ -1445,6 +1455,72 @@
       "title": "Website riêng cho tiệm,|đúng phong cách của bạn.",
       "lead": "Chọn một trong {count} mẫu thiết kế cho salon, chúng tôi làm xong nội dung, hình ảnh và tên miền.",
       "scroll": "Kéo ngang để xem thêm mẫu"
+    },
+    "why": {
+      "label": "Vì sao chọn SalonGo",
+      "items": {
+        "support": {
+          "title": "Hỗ trợ tiếng Việt và tiếng Séc",
+          "desc": "Trả lời trong 24 giờ, làm cùng bạn từ ngày đầu."
+        },
+        "eet": {
+          "title": "EET 2.0 có sẵn",
+          "desc": "Có trong mọi gói, không cần mua thêm máy."
+        },
+        "devices": {
+          "title": "Dùng trên mọi máy",
+          "desc": "iPhone, iPad, Mac, Windows và trình duyệt."
+        }
+      }
+    },
+    "whatsNew": {
+      "eyebrow": "Mới trong SalonGo",
+      "title": "Giữ chân khách quen,|ngay trong app.",
+      "badge": "Mới",
+      "items": {
+        "loyalty": {
+          "title": "Thẻ tích điểm",
+          "desc": "Thẻ nằm luôn trên điện thoại của khách: không lo khách làm mất, không lo khách quên mang theo.",
+          "points": [
+            "Khách lưu thẻ vào Apple Wallet, Google Wallet hoặc màn hình điện thoại. Không cần thẻ giấy, không cần cài app.",
+            "Mở thẻ là thấy ngay đã có mấy dấu, còn bao nhiêu nữa thì được quà và lịch hẹn sắp tới.",
+            "Ngay trên thẻ: đặt lịch, gọi tiệm, chỉ đường, đặt lại dịch vụ lần trước.",
+            "Tự tích khi tính tiền. Đủ dấu được quà: giảm tiền, giảm % hoặc miễn phí một dịch vụ.",
+            "14 mẫu hoa văn, đổi màu theo tiệm. Tiệm muốn có thẻ NFC thì chạm là ra khách."
+          ],
+          "alt": "Thẻ tích điểm mở trên điện thoại của khách"
+        },
+        "vouchers": {
+          "title": "Voucher quà tặng",
+          "desc": "Bán voucher làm quà và gửi thẳng vào email người nhận ngay tại quầy, như Gmail hay bất kỳ hộp thư nào.",
+          "points": [
+            "Gửi voucher qua email trong vài giây: tên người tặng, lời chúc, giá trị, hạn dùng và mã 6 số.",
+            "Chọn mẫu email và ngôn ngữ cho người nhận. Xem trước đúng như khách sẽ thấy rồi mới gửi.",
+            "Voucher theo số tiền hoặc theo một dịch vụ, có hoặc không có hạn dùng.",
+            "Lúc tính tiền chọn Voucher: trừ dần, biết ngay phiếu còn bao nhiêu.",
+            "Vẫn in phiếu giấy được, và nhập cả phiếu cũ đã bán trước khi dùng SalonGo."
+          ],
+          "alt": "Email voucher quà tặng khách nhận được"
+        },
+        "reviews": {
+          "title": "Đánh giá Google",
+          "desc": "Sau mỗi buổi làm, SalonGo tự động gửi email cảm ơn và mời khách đánh giá tiệm trên Google. Tiệm không phải nhắc ai.",
+          "points": [
+            "Chỉ gửi cho buổi khách đã làm xong hoặc đã thanh toán, ít nhất 1 tiếng sau khi xong.",
+            "Gửi vào buổi tối cùng ngày, lúc khách đã về nhà và có thời gian. Tiệm chọn giờ từ 17:00 đến 20:00.",
+            "Một chạm: nút trong email mở thẳng ô viết đánh giá Google của tiệm, khách không phải tự tìm.",
+            "Không làm phiền khách: mỗi người tối đa 3 lần, cách nhau 30, 60 hoặc 90 ngày. Khách đã sang Google thì không hỏi nữa.",
+            "Tiệm có thể bỏ qua một buổi hay một khách, và xem số email đã gửi cùng số khách đã bấm sang Google."
+          ],
+          "alt": "Email mời đánh giá Google khách nhận được",
+          "steps": [
+            "Khách làm xong",
+            "Tối cùng ngày, email tự gửi",
+            "1 chạm viết đánh giá Google"
+          ]
+        }
+      },
+      "pro": "Có từ gói Pro"
     }
   },
   "site": {

@@ -1424,20 +1424,30 @@
     },
     "products": {
       "eyebrow": "Produkte",
-      "title": "Drei Wege zu SalonGo.|Wählen Sie Ihren.",
+      "title": "SalonGo gibt es in 2 Varianten.|Wählen Sie Ihre.",
       "salon": {
         "tag": "Monatlich · Cloud",
         "title": "SalonGo für Salonbesitzer",
         "desc": "Kalender, Online-Buchung, Kasse, EET, Löhne und mehrere Filialen.",
         "price": "ab {from} Kč/Monat",
-        "cta": "Tarife ansehen"
+        "cta": "Tarife ansehen",
+        "points": [
+          "Termine und Online-Buchung",
+          "Kasse mit EET 2.0, Lohnabrechnung",
+          "Ein oder mehrere Standorte, auf jedem Gerät"
+        ]
       },
       "kasa": {
         "tag": "Einmalig · Windows, macOS",
         "title": "SalonGo Kasa",
         "desc": "Kassensoftware auf dem Salon-Computer. Einmal zahlen, keine Monatsgebühr, verkauft auch offline.",
         "price": "ab {price} einmalig",
-        "cta": "Was ist Kasa?"
+        "cta": "Was ist Kasa?",
+        "points": [
+          "Einmal zahlen, keine Monatsgebühr",
+          "Verkauft auch ohne Internet",
+          "EET 2.0 und Belege direkt an der Kasse"
+        ]
       }
     },
     "studio": {
@@ -1445,6 +1455,72 @@
       "title": "Eine Website für Ihren Salon,|in Ihrem eigenen Stil.",
       "lead": "Wählen Sie eine von {count} Salon-Vorlagen. Texte, Fotos und Domain richten wir für Sie ein.",
       "scroll": "Seitlich wischen für mehr Vorlagen"
+    },
+    "why": {
+      "label": "Warum SalonGo",
+      "items": {
+        "support": {
+          "title": "Support auf Tschechisch und Vietnamesisch",
+          "desc": "Antwort innerhalb von 24 Stunden, vom ersten Tag an."
+        },
+        "eet": {
+          "title": "EET 2.0 inklusive",
+          "desc": "In jedem Tarif, ohne zusätzliches Gerät."
+        },
+        "devices": {
+          "title": "Auf jedem Gerät",
+          "desc": "iPhone, iPad, Mac, Windows und im Browser."
+        }
+      }
+    },
+    "whatsNew": {
+      "eyebrow": "Neu in SalonGo",
+      "title": "Stammkunden halten,|direkt in der App.",
+      "badge": "Neu",
+      "items": {
+        "loyalty": {
+          "title": "Treuekarte",
+          "desc": "Die Karte ist direkt im Handy der Kundin: Sie kann sie weder verlieren noch zu Hause vergessen.",
+          "points": [
+            "Kundinnen speichern die Karte in Apple Wallet, Google Wallet oder auf dem Startbildschirm. Ohne Papierkarte, ohne App-Installation.",
+            "Auf einen Blick: wie viele Stempel, wie viele bis zur Prämie und der nächste Termin.",
+            "Direkt von der Karte: Termin buchen, Salon anrufen, Route, dieselbe Leistung erneut buchen.",
+            "Stempel kommen automatisch beim Bezahlen. Volle Karte = Prämie: Rabatt in Kč, in % oder eine Gratisleistung.",
+            "14 Muster in der Farbe Ihres Salons. Mit NFC-Karte genügt ein Antippen."
+          ],
+          "alt": "Treuekarte geöffnet auf dem Handy einer Kundin"
+        },
+        "vouchers": {
+          "title": "Geschenkgutscheine",
+          "desc": "Gutscheine als Geschenk verkaufen und direkt an die E-Mail des Beschenkten senden, Gmail oder jedes Postfach, gleich an der Theke.",
+          "points": [
+            "Der Gutschein kommt in Sekunden per E-Mail: Name des Schenkenden, Widmung, Wert, Gültigkeit und 6-stelliger Code.",
+            "E-Mail-Design und Sprache des Empfängers wählen. Vor dem Senden genau so ansehen, wie er sie sieht.",
+            "Gutschein über einen Betrag oder eine Leistung, mit oder ohne Ablaufdatum.",
+            "Beim Bezahlen Gutschein wählen: Er wird schrittweise eingelöst, das Restguthaben sehen Sie sofort.",
+            "Papiergutscheine gehen weiterhin, auch vor SalonGo verkaufte lassen sich erfassen."
+          ],
+          "alt": "Die Gutschein-E-Mail, die der Kunde bekommt"
+        },
+        "reviews": {
+          "title": "Google-Bewertungen",
+          "desc": "Nach jedem Besuch schickt SalonGo automatisch eine Dankes-E-Mail mit der Bitte um eine Google-Bewertung. Niemand muss daran denken.",
+          "points": [
+            "Nur nach Besuchen, die stattgefunden haben oder bezahlt wurden, frühestens eine Stunde nach dem Ende.",
+            "Am selben Abend, wenn Kundinnen zu Hause sind und Zeit haben. Sie wählen die Uhrzeit zwischen 17:00 und 20:00.",
+            "Ein Tipp: Der Button öffnet direkt das Google-Bewertungsfeld Ihres Salons, ohne Suchen.",
+            "Nie aufdringlich: höchstens 3-mal pro Person, im Abstand von 30, 60 oder 90 Tagen. Wer schon bei Google war, wird nicht mehr gefragt.",
+            "Einzelne Besuche oder Kundinnen auslassen und sehen, wie viele E-Mails rausgingen und wie viele zu Google geklickt haben."
+          ],
+          "alt": "Die E-Mail mit der Bitte um eine Google-Bewertung",
+          "steps": [
+            "Besuch ist vorbei",
+            "Abends geht die E-Mail raus",
+            "1 Tipp zur Google-Bewertung"
+          ]
+        }
+      },
+      "pro": "Ab Tarif Pro"
     }
   },
   "site": {

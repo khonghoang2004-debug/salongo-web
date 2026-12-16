@@ -125,20 +125,30 @@
   },
   "products": {
     "eyebrow": "Produkty",
-    "title": "Tři způsoby, jak používat SalonGo.|Vyberte ten svůj.",
+    "title": "SalonGo nabízí 2 možnosti.|Vyberte tu svou.",
     "salon": {
       "tag": "Měsíčně · Cloud",
       "title": "SalonGo pro majitele salonu",
       "desc": "Kalendář, online rezervace, pokladna, EET, mzdy a více poboček.",
       "price": "od {from} Kč/měsíc",
-      "cta": "Tarify"
+      "cta": "Tarify",
+      "points": [
+        "Rezervace a online objednávky",
+        "Pokladna s EET 2.0 a mzdy",
+        "Jedna i více poboček, na všech zařízeních"
+      ]
     },
     "kasa": {
       "tag": "Jednorázově · Windows, macOS",
       "title": "SalonGo Kasa",
       "desc": "Pokladní software v počítači salonu. Zaplatíte jednou, žádný měsíční poplatek, prodává i bez internetu.",
       "price": "od {price} jednorázově",
-      "cta": "Co je Kasa?"
+      "cta": "Co je Kasa?",
+      "points": [
+        "Platíte jednou, žádný měsíční poplatek",
+        "Prodává i bez internetu",
+        "EET 2.0 a tisk účtenek přímo na pokladně"
+      ]
     }
   },
   "studio": {
@@ -146,5 +156,71 @@
     "title": "Web pro váš salon,|ve vašem stylu.",
     "lead": "Vyberte si z {count} šablon pro salony. Texty, fotky i doménu připravíme za vás.",
     "scroll": "Posuňte do strany pro další šablony"
+  },
+  "why": {
+    "label": "Proč SalonGo",
+    "items": {
+      "support": {
+        "title": "Podpora česky i vietnamsky",
+        "desc": "Odpovíme do 24 hodin a pomůžeme od prvního dne."
+      },
+      "eet": {
+        "title": "EET 2.0 v ceně",
+        "desc": "V každém tarifu, bez nákupu dalšího zařízení."
+      },
+      "devices": {
+        "title": "Na všech zařízeních",
+        "desc": "iPhone, iPad, Mac, Windows i v prohlížeči."
+      }
+    }
+  },
+  "whatsNew": {
+    "eyebrow": "Novinky v SalonGo",
+    "title": "Udržte si stálé klienty|přímo v aplikaci.",
+    "badge": "Nové",
+    "items": {
+      "loyalty": {
+        "title": "Věrnostní karta",
+        "desc": "Karta je přímo v telefonu zákaznice: nemůže ji ztratit ani zapomenout doma.",
+        "points": [
+          "Zákaznice si kartu uloží do Apple Wallet, Google Wallet nebo na plochu telefonu. Bez papírové karty a bez instalace aplikace.",
+          "Po otevření hned vidí, kolik má razítek, kolik chybí do odměny a kdy má další termín.",
+          "Přímo z karty: rezervace, volání do salonu, navigace a objednání stejné služby znovu.",
+          "Razítka se připisují sama při placení. Plná karta = odměna: sleva v Kč, v % nebo služba zdarma.",
+          "14 vzorů a barva podle salonu. S NFC kartou stačí přiložit a zákaznice je hned otevřená."
+        ],
+        "alt": "Věrnostní karta otevřená v telefonu zákaznice"
+      },
+      "vouchers": {
+        "title": "Dárkové poukazy",
+        "desc": "Prodejte poukaz jako dárek a pošlete ho rovnou na e-mail obdarovaného, třeba na Gmail, přímo od pultu.",
+        "points": [
+          "Poukaz odejde e-mailem během pár vteřin: jméno dárce, věnování, hodnota, platnost a 6místný kód.",
+          "Vyberete vzhled e-mailu i jazyk příjemce. Před odesláním ho vidíte přesně tak, jak ho uvidí zákaznice.",
+          "Poukaz na částku nebo na konkrétní službu, s platností i bez ní.",
+          "Při placení zvolíte Poukaz: čerpá se postupně a zůstatek vidíte hned.",
+          "Papírový poukaz vytisknete i dál a zadáte i poukazy prodané před SalonGo."
+        ],
+        "alt": "Dárkový poukaz, který klient dostane e-mailem"
+      },
+      "reviews": {
+        "title": "Recenze Google",
+        "desc": "Po každé návštěvě SalonGo automaticky pošle e-mail s poděkováním a prosbou o hodnocení na Googlu. Salon nemusí nikomu připomínat.",
+        "points": [
+          "Jen po návštěvě, která proběhla nebo byla zaplacena, nejdříve hodinu po jejím konci.",
+          "Večer téhož dne, kdy je zákaznice doma a má čas. Čas odeslání si salon zvolí mezi 17:00 a 20:00.",
+          "Jedno klepnutí: tlačítko v e-mailu otevře rovnou okno pro recenzi salonu na Googlu.",
+          "Bez obtěžování: každého nejvýš 3krát, s odstupem 30, 60 nebo 90 dní. Kdo už na Google přešel, toho se znovu neptáme.",
+          "Salon může vynechat návštěvu nebo zákaznici a vidí, kolik e-mailů odešlo a kolik lidí přešlo na Google."
+        ],
+        "alt": "E-mail s prosbou o recenzi na Googlu",
+        "steps": [
+          "Zákaznice odchází",
+          "Večer odejde e-mail sám",
+          "1 klepnutí na recenzi Google"
+        ]
+      }
+    },
+    "pro": "Od tarifu Pro"
   }
 }

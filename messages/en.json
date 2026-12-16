@@ -1424,20 +1424,30 @@
     },
     "products": {
       "eyebrow": "Products",
-      "title": "Three ways to use SalonGo.|Pick the one that fits.",
+      "title": "SalonGo comes in 2 options.|Pick the one that fits.",
       "salon": {
         "tag": "Monthly · Cloud",
         "title": "SalonGo for salon owners",
         "desc": "Calendar, online booking, checkout, EET, payroll and multiple locations.",
         "price": "from {from} Kč/month",
-        "cta": "See plans"
+        "cta": "See plans",
+        "points": [
+          "Calendar and online booking",
+          "Checkout with EET 2.0, staff payroll",
+          "One or many branches, on every device"
+        ]
       },
       "kasa": {
         "tag": "One-time · Windows, macOS",
         "title": "SalonGo Kasa",
         "desc": "Checkout software installed on the salon's computer. Pay once, no monthly fee, keeps selling offline.",
         "price": "from {price} one-time",
-        "cta": "What is Kasa?"
+        "cta": "What is Kasa?",
+        "points": [
+          "Pay once, no monthly fee",
+          "Keeps selling when the internet is down",
+          "EET 2.0 and receipts right at the counter"
+        ]
       }
     },
     "studio": {
@@ -1445,6 +1455,72 @@
       "title": "A website for your salon,|in your own style.",
       "lead": "Pick one of {count} salon templates. We set up the text, photos and domain for you.",
       "scroll": "Swipe to see more templates"
+    },
+    "why": {
+      "label": "Why SalonGo",
+      "items": {
+        "support": {
+          "title": "Support in Czech and Vietnamese",
+          "desc": "Answers within 24 hours, with you from day one."
+        },
+        "eet": {
+          "title": "EET 2.0 included",
+          "desc": "In every plan, no extra device to buy."
+        },
+        "devices": {
+          "title": "Works on every device",
+          "desc": "iPhone, iPad, Mac, Windows and the browser."
+        }
+      }
+    },
+    "whatsNew": {
+      "eyebrow": "New in SalonGo",
+      "title": "Keep your regulars coming back,|right in the app.",
+      "badge": "New",
+      "items": {
+        "loyalty": {
+          "title": "Loyalty card",
+          "desc": "The card lives on the client's phone: it can't be lost or left at home.",
+          "points": [
+            "Clients save the card to Apple Wallet, Google Wallet or their home screen. No paper card, no app to install.",
+            "One look shows their stamps, how many until the reward, and their next appointment.",
+            "Right from the card: book, call the salon, get directions, rebook the last service.",
+            "Stamps are added at checkout. A full card earns a reward: money off, a % off or a free service.",
+            "14 patterns in your salon's colour. Prefer NFC cards? One tap opens the client."
+          ],
+          "alt": "Loyalty card open on a client's phone"
+        },
+        "vouchers": {
+          "title": "Gift vouchers",
+          "desc": "Sell vouchers as gifts and email them straight to the recipient, Gmail or any inbox, right at the desk.",
+          "points": [
+            "The voucher arrives by email in seconds: sender's name, message, value, expiry and a 6-digit code.",
+            "Pick the email design and the recipient's language. Preview it exactly as they will see it before sending.",
+            "A voucher for an amount or for one service, with or without an expiry date.",
+            "At checkout choose Voucher: it is used in parts and you see the balance at once.",
+            "Paper vouchers still work, and vouchers sold before SalonGo can be added."
+          ],
+          "alt": "The gift voucher email a client receives"
+        },
+        "reviews": {
+          "title": "Google reviews",
+          "desc": "After every visit SalonGo automatically emails a thank-you and asks the client to review your salon on Google. Nobody has to remember.",
+          "points": [
+            "Only for visits that took place or were paid, at least one hour after they end.",
+            "Sent the same evening, when clients are home and have time. You choose the time, 17:00 to 20:00.",
+            "One tap: the button opens your salon's Google review box directly, no searching.",
+            "Never pushy: at most 3 times per person, 30, 60 or 90 days apart. Anyone who went on to Google is not asked again.",
+            "Skip a visit or a client, and see how many emails went out and how many clients clicked through to Google."
+          ],
+          "alt": "The Google review invitation a client receives",
+          "steps": [
+            "Client's visit ends",
+            "Email goes out that evening",
+            "1 tap to a Google review"
+          ]
+        }
+      },
+      "pro": "From the Pro plan"
     }
   },
   "site": {

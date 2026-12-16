@@ -113,12 +113,16 @@ export function ClipReel({ items, playLabel, pauseLabel }: { items: ClipItem[]; 
           >
             <source src={mobile ? cur.mobile : cur.pc} type="video/mp4" />
           </video>
-          <button
-            type="button"
-            onClick={toggle}
-            className="absolute bottom-4 right-4 inline-flex size-11 items-center justify-center rounded-full bg-white/90 text-ink shadow-sm backdrop-blur transition-colors hover:bg-white"
-          >
-            {playing ? <Pause className="size-4" aria-hidden /> : <Play className="size-4 translate-x-px" aria-hidden />}
+          {/* Nút phát/dừng đỏ ở giữa khung (owner 2026-12-16: nút trắng ở góc khó thấy). Cả khung bấm được.
+              Đang chạy thì nút ẩn, chỉ hiện khi rê chuột hoặc focus; dừng thì nút đỏ luôn hiện. */}
+          <button type="button" onClick={toggle} className="group absolute inset-0 flex items-center justify-center">
+            <span
+              className={`flex size-16 items-center justify-center rounded-full bg-brand-700 text-white shadow-[0_12px_32px_-8px_rgba(0,0,0,0.55)] ring-4 ring-white/90 transition-[opacity,transform] duration-200 group-hover:scale-105 group-focus-visible:opacity-100 motion-reduce:transition-none sm:size-[72px] ${
+                playing ? "opacity-0 group-hover:opacity-100" : "opacity-100"
+              }`}
+            >
+              {playing ? <Pause className="size-7 fill-current" aria-hidden /> : <Play className="ml-1 size-7 fill-current sm:size-8" aria-hidden />}
+            </span>
             <span className="sr-only">{playing ? pauseLabel : playLabel}</span>
           </button>
         </div>

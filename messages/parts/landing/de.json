@@ -1,7 +1,7 @@
 {
   "hero": {
     "eet": "Bereit für den 1. 1. 2027",
-    "title": "Ein edler Salon|beginnt mit guter Organisation.",
+    "title": "Salonsoftware|für Tschechien und die EU",
     "lead": "Termine, Online-Buchung, Kasse mit EET 2.0 und Löhne in einer eleganten App. Für Nagel-, Friseur-, Wimpern- und Kosmetikstudios.",
     "cta": "{days} Tage kostenlos testen",
     "secondary": "Preise ansehen",
@@ -10,8 +10,7 @@
     "altPhone": "SalonGo-Kasse auf dem Smartphone",
     "chipToday": "Heute",
     "chipBookings": "Termine",
-    "chipIncome": "Einnahmen heute",
-    "eyebrow": "Salonsoftware für Tschechien und die EU"
+    "chipIncome": "Einnahmen heute"
   },
   "platforms": {
     "label": "Ein Konto, läuft auf",
@@ -78,7 +77,7 @@
   },
   "eet": {
     "title": "EET 2.0 ist ab 1.1.2027 Pflicht. Eine extra Kasse brauchen Sie nicht.",
-    "lead": "EET einmal in der App einschalten. Danach wird jeder Beleg ans Finanzamt gemeldet und mit FIK-Code gedruckt.",
+    "lead": "EET einmal in der App einschalten. Danach wird jede Zahlung im Salon (bar, Karte, QR) ans Finanzamt gemeldet und SalonGo speichert den Bestätigungscode POK.",
     "p1": "Zertifikat aus DIS+ hochladen, Passwort und Betriebsstättennummer eingeben. Fertig.",
     "p2": "In jedem Tarif enthalten. Ohne Aufpreis.",
     "p3": "Hilfe beim Zertifikat? Unser Support macht es mit Ihnen zusammen.",

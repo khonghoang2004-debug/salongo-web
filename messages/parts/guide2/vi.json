@@ -66,7 +66,7 @@
       "h": "EET 2.0 bắt buộc từ 1.1.2027: tiệm cần chuẩn bị gì?",
       "body": [
         "Từ 1.1.2027, ở Séc mỗi lần khách trả tiền mặt hoặc thẻ đều phải gửi lên sở thuế. Với SalonGo, bạn không cần mua máy tính tiền hay phần mềm riêng.",
-        "Tải chứng chỉ từ cổng DIS+, nhập mật khẩu và mã chỗ bán trong app. Từ đó mỗi hoá đơn tự gửi EET và in kèm mã FIK. EET có trong mọi gói, không tính thêm tiền."
+        "Tải chứng chỉ từ cổng DIS+, nhập mật khẩu và mã chỗ bán trong app. Từ đó mỗi khoản khách trả tại tiệm tự gửi EET và SalonGo lưu mã xác nhận (POK); không bắt buộc in mã lên hoá đơn. EET có trong mọi gói, không tính thêm tiền."
       ],
       "link": {
         "href": "/eet-2-0",
@@ -159,7 +159,7 @@
     },
     {
       "q": "SalonGo có EET 2.0 không?",
-      "a": "Có. Bật EET một lần bằng chứng chỉ từ DIS+, sau đó mỗi hoá đơn tự gửi lên sở thuế. EET có trong mọi gói, không tính thêm tiền."
+      "a": "Có. Bật EET một lần bằng chứng chỉ từ DIS+, sau đó mỗi khoản khách trả tại tiệm (tiền mặt, thẻ, QR) tự gửi lên sở thuế. EET có trong mọi gói, không tính thêm tiền."
     },
     {
       "q": "Có cần cài đặt gì không?",

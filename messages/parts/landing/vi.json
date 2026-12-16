@@ -1,7 +1,7 @@
 {
   "hero": {
     "eet": "Sẵn sàng cho ngày 1.1.2027",
-    "title": "Salon sang trọng|bắt đầu từ cách quản lý.",
+    "title": "Phần mềm quản lý|tiệm nail, salon ở Séc và EU",
     "lead": "Lịch hẹn, đặt lịch online, tính tiền có EET 2.0 và lương thợ trong một app tinh gọn. Cho tiệm nail, tóc, mi và spa.",
     "cta": "Dùng thử {days} ngày miễn phí",
     "secondary": "Xem bảng giá",
@@ -10,8 +10,7 @@
     "altPhone": "Màn tính tiền của SalonGo trên điện thoại",
     "chipToday": "Hôm nay",
     "chipBookings": "lịch hẹn",
-    "chipIncome": "Thu hôm nay",
-    "eyebrow": "Phần mềm quản lý tiệm nail, salon ở Séc và EU"
+    "chipIncome": "Thu hôm nay"
   },
   "platforms": {
     "label": "Một tài khoản, dùng trên",
@@ -78,7 +77,7 @@
   },
   "eet": {
     "title": "EET 2.0 bắt buộc từ 1.1.2027. Bạn không cần mua thêm máy.",
-    "lead": "Bật EET một lần trong app. Sau đó mỗi lần tính tiền, hoá đơn tự gửi lên sở thuế và in kèm mã FIK.",
+    "lead": "Bật EET một lần trong app. Sau đó mỗi khoản khách trả tại tiệm (tiền mặt, thẻ, QR) tự gửi lên sở thuế và SalonGo lưu mã xác nhận POK.",
     "p1": "Tải chứng chỉ từ DIS+, nhập mật khẩu và mã chỗ bán: xong.",
     "p2": "Có trong mọi gói. Không tính thêm tiền.",
     "p3": "Cần giúp lấy chứng chỉ, đội hỗ trợ làm cùng bạn bằng tiếng Việt.",

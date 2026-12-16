@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Building2, Check, TrendingUp, X } from "lucide-react";
+import { Building2, Check, PiggyBank, TrendingUp, X } from "lucide-react";
 import type { BillingCycle, PlanCode } from "@/lib/app-links";
 import { money, withTotal } from "./format";
 
@@ -23,6 +23,10 @@ export type PlanRow = {
   listMonthly: number | null;
   monthlyDiscountPct: number | null;
   yearly: number | null;
+  /** Studio: chỉ bán theo năm, giá hiện là tổng năm, link luôn là kỳ năm. */
+  yearlyOnly?: boolean;
+  /** −X% khi trả theo năm (từ app); null = không giảm */
+  yearlyDiscountPct?: number | null;
   highlighted: boolean;
   trialAria: string;
   renewAria: string;
@@ -39,6 +43,17 @@ export type PlanTableLabels = {
   billedYearly: string;
   orYearly: string;
   monthOnly: string;
+  /** "Kč/năm" */
+  perYear: string;
+  /** "Chỉ trả theo năm" */
+  yearOnly: string;
+  /** "Tiết kiệm {total} Kč mỗi năm" (thẻ đang xem giá năm) */
+  saveYear: string;
+  /** "Trả theo năm, tiết kiệm {total} Kč" (thẻ đang xem giá tháng; bấm để đổi sang năm) */
+  switchYear: string;
+  /** Nút nhỏ trên từng thẻ: "Tháng" / "Năm" */
+  monthShort: string;
+  yearShort: string;
   popular: string;
   trial: string;
   renew: string;
@@ -51,6 +66,16 @@ export type PlanTableLabels = {
  */
 type Tier = { band: string; title: string; price: string; sub: string; frame: string; cta: string; badge: string; metal: boolean };
 const TIERS: Record<string, Tier> = {
+  DESK: {
+    band: "bg-[linear-gradient(135deg,#0b2e2b_0%,#0f3d3a_55%,#2f8f83_100%)]",
+    title: "text-white",
+    price: "text-white",
+    sub: "text-white/75",
+    frame: "ring-1 ring-black/[0.06]",
+    cta: "x-btn bg-[#0f3d3a] text-white hover:bg-[#0b2e2b]",
+    badge: "bg-white text-ink",
+    metal: false,
+  },
   BASIC: {
     band: "bg-[linear-gradient(135deg,#1f2937_0%,#4b5563_55%,#9ca3af_100%)]",
     title: "text-white",
@@ -122,9 +147,18 @@ function useShineOnce<T extends HTMLElement>() {
  * Nút Theo tháng / Theo năm đổi giá hiển thị và đổi luôn kỳ hạn trên link Gia hạn.
  */
 export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[]; labels: PlanTableLabels; locale: string; signupHref: string }) {
-  const [cycle, setCycle] = useState<BillingCycle>("month");
+  // Mặc định hiện giá năm để khách thấy ngay phần tiết kiệm (owner 2026-12-15: "muốn mua năm hơn").
+  const [cycle, setCycleAll] = useState<BillingCycle>("year");
+  // Mỗi thẻ có nút Tháng/Năm riêng; nút chung ở trên đặt lại tất cả thẻ.
+  const [own, setOwn] = useState<Partial<Record<string, BillingCycle>>>({});
+  const setCycle = (c: BillingCycle) => {
+    setCycleAll(c);
+    setOwn({});
+  };
   const anyYearly = rows.some((r) => r.yearly !== null);
   const listRef = useShineOnce<HTMLUListElement>();
+  // 5 thẻ (Studio + 4 gói salon) trên một hàng ở màn rộng: giá nhỏ hơn một chút để không xuống dòng.
+  const five = rows.length >= 5;
 
   return (
     <div>
@@ -150,16 +184,21 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
         </div>
       )}
 
-      <ul ref={listRef} className={`mt-8 grid gap-4 sm:grid-cols-2 ${rows.length >= 4 ? "xl:grid-cols-4" : "lg:grid-cols-3"}`}>
+      <ul ref={listRef} className={`mt-8 grid gap-4 sm:grid-cols-2 ${rows.length >= 5 ? "lg:grid-cols-3 xl:grid-cols-5" : rows.length >= 4 ? "xl:grid-cols-4" : "lg:grid-cols-3"}`}>
         {rows.map((r) => {
           const tier = tierOf(r.code);
-          const yearOn = cycle === "year" && r.yearly !== null;
-          const shown = yearOn ? r.yearly! / 12 : r.monthly;
+          const yearOnly = !!r.yearlyOnly && r.yearly !== null;
+          const canSwitch = !yearOnly && r.yearly !== null;
+          const cardCycle = own[r.code] ?? cycle;
+          const yearOn = yearOnly || (cardCycle === "year" && r.yearly !== null);
+          // Số tiền tiết kiệm một năm so với trả tháng (làm tròn Kč); chỉ hiện khi thật sự rẻ hơn.
+          const saving = canSwitch ? Math.round(r.monthly * 12 - r.yearly!) : 0;
+          const shown = yearOnly ? r.yearly! : yearOn ? r.yearly! / 12 : r.monthly;
           const effectiveCycle: BillingCycle = yearOn ? "year" : "month";
           return (
             <li key={r.code} id={`plan-${r.code.toLowerCase()}`} data-tier={r.code.toLowerCase()} {...(tier.metal ? { "data-metal": "" } : {})} className={`flex min-w-0 scroll-mt-24 flex-col overflow-hidden rounded-[20px] bg-white transition-shadow target:shadow-[0_0_0_3px_#e8c766,0_24px_60px_-20px_rgba(212,175,55,0.55)] ${tier.frame}`}>
               <div className={`relative px-6 pb-6 pt-6 ${tier.band} ${tier.metal ? "metal-sheen" : ""}`}>
-                <div className="flex items-start justify-between gap-3">
+                <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-1.5">
                   <h3 className={`text-[1.55rem] font-semibold leading-tight tracking-[-0.02em] ${tier.title}`}>{r.name}</h3>
                   {r.highlighted ? (
                     <span className={`shrink-0 rounded-full px-2.5 py-1 text-[12.5px] font-semibold ${tier.badge}`}>{labels.popular}</span>
@@ -171,19 +210,63 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
                   ) : null}
                 </div>
                 <p className={`mt-1 text-[14.5px] ${tier.sub}`}>{r.fit}</p>
+                {canSwitch && (
+                  <div role="radiogroup" aria-label={`${labels.cycle}: ${r.name}`} className="mt-4 inline-flex rounded-full bg-black/25 p-0.5 ring-1 ring-white/15">
+                    {(["month", "year"] as const).map((c) => {
+                      const on = (c === "year") === yearOn;
+                      return (
+                        <button
+                          key={c}
+                          type="button"
+                          role="radio"
+                          aria-checked={on}
+                          onClick={() => setOwn((o) => ({ ...o, [r.code]: c }))}
+                          className={`inline-flex min-h-9 items-center gap-1.5 rounded-full px-3.5 text-[13.5px] font-medium transition-colors motion-reduce:transition-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${
+                            on ? "bg-white text-ink" : "text-white/80 hover:text-white"
+                          }`}
+                        >
+                          {c === "month" ? labels.monthShort : labels.yearShort}
+                          {c === "year" && r.yearlyDiscountPct ? (
+                            <span className="rounded-full bg-emerald-500 px-1.5 py-px text-[11.5px] font-semibold tabular-nums text-white">−{r.yearlyDiscountPct}%</span>
+                          ) : null}
+                        </button>
+                      );
+                    })}
+                  </div>
+                )}
                 <p className="mt-6 flex flex-wrap items-baseline gap-x-2" aria-live="polite">
                   {!yearOn && r.listMonthly !== null && <s className={`text-[1.05rem] tabular-nums ${tier.sub}`}>{money(locale, r.listMonthly)}</s>}
-                  <span className={`text-[2.6rem] font-semibold leading-none tracking-[-0.04em] tabular-nums ${tier.price}`}>{money(locale, shown, yearOn ? 0 : 2)}</span>
-                  <span className={`text-[14px] ${tier.sub}`}>{labels.perMonth}</span>
+                  {/* Giá năm: gạch giá tháng gốc bên cạnh để thấy rẻ hơn */}
+                  {yearOn && !yearOnly && saving > 0 && <s className={`text-[1.05rem] tabular-nums ${tier.sub}`}>{money(locale, r.monthly)}</s>}
+                  <span className={`text-[2.6rem] font-semibold leading-none tracking-[-0.04em] tabular-nums ${five ? "xl:text-[2.15rem]" : ""} ${tier.price}`}>{money(locale, shown, yearOn ? 0 : 2)}</span>
+                  <span className={`text-[14px] ${tier.sub}`}>{yearOnly ? labels.perYear : labels.perMonth}</span>
                 </p>
                 <p className={`mt-2 min-h-[1.25rem] text-[13.5px] tabular-nums ${tier.sub}`}>
-                  {yearOn
+                  {yearOnly
+                    ? labels.yearOnly
+                    : yearOn
                     ? withTotal(labels.billedYearly, money(locale, r.yearly!))
                     : r.yearly !== null
                       ? withTotal(labels.orYearly, money(locale, r.yearly))
                       : labels.monthOnly}
                   {!yearOn && r.monthlyDiscountPct !== null && ` · −${r.monthlyDiscountPct}%`}
                 </p>
+                {saving > 0 &&
+                  (yearOn ? (
+                    <p className={`mt-3 inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-emerald-500 px-3 py-1 text-[13px] font-semibold ${five ? "xl:gap-1 xl:px-2.5 xl:text-[12px]" : ""} tabular-nums text-white shadow-[0_6px_16px_-8px_rgba(0,0,0,0.6)]`}>
+                      <PiggyBank className="size-4 shrink-0" strokeWidth={2.25} aria-hidden />
+                      {withTotal(labels.saveYear, money(locale, saving, 0))}
+                    </p>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={() => setOwn((o) => ({ ...o, [r.code]: "year" }))}
+                      className="mt-3 inline-flex min-h-8 items-center gap-1.5 rounded-full border border-emerald-400/70 bg-emerald-500/15 px-3 text-[13px] font-semibold tabular-nums text-emerald-200 transition-colors hover:bg-emerald-500/25 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                    >
+                      <PiggyBank className="size-4 shrink-0" strokeWidth={2.25} aria-hidden />
+                      {withTotal(labels.switchYear, money(locale, saving, 0))}
+                    </button>
+                  ))}
               </div>
 
               <div className="flex flex-1 flex-col px-6 pb-6 pt-5">

@@ -32,11 +32,11 @@
     "checkout": {
       "nav": "Kasse und EET",
       "title": "Salonkasse mit EET 2.0",
-      "lead": "Leistung, Mitarbeiterin und Zahlungsart wählen, und der Beleg ist fertig. EET einmal einschalten, dann geht jeder Beleg von selbst ans Finanzamt.",
+      "lead": "Leistung, Mitarbeiterin und Zahlungsart wählen, und der Beleg ist fertig. EET einmal einschalten, dann geht jede Zahlung im Salon von selbst ans Finanzamt.",
       "points": [
         "Bar, Karte oder Überweisung per QR-Code mit fertigem Betrag",
         "Trinkgeld getrennt für die Mitarbeiterin",
-        "Belege im 80-mm-Format mit FIK-Code",
+        "Belege im 80-mm-Format, EET-Code (POK) optional",
         "EET 2.0 ist in Tschechien ab 1. 1. 2027 Pflicht, in jedem Tarif enthalten"
       ],
       "alt": "Kasse in SalonGo: Leistungen, Mitarbeiterin und Zahlungsart",

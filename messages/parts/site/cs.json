@@ -10,7 +10,7 @@
     "login": "Přihlásit",
     "renew": "Prodloužit tarif",
     "cta": "Vyzkoušet zdarma",
-    "ctaShort": "Vyzkoušet",
+    "ctaShort": "Zkusit",
     "menu": "Menu",
     "close": "Zavřít menu",
     "skip": "Přeskočit na obsah",
@@ -19,7 +19,8 @@
     "mac": "macOS",
     "appStore": "iPhone, iPad (App Store)",
     "trialLine": "{days} dní zdarma, bez platební karty",
-    "appStoreShort": "App Store"
+    "appStoreShort": "App Store",
+    "downloadShort": "Stáhnout"
   },
   "footer": {
     "tagline": "Software a weby pro nehtová, kadeřnická, řasová a kosmetická studia v Evropě.",
@@ -92,12 +93,20 @@
         "title": "Objednat web",
         "desc": "Od 4 999 Kč za web s 5 stránkami"
       },
+      "hosting": {
+        "title": "Hosting a správa webu",
+        "desc": "Od 299 Kč měsíčně vč. domény a SSL"
+      },
       "terms": {
         "title": "Podmínky tvorby webu",
         "desc": "Rozsah, platba, práva"
       }
     },
     "resources": {
+      "blog": {
+        "title": "Blog",
+        "desc": "EET 2.0, daně a provoz salonu"
+      },
       "faq": {
         "title": "Časté dotazy",
         "desc": "Odpovědi na nejčastější otázky"
@@ -116,5 +125,14 @@
     "productFeature": "{days} dní zdarma, bez platební karty",
     "productFeatureCta": "Založit účet",
     "more": "Více"
+  },
+  "download": {
+    "computer": "Počítač",
+    "phone": "Telefon",
+    "salongo": "SalonGo",
+    "salongoDesc": "Řízení salonu: rezervace, pokladna, mzdy",
+    "kasa": "SalonGo Kasa",
+    "kasaDesc": "Pokladní program, jednorázový nákup",
+    "latest": "Vždy nejnovější verze."
   }
 }

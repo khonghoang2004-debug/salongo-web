@@ -6,7 +6,7 @@ import { maxYearlyDiscount, PLAN_EXTRA_ICO_CZK, type SitePlans } from "@/lib/pla
 import { PlanTable, type PlanRow } from "./PlanTable";
 import { money } from "./format";
 
-export const PLAN_NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
+export const PLAN_NAMES = { DESK: "Studio", BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
 
 /** Các gói salon (giá, giới hạn, email marketing / tháng từ app qua getPlans) + một dòng "gói nào cũng có". */
 export async function SalonPlans({ data }: { data: SitePlans }) {
@@ -31,6 +31,8 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
       listMonthly: p.listMonthly,
       monthlyDiscountPct: p.monthlyDiscountPct,
       yearly: p.yearly,
+      yearlyOnly: p.yearlyOnly,
+      yearlyDiscountPct: p.yearlyDiscountPct,
       highlighted: p.highlighted,
       trialAria: t("trialAria", { plan: name }),
       renewAria: t("renewAria", { plan: name }),
@@ -57,6 +59,12 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
               billedYearly: t.raw("billedYearly") as string,
               orYearly: t.raw("orYearly") as string,
               monthOnly: t("monthOnly"),
+              perYear: t("perYear"),
+              yearOnly: t("yearOnly"),
+              saveYear: t.raw("saveYear") as string,
+              switchYear: t.raw("switchYear") as string,
+              monthShort: t("monthShort"),
+              yearShort: t("yearShort"),
               popular: t("popular"),
               trial: t("trial"),
               renew: t("renew"),

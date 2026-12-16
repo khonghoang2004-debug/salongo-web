@@ -5,7 +5,7 @@ import { renewLink } from "@/lib/app-links";
 import { getPlans, maxYearlyDiscount } from "@/lib/plans";
 import { KASA_PRICE_CZK, KASA_TIERS } from "@/lib/kasa";
 
-const NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
+const NAMES = { DESK: "Studio", BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
 
 /**
  * Bảng giá kiểu bảng giá dịch vụ treo ở tiệm: tên gói, giới hạn, đường chấm, giá. Giá lấy từ app (GET /api/public/plans),
@@ -13,6 +13,7 @@ const NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Plati
  */
 /** Chấm màu từng gói, cùng màu thẻ gói trong app và trên trang Bảng giá. */
 const SWATCH: Record<string, string> = {
+  DESK: "bg-[linear-gradient(135deg,#0f3d3a,#2f8f83)]",
   BASIC: "bg-[linear-gradient(135deg,#1f2937,#9ca3af)]",
   PRO: "bg-[linear-gradient(135deg,#3d0414,#b0284f)]",
   PREMIUM: "metal-gold-fill ring-1 ring-black/40",
@@ -43,10 +44,11 @@ export async function PriceBoard() {
         ...(pl.marketing > 0 ? [t("mails", { n: num(pl.marketing) })] : []),
       ],
       href: `/bang-gia#plan-${pl.code.toLowerCase()}`,
-      price: pl.monthly,
-      list: pl.listMonthly,
+      // Studio chỉ bán theo năm (999 Kč/năm): giá năm, đơn vị "Kč/năm".
+      price: pl.yearlyOnly && pl.yearly !== null ? pl.yearly : pl.monthly,
+      list: pl.yearlyOnly ? null : pl.listMonthly,
       hot: pl.highlighted,
-      unit: t("month"),
+      unit: pl.yearlyOnly ? t("year") : t("month"),
     })),
     {
       key: "KASA",
@@ -84,7 +86,7 @@ export async function PriceBoard() {
               <li key={r.key} className="border-b border-line last:border-0">
                 {/* Cả dòng bấm được: mở đúng gói trên trang Bảng giá (IČO riêng → trang Gói IČO riêng) */}
                 <Link href={r.href} className="group -mx-3 block rounded-xl px-3 py-5 transition-colors hover:bg-[#FAFAF9] sm:py-6">
-                <div className="flex items-baseline gap-3">
+                <div className="flex flex-wrap items-baseline gap-x-3 sm:flex-nowrap">
                   <span className={`size-3 shrink-0 translate-y-[-1px] self-center rounded-full ${SWATCH[r.key] ?? SWATCH.BASIC}`} aria-hidden />
                   <span className="text-[1.25rem] font-semibold tracking-[-0.02em] text-ink">{r.name}</span>
                   {r.hot && <span className="whitespace-nowrap rounded-full bg-[#800020] px-2.5 py-0.5 text-[12.5px] font-semibold text-white">{t("popular")}</span>}

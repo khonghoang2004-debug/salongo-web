@@ -1,7 +1,7 @@
 {
   "hero": {
     "eet": "Připraveno na 1. 1. 2027",
-    "title": "Prémiový salon|začíná dobrou správou.",
+    "title": "Rezervační systém a pokladna|pro salony v Česku a EU",
     "lead": "Rezervace, online objednávky, pokladna s EET 2.0 a mzdy v jedné elegantní aplikaci. Pro nehty, vlasy, řasy i kosmetiku.",
     "cta": "Vyzkoušet {days} dní zdarma",
     "secondary": "Ceník",
@@ -10,8 +10,7 @@
     "altPhone": "Pokladna SalonGo na telefonu",
     "chipToday": "Dnes",
     "chipBookings": "rezervací",
-    "chipIncome": "Tržba dnes",
-    "eyebrow": "Rezervační systém a pokladna pro salony v Česku a EU"
+    "chipIncome": "Tržba dnes"
   },
   "platforms": {
     "label": "Jeden účet, funguje na",
@@ -78,7 +77,7 @@
   },
   "eet": {
     "title": "EET 2.0 je povinná od 1. 1. 2027. Žádnou pokladnu navíc nekupujete.",
-    "lead": "EET zapnete v aplikaci jednou. Pak se každá účtenka sama odešle finanční správě a vytiskne se s kódem FIK.",
+    "lead": "EET zapnete v aplikaci jednou. Pak se každá platba v provozovně (hotovost, karta, QR) sama odešle finanční správě a SalonGo uloží potvrzovací kód POK.",
     "p1": "Nahrajete certifikát z DIS+, zadáte heslo a číslo provozovny. Hotovo.",
     "p2": "Je v každém tarifu. Bez příplatku.",
     "p3": "Potřebujete pomoct s certifikátem? Podpora to udělá s vámi.",

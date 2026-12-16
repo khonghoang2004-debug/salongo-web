@@ -19,7 +19,8 @@
     "mac": "macOS",
     "appStore": "iPhone, iPad (App Store)",
     "trialLine": "{days} days free, no card needed",
-    "appStoreShort": "App Store"
+    "appStoreShort": "App Store",
+    "downloadShort": "Download"
   },
   "footer": {
     "tagline": "Management software and websites for nail, hair, lash and beauty salons in Europe.",
@@ -92,12 +93,20 @@
         "title": "Order a website",
         "desc": "From 4 999 Kč for a 5-page website"
       },
+      "hosting": {
+        "title": "Website hosting & care",
+        "desc": "From 299 Kč a month, domain and SSL included"
+      },
       "terms": {
         "title": "Website service terms",
         "desc": "Scope, payment, rights"
       }
     },
     "resources": {
+      "blog": {
+        "title": "Blog",
+        "desc": "EET 2.0, taxes, running a salon"
+      },
       "faq": {
         "title": "FAQ",
         "desc": "Answers to common questions"
@@ -116,5 +125,14 @@
     "productFeature": "{days}-day free trial, no card needed",
     "productFeatureCta": "Create an account",
     "more": "Learn more"
+  },
+  "download": {
+    "computer": "Computer",
+    "phone": "Phone",
+    "salongo": "SalonGo",
+    "salongoDesc": "Salon management: bookings, checkout, payroll",
+    "kasa": "SalonGo Kasa",
+    "kasaDesc": "Checkout software, one-time purchase",
+    "latest": "Always the latest version."
   }
 }

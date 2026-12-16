@@ -270,7 +270,7 @@
     "solutionsTitle": "Lösungen für Nagelstudios und Salons",
     "solutionsDesc": "Keine Doppelbuchungen, falschen Löhne oder Kassenverluste: wie SalonGo Nagelstudios und Salons in Europa den Alltag erleichtert.",
     "pricingTitle": "Preise der Salon-App und Salonsoftware",
-    "pricingDesc": "Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium}, Platinum {pricePlatinum} CZK/Monat[[discount:, jährlich {discount} % günstiger]]. Unterschiede bei Mitarbeitern, Filialen und E-Mail-Marketing. {days} Tage testen, im Web verlängern.",
+    "pricingDesc": "Basic {priceBasic}, Pro {pricePro}, Premium {pricePremium}, Platinum {pricePlatinum} CZK/Monat[[discount:, jährlich {discount} % günstiger]]. Unterschiede bei Mitarbeitern, Filialen und E-Mail-Marketing. {days} Tage gratis.",
     "aboutTitle": "Über SalonGo: Salonsoftware aus Tschechien",
     "aboutDesc": "SalonGo entwickelt Software für Nagel-, Friseur-, Wimpern- und Kosmetikstudios in Europa. Daten in der EU, Support auf Tschechisch und Vietnamesisch.",
     "faqTitle": "FAQ: Salonsoftware, EET 2.0, Preise",
@@ -1300,7 +1300,7 @@
   "landing": {
     "hero": {
       "eet": "Bereit für den 1. 1. 2027",
-      "title": "Ein edler Salon|beginnt mit guter Organisation.",
+      "title": "Salonsoftware|für Tschechien und die EU",
       "lead": "Termine, Online-Buchung, Kasse mit EET 2.0 und Löhne in einer eleganten App. Für Nagel-, Friseur-, Wimpern- und Kosmetikstudios.",
       "cta": "{days} Tage kostenlos testen",
       "secondary": "Preise ansehen",
@@ -1309,8 +1309,7 @@
       "altPhone": "SalonGo-Kasse auf dem Smartphone",
       "chipToday": "Heute",
       "chipBookings": "Termine",
-      "chipIncome": "Einnahmen heute",
-      "eyebrow": "Salonsoftware für Tschechien und die EU"
+      "chipIncome": "Einnahmen heute"
     },
     "platforms": {
       "label": "Ein Konto, läuft auf",
@@ -1377,7 +1376,7 @@
     },
     "eet": {
       "title": "EET 2.0 ist ab 1.1.2027 Pflicht. Eine extra Kasse brauchen Sie nicht.",
-      "lead": "EET einmal in der App einschalten. Danach wird jeder Beleg ans Finanzamt gemeldet und mit FIK-Code gedruckt.",
+      "lead": "EET einmal in der App einschalten. Danach wird jede Zahlung im Salon (bar, Karte, QR) ans Finanzamt gemeldet und SalonGo speichert den Bestätigungscode POK.",
       "p1": "Zertifikat aus DIS+ hochladen, Passwort und Betriebsstättennummer eingeben. Fertig.",
       "p2": "In jedem Tarif enthalten. Ohne Aufpreis.",
       "p3": "Hilfe beim Zertifikat? Unser Support macht es mit Ihnen zusammen.",
@@ -1469,7 +1468,8 @@
       "mac": "macOS",
       "appStore": "iPhone, iPad (App Store)",
       "trialLine": "{days} Tage kostenlos, ohne Karte",
-      "appStoreShort": "App Store"
+      "appStoreShort": "App Store",
+      "downloadShort": "Download"
     },
     "footer": {
       "tagline": "Software und Websites für Nagel-, Friseur-, Wimpern- und Kosmetiksalons in Europa.",
@@ -1542,12 +1542,20 @@
           "title": "Website bestellen",
           "desc": "Ab 4 999 Kč für 5 Seiten"
         },
+        "hosting": {
+          "title": "Website-Hosting & Pflege",
+          "desc": "Ab 299 Kč im Monat, inkl. Domain und SSL"
+        },
         "terms": {
           "title": "Bedingungen Website",
           "desc": "Umfang, Zahlung, Rechte"
         }
       },
       "resources": {
+        "blog": {
+          "title": "Blog",
+          "desc": "EET 2.0, Steuern, Salonführung"
+        },
         "faq": {
           "title": "Häufige Fragen",
           "desc": "Antworten auf die wichtigsten Fragen"
@@ -1566,6 +1574,15 @@
       "productFeature": "{days} Tage kostenlos, ohne Karte",
       "productFeatureCta": "Konto erstellen",
       "more": "Mehr"
+    },
+    "download": {
+      "computer": "Computer",
+      "phone": "Handy",
+      "salongo": "SalonGo",
+      "salongoDesc": "Salonverwaltung: Termine, Kasse, Lohn",
+      "kasa": "SalonGo Kasa",
+      "kasaDesc": "Kassensoftware, einmaliger Kauf",
+      "latest": "Immer die neueste Version."
     }
   },
   "pages2": {
@@ -1639,18 +1656,18 @@
   "eet2": {
     "crumb": "EET 2.0",
     "title": "EET 2.0 ab 1.1.2027,|einmal einschalten, fertig.",
-    "lead": "Ab 1. Januar 2027 geht jeder Beleg in Tschechien ans Finanzamt. Mit SalonGo brauchen Sie keine Kasse: EET einmal einschalten, die App meldet selbst.",
+    "lead": "Ab 1. Januar 2027 müssen Zahlungen, die Kunden persönlich im Salon leisten (bar, mit Karte am Terminal oder per QR-Code an der Kasse), dem Finanzamt gemeldet werden. Mit SalonGo brauchen Sie keine Kasse: EET einmal einschalten, die App meldet selbst.",
     "countdown": "Noch {n} Tage",
     "live": "In Kraft",
     "summaryTitle": "Kurz gesagt",
     "k1": "Ab wann",
     "v1": "Ab 1. Januar 2027.",
     "k2": "Für wen",
-    "v2": "Betriebe mit Bar- oder Kartenzahlung, auch Nagel-, Friseur-, Wimpern- und Kosmetikstudios sowie Stuhlmieter mit eigener IČO.",
+    "v2": "Unternehmer, die Zahlungen persönlich in ihrem Betrieb annehmen (bar, Karte, QR an der Kasse), auch Nagel-, Friseur-, Wimpern- und Kosmetikstudios sowie Stuhlmieter mit eigener IČO. Überweisungen auf Rechnung und Online-Zahlungen aus der Ferne werden nicht gemeldet.",
     "k3": "Was Sie brauchen",
     "v3": "Ein EET-Zertifikat aus dem DIS+-Portal des Finanzamts, sein Passwort und die Nummer der Betriebsstätte.",
     "k4": "In SalonGo",
-    "v4": "Zertifikat einmal hochladen. Danach wird jeder Verkauf gemeldet und der Beleg mit FIK-Code gedruckt.",
+    "v4": "Zertifikat einmal hochladen. Jede meldepflichtige Zahlung wird dann automatisch gemeldet und SalonGo speichert den Bestätigungscode (POK).",
     "k5": "Kosten",
     "v5": "In jedem SalonGo-Tarif enthalten. Ohne Aufpreis.",
     "stepsTitle": "EET in SalonGo einschalten",
@@ -1659,7 +1676,7 @@
     "s2t": "In SalonGo hochladen",
     "s2d": "In den EET-Einstellungen Datei wählen, Passwort und Betriebsstättennummer eingeben. Name und IČO liest die App aus dem Zertifikat.",
     "s3t": "Wie gewohnt kassieren",
-    "s3d": "Jeder Beleg wird beim Kassieren sofort gemeldet. Der gedruckte Beleg trägt den FIK-Code.",
+    "s3d": "Eine meldepflichtige Zahlung geht beim Kassieren sofort ans Finanzamt. Ohne Internet verkaufen Sie weiter, SalonGo meldet sie später nach, spätestens innerhalb von 48 Stunden. Der POK-Code muss nicht auf dem Beleg stehen; in SalonGo entscheiden Sie, ob er gedruckt wird.",
     "faqTitle": "Fragen zur EET 2.0",
     "q1": "Kostet EET bei SalonGo extra?",
     "a1": "Nein. EET ist in jedem Tarif enthalten: Basic, Pro, Premium und Platinum.",
@@ -1668,10 +1685,17 @@
     "q3": "Was, wenn ich das Zertifikat nicht selbst bekomme?",
     "a3": "Der SalonGo-Support macht es mit Ihnen per Telefon oder WhatsApp, auf Tschechisch oder Vietnamesisch.",
     "q4": "Brauche ich eine Kasse oder einen speziellen Drucker?",
-    "a4": "Keine Kasse. SalonGo läuft auf Computer, iPad und Handy. Für gedruckte Belege reicht ein 80-mm-Thermodrucker.",
+    "a4": "Keine Kasse. SalonGo läuft auf Computer, iPad und Handy. EET 2.0 verlangt keinen gedruckten Beleg; geben Sie einen, wenn der Kunde ihn möchte. Für gedruckte Belege reicht ein 80-mm-Thermodrucker.",
     "note": "Allgemeine Informationen, keine Steuerberatung. Klären Sie den konkreten Fall Ihres Salons mit Ihrer Buchhaltung oder dem Finanzamt.",
     "cta": "Testen und EET einschalten",
-    "ask": "Fragen zur EET"
+    "ask": "Fragen zur EET",
+    "q5": "Müssen Überweisungen gemeldet werden?",
+    "a5": "Nicht immer. EET 2.0 betrifft Kontaktzahlungen, also Zahlungen bei persönlichem Kontakt im Betrieb: bar, Karte am Terminal, QR-Code an der Kasse. Eine Rechnung per Überweisung oder eine Online-Vorauszahlung ohne persönlichen Kontakt wird in der Regel nicht gemeldet. Verkauf und Einlösung von Gutscheinen folgen je nach Gutscheinart eigenen Regeln; in den EET-Einstellungen wählen Sie, welche Gutscheine der Salon annimmt.",
+    "q6": "Was, wenn das Internet ausfällt?",
+    "a6": "Sie verkaufen weiter. Antwortet das Finanzamt nicht innerhalb der eingestellten Antwortzeit (mindestens 2 Sekunden), speichert SalonGo die Zahlung und sendet sie erneut, sobald die Verbindung wieder da ist, spätestens 48 Stunden nach der Zahlung. Dieselbe Zahlung wird nie doppelt gesendet, und die App zeigt, was noch wartet.",
+    "q7": "Muss der EET-Code auf dem Beleg stehen?",
+    "a7": "Nein. Das Gesetz Nr. 180/2026 Slg. verlangt weder einen gedruckten Beleg noch einen Code darauf. SalonGo speichert den POK-Code zu jeder Zahlung und druckt ihn nur, wenn Sie das einschalten. Erstattungen und Korrekturen werden als negativer Umsatz gemeldet.",
+    "receipt": "Beleg mit EET-Bestätigungscode (Beispiel)"
   },
   "desk2": {
     "hero": {
@@ -1800,7 +1824,14 @@
       "icos": "Bis zu {n} IČO pro Salon",
       "extraIco": "Mehr IČO nötig? Jede weitere IČO nur <b>{price} CZK/Monat</b>.",
       "tagPREMIUM": "Expansion",
-      "tagPLATINUM": "Salonketten"
+      "tagPLATINUM": "Salonketten",
+      "fitDESK": "Kleiner Salon mit einer IČO",
+      "perYear": "CZK/Jahr",
+      "yearOnly": "Nur jährliche Zahlung",
+      "saveYear": "{total} CZK/Jahr gespart",
+      "switchYear": "Jährlich zahlen, {total} CZK sparen",
+      "monthShort": "Monat",
+      "yearShort": "Jahr"
     },
     "renew": {
       "title": "Wie verlängere ich meinen Tarif?",
@@ -1876,11 +1907,11 @@
       "checkout": {
         "nav": "Kasse und EET",
         "title": "Salonkasse mit EET 2.0",
-        "lead": "Leistung, Mitarbeiterin und Zahlungsart wählen, und der Beleg ist fertig. EET einmal einschalten, dann geht jeder Beleg von selbst ans Finanzamt.",
+        "lead": "Leistung, Mitarbeiterin und Zahlungsart wählen, und der Beleg ist fertig. EET einmal einschalten, dann geht jede Zahlung im Salon von selbst ans Finanzamt.",
         "points": [
           "Bar, Karte oder Überweisung per QR-Code mit fertigem Betrag",
           "Trinkgeld getrennt für die Mitarbeiterin",
-          "Belege im 80-mm-Format mit FIK-Code",
+          "Belege im 80-mm-Format, EET-Code (POK) optional",
           "EET 2.0 ist in Tschechien ab 1. 1. 2027 Pflicht, in jedem Tarif enthalten"
         ],
         "alt": "Kasse in SalonGo: Leistungen, Mitarbeiterin und Zahlungsart",
@@ -2045,7 +2076,7 @@
         "h": "EET 2.0 ab 1. 1. 2027: was Salons in Tschechien brauchen",
         "body": [
           "Ab 1. 1. 2027 muss in Tschechien jede Bar- oder Kartenzahlung an das Finanzamt gemeldet werden. Mit SalonGo brauchen Sie keine Registrierkasse und keine Zusatzsoftware.",
-          "Laden Sie das Zertifikat aus dem DIS+-Portal hoch und geben Sie Passwort und Kennung der Verkaufsstelle ein. Danach geht jeder Beleg an EET und wird mit FIK-Code gedruckt. EET ist in jedem Tarif ohne Aufpreis enthalten."
+          "Laden Sie das Zertifikat aus dem DIS+-Portal hoch und geben Sie Passwort und Betriebsstättennummer ein. Danach wird jede Zahlung im Salon an EET gemeldet und SalonGo speichert den Bestätigungscode (POK); er muss nicht auf dem Beleg stehen. EET ist in jedem Tarif ohne Aufpreis enthalten."
         ],
         "link": {
           "href": "/eet-2-0",
@@ -2138,7 +2169,7 @@
       },
       {
         "q": "Unterstützt SalonGo EET 2.0?",
-        "a": "Ja. EET einmal mit dem Zertifikat aus DIS+ einschalten, danach geht jeder Beleg von selbst an das Finanzamt. EET ist in jedem Tarif ohne Aufpreis enthalten."
+        "a": "Ja. EET einmal mit dem Zertifikat aus DIS+ einschalten, danach geht jede Zahlung im Salon (bar, Karte, QR) von selbst an das Finanzamt. EET ist in jedem Tarif ohne Aufpreis enthalten."
       },
       {
         "q": "Muss ich etwas installieren?",
@@ -2330,7 +2361,8 @@
     "thanksBack": "Zurück zum Web Studio",
     "payTitle": "Hosting bezahlen",
     "payBack": "Zurück zu den Tarifen",
-    "payFallback": "Das Zahlungsformular konnte nicht laden. Hier klicken, um bei Stripe zu zahlen."
+    "payFallback": "Das Zahlungsformular konnte nicht laden. Hier klicken, um bei Stripe zu zahlen.",
+    "payTerms": "Mit der Zahlung bestellen Sie Hosting gemäß den <terms>Bedingungen für Website-Erstellung und Hosting</terms>: Der Tarif verlängert sich automatisch und ist jederzeit kündbar. Wie wir Daten verarbeiten, steht in der <privacy>Datenschutzerklärung</privacy>."
   },
   "kasa": {
     "meta": {
@@ -2429,12 +2461,12 @@
       "company": "Firma / Name",
       "address": "Sitz",
       "email": "E-Mail (damit SalonGo Sie kontaktieren kann)",
-      "consent": "Ich stimme den <terms>AGB</terms> und der <privacy>Datenschutzerklärung</privacy> zu.",
+      "consent": "Ich stimme den <terms>Lizenzbedingungen SalonGo Kasa</terms> zu. Wie wir Daten verarbeiten, steht in der <privacy>Datenschutzerklärung</privacy>.",
       "pay": "Zahlung",
       "card": "Karte",
       "bank": "Überweisung",
       "next": "Weiter",
-      "fillFirst": "E-Mail eingeben und den Bedingungen zustimmen",
+      "fillFirst": "Bitte E-Mail ausfüllen und beide Kästchen ankreuzen",
       "soon": "Bald verfügbar. Bitte schauen Sie in ein paar Tagen wieder vorbei.",
       "secure": "Sichere Zahlung über Stripe",
       "edit": "Angaben ändern",
@@ -2453,28 +2485,37 @@
       "contactEmail": "E-Mail",
       "icoNote": "Preis nach Zahl der IČO auf dem Computer: bis 5, 10 oder 15. Mehr nötig? Rufen Sie SalonGo für ein individuelles Paket an.",
       "icoNoteLink": "Preise ansehen",
-      "qr": "Code in der Banking-App scannen: Konto, Betrag und Verwendungszweck sind schon ausgefüllt."
+      "qr": "Code in der Banking-App scannen: Konto, Betrag und Verwendungszweck sind schon ausgefüllt.",
+      "waiver": "Ich verlange die Zusendung des Aktivierungscodes sofort nach der Zahlung. Mir ist bekannt, dass ich als Verbraucher mit der Zusendung des Codes mein 14-tägiges Rücktrittsrecht verliere.",
+      "tier": "Paket"
     },
     "download": {
       "title": "SalonGo Kasa herunterladen",
       "lead": "Kostenloser Download. Nach der Installation SalonGo kontaktieren und den Aktivierungscode erhalten.",
-      "mac": "Mac",
-      "win": "Windows",
       "macFile": ".dmg · Mac mit Apple-Chip (M1–M4) und Intel · macOS 11 oder neuer",
       "winFile": ".exe · Windows 10 und 11",
-      "steps": "In 4 Schritten installiert",
-      "s1": "Installationsprogramm für Mac oder Windows herunterladen und die Datei öffnen.",
-      "s2": "Mac: Kasa in den Ordner Programme ziehen. Windows: auf Installieren klicken.",
-      "s3": "SalonGo kontaktieren und den Aktivierungscode erhalten.",
       "noKey": "Noch keinen Aktivierungscode?",
       "buy": "SalonGo kontaktieren",
       "soon": "Das Installationsprogramm wird gerade aktualisiert. Schreiben Sie SalonGo, wir senden Ihnen den Link sofort.",
-      "s4": "Kasa öffnen, Aktivierungscode eingeben und eine PIN festlegen. Salonname und IČO können warten.",
-      "afterTitle": "Nach dem Download SalonGo kontaktieren, um den Aktivierungscode zu erhalten",
-      "afterText": "Der Code sieht so aus: KASA-XXXX-XXXX-XXXX-XXXX, ein Code = ein Computer. Rufen Sie an oder schreiben Sie uns, wir senden den Code und helfen bei der Installation.",
       "call": "Anrufen",
       "whatsapp": "WhatsApp",
-      "facebook": "Facebook"
+      "facebook": "Facebook",
+      "pill": "Kostenloser Download · Immer die neueste Version",
+      "pick": "Wählen Sie den Computer Ihres Salons.",
+      "macTitle": "Für macOS laden",
+      "winTitle": "Für Windows laden",
+      "yours": "Ihr Computer",
+      "get": "Herunterladen",
+      "nextTitle": "Nach dem Download: 3 Schritte",
+      "n1t": "Kasa installieren",
+      "n1d": "Mac: Kasa in den Ordner Programme ziehen. Windows: die .exe-Datei öffnen und auf Installieren klicken.",
+      "n2t": "Aktivierungscode holen",
+      "n2d": "SalonGo anrufen oder schreiben. Der Code sieht so aus: KASA-XXXX-XXXX-XXXX-XXXX, ein Code pro Computer.",
+      "n3t": "Kasa öffnen und verkaufen",
+      "n3d": "Code eingeben und eine PIN festlegen. Salonname und IČO können warten.",
+      "contactTitle": "Aktivierungscode erhalten",
+      "contactText": "Wir senden den Code und helfen telefonisch bei der Installation.",
+      "guide": "Bebilderte Installationsanleitung"
     },
     "thanks": {
       "title": "Danke!",
@@ -2609,5 +2650,24 @@
     "help": "Klappt etwas nicht oder haben Sie eine Frage? Schreiben Sie SalonGo, wir antworten auf Tschechisch, Vietnamesisch oder Englisch.",
     "contact": "Kontakt",
     "kasaMacNote": ".dmg · Mac mit Apple-Chip (M1–M4) und Intel"
+  },
+  "blog": {
+    "crumb": "Blog",
+    "title": "Ratgeber für Salons",
+    "lead": "Tschechische EET 2.0, Steuern und Salonführung.",
+    "metaTitle": "Blog für Salons: EET 2.0, Steuern, Salonführung",
+    "metaDesc": "Praxisartikel für Salonbetreiber in Tschechien: EET 2.0 ab 1.1.2027, DIS+-Zertifikate, EET OFF und Salonführung.",
+    "readMin": "{n} Min. Lesezeit",
+    "read": "Artikel lesen",
+    "published": "Veröffentlicht",
+    "updated": "Aktualisiert",
+    "toc": "In diesem Artikel",
+    "faq": "Häufige Fragen",
+    "related": "Ähnliche Artikel",
+    "all": "Alle Artikel",
+    "ctaTitle": "Kasse, die EET 2.0 selbst sendet",
+    "ctaEet": "EET 2.0 in SalonGo",
+    "alsoIn": "Auch verfügbar auf:",
+    "disclaimer": "Allgemeine Informationen, keine Steuer- oder Rechtsberatung. Regeln können sich ändern; offizielle Quelle: eet.gov.cz und die tschechische Finanzverwaltung. Fragen Sie Ihre Steuerberatung."
   }
 }

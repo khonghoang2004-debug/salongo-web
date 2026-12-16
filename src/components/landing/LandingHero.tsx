@@ -3,9 +3,8 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { SIGNUP_URL, appLink } from "@/lib/app-links";
 import { DesktopShot, PhoneShot } from "./Shots";
-import { DownloadBadges } from "@/components/site/DownloadBadges";
+import { DownloadMenu } from "@/components/site/DownloadMenu";
 import { splitTitle } from "./SectionHead";
-import { GoldRule } from "@/components/site/Decor";
 import { HeroFx } from "./HeroFx";
 
 /**
@@ -14,7 +13,6 @@ import { HeroFx } from "./HeroFx";
  */
 export async function LandingHero() {
   const t = await getTranslations("landing.hero");
-  const nav = await getTranslations("site.nav");
   const locale = await getLocale();
   return (
     <section className="relative isolate overflow-hidden bg-[#22000a] text-white" aria-labelledby="hero-h1">
@@ -23,14 +21,10 @@ export async function LandingHero() {
         {/* Bố cục kiểu tạp chí: trái là nhãn + tiêu đề lớn, phải là một câu + nút. Điện thoại: xếp dọc, canh trái. */}
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end lg:gap-12">
           <div className="lg:col-span-7">
-            {/* SEO: H1 là dòng nhãn có từ khoá (phần mềm quản lý tiệm nail / salon); câu lớn chỉ là khẩu hiệu nên để <p> */}
-            <h1 id="hero-h1" className="flex items-center gap-3 text-[12.5px] font-semibold uppercase tracking-[0.2em] text-[#e8c766]">
-              <GoldRule className="w-10 shrink-0" />
-              {t("eyebrow")}
-            </h1>
-            <p id="hero-title" className="x-display x-hero-title mt-6 text-white lg:!text-[clamp(3.6rem,1.8rem+3.6vw,5.6rem)]">
+            {/* SEO: H1 là câu có từ khoá (phần mềm quản lý tiệm nail / salon), cũng là chữ lớn của trang. */}
+            <h1 id="hero-h1" className="x-display x-hero-title text-white lg:!text-[clamp(3.2rem,1.6rem+3.2vw,5rem)]">
               {splitTitle(t("title"))}
-            </p>
+            </h1>
           </div>
           <div className="lg:col-span-5 lg:pb-3">
             <p className="max-w-[30rem] text-[1.0625rem] leading-relaxed text-white/75 sm:text-[1.125rem]">{t("lead")}</p>
@@ -53,12 +47,7 @@ export async function LandingHero() {
                 <ArrowRight className="size-3.5 shrink-0 text-white/40" aria-hidden />
               </Link>
             </div>
-            <DownloadBadges
-              tone="dark"
-              compact
-              className="mt-4"
-              labels={{ mac: nav("mac"), win: nav("windows"), ios: nav("appStoreShort") }}
-            />
+            <DownloadMenu place="hero" className="mt-5" />
           </div>
         </div>
 

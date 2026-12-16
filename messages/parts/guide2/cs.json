@@ -66,7 +66,7 @@
       "h": "EET 2.0 v salonu: co je potřeba od 1. 1. 2027",
       "body": [
         "Od 1. 1. 2027 se každá platba hotově nebo kartou musí evidovat u finanční správy. Se SalonGo nepotřebujete pokladnu ani další software.",
-        "V aplikaci nahrajete certifikát z portálu DIS+, zadáte heslo a označení evidenční jednotky. Pak se každá účtenka odešle do EET a vytiskne s kódem FIK. EET je v každém tarifu bez příplatku."
+        "V aplikaci nahrajete certifikát z portálu DIS+, zadáte heslo a označení evidenční jednotky. Pak se každá platba v provozovně odešle do EET a SalonGo uloží potvrzovací kód (POK); na účtenku ho tisknout nemusíte. EET je v každém tarifu bez příplatku."
       ],
       "link": {
         "href": "/eet-2-0",
@@ -159,7 +159,7 @@
     },
     {
       "q": "Umí SalonGo EET 2.0?",
-      "a": "Ano. EET zapnete jednou certifikátem z DIS+, pak se každá účtenka odešle finanční správě sama. EET je v každém tarifu bez příplatku."
+      "a": "Ano. EET zapnete jednou certifikátem z DIS+, pak se každá platba přijatá v provozovně (hotovost, karta, QR) odešle finanční správě sama. EET je v každém tarifu bez příplatku."
     },
     {
       "q": "Musím něco instalovat?",

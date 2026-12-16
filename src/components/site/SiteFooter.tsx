@@ -1,14 +1,15 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { ShieldCheck } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import { CONTACT_WHATSAPP, CONTACT_FACEBOOK } from "@/lib/contact";
+import { CONTACT_WHATSAPP, CONTACT_FACEBOOK, CONTACT_INSTAGRAM } from "@/lib/contact";
+import { isBlogLocale } from "@/lib/blog-locales";
 import { GoldRule, Honeycomb } from "./Decor";
 import { siteConfig } from "@/lib/metadata";
 import { LOGIN_URL, SIGNUP_URL, appLink, renewLink } from "@/lib/app-links";
 import { LEGAL_DOCS, OPERATOR } from "@/lib/legal";
 import { getLegalPack } from "@/content/legal";
 import { Logo } from "./SiteNav";
-import { DownloadBadges } from "./DownloadBadges";
+import { DownloadMenu } from "./DownloadMenu";
 
 const link = "inline-flex min-h-10 items-center py-1.5 text-[15px] leading-snug text-white/70 transition-colors hover:text-white focus-visible:!outline-white";
 const head = "text-[12.5px] font-semibold uppercase tracking-[0.14em] text-white/45";
@@ -41,11 +42,13 @@ export async function SiteFooter() {
       items: [
         ["/website", m("studio.templates")],
         ["/website#lien-he", m("studio.contact")],
+        ["/website#hosting", m("studio.hosting")],
       ],
     },
     {
       title: t("footer.resources"),
       items: [
+        ...(isBlogLocale(locale) ? ([["/blog", m("resources.blog")]] as Item[]) : []),
         ["/giai-phap", t("footer.solutions")],
         ["/phan-mem-quan-ly-salon", t("footer.guide")],
         ["/faq", m("resources.faq")],
@@ -78,6 +81,7 @@ export async function SiteFooter() {
             <p className="mt-5 flex gap-5">
               <a href={CONTACT_WHATSAPP} target="_blank" rel="noopener noreferrer" className={link}>WhatsApp</a>
               <a href={CONTACT_FACEBOOK} target="_blank" rel="noopener noreferrer" className={link}>Facebook</a>
+              <a href={CONTACT_INSTAGRAM} target="_blank" rel="noopener noreferrer" className={link}>Instagram</a>
             </p>
           </div>
 
@@ -102,7 +106,7 @@ export async function SiteFooter() {
             <ShieldCheck className="size-4 shrink-0 text-[#9BD3B4]" aria-hidden />
             {t("footer.gdpr")}
           </p>
-          <DownloadBadges tone="dark" compact labels={{ mac: t("nav.mac"), win: t("nav.windows"), ios: t("nav.appStoreShort") }} />
+          <DownloadMenu place="footer" />
         </div>
 
         <div className="mt-6 text-[14px] leading-relaxed text-white/45">

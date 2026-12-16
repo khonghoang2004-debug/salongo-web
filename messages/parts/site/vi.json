@@ -19,7 +19,8 @@
     "mac": "macOS",
     "appStore": "iPhone, iPad (App Store)",
     "trialLine": "{days} ngày miễn phí, không cần thẻ",
-    "appStoreShort": "App Store"
+    "appStoreShort": "App Store",
+    "downloadShort": "Tải app"
   },
   "footer": {
     "tagline": "Phần mềm quản lý và website cho tiệm nail, tóc, mi và spa ở châu Âu.",
@@ -92,12 +93,20 @@
         "title": "Đặt làm website",
         "desc": "Từ 4 999 Kč cho website 5 trang"
       },
+      "hosting": {
+        "title": "Hosting & bảo trì website",
+        "desc": "Từ 299 Kč/tháng, gồm tên miền và SSL"
+      },
       "terms": {
         "title": "Điều khoản làm website",
         "desc": "Phạm vi, thanh toán, quyền sử dụng"
       }
     },
     "resources": {
+      "blog": {
+        "title": "Cẩm nang",
+        "desc": "EET 2.0, thuế, quản lý tiệm"
+      },
       "faq": {
         "title": "Hỏi đáp",
         "desc": "Câu trả lời cho câu hỏi hay gặp"
@@ -116,5 +125,14 @@
     "productFeature": "Dùng thử {days} ngày, không cần thẻ",
     "productFeatureCta": "Mở tài khoản",
     "more": "Xem thêm"
+  },
+  "download": {
+    "computer": "Máy tính",
+    "phone": "Điện thoại",
+    "salongo": "SalonGo",
+    "salongoDesc": "Quản lý salon: lịch hẹn, tính tiền, lương thợ",
+    "kasa": "SalonGo Kasa",
+    "kasaDesc": "Phần mềm tính tiền, mua một lần",
+    "latest": "Luôn tải bản mới nhất."
   }
 }

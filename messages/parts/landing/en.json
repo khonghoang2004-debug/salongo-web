@@ -1,7 +1,7 @@
 {
   "hero": {
     "eet": "Ready for 1 January 2027",
-    "title": "A refined salon|starts with how it's run.",
+    "title": "Salon software|for Czechia and the EU",
     "lead": "Appointments, online booking, EET 2.0 checkout and staff pay in one elegant app. For nail, hair, lash and beauty salons.",
     "cta": "Try free for {days} days",
     "secondary": "See pricing",
@@ -10,8 +10,7 @@
     "altPhone": "SalonGo checkout screen on a phone",
     "chipToday": "Today",
     "chipBookings": "bookings",
-    "chipIncome": "Income today",
-    "eyebrow": "Salon software for Czechia and the EU"
+    "chipIncome": "Income today"
   },
   "platforms": {
     "label": "One account, works on",
@@ -78,7 +77,7 @@
   },
   "eet": {
     "title": "EET 2.0 is mandatory from 1 Jan 2027. No extra till needed.",
-    "lead": "Switch EET on once in the app. From then on every receipt is reported to the tax office and printed with its FIK code.",
+    "lead": "Switch EET on once in the app. From then on every payment taken in person (cash, card, QR) is sent to the tax office and SalonGo stores its POK confirmation code.",
     "p1": "Upload the certificate from DIS+, enter its password and the outlet number. Done.",
     "p2": "Included in every plan. No extra fee.",
     "p3": "Need help getting the certificate? Our support team does it with you.",

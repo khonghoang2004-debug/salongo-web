@@ -19,7 +19,8 @@
     "mac": "macOS",
     "appStore": "iPhone, iPad (App Store)",
     "trialLine": "{days} Tage kostenlos, ohne Karte",
-    "appStoreShort": "App Store"
+    "appStoreShort": "App Store",
+    "downloadShort": "Download"
   },
   "footer": {
     "tagline": "Software und Websites für Nagel-, Friseur-, Wimpern- und Kosmetiksalons in Europa.",
@@ -92,12 +93,20 @@
         "title": "Website bestellen",
         "desc": "Ab 4 999 Kč für 5 Seiten"
       },
+      "hosting": {
+        "title": "Website-Hosting & Pflege",
+        "desc": "Ab 299 Kč im Monat, inkl. Domain und SSL"
+      },
       "terms": {
         "title": "Bedingungen Website",
         "desc": "Umfang, Zahlung, Rechte"
       }
     },
     "resources": {
+      "blog": {
+        "title": "Blog",
+        "desc": "EET 2.0, Steuern, Salonführung"
+      },
       "faq": {
         "title": "Häufige Fragen",
         "desc": "Antworten auf die wichtigsten Fragen"
@@ -116,5 +125,14 @@
     "productFeature": "{days} Tage kostenlos, ohne Karte",
     "productFeatureCta": "Konto erstellen",
     "more": "Mehr"
+  },
+  "download": {
+    "computer": "Computer",
+    "phone": "Handy",
+    "salongo": "SalonGo",
+    "salongoDesc": "Salonverwaltung: Termine, Kasse, Lohn",
+    "kasa": "SalonGo Kasa",
+    "kasaDesc": "Kassensoftware, einmaliger Kauf",
+    "latest": "Immer die neueste Version."
   }
 }

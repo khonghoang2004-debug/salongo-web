@@ -15,8 +15,16 @@ const locales = [
  * Cờ vẽ bằng SVG ngay trong trang (trước đây tải từ flagcdn.com: lộ IP người xem cho bên thứ ba,
  * trái với chính sách "không tải nội dung bên thứ ba").
  */
-function FlagImg({ code, className }: { code: string; className?: string }) {
-  const common = { className, width: 20, height: 15, viewBox: "0 0 20 15", "aria-hidden": true } as const;
+function FlagImg({ code, size }: { code: string; size: number }) {
+  // Cờ tròn: SVG vuông cắt hai bên (Séc, Mỹ giữ mép trái vì có tam giác / ô sao)
+  const common = {
+    className: "shrink-0 rounded-full ring-1 ring-black/10",
+    width: size,
+    height: size,
+    viewBox: "0 0 20 15",
+    preserveAspectRatio: code === "cz" || code === "us" ? "xMinYMid slice" : "xMidYMid slice",
+    "aria-hidden": true,
+  } as const;
   switch (code) {
     case "vn":
       return (
@@ -55,8 +63,8 @@ function FlagImg({ code, className }: { code: string; className?: string }) {
   }
 }
 
-/** `tight`: phone header row (flag + code, no chevron) so it fits beside the logo and the trial button. */
-export function LocaleSwitcher({ compact = false, up = false, tight = false }: { compact?: boolean; up?: boolean; tight?: boolean }) {
+/** Nút tròn chỉ có cờ (owner 2026-12-13), cùng cỡ với các nút khác trên thanh đầu trang; bấm mở danh sách ngôn ngữ. */
+export function LocaleSwitcher() {
   const locale = useLocale();
   const router = useRouter();
   const pathname = usePathname();
@@ -96,9 +104,7 @@ export function LocaleSwitcher({ compact = false, up = false, tight = false }: {
   };
 
   if (!mounted) {
-    return (
-      <div className={`shrink-0 animate-pulse rounded-full border border-line bg-nude ${tight ? "h-10 w-[56px] min-[380px]:w-[60px]" : compact ? "h-11 w-[76px]" : "h-11 w-[150px]"}`} />
-    );
+    return <div className="size-10 shrink-0 animate-pulse rounded-full border border-line bg-nude sm:size-11" />;
   }
 
   return (
@@ -106,42 +112,31 @@ export function LocaleSwitcher({ compact = false, up = false, tight = false }: {
       <button
         type="button"
         onClick={() => setOpen(!open)}
-        className={`flex items-center rounded-full border border-line bg-white text-sm font-medium text-ink/80 transition-colors hover:border-ink ${tight ? "h-10 gap-1 px-2 min-[380px]:gap-1.5 min-[380px]:px-2.5" : "h-11 gap-2 px-3.5"}`}
+        className="grid size-10 max-[389px]:size-9 shrink-0 place-items-center rounded-full border border-line bg-white transition-colors hover:border-ink sm:size-11"
         aria-expanded={open}
         aria-haspopup="listbox"
-        aria-label="Select language"
+        aria-label={`Language: ${current.label}`}
       >
-        <FlagImg code={current.flagCode} className="shrink-0 rounded-sm object-cover" />
-        <span>{compact || tight ? current.code.toUpperCase() : current.label}</span>
-        {tight ? null : (
-        <svg
-          className={`size-4 shrink-0 transition-transform ${open ? "rotate-180" : ""}`}
-          fill="none"
-          stroke="currentColor"
-          viewBox="0 0 24 24"
-        >
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-        </svg>
-        )}
+        <FlagImg code={current.flagCode} size={24} />
       </button>
 
       {open && (
         <ul
           role="listbox"
-          className={`sg-pop absolute z-50 min-w-[170px] rounded-2xl border border-line bg-white p-1.5 shadow-sg-lg ${up ? "bottom-full left-0 mb-2" : "right-0 top-full mt-2"}`}
+          className="sg-pop absolute right-0 top-full z-50 mt-2 min-w-[170px] rounded-2xl border border-line bg-white p-1.5 shadow-sg-lg"
         >
           {locales.map((loc) => (
             <li key={loc.code} role="option" aria-selected={locale === loc.code}>
               <button
                 type="button"
                 onClick={() => handleSelect(loc.code)}
-                className={`flex min-h-11 w-full items-center gap-2 rounded-xl px-3 text-left text-sm transition-colors ${
+                className={`flex min-h-11 w-full items-center gap-2.5 rounded-xl px-3 text-left text-sm transition-colors ${
                   locale === loc.code
                     ? "bg-brand-50 font-medium text-brand-700"
                     : "text-ink/80 hover:bg-sand"
                 }`}
               >
-                <FlagImg code={loc.flagCode} className="shrink-0 rounded-sm object-cover" />
+                <FlagImg code={loc.flagCode} size={22} />
                 {loc.label}
               </button>
             </li>

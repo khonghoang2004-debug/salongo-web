@@ -1,5 +1,6 @@
 import { KASA_MAX_ICOS, KASA_TIERS } from "@/lib/kasa";
 import { getPlans, PLAN_EXTRA_ICO_CZK, priceRange, type SitePlan } from "@/lib/plans";
+import { BLOG_LOCALES, postUrl, postsFor } from "@/lib/blog";
 
 const SITE = "https://www.salongo.eu";
 
@@ -52,7 +53,13 @@ const PAGES = LANGS.map(
   ([l, name]) => `### ${name}\n${SECTIONS.map(([p, t]) => `- [${t}](${SITE}/${l}${p})`).join("\n")}`
 ).join("\n\n");
 
+// Bài blog (vi / cs): trợ lý AI trích dẫn được câu trả lời chi tiết về EET 2.0 cho salon
+const BLOG = BLOG_LOCALES.map(
+  (l) => `### ${l === "vi" ? "Vietnamese" : "Czech"}\n${postsFor(l).map(({ v }) => `- [${v.title}](${postUrl(l, v.slug)}): ${v.description}`).join("\n")}`
+).join("\n\n");
+
 const OTHER = `- [Facebook page](https://www.facebook.com/people/SalonGo/61583765805698/)
+- [Instagram @salongo.eu](https://www.instagram.com/salongo.eu/)
 - [App sign-in / sign-up](https://app.salongo.eu)
 - [Sitemap](${SITE}/sitemap.xml)
 - Salon websites: a website with up to 5 pages for a one-time design fee from 4 999 Kč; hosting is quoted separately. 35+ sample templates (nail, hair, spa, barber, lash & brow, makeup); their demo pages are illustrations only.`;
@@ -78,7 +85,7 @@ const limits = (p: SitePlan) => {
   return `up to ${p.icos} IČO per salon, ${staff}, ${branches} on one shared plan, ${mails}`;
 };
 
-const NAMES = { BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
+const NAMES = { DESK: "Studio", BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
 
 
 export async function GET() {
@@ -86,6 +93,7 @@ export async function GET() {
   const lines = plans.plans.map((p) => {
     const list = p.listMonthly ? ` (regular price ${p.listMonthly}, now ${p.monthlyDiscountPct}% off)` : "";
     const yearly = p.yearly ? `; yearly ${p.yearly} CZK` : "";
+    if (p.yearlyOnly && p.yearly) return `- ${NAMES[p.code]}: ${p.yearly} CZK per year only (no monthly price), for a one-person salon: ${limits(p)}.`;
     return `- ${NAMES[p.code]} ${p.monthly}${list}${yearly}: ${limits(p)}.`;
   });
   const discount = Math.max(0, ...plans.plans.map((p) => p.yearlyDiscountPct ?? 0));
@@ -96,7 +104,7 @@ export async function GET() {
     `- One salon can hold several IČO (e.g. self-employed nail technicians with their own IČO): each plan includes a number of IČO (see above); each extra IČO is ${PLAN_EXTRA_ICO_CZK} CZK per month.`,
     `- SalonGo Kasa, one-time per computer (not a subscription), priced by the most IČO on that computer: ${KASA_TIERS.map((t) => `up to ${t.icos} IČO ${t.price} CZK`).join(", ")}; more than ${KASA_MAX_ICOS} IČO: call SalonGo for a custom package. Desktop POS for Windows and macOS for Czech salons. Only checkout, receipts, Czech EET 2.0, income & expenses (CSV/Excel/PDF export), services & prices, staff revenue and a simple customer list; data stays on the salon's computer with a daily encrypted backup. No appointments, online booking or phones (that is SalonGo). Details: https://www.salongo.eu/en/kasa`,
   ].join("\n");
-  const body = `${HEAD}${answers(priceRange(plans).low, plans.trialDays)}${pricing}\n\n## Pages\n${PAGES}\n\n## Other\n${OTHER}\n`;
+  const body = `${HEAD}${answers(priceRange(plans).low, plans.trialDays)}${pricing}\n\n## Pages\n${PAGES}\n\n## Blog (guides for salon owners)\n${BLOG}\n\n## Other\n${OTHER}\n`;
   return new Response(body, {
     headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=0, s-maxage=60, stale-while-revalidate=300" },
   });

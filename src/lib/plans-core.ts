@@ -3,7 +3,8 @@
  * Nguồn: GET https://app.salongo.eu/api/public/plans?currency=CZK. Lỗi / chưa có endpoint → FALLBACK_PLANS.
  */
 
-export type PlanCode = "BASIC" | "PRO" | "PREMIUM" | "PLATINUM";
+/** DESK = gói Studio (chủ chốt 15/12/2026): tiệm nhỏ 1 IČO, tối đa 3 thợ, đủ tính năng, chỉ bán theo năm 999 Kč. */
+export type PlanCode = "DESK" | "BASIC" | "PRO" | "PREMIUM" | "PLATINUM";
 
 export type SitePlan = {
   code: PlanCode;
@@ -26,6 +27,8 @@ export type SitePlan = {
   /** Số IČO tối đa của tiệm trong gói (app hỗ trợ nhiều IČO, chủ chốt 04/12/2026); thêm IČO: PLAN_EXTRA_ICO_CZK mỗi IČO. */
   icos: number;
   highlighted: boolean;
+  /** true = gói chỉ bán theo năm (Studio): giá chính là `yearly`, không có kỳ tháng. */
+  yearlyOnly: boolean;
 };
 
 /** Giá mỗi IČO thêm ngoài số IČO có trong gói salon (CZK / tháng, chủ chốt 04/12/2026). */
@@ -67,17 +70,17 @@ export type SitePlans = {
   source: "api" | "fallback";
 };
 
-const CODES: readonly PlanCode[] = ["BASIC", "PRO", "PREMIUM", "PLATINUM"];
+const CODES: readonly PlanCode[] = ["DESK", "BASIC", "PRO", "PREMIUM", "PLATINUM"];
 
 /** Mã gói Bàn trong app (SubscriptionPlan.code). */
 export const DESK_CODE = "DESK";
 
-/** Giá dự kiến khi app chưa trả gói IČO riêng (chốt 01/12/2026: chỉ bán theo năm, 899 Kč/năm; trước là 149 Kč/tháng). */
+/** Giá dự phòng của gói Studio (mã DESK; chốt 15/12/2026: chỉ bán theo năm, 999 Kč/năm). */
 export const FALLBACK_DESK: DeskPlan = {
-  monthly: 74.92,
+  monthly: 83.25,
   listMonthly: null,
   monthlyDiscountPct: null,
-  yearly: 899,
+  yearly: 999,
   yearlyDiscountPct: null,
   live: false,
   yearlyOnly: true,
@@ -97,17 +100,31 @@ const fb = (code: PlanCode, monthly: number, staff: number | null, branches: num
   marketing,
   icos: FALLBACK_ICOS[code],
   highlighted,
+  yearlyOnly: false,
+});
+
+/** Studio (DESK) từ giá của app: 3 thợ, 1 chi nhánh, 1 IČO, không email marketing. */
+const studioPlan = (price: Omit<DeskPlan, "live" | "yearlyOnly">, yearlyOnly: boolean): SitePlan => ({
+  code: "DESK",
+  ...price,
+  staff: 3,
+  branches: 1,
+  marketing: 0,
+  icos: 1,
+  highlighted: false,
+  yearlyOnly,
 });
 
 /** IČO tối đa theo gói khi app chưa gửi số (maxIcos): Basic 2, Pro 5, Premium 10, Platinum 20 (chủ chốt 04/12/2026). */
-const FALLBACK_ICOS: Record<PlanCode, number> = { BASIC: 2, PRO: 5, PREMIUM: 10, PLATINUM: 20 };
+const FALLBACK_ICOS: Record<PlanCode, number> = { DESK: 1, BASIC: 2, PRO: 5, PREMIUM: 10, PLATINUM: 20 };
 
 /** Email marketing / tháng theo gói khi app chưa gửi số (app cũ): như gói 2026-12. */
-const FALLBACK_MARKETING: Record<PlanCode, number> = { BASIC: 0, PRO: 300, PREMIUM: 1500, PLATINUM: 10000 };
+const FALLBACK_MARKETING: Record<PlanCode, number> = { DESK: 0, BASIC: 0, PRO: 300, PREMIUM: 1500, PLATINUM: 10000 };
 
 export const FALLBACK_PLANS: SitePlans = {
   trialDays: 14,
   plans: [
+    studioPlan(FALLBACK_DESK, true),
     fb("BASIC", 199, 3, 1, 0, false),
     fb("PRO", 599, 8, 2, 300, true),
     fb("PREMIUM", 999, 15, 3, 1500, false),
@@ -166,7 +183,10 @@ export function mapPlansResponse(json: unknown): SitePlans | null {
     const price = mapPrice(raw);
     if (isDesk) {
       // Gói Bàn sai dữ liệu không được làm hỏng cả bảng giá: bỏ qua, web hiện "Sắp ra mắt"
-      if (price) desk = { ...price, live: true, yearlyOnly: raw.yearlyOnly === true && price.yearly !== null };
+      if (price) {
+        desk = { ...price, live: true, yearlyOnly: raw.yearlyOnly === true && price.yearly !== null };
+        plans.push(studioPlan(price, desk.yearlyOnly));
+      }
       continue;
     }
     if (!price) return null;
@@ -176,9 +196,9 @@ export function mapPlansResponse(json: unknown): SitePlans | null {
     const mk = raw.marketingEmailsPerMonth;
     const marketing = typeof mk === "number" && Number.isInteger(mk) && mk >= 0 ? mk : FALLBACK_MARKETING[code as PlanCode];
     const icos = posInt(raw.maxIcos) ? raw.maxIcos : FALLBACK_ICOS[code as PlanCode];
-    plans.push({ code: code as PlanCode, ...price, staff, branches, marketing, icos, highlighted: raw.isPopular === true });
+    plans.push({ code: code as PlanCode, ...price, staff, branches, marketing, icos, highlighted: raw.isPopular === true, yearlyOnly: false });
   }
-  if (plans.length === 0) return null;
+  if (!plans.some((x) => x.code !== "DESK")) return null;
   plans.sort((a, b) => CODES.indexOf(a.code) - CODES.indexOf(b.code));
   return {
     trialDays: posInt(json.trialDays) ? json.trialDays : FALLBACK_PLANS.trialDays,
@@ -190,7 +210,8 @@ export function mapPlansResponse(json: unknown): SitePlans | null {
 
 /** Giá thấp nhất / cao nhất theo tháng (JSON-LD AggregateOffer). */
 export function priceRange(p: SitePlans): { low: number; high: number; count: number } {
-  const m = p.plans.map((x) => x.monthly);
+  // Studio chỉ bán theo năm: không tính vào "giá từ … / tháng".
+  const m = p.plans.filter((x) => !x.yearlyOnly).map((x) => x.monthly);
   return { low: Math.min(...m), high: Math.max(...m), count: m.length };
 }
 

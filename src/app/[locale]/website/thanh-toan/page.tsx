@@ -56,6 +56,20 @@ export default async function HostingPayPage({ params, searchParams }: Props) {
             <Lock className="size-3.5" aria-hidden />
             {t("secure")}
           </p>
+          <p className="mt-4 max-w-[46rem] text-[14px] leading-relaxed text-muted">
+            {t.rich("payTerms", {
+              terms: (c) => (
+                <Link href="/website-terms" target="_blank" className="font-medium text-brand-700 underline underline-offset-4">
+                  {c}
+                </Link>
+              ),
+              privacy: (c) => (
+                <Link href="/privacy" target="_blank" className="font-medium text-brand-700 underline underline-offset-4">
+                  {c}
+                </Link>
+              ),
+            })}
+          </p>
           <div className="mt-6 rounded-[22px] bg-white py-2 ring-1 ring-line">
             <HostingCheckout key={`${plan}-${cycle}`} plan={plan} cycle={cycle} locale={locale} fallbackUrl={fallbackUrl} errorText={t("payFallback")} />
           </div>

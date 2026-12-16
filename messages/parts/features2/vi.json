@@ -32,11 +32,11 @@
     "checkout": {
       "nav": "Tính tiền và EET",
       "title": "Tính tiền tại quầy, có EET 2.0",
-      "lead": "Chọn dịch vụ, thợ và cách khách trả là xong hoá đơn. Bật EET một lần, sau đó mỗi hoá đơn tự gửi lên sở thuế.",
+      "lead": "Chọn dịch vụ, thợ và cách khách trả là xong hoá đơn. Bật EET một lần, sau đó mỗi khoản khách trả tại tiệm tự gửi lên sở thuế.",
       "points": [
         "Tiền mặt, thẻ hoặc chuyển khoản bằng mã QR có sẵn số tiền",
         "Tip ghi riêng cho thợ",
-        "In hoá đơn khổ 80 mm, kèm mã FIK",
+        "In hoá đơn khổ 80 mm, mã EET (POK) in hay không tuỳ bạn",
         "EET 2.0 bắt buộc từ 1.1.2027, có trong mọi gói"
       ],
       "alt": "Màn tính tiền của SalonGo: dịch vụ, thợ và cách thanh toán",

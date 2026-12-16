@@ -5,14 +5,14 @@
  *
  * Price: SalonGo (the seller) is not a VAT payer, and the site shows every price without a VAT caption
  * (see src/lib/website-offer.ts), so Kasa does the same: "4 999 Kč" is the final price (owner 2026-12-02: 5 999 → 4 999).
- * Card checkout charges this number (api/kasa-checkout builds the line from it), so the page and Stripe always agree.
+ * Card checkout charges the KASA_TIERS price of the chosen package (api/kasa-checkout builds the line from it), so the page and Stripe always agree.
  */
 export const KASA_PRICE_CZK = 4999;
 
 /**
  * Kasa price tiers (owner 2026-12-04): one computer, one-time price by the most IČO the code holds. These three are the
  * only prices; a shop needing more than the biggest tier calls SalonGo for a custom package. KASA_PRICE_CZK is the
- * smallest tier (the "from" price and what card checkout charges).
+ * smallest tier (the "from" price and the default package).
  */
 export const KASA_TIERS = [
   { icos: 5, price: KASA_PRICE_CZK },

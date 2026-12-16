@@ -1376,7 +1376,7 @@
     },
     "eet": {
       "title": "EET 2.0 is mandatory from 1 Jan 2027. No extra till needed.",
-      "lead": "Switch EET on once in the app. From then on every receipt is reported to the tax office and printed with its FIK code.",
+      "lead": "Switch EET on once in the app. From then on every payment taken in person (cash, card, QR) is sent to the tax office and SalonGo stores its POK confirmation code.",
       "p1": "Upload the certificate from DIS+, enter its password and the outlet number. Done.",
       "p2": "Included in every plan. No extra fee.",
       "p3": "Need help getting the certificate? Our support team does it with you.",
@@ -1656,18 +1656,18 @@
   "eet2": {
     "crumb": "EET 2.0",
     "title": "EET 2.0 from 1 Jan 2027,|switch it on once, done.",
-    "lead": "From 1 January 2027, every receipt in Czechia goes to the tax office. With SalonGo you don't buy a till: switch EET on once and the app reports by itself.",
+    "lead": "From 1 January 2027, payments a client makes in person at the salon (cash, card at the terminal, QR code at the counter) must be reported to the tax office. With SalonGo you don't buy a till: switch EET on once and the app reports by itself.",
     "countdown": "{n} days to go",
     "live": "Now in force",
     "summaryTitle": "In short",
     "k1": "From",
     "v1": "1 January 2027.",
     "k2": "Who it applies to",
-    "v2": "Businesses taking cash or card payments, including nail, hair, lash and beauty studios and chair renters with their own IČO.",
+    "v2": "Businesses that take payments in person on their premises (cash, card, QR at the counter), including nail, hair, lash and beauty studios and chair renters with their own IČO. Invoice bank transfers and remote online payments are not reported.",
     "k3": "What you need",
     "v3": "An EET certificate from the tax office's DIS+ portal, its password and your outlet number.",
     "k4": "In SalonGo",
-    "v4": "Upload the certificate once. Every sale is then reported and the receipt prints with its FIK code.",
+    "v4": "Upload the certificate once. Every reportable payment is then sent automatically and SalonGo stores its confirmation code (POK).",
     "k5": "Cost",
     "v5": "Included in every SalonGo plan. No extra fee.",
     "stepsTitle": "Switch EET on in SalonGo",
@@ -1676,7 +1676,7 @@
     "s2t": "Upload it to SalonGo",
     "s2d": "In EET settings, choose the file and enter its password and the outlet number. The app reads your name and IČO from the certificate.",
     "s3t": "Take payments as usual",
-    "s3d": "Each receipt is reported the moment you take payment. The printed receipt carries the FIK code.",
+    "s3d": "A reportable payment is sent to the tax office the moment you take it. Offline you keep selling and SalonGo sends it later, within 48 hours at the latest. The POK code does not have to be on the receipt; in SalonGo you choose whether to print it.",
     "faqTitle": "EET 2.0 questions",
     "q1": "Does SalonGo charge extra for EET?",
     "a1": "No. EET is included in every plan: Basic, Pro, Premium and Platinum.",
@@ -1685,10 +1685,17 @@
     "q3": "What if I can't get the certificate myself?",
     "a3": "SalonGo support does it with you by phone or WhatsApp, in Czech or Vietnamese.",
     "q4": "Do I need a till or a special printer?",
-    "a4": "No till. SalonGo runs on a computer, iPad or phone. For printed receipts, any 80 mm thermal printer works.",
+    "a4": "No till. SalonGo runs on a computer, iPad or phone. EET 2.0 does not require printed receipts; give one when the client asks. For printed receipts, any 80 mm thermal printer works.",
     "note": "General information, not tax advice. For your salon's specific case, ask your accountant or the tax office.",
     "cta": "Try it and switch EET on",
-    "ask": "Ask about EET"
+    "ask": "Ask about EET",
+    "q5": "Do bank transfers have to be reported?",
+    "a5": "Not always. EET 2.0 covers contact payments, made in person at the premises: cash, card at the terminal, QR code at the counter. An invoice paid by transfer or an online prepayment without personal contact is usually not reported. Selling and redeeming vouchers follows separate rules by voucher type; in the EET settings you pick which vouchers the salon accepts.",
+    "q6": "What if the internet goes down?",
+    "a6": "You keep selling. If the tax office does not answer within the set response time (at least 2 seconds), SalonGo keeps the payment and sends it again once the connection is back, within 48 hours of the payment at the latest. The same payment is never sent twice, and the app shows what is still waiting.",
+    "q7": "Does the receipt have to show an EET code?",
+    "a7": "No. Act No. 180/2026 Coll. requires neither a printed receipt nor a code on it. SalonGo stores the POK code for every payment and prints it only if you switch that on. Refunds and corrections are reported as negative sales.",
+    "receipt": "Receipt with an EET confirmation code (sample)"
   },
   "desk2": {
     "hero": {
@@ -1817,14 +1824,7 @@
       "icos": "Up to {n} IČO per salon",
       "extraIco": "Need more IČO? Each extra IČO is only <b>{price} CZK/month</b>.",
       "tagPREMIUM": "Expanding",
-      "tagPLATINUM": "Salon chains",
-      "fitDESK": "Small salon with one IČO",
-      "perYear": "CZK/year",
-      "yearOnly": "Billed yearly only",
-      "saveYear": "Save {total} CZK/year",
-      "switchYear": "Pay yearly, save {total} CZK",
-      "monthShort": "Month",
-      "yearShort": "Year"
+      "tagPLATINUM": "Salon chains"
     },
     "renew": {
       "title": "How do I renew my SalonGo plan?",
@@ -1900,11 +1900,11 @@
       "checkout": {
         "nav": "Checkout and EET",
         "title": "Salon checkout with Czech EET 2.0",
-        "lead": "Pick the service, the staff member and how the client pays, and the receipt is done. Turn on EET once, then every receipt is sent to the tax office by itself.",
+        "lead": "Pick the service, the staff member and how the client pays, and the receipt is done. Turn on EET once, then every in-person payment is sent to the tax office by itself.",
         "points": [
           "Cash, card or bank transfer by QR code with the amount filled in",
           "Tips recorded separately for staff",
-          "80 mm receipts with the FIK code",
+          "80 mm receipts, EET code (POK) optional",
           "EET 2.0 is mandatory from 1 Jan 2027 and included in every plan"
         ],
         "alt": "SalonGo checkout: services, staff member and payment method",
@@ -2069,7 +2069,7 @@
         "h": "EET 2.0 from 1 January 2027: what salons need",
         "body": [
           "From 1 January 2027, every cash or card payment in Czechia must be reported to the tax office. With SalonGo you don't need a separate till or extra software.",
-          "Upload the certificate from the DIS+ portal and enter the password and the shop ID in the app. From then on every receipt is sent to EET and printed with its FIK code. EET is in every plan at no extra cost."
+          "Upload the certificate from the DIS+ portal and enter its password and the premises ID in the app. From then on every payment taken in person is reported to EET and SalonGo stores the confirmation code (POK); it does not have to be printed on the receipt. EET is in every plan at no extra cost."
         ],
         "link": {
           "href": "/eet-2-0",
@@ -2162,7 +2162,7 @@
       },
       {
         "q": "Does SalonGo support EET 2.0?",
-        "a": "Yes. Turn on EET once with your certificate from DIS+, then every receipt is sent to the tax office by itself. EET is in every plan at no extra cost."
+        "a": "Yes. Turn on EET once with your certificate from DIS+, then every payment taken in person (cash, card, QR) is sent to the tax office by itself. EET is in every plan at no extra cost."
       },
       {
         "q": "Do I need to install anything?",
@@ -2354,7 +2354,8 @@
     "thanksBack": "Back to Web Studio",
     "payTitle": "Hosting payment",
     "payBack": "Back to plans",
-    "payFallback": "The payment form could not load. Click here to pay on Stripe."
+    "payFallback": "The payment form could not load. Click here to pay on Stripe.",
+    "payTerms": "By paying you order hosting under the <terms>Website Design and Hosting Terms</terms>: the plan renews automatically and you can cancel at any time. How we process data is explained in the <privacy>Privacy Policy</privacy>."
   },
   "kasa": {
     "meta": {
@@ -2453,12 +2454,12 @@
       "company": "Company / name",
       "address": "Registered address",
       "email": "E-mail (so SalonGo can contact you)",
-      "consent": "I agree to the <terms>Terms</terms> and the <privacy>Privacy Policy</privacy>.",
+      "consent": "I agree to the <terms>SalonGo Kasa Licence Terms</terms>. How we process data is explained in the <privacy>Privacy Policy</privacy>.",
       "pay": "Payment",
       "card": "Card",
       "bank": "Bank transfer",
       "next": "Continue",
-      "fillFirst": "Enter your e-mail and accept the terms",
+      "fillFirst": "Fill in your email and tick both boxes",
       "soon": "Coming soon. Please check back in a few days.",
       "secure": "Secure payment by Stripe",
       "edit": "Edit details",
@@ -2477,7 +2478,9 @@
       "contactEmail": "E-mail",
       "icoNote": "The price depends on the number of IČO on the computer: up to 5, 10 or 15. Need more? Call SalonGo for a custom package.",
       "icoNoteLink": "See pricing",
-      "qr": "Scan the code in your banking app: account, amount and message are filled in for you."
+      "qr": "Scan the code in your banking app: account, amount and message are filled in for you.",
+      "waiver": "I ask for the activation code to be sent right after payment. I acknowledge that, if I buy as a consumer, I lose my 14-day right of withdrawal once the code is sent.",
+      "tier": "Package"
     },
     "download": {
       "title": "Download SalonGo Kasa",

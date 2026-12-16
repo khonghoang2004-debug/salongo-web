@@ -66,7 +66,7 @@
       "h": "EET 2.0 from 1 January 2027: what salons need",
       "body": [
         "From 1 January 2027, every cash or card payment in Czechia must be reported to the tax office. With SalonGo you don't need a separate till or extra software.",
-        "Upload the certificate from the DIS+ portal and enter the password and the shop ID in the app. From then on every receipt is sent to EET and printed with its FIK code. EET is in every plan at no extra cost."
+        "Upload the certificate from the DIS+ portal and enter its password and the premises ID in the app. From then on every payment taken in person is reported to EET and SalonGo stores the confirmation code (POK); it does not have to be printed on the receipt. EET is in every plan at no extra cost."
       ],
       "link": {
         "href": "/eet-2-0",
@@ -159,7 +159,7 @@
     },
     {
       "q": "Does SalonGo support EET 2.0?",
-      "a": "Yes. Turn on EET once with your certificate from DIS+, then every receipt is sent to the tax office by itself. EET is in every plan at no extra cost."
+      "a": "Yes. Turn on EET once with your certificate from DIS+, then every payment taken in person (cash, card, QR) is sent to the tax office by itself. EET is in every plan at no extra cost."
     },
     {
       "q": "Do I need to install anything?",

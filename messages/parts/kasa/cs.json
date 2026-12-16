@@ -95,12 +95,12 @@
     "company": "Firma / jméno",
     "address": "Sídlo",
     "email": "E-mail (abychom vás mohli kontaktovat)",
-    "consent": "Souhlasím s <terms>obchodními podmínkami</terms> a <privacy>zásadami ochrany osobních údajů</privacy>.",
+    "consent": "Souhlasím s <terms>Licenčními podmínkami SalonGo Kasa</terms>. Jak zpracováváme údaje, popisují <privacy>Zásady ochrany osobních údajů</privacy>.",
     "pay": "Způsob platby",
     "card": "Kartou",
     "bank": "Převodem",
     "next": "Pokračovat",
-    "fillFirst": "Vyplňte e-mail a souhlas s podmínkami",
+    "fillFirst": "Vyplňte e-mail a potvrďte obě políčka",
     "soon": "Brzy spouštíme. Zkuste to prosím za pár dní.",
     "secure": "Bezpečná platba přes Stripe",
     "edit": "Upravit údaje",
@@ -119,7 +119,9 @@
     "contactEmail": "E-mail",
     "icoNote": "Cena podle počtu IČO na počítači: až 5, 10 nebo 15. Potřebujete víc? Zavolejte SalonGo pro individuální balíček.",
     "icoNoteLink": "Ceník",
-    "qr": "Naskenujte kód v bankovní aplikaci: účet, částka i zpráva se vyplní samy."
+    "qr": "Naskenujte kód v bankovní aplikaci: účet, částka i zpráva se vyplní samy.",
+    "waiver": "Žádám o zaslání aktivačního kódu ihned po zaplacení. Beru na vědomí, že pokud nakupuji jako spotřebitel, zasláním kódu ztrácím právo odstoupit od smlouvy do 14 dnů.",
+    "tier": "Balíček"
   },
   "download": {
     "title": "Stáhnout SalonGo Kasa",

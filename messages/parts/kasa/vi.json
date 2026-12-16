@@ -95,12 +95,12 @@
     "company": "Tên công ty / người kinh doanh",
     "address": "Địa chỉ",
     "email": "E-mail (để SalonGo liên hệ với bạn)",
-    "consent": "Tôi đồng ý với <terms>Điều khoản</terms> và <privacy>Chính sách bảo mật</privacy>.",
+    "consent": "Tôi đồng ý với <terms>Điều kiện giấy phép SalonGo Kasa</terms>. Cách chúng tôi xử lý dữ liệu được nêu trong <privacy>Chính sách quyền riêng tư</privacy>.",
     "pay": "Cách trả",
     "card": "Thẻ",
     "bank": "Chuyển khoản",
     "next": "Tiếp tục",
-    "fillFirst": "Điền e-mail và đồng ý điều khoản",
+    "fillFirst": "Điền email và đánh dấu cả hai ô",
     "soon": "Sắp mở. Hãy quay lại sau ít ngày.",
     "secure": "Thanh toán an toàn qua Stripe",
     "edit": "Sửa thông tin",
@@ -119,7 +119,9 @@
     "contactEmail": "E-mail",
     "icoNote": "Giá theo số IČO trên máy: tối đa 5, 10 hoặc 15 IČO. Cần nhiều hơn, gọi SalonGo để có gói riêng.",
     "icoNoteLink": "Xem bảng giá",
-    "qr": "Quét mã bằng app ngân hàng: số tài khoản, số tiền và nội dung đã điền sẵn."
+    "qr": "Quét mã bằng app ngân hàng: số tài khoản, số tiền và nội dung đã điền sẵn.",
+    "waiver": "Tôi yêu cầu được gửi mã kích hoạt ngay sau khi thanh toán. Tôi biết rằng nếu mua với tư cách người tiêu dùng, tôi mất quyền rút khỏi hợp đồng trong 14 ngày khi đã nhận mã.",
+    "tier": "Gói"
   },
   "download": {
     "title": "Tải SalonGo Kasa",

@@ -12,7 +12,7 @@ const stripePromise = process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY ? loadStrip
 type Text = Record<
   | "ico" | "icoPlaceholder" | "lookup" | "looking" | "found" | "invalid" | "notFound" | "unavailable" | "company" | "address" | "email"
   | "pay" | "card" | "bank" | "next" | "fillFirst" | "soon" | "secure" | "edit" | "account" | "iban" | "amount" | "vs" | "message"
-  | "bankNote" | "fallback" | "qr" | "contactCall" | "contactWhatsapp" | "contactEmail",
+  | "bankNote" | "fallback" | "qr" | "contactCall" | "contactWhatsapp" | "contactEmail" | "waiver" | "tier",
   string
 >;
 type Method = "card" | "bank";
@@ -44,6 +44,8 @@ export function KasaBuyForm({
   const [address, setAddress] = useState("");
   const [email, setEmail] = useState("");
   const [agreed, setAgreed] = useState(false);
+  // Výslovná žádost o dodání před uplynutím lhůty k odstoupení (§ 1837 písm. l OZ), samostatné políčko
+  const [waived, setWaived] = useState(false);
   const [method, setMethod] = useState<Method>(cardReady ? "card" : "bank");
   const [amount, setAmount] = useState<number>(KASA_PRICE_CZK);
   const [lookup, setLookup] = useState<Lookup>("idle");
@@ -80,7 +82,7 @@ export function KasaBuyForm({
   }, []);
 
   // IČO is optional (owner 2026-11-25: a licence code needs no IČO); when typed it must be valid.
-  const valid = (!ico.trim() || isValidIco(ico)) && isEmail(email.trim()) && agreed;
+  const valid = (!ico.trim() || isValidIco(ico)) && isEmail(email.trim()) && agreed && waived;
   const cleanIco = ico.trim() ? (normalizeIco(ico) ?? ico) : "";
   const cleanEmail = email.trim().toLowerCase();
 
@@ -88,7 +90,7 @@ export function KasaBuyForm({
     const r = await fetch("/api/kasa-checkout", {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ ico: cleanIco, email: cleanEmail, company, locale }),
+      body: JSON.stringify({ ico: cleanIco, email: cleanEmail, company, locale, icos: KASA_TIERS.find((p) => p.price === amount)?.icos }),
     });
     const j = (await r.json().catch(() => ({}))) as { clientSecret?: string };
     if (!r.ok || !j.clientSecret) {
@@ -96,7 +98,7 @@ export function KasaBuyForm({
       throw new Error("checkout_unavailable");
     }
     return j.clientSecret;
-  }, [cleanIco, cleanEmail, company, locale]);
+  }, [cleanIco, cleanEmail, company, locale, amount]);
 
   const status: Partial<Record<Lookup, { text: string; tone: string }>> = {
     found: { text: text.found, tone: "text-emerald-700" },
@@ -111,7 +113,7 @@ export function KasaBuyForm({
       <div>
         <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl bg-porcelain px-4 py-3 text-[14.5px] text-ink/80">
           <span className="min-w-0 truncate">
-            {[company || cleanIco, cleanEmail].filter(Boolean).join(" · ")}
+            {[company || cleanIco, cleanEmail, `${KASA_TIERS.find((p) => p.price === amount)?.icos} IČO · ${kasaPrice(locale, amount)}`].filter(Boolean).join(" · ")}
           </span>
           <button type="button" onClick={() => setStep("form")} className="x-link">
             {text.edit}
@@ -135,23 +137,6 @@ export function KasaBuyForm({
           </>
         ) : (
           <>
-            {/* Gói tối đa 5 / 10 / 15 IČO (owner 2026-12-04); mỗi gói có mã QR làm sẵn với đúng số tiền */}
-            <div className="mt-6 grid grid-cols-3 gap-2" role="radiogroup" aria-label={text.amount}>
-              {KASA_TIERS.map((p) => ({ icos: p.icos, total: p.price })).map((p) => (
-                <button
-                  key={p.total}
-                  type="button"
-                  role="radio"
-                  aria-checked={amount === p.total}
-                  onClick={() => setAmount(p.total)}
-                  className={`min-h-12 rounded-xl border px-1 text-[14.5px] font-medium transition-colors ${
-                    amount === p.total ? "border-brand-700 bg-brand-50 text-brand-800" : "border-line bg-white text-ink hover:border-ink/30"
-                  }`}
-                >
-                  {p.icos} IČO
-                </button>
-              ))}
-            </div>
             <div className="mt-4 flex flex-col items-center gap-2 rounded-2xl border border-line bg-white p-4 sm:flex-row sm:items-center sm:gap-5">
               {/* eslint-disable-next-line @next/next/no-img-element -- SVG nhỏ làm sẵn, không cần tối ưu ảnh */}
               <img src={kasaQrSrc(amount)} alt={`QR ${kasaPrice(locale, amount)}`} width={176} height={176} className="size-44 shrink-0" />
@@ -273,6 +258,30 @@ export function KasaBuyForm({
         />
       </div>
 
+      <div>
+        <p id="kasa-tier" className={label}>
+          {text.tier}
+        </p>
+        {/* Gói tối đa 5 / 10 / 15 IČO (owner 2026-12-04): thẻ tính đúng giá gói, chuyển khoản có QR làm sẵn theo gói */}
+        <div className="mt-1.5 grid grid-cols-3 gap-2" role="radiogroup" aria-labelledby="kasa-tier">
+          {KASA_TIERS.map((p) => ({ icos: p.icos, total: p.price })).map((p) => (
+            <button
+              key={p.total}
+              type="button"
+              role="radio"
+              aria-checked={amount === p.total}
+              onClick={() => setAmount(p.total)}
+              className={`min-h-14 rounded-xl border px-1 py-1.5 text-[14.5px] font-medium transition-colors ${
+                amount === p.total ? "border-brand-700 bg-brand-50 text-brand-800" : "border-line bg-white text-ink hover:border-ink/30"
+              }`}
+            >
+              <span className="block">{p.icos} IČO</span>
+              <span className="block text-[13px] font-normal tabular-nums opacity-75">{kasaPrice(locale, p.total)}</span>
+            </button>
+          ))}
+        </div>
+      </div>
+
       {/* Chỉ có chuyển khoản khi thẻ chưa bật (env Stripe) → không cần ô chọn cách trả */}
       {cardReady && (
       <fieldset>
@@ -307,6 +316,16 @@ export function KasaBuyForm({
           className="mt-0.5 size-5 shrink-0 cursor-pointer rounded border-line accent-brand-700"
         />
         <span>{consent}</span>
+      </label>
+
+      <label className="flex cursor-pointer items-start gap-3 text-[14.5px] leading-snug text-ink/85">
+        <input
+          type="checkbox"
+          checked={waived}
+          onChange={(e) => setWaived(e.target.checked)}
+          className="mt-0.5 size-5 shrink-0 cursor-pointer rounded border-line accent-brand-700"
+        />
+        <span>{text.waiver}</span>
       </label>
 
       <div>

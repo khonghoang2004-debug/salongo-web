@@ -32,11 +32,11 @@
     "checkout": {
       "nav": "Pokladna a EET",
       "title": "Pokladna pro salon s EET 2.0",
-      "lead": "Vyberete službu, pracovníka a způsob platby a účtenka je hotová. EET zapnete jednou, pak se každá účtenka odešle finanční správě sama.",
+      "lead": "Vyberete službu, pracovníka a způsob platby a účtenka je hotová. EET zapnete jednou, pak se každá platba v provozovně odešle finanční správě sama.",
       "points": [
         "Hotovost, karta nebo převod přes QR kód s vyplněnou částkou",
         "Spropitné zvlášť pro pracovníka",
-        "Tisk účtenek 80 mm s kódem FIK",
+        "Tisk účtenek 80 mm, kód EET (POK) volitelně",
         "EET 2.0 je povinná od 1. 1. 2027, v každém tarifu"
       ],
       "alt": "Pokladna SalonGo: služby, pracovník a způsob platby",

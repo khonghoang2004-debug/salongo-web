@@ -1376,7 +1376,7 @@
     },
     "eet": {
       "title": "EET 2.0 bắt buộc từ 1.1.2027. Bạn không cần mua thêm máy.",
-      "lead": "Bật EET một lần trong app. Sau đó mỗi lần tính tiền, hoá đơn tự gửi lên sở thuế và in kèm mã FIK.",
+      "lead": "Bật EET một lần trong app. Sau đó mỗi khoản khách trả tại tiệm (tiền mặt, thẻ, QR) tự gửi lên sở thuế và SalonGo lưu mã xác nhận POK.",
       "p1": "Tải chứng chỉ từ DIS+, nhập mật khẩu và mã chỗ bán: xong.",
       "p2": "Có trong mọi gói. Không tính thêm tiền.",
       "p3": "Cần giúp lấy chứng chỉ, đội hỗ trợ làm cùng bạn bằng tiếng Việt.",
@@ -1656,18 +1656,18 @@
   "eet2": {
     "crumb": "EET 2.0",
     "title": "EET 2.0 từ 1.1.2027,|bật một lần là xong.",
-    "lead": "Từ 1.1.2027, mỗi hoá đơn ở Séc phải gửi lên sở thuế. Với SalonGo không cần mua máy tính tiền: bật EET một lần, app tự gửi.",
+    "lead": "Từ 1.1.2027, các khoản khách trả trực tiếp tại tiệm (tiền mặt, quẹt thẻ, quét mã QR ở quầy) phải gửi lên sở thuế. Với SalonGo không cần mua máy tính tiền: bật EET một lần, app tự gửi.",
     "countdown": "Còn {n} ngày",
     "live": "Đang áp dụng",
     "summaryTitle": "Tóm tắt",
     "k1": "Từ khi nào",
     "v1": "Ngày 1.1.2027.",
     "k2": "Áp dụng cho",
-    "v2": "Tiệm nhận tiền mặt hoặc thẻ của khách, gồm tiệm nail, tóc, mi, spa và người thuê bàn có IČO riêng.",
+    "v2": "Người kinh doanh nhận tiền trực tiếp tại tiệm (tiền mặt, thẻ, QR ở quầy), gồm tiệm nail, tóc, mi, spa và người thuê bàn có IČO riêng. Khoản chuyển khoản theo hoá đơn hoặc trả online từ xa thì không gửi EET.",
     "k3": "Cần chuẩn bị",
     "v3": "Chứng chỉ EET lấy trên cổng DIS+ của sở thuế, mật khẩu chứng chỉ và mã cơ sở kinh doanh (provozovna).",
     "k4": "Trong SalonGo",
-    "v4": "Tải chứng chỉ lên một lần. Mỗi lần tính tiền, hoá đơn tự gửi và in kèm mã FIK.",
+    "v4": "Tải chứng chỉ lên một lần. Mỗi khoản thuộc diện EET tự gửi đi và SalonGo lưu mã xác nhận (POK).",
     "k5": "Chi phí",
     "v5": "Có trong mọi gói SalonGo. Không tính thêm.",
     "stepsTitle": "Bật EET trong SalonGo",
@@ -1676,7 +1676,7 @@
     "s2t": "Tải chứng chỉ lên SalonGo",
     "s2d": "Vào Cài đặt EET, chọn file, nhập mật khẩu và mã cơ sở. Tên và IČO app tự đọc từ chứng chỉ.",
     "s3t": "Tính tiền như thường ngày",
-    "s3d": "Mỗi hoá đơn được gửi lên sở thuế ngay khi tính tiền. Hoá đơn in ra có mã FIK.",
+    "s3d": "Khoản thuộc diện EET được gửi lên sở thuế ngay khi tính tiền. Mất mạng vẫn bán bình thường, SalonGo gửi bù sau, chậm nhất trong 48 giờ. Mã POK không bắt buộc in trên hoá đơn; trong SalonGo bạn tự chọn in hay không.",
     "faqTitle": "Câu hỏi về EET 2.0",
     "q1": "SalonGo có tính thêm tiền cho EET không?",
     "a1": "Không. EET có trong mọi gói: Basic, Pro, Premium và Platinum.",
@@ -1685,10 +1685,17 @@
     "q3": "Tôi không tự lấy được chứng chỉ thì sao?",
     "a3": "Đội hỗ trợ SalonGo làm cùng bạn qua điện thoại hoặc WhatsApp, bằng tiếng Việt hoặc tiếng Séc.",
     "q4": "Có cần mua máy tính tiền hay máy in riêng không?",
-    "a4": "Không cần máy tính tiền. SalonGo chạy trên máy tính, iPad hoặc điện thoại. Muốn in hoá đơn thì dùng máy in nhiệt khổ 80 mm.",
+    "a4": "Không cần máy tính tiền. SalonGo chạy trên máy tính, iPad hoặc điện thoại. EET 2.0 không bắt buộc in hoá đơn; khách xin thì bạn đưa. Muốn in thì dùng máy in nhiệt khổ 80 mm.",
     "note": "Đây là thông tin chung, không phải tư vấn thuế. Trường hợp riêng của tiệm, hãy hỏi kế toán hoặc sở thuế.",
     "cta": "Dùng thử và bật EET",
-    "ask": "Hỏi về EET"
+    "ask": "Hỏi về EET",
+    "q5": "Khách chuyển khoản có phải gửi EET không?",
+    "a5": "Không phải lúc nào cũng có. EET 2.0 áp dụng cho khoản trả khi gặp trực tiếp tại tiệm: tiền mặt, quẹt thẻ, quét QR ở quầy. Chuyển khoản theo hoá đơn hay trả online trước mà không gặp trực tiếp thường không thuộc diện EET. Bán và dùng voucher có quy định riêng tuỳ loại voucher; trong Cài đặt EET bạn chọn loại voucher tiệm nhận.",
+    "q6": "Mất mạng thì sao?",
+    "a6": "Vẫn bán bình thường. Nếu sở thuế không trả lời trong thời gian chờ (ít nhất 2 giây), SalonGo giữ lại khoản đó và gửi lại khi có mạng, chậm nhất trong 48 giờ kể từ lúc thu tiền. Một khoản không bị gửi hai lần, và bạn thấy trong app khoản nào còn chờ.",
+    "q7": "Hoá đơn có bắt buộc in mã EET không?",
+    "a7": "Không. Luật 180/2026 Sb. không bắt buộc in hoá đơn hay in mã trên hoá đơn. SalonGo lưu mã POK cho từng khoản và chỉ in lên hoá đơn khi bạn bật. Hoàn tiền hoặc sửa sai được ghi thành khoản âm.",
+    "receipt": "Hoá đơn có mã xác nhận EET (mẫu)"
   },
   "desk2": {
     "hero": {
@@ -1817,14 +1824,7 @@
       "icos": "Tiệm tối đa {n} IČO",
       "extraIco": "Cần thêm IČO? Mỗi IČO thêm chỉ <b>{price} Kč/tháng</b>.",
       "tagPREMIUM": "Mở rộng",
-      "tagPLATINUM": "Chuỗi salon",
-      "fitDESK": "Tiệm nhỏ 1 IČO, tới 3 thợ",
-      "perYear": "Kč/năm",
-      "yearOnly": "Chỉ trả theo năm",
-      "saveYear": "Tiết kiệm {total} Kč/năm",
-      "switchYear": "Trả theo năm, tiết kiệm {total} Kč",
-      "monthShort": "Tháng",
-      "yearShort": "Năm"
+      "tagPLATINUM": "Chuỗi salon"
     },
     "renew": {
       "title": "Gia hạn gói SalonGo thế nào?",
@@ -1900,11 +1900,11 @@
       "checkout": {
         "nav": "Tính tiền và EET",
         "title": "Tính tiền tại quầy, có EET 2.0",
-        "lead": "Chọn dịch vụ, thợ và cách khách trả là xong hoá đơn. Bật EET một lần, sau đó mỗi hoá đơn tự gửi lên sở thuế.",
+        "lead": "Chọn dịch vụ, thợ và cách khách trả là xong hoá đơn. Bật EET một lần, sau đó mỗi khoản khách trả tại tiệm tự gửi lên sở thuế.",
         "points": [
           "Tiền mặt, thẻ hoặc chuyển khoản bằng mã QR có sẵn số tiền",
           "Tip ghi riêng cho thợ",
-          "In hoá đơn khổ 80 mm, kèm mã FIK",
+          "In hoá đơn khổ 80 mm, mã EET (POK) in hay không tuỳ bạn",
           "EET 2.0 bắt buộc từ 1.1.2027, có trong mọi gói"
         ],
         "alt": "Màn tính tiền của SalonGo: dịch vụ, thợ và cách thanh toán",
@@ -2069,7 +2069,7 @@
         "h": "EET 2.0 bắt buộc từ 1.1.2027: tiệm cần chuẩn bị gì?",
         "body": [
           "Từ 1.1.2027, ở Séc mỗi lần khách trả tiền mặt hoặc thẻ đều phải gửi lên sở thuế. Với SalonGo, bạn không cần mua máy tính tiền hay phần mềm riêng.",
-          "Tải chứng chỉ từ cổng DIS+, nhập mật khẩu và mã chỗ bán trong app. Từ đó mỗi hoá đơn tự gửi EET và in kèm mã FIK. EET có trong mọi gói, không tính thêm tiền."
+          "Tải chứng chỉ từ cổng DIS+, nhập mật khẩu và mã chỗ bán trong app. Từ đó mỗi khoản khách trả tại tiệm tự gửi EET và SalonGo lưu mã xác nhận (POK); không bắt buộc in mã lên hoá đơn. EET có trong mọi gói, không tính thêm tiền."
         ],
         "link": {
           "href": "/eet-2-0",
@@ -2162,7 +2162,7 @@
       },
       {
         "q": "SalonGo có EET 2.0 không?",
-        "a": "Có. Bật EET một lần bằng chứng chỉ từ DIS+, sau đó mỗi hoá đơn tự gửi lên sở thuế. EET có trong mọi gói, không tính thêm tiền."
+        "a": "Có. Bật EET một lần bằng chứng chỉ từ DIS+, sau đó mỗi khoản khách trả tại tiệm (tiền mặt, thẻ, QR) tự gửi lên sở thuế. EET có trong mọi gói, không tính thêm tiền."
       },
       {
         "q": "Có cần cài đặt gì không?",
@@ -2354,7 +2354,8 @@
     "thanksBack": "Về trang Web Studio",
     "payTitle": "Thanh toán hosting",
     "payBack": "Quay lại các gói",
-    "payFallback": "Không mở được khung thanh toán. Bấm vào đây để thanh toán trên Stripe."
+    "payFallback": "Không mở được khung thanh toán. Bấm vào đây để thanh toán trên Stripe.",
+    "payTerms": "Khi thanh toán, bạn đặt hosting theo <terms>Điều khoản làm website và hosting</terms>: gói tự động gia hạn và bạn huỷ được bất cứ lúc nào. Cách chúng tôi xử lý dữ liệu được nêu trong <privacy>Chính sách quyền riêng tư</privacy>."
   },
   "kasa": {
     "meta": {
@@ -2453,12 +2454,12 @@
       "company": "Tên công ty / người kinh doanh",
       "address": "Địa chỉ",
       "email": "E-mail (để SalonGo liên hệ với bạn)",
-      "consent": "Tôi đồng ý với <terms>Điều khoản</terms> và <privacy>Chính sách bảo mật</privacy>.",
+      "consent": "Tôi đồng ý với <terms>Điều kiện giấy phép SalonGo Kasa</terms>. Cách chúng tôi xử lý dữ liệu được nêu trong <privacy>Chính sách quyền riêng tư</privacy>.",
       "pay": "Cách trả",
       "card": "Thẻ",
       "bank": "Chuyển khoản",
       "next": "Tiếp tục",
-      "fillFirst": "Điền e-mail và đồng ý điều khoản",
+      "fillFirst": "Điền email và đánh dấu cả hai ô",
       "soon": "Sắp mở. Hãy quay lại sau ít ngày.",
       "secure": "Thanh toán an toàn qua Stripe",
       "edit": "Sửa thông tin",
@@ -2477,7 +2478,9 @@
       "contactEmail": "E-mail",
       "icoNote": "Giá theo số IČO trên máy: tối đa 5, 10 hoặc 15 IČO. Cần nhiều hơn, gọi SalonGo để có gói riêng.",
       "icoNoteLink": "Xem bảng giá",
-      "qr": "Quét mã bằng app ngân hàng: số tài khoản, số tiền và nội dung đã điền sẵn."
+      "qr": "Quét mã bằng app ngân hàng: số tài khoản, số tiền và nội dung đã điền sẵn.",
+      "waiver": "Tôi yêu cầu được gửi mã kích hoạt ngay sau khi thanh toán. Tôi biết rằng nếu mua với tư cách người tiêu dùng, tôi mất quyền rút khỏi hợp đồng trong 14 ngày khi đã nhận mã.",
+      "tier": "Gói"
     },
     "download": {
       "title": "Tải SalonGo Kasa",

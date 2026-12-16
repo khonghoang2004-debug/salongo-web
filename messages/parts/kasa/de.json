@@ -95,12 +95,12 @@
     "company": "Firma / Name",
     "address": "Sitz",
     "email": "E-Mail (damit SalonGo Sie kontaktieren kann)",
-    "consent": "Ich stimme den <terms>AGB</terms> und der <privacy>Datenschutzerklärung</privacy> zu.",
+    "consent": "Ich stimme den <terms>Lizenzbedingungen SalonGo Kasa</terms> zu. Wie wir Daten verarbeiten, steht in der <privacy>Datenschutzerklärung</privacy>.",
     "pay": "Zahlung",
     "card": "Karte",
     "bank": "Überweisung",
     "next": "Weiter",
-    "fillFirst": "E-Mail eingeben und den Bedingungen zustimmen",
+    "fillFirst": "Bitte E-Mail ausfüllen und beide Kästchen ankreuzen",
     "soon": "Bald verfügbar. Bitte schauen Sie in ein paar Tagen wieder vorbei.",
     "secure": "Sichere Zahlung über Stripe",
     "edit": "Angaben ändern",
@@ -119,7 +119,9 @@
     "contactEmail": "E-Mail",
     "icoNote": "Preis nach Zahl der IČO auf dem Computer: bis 5, 10 oder 15. Mehr nötig? Rufen Sie SalonGo für ein individuelles Paket an.",
     "icoNoteLink": "Preise ansehen",
-    "qr": "Code in der Banking-App scannen: Konto, Betrag und Verwendungszweck sind schon ausgefüllt."
+    "qr": "Code in der Banking-App scannen: Konto, Betrag und Verwendungszweck sind schon ausgefüllt.",
+    "waiver": "Ich verlange die Zusendung des Aktivierungscodes sofort nach der Zahlung. Mir ist bekannt, dass ich als Verbraucher mit der Zusendung des Codes mein 14-tägiges Rücktrittsrecht verliere.",
+    "tier": "Paket"
   },
   "download": {
     "title": "SalonGo Kasa herunterladen",

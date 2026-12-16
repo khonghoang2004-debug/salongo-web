@@ -27,6 +27,7 @@ export const vi: LegalPack = {
           heading: "1. Quy định chung",
           body: [
             "Điều khoản này (gọi là \"Điều khoản\") áp dụng cho việc sử dụng phần mềm SalonGo: ứng dụng web {app}, ứng dụng điện thoại, ứng dụng máy tính và website {site} (gọi chung là \"Dịch vụ\").",
+            "Phần mềm tính tiền SalonGo Kasa (giấy phép mua một lần cho máy tính) áp dụng Điều kiện giấy phép SalonGo Kasa riêng. Các quy định về thuê bao trong Điều khoản này (dùng thử, gói, tự động gia hạn, hạn chế truy cập) không áp dụng cho Kasa.",
             "Dịch vụ do {operator} vận hành, thông tin ở khung Người vận hành phía trên (gọi là \"Người vận hành\" hoặc \"SalonGo\").",
             "Hợp đồng còn bao gồm Thoả thuận xử lý dữ liệu (DPA), Chính sách bảo mật và bảng giá hiện hành trong app. Dịch vụ làm website có điều khoản riêng.",
             "Đầu mối liên hệ cho người dùng và cơ quan nhà nước theo Điều 11 và 12 Đạo luật Dịch vụ số EU (DSA) là email {email}. Chúng tôi trả lời bằng tiếng Séc, tiếng Việt và tiếng Anh.",
@@ -137,6 +138,34 @@ export const vi: LegalPack = {
           ],
         },
         {
+          heading: "12a. EET 2.0 – ghi nhận doanh thu",
+          body: [
+            "Dịch vụ giúp Salon ghi nhận doanh thu theo Luật số 180/2026 Sb. về ghi nhận doanh thu. Nghĩa vụ ghi nhận thuộc về Salon (người nộp thuế); SalonGo là công cụ kỹ thuật và xử lý dữ liệu thay cho Salon.",
+            "Salon nhập thông tin người nộp thuế và mã cơ sở kinh doanh, tải lên chứng chỉ thu ngân kèm mật khẩu, hoặc bật tự động gia hạn chứng chỉ qua giao diện CA EET. Salon chịu trách nhiệm về tính đúng của các thông tin này, hiệu lực của chứng chỉ và việc xác định khoản thanh toán nào thuộc diện EET (ví dụ loại voucher, khoản chuyển khoản). Mỗi IČO dùng chứng chỉ riêng.",
+            "SalonGo lưu chứng chỉ và mật khẩu dạng mã hoá (AES-256-GCM, khoá mã hoá để tách khỏi cơ sở dữ liệu), không bao giờ hiển thị hay trả về app, và chỉ dùng để ký thông điệp dữ liệu của Salon và gia hạn chứng chỉ nếu Salon bật. Chỉ chủ Salon được tải lên, thay và gỡ chứng chỉ; mỗi thao tác được ghi vào nhật ký kiểm toán. Khi gỡ hoặc thay, khoá được xoá.",
+            "SalonGo gửi dữ liệu doanh thu ngay sau khi thu tiền. Nếu cơ quan thuế không trả lời trong thời gian chờ (ít nhất 2 giây), việc bán vẫn tiếp tục và SalonGo gửi lại để dữ liệu được gửi chậm nhất trong 48 giờ kể từ khi phát sinh doanh thu (Điều 20 của luật). Một khoản không bị gửi hai lần. Trạng thái gửi và mã xác nhận (POK) hiển thị trong app; app cảnh báo khoản chưa gửi được và chứng chỉ sắp hết hạn.",
+            "In mã xác nhận lên hoá đơn là tuỳ chọn; luật không bắt buộc in mã cũng như in hoá đơn. Hoàn tiền và sửa sai được ghi thành doanh thu âm (Điều 8 của luật). Bản ghi đã gửi không thể sửa hay xoá trong Dịch vụ.",
+            "Chế độ thử (Playground) chỉ để kiểm tra cài đặt và không có hiệu lực về thuế.",
+            "SalonGo không chịu trách nhiệm khi hệ thống của cơ quan thuế không hoạt động, khi chứng chỉ không hợp lệ hoặc bị thu hồi, hay khi Salon nhập sai thông tin. Nếu một khoản không được gửi kịp do lỗi phía SalonGo, SalonGo báo ngay cho Salon và hỗ trợ khắc phục.",
+          ],
+        },
+        {
+          heading: "12b. Voucher, chương trình thành viên và coupon",
+          body: [
+            "Voucher quà tặng, thẻ thành viên, coupon, gói thành viên và điểm do Salon phát hành cho khách dưới tên của Salon. SalonGo chỉ ghi nhận chúng.",
+            "Điều kiện của voucher và chương trình (giá trị hoặc dịch vụ, hạn dùng, chuyển nhượng, hoàn tiền) do Salon đặt ra và Salon chịu trách nhiệm với khách, kể cả về thuế và ghi nhận EET khi bán và khi dùng voucher.",
+            "SalonGo lưu số dư, lịch sử sử dụng và cho phép xuất dữ liệu. Salon nên ghi rõ hạn dùng và điều kiện trên voucher hoặc khi bán.",
+          ],
+        },
+        {
+          heading: "12c. Xuất dữ liệu và chuyển sang nhà cung cấp khác",
+          body: [
+            "Salon có thể xuất dữ liệu của mình bất cứ lúc nào, miễn phí, ở định dạng máy đọc được thông dụng (CSV, XLSX), đặc biệt là danh sách khách, doanh thu và hoá đơn, bản ghi EET, voucher và số dư, dữ liệu tính lương. Dữ liệu của từng khách có thể xuất để xử lý yêu cầu GDPR của khách đó. Dữ liệu nào app chưa có nút xuất, SalonGo gửi khi được yêu cầu.",
+            "Theo Quy định (EU) 2023/2854 (Data Act), Salon có thể yêu cầu chuyển sang nhà cung cấp khác hoặc hạ tầng riêng. Thời hạn báo trước cho việc này tối đa 2 tháng. Sau đó, trong giai đoạn chuyển tiếp tối đa 30 ngày, SalonGo bàn giao dữ liệu và siêu dữ liệu xuất được ở định dạng có cấu trúc, thông dụng, máy đọc được và duy trì Dịch vụ. Dữ liệu được giữ để tải về ít nhất 30 ngày; sau đó SalonGo xoá theo Điều 14.",
+            "SalonGo không tính phí cho việc xuất dữ liệu hay chuyển sang nhà cung cấp khác.",
+          ],
+        },
+        {
           heading: "13. Sở hữu trí tuệ",
           body: [
             "Phần mềm, thiết kế, nội dung chữ, logo, mẫu và các thành phần khác của Dịch vụ được pháp luật sở hữu trí tuệ bảo hộ và thuộc về SalonGo hoặc nhà cung cấp của SalonGo.",
@@ -151,7 +180,7 @@ export const vi: LegalPack = {
             "Khách hàng có thể chấm dứt hợp đồng bất cứ lúc nào bằng cách huỷ gói và xoá tài khoản trong app hoặc gửi email.",
             "SalonGo có thể chấm dứt hợp đồng không cần nêu lý do với thời hạn báo trước 30 ngày. Khi đó SalonGo hoàn phần tương ứng của kỳ đã trả.",
             "SalonGo có thể chấm dứt hoặc khoá truy cập ngay nếu Khách hàng vi phạm nghiêm trọng Điều khoản (nhất là Điều 10), không trả tiền dù đã được nhắc, hoặc khi pháp luật hay cơ quan nhà nước yêu cầu.",
-            "Sau khi chấm dứt hợp đồng hoặc sau 90 ngày không có gói trả phí, Khách hàng có 30 ngày để yêu cầu xuất dữ liệu. Sau đó SalonGo xoá dữ liệu; bản sao lưu được xoá chậm nhất trong 90 ngày tiếp theo. Chứng từ và dữ liệu mà luật buộc phải giữ thì được giữ trong thời hạn luật định.",
+            "Sau khi chấm dứt hợp đồng hoặc sau 90 ngày không có gói trả phí, Khách hàng có 30 ngày để yêu cầu xuất dữ liệu. Sau đó SalonGo xoá dữ liệu không chậm trễ, chậm nhất trong 60 ngày; bản sao lưu được xoá chậm nhất trong 90 ngày tiếp theo. Chứng từ và dữ liệu mà luật buộc phải giữ thì được giữ trong thời hạn luật định.",
           ],
         },
         {
@@ -162,6 +191,7 @@ export const vi: LegalPack = {
             "Tổng trách nhiệm bồi thường của SalonGo theo hợp đồng này không vượt quá số tiền Khách hàng đã trả cho SalonGo trong 12 tháng trước sự việc, và tối đa 10 000 Kč.",
             "Các giới hạn trên không áp dụng cho thiệt hại do cố ý hoặc do cẩu thả nghiêm trọng, thiệt hại về quyền tự nhiên của con người, và các trường hợp khác mà luật không cho phép giới hạn (§ 2898 Bộ luật Dân sự Séc).",
             "Khách hàng bồi thường cho SalonGo thiệt hại và chi phí phát sinh từ yêu cầu của bên thứ ba (ví dụ khách hoặc nhân viên của Salon) do Khách hàng vi phạm pháp luật hoặc Điều khoản này.",
+            "SalonGo là công cụ phần mềm. Quan hệ giữa chủ tiệm và thợ (hợp đồng lao động, hợp đồng dịch vụ, thợ có IČO riêng làm việc trong tiệm), cùng mọi nghĩa vụ về thuế, bảo hiểm, EET và kế toán phát sinh từ quan hệ đó, do chủ tiệm và thợ tự quyết định và tự chịu trách nhiệm. SalonGo không đánh giá tính hợp pháp của cách hợp tác này (ví dụ rủi ro \"švarcsystém\") và không chịu trách nhiệm về nó.",
           ],
         },
         {
@@ -230,6 +260,11 @@ export const vi: LegalPack = {
             "- tên, email, số điện thoại, lịch hẹn và thẻ thành viên tại các salon – quản lý tài khoản và lịch hẹn – thực hiện hợp đồng – cho tới khi xoá tài khoản; bản thân lịch hẹn do salon lưu với vai trò bên kiểm soát.",
             "App và bảo mật:",
             "- mã thiết bị để gửi thông báo (push), phiên bản app, báo lỗi, nhật ký bảo mật – vận hành, bảo mật và sửa lỗi – lợi ích hợp pháp và thực hiện hợp đồng – nhật ký tối đa 90 ngày, lâu hơn chỉ khi đang xử lý sự cố.",
+            "Mua SalonGo Kasa, đặt hosting hoặc làm website:",
+            "- họ tên hoặc tên công ty, IČO, email, địa chỉ xuất hoá đơn và thông tin thanh toán (thông tin thẻ chỉ Stripe xử lý) – ký kết và thực hiện hợp đồng, cấp mã kích hoạt và chứng từ – thực hiện hợp đồng và nghĩa vụ pháp lý (kế toán) – chứng từ 10 năm, còn lại trong thời hạn hợp đồng và 3 năm sau đó,",
+            "- IČO bạn nhập được tra trong sổ đăng ký công khai ARES để điền tên và địa chỉ.",
+            "Kích hoạt SalonGo Kasa:",
+            "- mã kích hoạt, dấu vân tay (hash) mã định danh máy tính, tên máy tính, phiên bản app và hệ điều hành, thời điểm kích hoạt – kiểm tra giấy phép và chuyển sang máy mới – thực hiện hợp đồng – trong thời hạn giấy phép. Dữ liệu người mua lưu trong Kasa (hoá đơn, khách, nhân viên) nằm trên máy tính của họ.",
             "Thông tin tài khoản và thanh toán là bắt buộc để ký hợp đồng; thiếu thì không cung cấp được Dịch vụ. Các thông tin khác là tự nguyện.",
           ],
         },
@@ -240,8 +275,10 @@ export const vi: LegalPack = {
             "Website {site}:",
             "- Vercel Inc. (Mỹ) – hosting website, máy chủ tại EU (khu vực Frankfurt),",
             "- GitHub Inc. (Mỹ) – tải app máy tính (nút tải chuyển sang GitHub).",
-            "Bản thân website không gửi email, không nhận thanh toán và không có cơ sở dữ liệu riêng.",
-            "App SalonGo ({app}, app điện thoại và máy tính): áp dụng chính sách bảo mật của app tại {app}/legal/privacy, gồm danh sách bên xử lý hiện hành (ví dụ Vercel Inc. – hosting, Stripe Payments Europe Ltd. – thanh toán thẻ, chỉ diễn ra trong app, Resend – gửi email).",
+            "- Stripe Payments Europe, Ltd. (Ireland) – thanh toán thẻ cho SalonGo Kasa và hosting ngay trên website (form thanh toán của Stripe); chỉ Stripe nhận thông tin thẻ,",
+            "- Bộ Tài chính Séc (ARES) – tra IČO nhập trong đơn đặt hàng (chỉ gửi IČO).",
+            "Website không có cơ sở dữ liệu riêng. Dữ liệu đơn hàng Kasa và hosting được lưu tại Stripe và trong hệ thống giấy phép của app SalonGo (máy chủ tại EU).",
+            "App SalonGo ({app}, app điện thoại và máy tính): áp dụng chính sách bảo mật của app tại {app}/legal/privacy, gồm danh sách bên xử lý hiện hành (ví dụ Vercel Inc. – hosting, Stripe Payments Europe Ltd. – thanh toán thẻ cho các gói SalonGo, Resend – gửi email).",
             "Ngoài ra là kế toán, tư vấn thuế, luật sư và cơ quan nhà nước khi luật yêu cầu.",
             "Khi bạn liên hệ qua WhatsApp, Facebook hoặc Instagram, công ty Meta là bên kiểm soát độc lập theo điều khoản riêng của họ.",
           ],
@@ -292,7 +329,8 @@ export const vi: LegalPack = {
           heading: "2. Website {site} dùng gì",
           body: [
             "- NEXT_LOCALE – nhớ ngôn ngữ bạn chọn – cần thiết – tới khi đóng trình duyệt hoặc tối đa 1 năm.",
-            "Website không dùng cookie phân tích, quảng cáo hay theo dõi, và không tải nội dung bên thứ ba có đặt cookie. Vì vậy chúng tôi không hỏi đồng ý: theo § 89 khoản 3 Luật số 127/2005 Sb., cookie cần thiết được dùng mà không cần đồng ý.",
+            "- cookie của Stripe (ví dụ __stripe_mid, __stripe_sid) – chỉ trên trang thanh toán Kasa và hosting, nơi tải form thanh toán của Stripe; bảo mật thanh toán và chống gian lận – cần thiết cho việc thanh toán bạn yêu cầu – tối đa 1 năm.",
+            "Website không dùng cookie phân tích, quảng cáo hay theo dõi, và các trang khác không tải nội dung bên thứ ba có đặt cookie. Theo § 89 khoản 3 Luật 127/2005 Sb., cookie cần thiết được dùng không cần đồng ý, nên chúng tôi không hiện thanh hỏi đồng ý.",
             "Liên kết Facebook, Instagram, WhatsApp chỉ là liên kết thường. Cookie của các dịch vụ đó chỉ được đặt khi bạn mở chúng và theo quy định của họ.",
           ],
         },
@@ -337,6 +375,7 @@ export const vi: LegalPack = {
             "Chủ thể dữ liệu: khách của Salon, nhân viên và cộng tác viên của Salon.",
             "Dữ liệu: tên, số điện thoại, email, ngày sinh, lịch sử lịch hẹn và dịch vụ, thanh toán và hoá đơn, ghi chú, ảnh, thông tin thẻ thành viên; với nhân viên thêm vai trò, doanh thu, hoa hồng, lương và tiền tip.",
             "Dữ liệu đặc biệt (ví dụ thông tin sức khoẻ như dị ứng) chỉ khi Salon nhập. Salon chịu trách nhiệm có cơ sở pháp lý theo Điều 9 GDPR.",
+            "Để ghi nhận doanh thu (EET 2.0): chứng chỉ thu ngân của người nộp thuế và mật khẩu, DIČ, mã cơ sở kinh doanh, dữ liệu doanh thu đã ghi nhận và mã xác nhận. Chứng chỉ được lưu mã hoá và chỉ dùng để ghi nhận doanh thu của Salon.",
           ],
         },
         {
@@ -364,6 +403,11 @@ export const vi: LegalPack = {
             "- Google Ireland Ltd. / Firebase Cloud Messaging – thông báo push,",
             "- Functional Software Inc. (Sentry) – báo lỗi,",
             "- Stripe Payments Europe Ltd. – thanh toán (nếu Salon dùng thanh toán qua Dịch vụ).",
+            "- Upstash, Inc. – Redis để giới hạn số lần thử và bộ nhớ đệm ngắn hạn (EU, Frankfurt),",
+            "- Apple Inc. – Apple Push Notification service, thông báo đẩy tới iPhone và iPad,",
+            "- Cloudflare, Inc. – chống bot cho form đặt lịch công khai (Turnstile),",
+            "- Google LLC (Google Wallet) và Apple Inc. (Apple Wallet) – chỉ khi khách tự thêm thẻ thành viên vào ví trên điện thoại,",
+            "- GitHub, Inc. – lưu bản sao lưu cơ sở dữ liệu đã mã hoá (mã hoá trước khi gửi, GitHub không có khoá).",
             "Danh sách bên xử lý hiện hành của app cũng có trong chính sách bảo mật của app: {app}/legal/privacy.",
             "Bên xử lý báo cho Salon qua email hoặc trong app ít nhất 14 ngày trước khi thêm hoặc thay bên xử lý phụ. Salon có thể phản đối với lý do chính đáng; nếu hai bên không thống nhất, Salon có thể chấm dứt hợp đồng và được hoàn phần tương ứng của kỳ đã trả.",
             "Bên xử lý ràng buộc bên xử lý phụ bằng nghĩa vụ bảo vệ dữ liệu tương đương và chịu trách nhiệm về việc họ tuân thủ.",
@@ -388,12 +432,14 @@ export const vi: LegalPack = {
           body: [
             "Bên xử lý hỗ trợ Salon ở mức hợp lý khi đánh giá tác động (DPIA) và tham vấn trước với cơ quan giám sát.",
             "Bên xử lý cung cấp thông tin cần thiết để chứng minh việc tuân thủ DPA. Việc kiểm tra (audit) được báo trước bằng văn bản ít nhất 30 ngày, tối đa mỗi năm một lần, trong giờ làm việc, không làm gián đoạn hoạt động và không truy cập dữ liệu của salon khác; Salon chịu chi phí, trừ khi phát hiện vi phạm nghiêm trọng.",
+            "Giới hạn về báo trước và số lần kiểm tra không áp dụng khi cơ quan giám sát hoặc cơ quan nhà nước khác yêu cầu kiểm tra, hoặc khi xảy ra sự cố vi phạm dữ liệu cá nhân của Salon; khi đó việc kiểm tra được thực hiện trong phạm vi cần thiết, không chậm trễ.",
           ],
         },
         {
           heading: "10. Chấm dứt: trả lại và xoá dữ liệu",
           body: [
             "Sau khi chấm dứt hợp đồng, Salon có 30 ngày để xuất dữ liệu hoặc yêu cầu bàn giao ở định dạng máy đọc được thông dụng. Sau đó Bên xử lý xoá dữ liệu; bản sao lưu được xoá chậm nhất trong 90 ngày tiếp theo, trừ khi luật yêu cầu lưu giữ.",
+            "Salon chọn nhận lại dữ liệu (xuất) hay xoá. Nếu luật yêu cầu lưu giữ (ví dụ bản ghi doanh thu EET hoặc chứng từ kế toán), Bên xử lý chỉ giữ trong thời hạn luật định và chỉ cho mục đích đó. Việc chuyển sang nhà cung cấp khác theo Điều 12c của Điều khoản.",
           ],
         },
         {
@@ -407,14 +453,15 @@ export const vi: LegalPack = {
     },
 
     websiteTerms: {
-      title: "Điều khoản làm website",
+      title: "Điều khoản làm website và hosting",
       description:
-        "Điều khoản gói làm website (từ {price}, tối đa {pages} trang): phạm vi, thanh toán, thời gian, chỉnh sửa, nghiệm thu, quyền sử dụng và hosting.",
+        "Điều khoản làm website (từ {price}, tối đa {pages} trang) và hosting: phạm vi, thanh toán, thời hạn, chỉnh sửa, nghiệm thu, quyền đối với website, tên miền, gia hạn và chấm dứt hosting.",
       sections: [
         {
           heading: "1. Phạm vi áp dụng",
           body: [
             "Điều khoản này áp dụng cho hợp đồng làm sản phẩm (smlouva o dílo) giữa Người vận hành SalonGo (bên làm) và salon (bên đặt) để làm website cho salon. Điều khoản dịch vụ SalonGo áp dụng bổ sung.",
+            "Dịch vụ dành cho người kinh doanh. Khi đặt hàng, bên đặt xác nhận đặt cho hoạt động kinh doanh của mình; vì vậy các quy định bảo vệ người tiêu dùng không áp dụng.",
           ],
         },
         {
@@ -441,7 +488,7 @@ export const vi: LegalPack = {
           body: [
             "Giá làm website từ {price}, trả một lần. Giá cuối cùng được báo và thống nhất trước khi bắt đầu làm.",
             "Thanh toán trước, sau khi đơn được xác nhận, theo cách ghi trong xác nhận. SalonGo bắt đầu làm khi đã nhận tiền và đủ tài liệu.",
-            "Tên miền và hosting SalonGo báo giá riêng.",
+            "Hosting, tên miền và quản lý website được SalonGo cung cấp theo các gói tại Điều 11 và 12.",
           ],
         },
         {
@@ -488,13 +535,137 @@ export const vi: LegalPack = {
           heading: "10. Thông tin pháp lý trên website của salon",
           body: [
             "Salon là chủ website nên chịu trách nhiệm về các nội dung pháp lý trên website của mình, nhất là thông tin người kinh doanh (tên, IČO, địa chỉ), chính sách bảo mật và cookie. SalonGo đưa lên website nội dung và thông tin do bên đặt cung cấp.",
-            "Nếu salon ngừng dùng SalonGo, nút đặt lịch online sẽ không hoạt động nữa. Website vẫn thuộc về bên đặt; nếu SalonGo đang host website thì việc hosting theo thoả thuận riêng.",
+            "Nếu salon ngừng dùng SalonGo, nút đặt lịch online sẽ ngừng hoạt động. Website vẫn thuộc về bên đặt hàng theo Điều 8; hosting theo Điều 11 và 12.",
           ],
         },
         {
-          heading: "11. Điều khoản cuối",
+          heading: "11. Hosting và quản lý website",
+          body: [
+            "Hosting đặt tại {site}/website là thuê bao theo gói Hosting hoặc Hosting + chỉnh sửa nội dung, theo tháng hoặc năm, với giá ghi tại gói lúc đặt.",
+            "Gói Hosting gồm tên miền .cz cho salon, vận hành website và chứng chỉ HTTPS. Gói Hosting + chỉnh sửa nội dung có thêm việc sửa chữ, ảnh, giá và dịch vụ khi bạn yêu cầu, thường xong trong ngày làm việc. Chỉnh sửa không gồm trang mới, thiết kế mới hay chức năng mới.",
+            "Thanh toán trước bằng thẻ qua Stripe. Gói tự động gia hạn cùng kỳ và trừ tiền thẻ cho tới khi bên đặt hàng huỷ gia hạn. Có thể huỷ bất cứ lúc nào trong mục Quản lý thanh toán hoặc qua email {email}; website chạy tới hết kỳ đã trả. Kỳ đã trả không được hoàn tiền, trừ khi hosting không hoạt động quá 7 ngày liên tục do lỗi phía SalonGo.",
+            "Nếu thanh toán không thành công, Stripe sẽ thử lại và báo cho bên đặt hàng. Sau 14 ngày không thanh toán, SalonGo có thể tạm dừng website; thanh toán xong website chạy lại.",
+            "SalonGo báo thay đổi giá qua email ít nhất 30 ngày trước; giá mới áp dụng từ kỳ tiếp theo và bên đặt hàng có thể huỷ gia hạn trước đó.",
+            "Bên đặt hàng chịu trách nhiệm về nội dung website; việc báo cáo nội dung vi phạm theo Điều 11 Điều khoản dịch vụ SalonGo. Dữ liệu cá nhân của người xem website (ví dụ nhật ký máy chủ) được SalonGo xử lý thay cho bên đặt hàng với tư cách bên xử lý; Thoả thuận xử lý dữ liệu (DPA) áp dụng tương ứng.",
+          ],
+        },
+        {
+          heading: "12. Tên miền và chấm dứt hosting",
+          body: [
+            "Tên miền được đăng ký đứng tên bên đặt hàng (chủ thể tên miền), trừ khi hai bên thoả thuận khác bằng văn bản. Trong thời gian hosting, SalonGo quản lý và gia hạn tên miền. Khi chấm dứt hosting, SalonGo cung cấp miễn phí theo yêu cầu thông tin cần để chuyển tên miền sang nhà đăng ký khác.",
+            "Hết kỳ đã trả, SalonGo có thể tắt website. Nếu được yêu cầu trong vòng 30 ngày sau đó, SalonGo gửi lại chữ và ảnh bên đặt hàng đã cung cấp; việc bàn giao mã nguồn theo Điều 8.",
+          ],
+        },
+        {
+          heading: "13. Điều khoản cuối",
           body: [
             "Hợp đồng điều chỉnh theo pháp luật Cộng hoà Séc, nhất là § 2586 và các điều tiếp theo của Bộ luật Dân sự. Các vấn đề khác theo Điều khoản dịch vụ SalonGo.",
+          ],
+        },
+      ],
+    },
+
+    kasaTerms: {
+      title: "Điều kiện giấy phép SalonGo Kasa",
+      description:
+        "Điều kiện giấy phép mua một lần của phần mềm tính tiền SalonGo Kasa: phạm vi giấy phép, máy tính và số IČO, kích hoạt, chuyển máy mới, cập nhật, EET 2.0, hỗ trợ, lỗi, dữ liệu và sao lưu.",
+      sections: [
+        {
+          heading: "1. Quy định chung",
+          body: [
+            "Điều kiện này quy định việc cấp giấy phép sử dụng phần mềm tính tiền SalonGo Kasa cho máy tính Windows và macOS (gọi là „Kasa“) giữa Bên vận hành nêu ở trên (gọi là „SalonGo“) và người mua (gọi là „Bên nhận giấy phép“). Hợp đồng giấy phép theo § 2358 và tiếp theo của Bộ luật Dân sự Séc.",
+            "Kasa là sản phẩm riêng, trả tiền một lần. Các quy định về thuê bao trong Điều khoản dịch vụ SalonGo (dùng thử, gói, tự động gia hạn, hạn chế truy cập khi không trả tiền) không áp dụng cho Kasa. Về liên hệ và báo cáo nội dung, Điều khoản dịch vụ áp dụng tương ứng.",
+          ],
+        },
+        {
+          heading: "2. Ký kết hợp đồng và giá",
+          body: [
+            "Hợp đồng hình thành khi bạn trả tiền bằng thẻ trên {site} hoặc khi tiền chuyển khoản về tài khoản. Sau đó SalonGo gửi mã kích hoạt cho bạn.",
+            "Giá trả một lần, theo số IČO dùng trong Kasa trên một máy tính (gói tối đa 5, 10 hoặc 15 IČO), theo bảng giá tại {site}/kasa lúc đặt mua. Gói lớn hơn được thoả thuận riêng.",
+            "Không có phí tháng hay phí năm để dùng Kasa, và Bên nhận giấy phép không bắt buộc mua bảo trì hay hỗ trợ có phí.",
+            "Kasa là phần mềm thu ngân dành cho người kinh doanh. Người mua có ghi IČO được coi là mua cho hoạt động kinh doanh của mình, và các quy định bảo vệ người tiêu dùng không áp dụng cho họ.",
+          ],
+        },
+        {
+          heading: "3. Phạm vi giấy phép",
+          body: [
+            "SalonGo cấp cho Bên nhận giấy phép quyền không độc quyền, không giới hạn thời gian, để dùng Kasa cho việc kinh doanh của mình.",
+            "Một mã kích hoạt dùng cho một máy tính. Trên máy đó được quản lý số IČO bằng gói đã mua; mỗi IČO có hoá đơn, EET và PIN riêng. Máy tính khác cần mã khác.",
+            "Bên nhận giấy phép không được sao chép Kasa ngoài mục đích sao lưu, sửa đổi, dịch ngược (trừ trường hợp luật cho phép), cho thuê hay cung cấp cho người khác. Việc chuyển giấy phép cho chủ kinh doanh khác (ví dụ khi bán tiệm) có thể thoả thuận với SalonGo.",
+          ],
+        },
+        {
+          heading: "4. Kích hoạt và dùng không cần mạng",
+          body: [
+            "Kasa kích hoạt một lần qua mạng bằng mã kích hoạt. Khi kích hoạt, Kasa gửi mã, dấu vân tay (hash) mã định danh máy, tên máy, phiên bản app và hệ điều hành; không gửi dữ liệu nào khác trên máy.",
+            "Sau khi kích hoạt, Kasa dùng được cả khi không có mạng. Cần mạng để gửi EET, tải cập nhật và chuyển giấy phép.",
+            "Nếu dịch vụ kích hoạt của SalonGo gặp sự cố, Kasa đã kích hoạt vẫn chạy và dữ liệu vẫn nằm trên máy của bạn. Nếu SalonGo ngừng hoạt động, SalonGo sẽ cố gắng hợp lý để công bố trước cách kích hoạt Kasa trên máy mới mà không cần dịch vụ kích hoạt.",
+          ],
+        },
+        {
+          heading: "5. Chuyển sang máy tính mới",
+          body: [
+            "Khi đổi máy, SalonGo miễn phí gỡ mã khỏi máy cũ theo yêu cầu và bạn kích hoạt trên máy mới. Dữ liệu được chuyển bằng cách khôi phục từ bản sao lưu (Điều 9).",
+            "SalonGo có thể từ chối khi rõ ràng có lạm dụng, ví dụ dùng luân phiên một mã trên nhiều máy.",
+          ],
+        },
+        {
+          heading: "6. Cập nhật",
+          body: [
+            "SalonGo cung cấp miễn phí bản sửa lỗi và cập nhật bảo mật.",
+            "Các thay đổi cần thiết để Kasa đáp ứng Luật 180/2026 Sb. về ghi nhận doanh thu và đặc tả kỹ thuật của cơ quan thuế được cung cấp miễn phí trong thời gian SalonGo còn bán Kasa, và ít nhất 2 năm kể từ khi mua giấy phép.",
+            "Chức năng mới có thể nằm trong bản cập nhật miễn phí hoặc được bán riêng. Bạn không bắt buộc mua, và các chức năng bạn đang có vẫn giữ nguyên.",
+          ],
+        },
+        {
+          heading: "7. EET 2.0 trong Kasa",
+          body: [
+            "Nghĩa vụ ghi nhận doanh thu thuộc về Bên nhận giấy phép (người nộp thuế). Kasa gửi dữ liệu các khoản thanh toán trực tiếp bằng chứng chỉ thu ngân của họ; mỗi IČO dùng chứng chỉ riêng.",
+            "Mất mạng vẫn bán được và Kasa gửi các khoản chưa gửi khi có mạng lại; Bên nhận giấy phép cần đảm bảo máy tính có mạng trong vòng 48 giờ kể từ khi phát sinh doanh thu (Điều 20 Luật 180/2026 Sb.). In mã xác nhận (POK) lên hoá đơn là tuỳ chọn.",
+            "Bên nhận giấy phép chịu trách nhiệm về thông tin người nộp thuế, hiệu lực chứng chỉ và việc xác định khoản nào phải ghi nhận.",
+          ],
+        },
+        {
+          heading: "8. Hỗ trợ",
+          body: [
+            "SalonGo hỗ trợ miễn phí qua email, điện thoại và WhatsApp, bằng tiếng Séc và tiếng Việt, đặc biệt về cài đặt, kích hoạt, chuyển máy và cài EET.",
+            "Hỗ trợ không gồm quản lý máy tính, máy in, mạng của bạn, hay tư vấn kế toán và thuế.",
+          ],
+        },
+        {
+          heading: "9. Dữ liệu, sao lưu và khôi phục",
+          body: [
+            "Dữ liệu Kasa (hoá đơn, doanh thu, bảng giá, nhân viên, khách) nằm trên máy tính của Bên nhận giấy phép. SalonGo không truy cập và không thể khôi phục dữ liệu này. Bên nhận giấy phép là bên kiểm soát dữ liệu cá nhân trong Kasa.",
+            "Kasa có thể tự sao lưu hằng ngày vào USB hoặc thư mục đồng bộ (ví dụ Google Drive). Bên nhận giấy phép chịu trách nhiệm bật sao lưu, kiểm tra bản sao lưu và lưu chứng từ trong thời hạn luật định.",
+          ],
+        },
+        {
+          heading: "10. Lỗi, khiếu nại và rút khỏi hợp đồng",
+          body: [
+            "Báo lỗi của Kasa (Kasa không chạy như mô tả) qua {email}. SalonGo sửa bằng bản sửa lỗi hoặc cập nhật trong thời hạn hợp lý. Nếu không sửa được, Bên nhận giấy phép được giảm giá hợp lý hoặc có thể rút khỏi hợp đồng và được hoàn tiền.",
+            "Nếu Bên nhận giấy phép là người tiêu dùng, họ có quyền theo § 2389a và tiếp theo của Bộ luật Dân sự đối với nội dung số bị lỗi, và có thể rút khỏi hợp đồng không cần lý do trong 14 ngày kể từ khi ký kết, trừ trường hợp ở đoạn sau; khi đó SalonGo hoàn tiền trong 14 ngày và vô hiệu hoá mã kích hoạt. Người tiêu dùng có thể nhờ Cơ quan Thanh tra Thương mại Séc (www.coi.cz) giải quyết tranh chấp ngoài toà án.",
+            "Khi đặt mua, người mua yêu cầu rõ ràng SalonGo gửi mã kích hoạt ngay, trước khi hết hạn rút khỏi hợp đồng, và xác nhận đã biết rằng người tiêu dùng mất quyền rút khỏi hợp đồng sau khi nhận mã (§ 1837 điểm l Bộ luật Dân sự). SalonGo xác nhận hợp đồng, kèm sự đồng ý này, qua email.",
+            "Ngoài các trường hợp theo điều này và theo luật, tiền đã trả không được hoàn lại.",
+          ],
+        },
+        {
+          heading: "11. Trách nhiệm",
+          body: [
+            "SalonGo không chịu trách nhiệm về lợi nhuận bị mất, thiệt hại do thông tin sai, chứng chỉ không hợp lệ, không có bản sao lưu, hỏng máy tính hoặc hệ thống của cơ quan thuế không hoạt động.",
+            "Tổng trách nhiệm của SalonGo giới hạn ở giá giấy phép. Giới hạn này không áp dụng cho thiệt hại do cố ý hoặc cẩu thả nghiêm trọng, thiệt hại tới quyền tự nhiên của con người, và với người tiêu dùng trong phạm vi luật không cho phép.",
+          ],
+        },
+        {
+          heading: "12. Dữ liệu cá nhân",
+          body: [
+            "SalonGo xử lý dữ liệu người mua và dữ liệu kích hoạt với tư cách bên kiểm soát theo Chính sách quyền riêng tư tại {site}/vi/privacy.",
+          ],
+        },
+        {
+          heading: "13. Điều khoản cuối",
+          body: [
+            "Hợp đồng theo pháp luật Cộng hòa Séc. Bản dịch chỉ để tham khảo; khi có khác biệt, bản tiếng Séc có hiệu lực.",
+            "Việc thay đổi điều kiện này không làm giảm quyền của giấy phép đã cấp trước đó.",
           ],
         },
       ],

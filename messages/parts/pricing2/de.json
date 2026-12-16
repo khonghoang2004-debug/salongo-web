@@ -55,7 +55,14 @@
     "icos": "Bis zu {n} IČO pro Salon",
     "extraIco": "Mehr IČO nötig? Jede weitere IČO nur <b>{price} CZK/Monat</b>.",
     "tagPREMIUM": "Expansion",
-    "tagPLATINUM": "Salonketten"
+    "tagPLATINUM": "Salonketten",
+    "fitDESK": "Kleiner Salon mit einer IČO",
+    "perYear": "CZK/Jahr",
+    "yearOnly": "Nur jährliche Zahlung",
+    "saveYear": "{total} CZK/Jahr gespart",
+    "switchYear": "Jährlich zahlen, {total} CZK sparen",
+    "monthShort": "Monat",
+    "yearShort": "Jahr"
   },
   "renew": {
     "title": "Wie verlängere ich meinen Tarif?",

@@ -1824,7 +1824,14 @@
       "icos": "Až {n} IČO v salonu",
       "extraIco": "Potřebujete víc IČO? Každé další IČO jen <b>{price} Kč/měsíc</b>.",
       "tagPREMIUM": "Rozšíření",
-      "tagPLATINUM": "Řetězce salonů"
+      "tagPLATINUM": "Řetězce salonů",
+      "fitDESK": "Malý salon s jedním IČO",
+      "perYear": "Kč/rok",
+      "yearOnly": "Platí se jen ročně",
+      "saveYear": "Ušetříte {total} Kč/rok",
+      "switchYear": "Ročně ušetříte {total} Kč",
+      "monthShort": "Měsíc",
+      "yearShort": "Rok"
     },
     "renew": {
       "title": "Jak prodloužit tarif SalonGo?",

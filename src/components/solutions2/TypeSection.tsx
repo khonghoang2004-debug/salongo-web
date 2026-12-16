@@ -1,6 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import type { Shot } from "@/lib/media";
+import { useLocale } from "next-intl";
+import { localizeSrc, type Shot } from "@/lib/media";
 import { DevicePhone } from "@/components/landing/Shots";
 
 export type Pair = { problem: string; answer: string };
@@ -30,6 +31,7 @@ export function TypeSection({
   shot: Shot;
   alt: string;
 }) {
+  const locale = useLocale();
   return (
     <section id={id} aria-labelledby={`${id}-title`} className="scroll-mt-20 lg:scroll-mt-24">
       <div className="x-wrap">
@@ -63,7 +65,7 @@ export function TypeSection({
           <div className="mt-8 lg:mt-12">
             <DevicePhone shot={shot} alt={alt} className="mx-auto w-[210px] md:hidden" />
             <div className="hidden overflow-hidden rounded-[14px] ring-1 ring-black/[0.07] md:block">
-              <img src={shot.desktop} alt={alt} width={shot.dw} height={shot.dh} loading="lazy" decoding="async" className="block h-auto w-full" />
+              <img src={localizeSrc(shot.desktop, locale)} alt={alt} width={shot.dw} height={shot.dh} loading="lazy" decoding="async" className="block h-auto w-full" />
             </div>
           </div>
         </div>

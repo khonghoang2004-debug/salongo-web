@@ -8,7 +8,7 @@ import { FaqList, type Qa } from "@/components/guide2/FaqList";
 import { pageMetadata, pageUrl } from "@/lib/seo";
 import { jsonLdString } from "@/lib/json-ld";
 import { SIGNUP_URL, appLink } from "@/lib/app-links";
-import { siteConfig } from "@/lib/metadata";
+import { ogImageUrl, siteConfig } from "@/lib/metadata";
 import { getPlans, priceRange } from "@/lib/plans";
 import { SHOTS } from "@/lib/media";
 
@@ -56,7 +56,7 @@ export default async function SalonSoftwarePage({ params }: Props) {
         description: tMeta("metaDesc"),
         inLanguage: locale,
         mainEntityOfPage: url,
-        image: `${siteConfig.url}${siteConfig.ogImage}`,
+        image: ogImageUrl(locale),
         author: org,
         publisher: org,
         about: { "@id": `${siteConfig.url}/#software` },

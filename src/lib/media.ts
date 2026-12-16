@@ -22,3 +22,11 @@ export const SHOTS = {
 } as const;
 
 export type ShotId = keyof typeof SHOTS;
+
+/** Ngôn ngữ có bộ ảnh app riêng trong /public/media/<locale>/ (tiếng Việt dùng ảnh gốc ở /public/media/). */
+const SHOT_LOCALES = ["cs", "en", "de"];
+
+/** Đổi ảnh app sang đúng ngôn ngữ trang đang xem. Chỉ áp cho ảnh app ở /media/*.webp, không đụng ảnh mẫu website. */
+export function localizeSrc(src: string, locale: string): string {
+  return SHOT_LOCALES.includes(locale) && /^\/media\/[^/]+\.webp$/.test(src) ? src.replace("/media/", `/media/${locale}/`) : src;
+}

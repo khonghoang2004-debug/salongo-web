@@ -7,7 +7,7 @@ import { PageShell } from "@/components/PageShell";
 import { PostBody } from "@/components/blog/PostBody";
 import { RichText, plainText } from "@/components/blog/RichText";
 import { jsonLdString } from "@/lib/json-ld";
-import { siteConfig } from "@/lib/metadata";
+import { ogImageUrl, siteConfig } from "@/lib/metadata";
 import { pageUrl } from "@/lib/seo";
 import { SIGNUP_URL, appLink } from "@/lib/app-links";
 import {
@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { post, v } = found;
   const url = postUrl(locale, v.slug);
   const title = v.seoTitle ?? v.title;
-  const image = { url: `${siteConfig.url}${siteConfig.ogImage}`, width: 1200, height: 630, alt: title };
+  const image = { url: ogImageUrl(locale), width: 1200, height: 630, alt: title };
   return {
     title: { absolute: title }, // no " | SalonGo": Google cuts titles after about 60 characters
     description: v.description,
@@ -99,7 +99,7 @@ export default async function BlogPost({ params }: Props) {
         inLanguage: locale,
         datePublished: post.published,
         dateModified: post.updated ?? post.published,
-        image: `${siteConfig.url}${siteConfig.ogImage}`,
+        image: ogImageUrl(locale),
         author: { "@id": `${siteConfig.url}/#organization` },
         publisher: { "@id": `${siteConfig.url}/#organization` },
         isPartOf: { "@id": `${blogIndexUrl(locale)}#blog` },

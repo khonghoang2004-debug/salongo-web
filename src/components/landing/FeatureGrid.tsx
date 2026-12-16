@@ -1,7 +1,7 @@
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import { SHOTS, type ShotId } from "@/lib/media";
+import { SHOTS, localizeSrc, type ShotId } from "@/lib/media";
 import { SectionHead } from "./SectionHead";
 
 /**
@@ -22,6 +22,7 @@ const TILES: Tile[] = [
 
 export async function FeatureGrid() {
   const t = await getTranslations("landing.features");
+  const locale = await getLocale();
   return (
     <section className="x-section bg-white" aria-labelledby="features-title">
       <div className="x-wrap">
@@ -47,7 +48,7 @@ export async function FeatureGrid() {
                 {/* Ảnh hiện trọn vẹn (không cắt): máy tính rộng hết ô, điện thoại thu nhỏ giữa ô */}
                 <div className={`mt-auto pt-4 sm:pt-5 ${phone ? "mx-auto w-[72%] pb-4 sm:w-[54%] sm:pb-6 lg:w-[62%]" : "px-4 pb-4 sm:px-6 sm:pb-6"}`}>
                   <img
-                    src={phone ? s.phone : s.desktop}
+                    src={localizeSrc(phone ? s.phone : s.desktop, locale)}
                     alt=""
                     width={phone ? s.pw : s.dw}
                     height={phone ? s.ph : s.dh}

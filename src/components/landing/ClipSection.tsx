@@ -1,12 +1,12 @@
-import { getTranslations } from "next-intl/server";
-import { CLIPS } from "@/lib/clips";
+import { getLocale, getTranslations } from "next-intl/server";
+import { clipsFor } from "@/lib/clips";
 import { SectionHead } from "./SectionHead";
 import { ClipReel, type ClipItem } from "./ClipReel";
 import { Honeycomb } from "@/components/site/Decor";
 
 export async function ClipSection() {
   const t = await getTranslations("landing.videos");
-  const items: ClipItem[] = CLIPS.map((c) => ({ ...c, title: t(`items.${c.id}.title`), desc: t(`items.${c.id}.desc`) }));
+  const items: ClipItem[] = clipsFor(await getLocale()).map((c) => ({ ...c, title: t(`items.${c.id}.title`), desc: t(`items.${c.id}.desc`) }));
   return (
     <section className="x-section relative isolate overflow-hidden bg-[#22000a] text-white" aria-labelledby="clips-title">
       {/* Nền đỏ đô đậm như đầu trang chủ */}

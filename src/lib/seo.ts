@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { routing } from "@/i18n/routing";
-import { siteConfig } from "@/lib/metadata";
+import { ogImageUrl, siteConfig } from "@/lib/metadata";
 import { localizePath } from "@/i18n/pathnames";
 
 const OG_LOCALE = { en: "en_US", vi: "vi_VN", cs: "cs_CZ", de: "de_DE" } as const;
@@ -40,7 +40,7 @@ export function pageMetadata({
 }): Metadata {
   const url = pageUrl(locale, path);
   const fullTitle = absolute ? title : `${title} | ${siteConfig.name}`;
-  const image = { url: `${siteConfig.url}${siteConfig.ogImage}`, width: 1200, height: 630, alt: fullTitle };
+  const image = { url: ogImageUrl(locale), width: 1200, height: 630, alt: fullTitle };
   return {
     title: absolute ? { absolute: title } : title,
     description,

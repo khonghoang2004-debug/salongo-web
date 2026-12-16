@@ -1496,7 +1496,7 @@
           "points": [
             "Der Gutschein kommt in Sekunden per E-Mail: Name des Schenkenden, Widmung, Wert, Gültigkeit und 6-stelliger Code.",
             "E-Mail-Design und Sprache des Empfängers wählen. Vor dem Senden genau so ansehen, wie er sie sieht.",
-            "Gutschein über einen Betrag oder eine Leistung, standardmäßig 12 Monate gültig.",
+            "Gutschein über einen Betrag oder eine Leistung, mit oder ohne Ablaufdatum.",
             "Beim Bezahlen Gutschein wählen: Er wird schrittweise eingelöst, das Restguthaben sehen Sie sofort.",
             "Papiergutscheine gehen weiterhin, auch vor SalonGo verkaufte lassen sich erfassen."
           ],

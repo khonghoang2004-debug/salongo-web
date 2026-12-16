@@ -42,7 +42,8 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
 
   return (
     <section id="salon" className="relative isolate scroll-mt-20 overflow-hidden bg-[#0B0B0C] pb-14 pt-6 text-white lg:pb-20" aria-labelledby="salon-title">
-      <div className="x-wrap">
+      {/* Wider than the site's x-wrap: five cards need the room, less empty margin (owner 2026-12-16) */}
+      <div className="mx-auto w-full max-w-[1520px] px-4 sm:px-6 lg:px-8">
         {/* Tiêu đề phần chỉ cho trình đọc màn hình: trang mở ra là thẻ gói */}
         <h2 id="salon-title" className="sr-only">{t("title")}</h2>
         <div>

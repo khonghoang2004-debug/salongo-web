@@ -184,7 +184,7 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
         </div>
       )}
 
-      <ul ref={listRef} className={`mt-8 grid gap-4 sm:grid-cols-2 ${rows.length >= 5 ? "lg:grid-cols-3 xl:grid-cols-5" : rows.length >= 4 ? "xl:grid-cols-4" : "lg:grid-cols-3"}`}>
+      <ul ref={listRef} className={`mt-10 grid gap-x-4 gap-y-9 sm:grid-cols-2 ${rows.length >= 5 ? "lg:grid-cols-3 xl:grid-cols-5" : rows.length >= 4 ? "xl:grid-cols-4" : "lg:grid-cols-3"}`}>
         {rows.map((r) => {
           const tier = tierOf(r.code);
           const yearOnly = !!r.yearlyOnly && r.yearly !== null;
@@ -196,20 +196,19 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
           const shown = yearOnly ? r.yearly! : yearOn ? r.yearly! / 12 : r.monthly;
           const effectiveCycle: BillingCycle = yearOn ? "year" : "month";
           return (
-            <li key={r.code} id={`plan-${r.code.toLowerCase()}`} data-tier={r.code.toLowerCase()} {...(tier.metal ? { "data-metal": "" } : {})} className={`flex min-w-0 scroll-mt-24 flex-col overflow-hidden rounded-[20px] bg-white transition-shadow target:shadow-[0_0_0_3px_#e8c766,0_24px_60px_-20px_rgba(212,175,55,0.55)] ${tier.frame}`}>
-              <div className={`relative px-6 pb-6 pt-6 ${tier.band} ${tier.metal ? "metal-sheen" : ""}`}>
-                <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-1.5">
-                  <h3 className={`text-[1.55rem] font-semibold leading-tight tracking-[-0.02em] ${tier.title}`}>{r.name}</h3>
-                  {r.highlighted ? (
-                    <span className={`shrink-0 rounded-full px-2.5 py-1 text-[12.5px] font-semibold ${tier.badge}`}>{labels.popular}</span>
-                  ) : r.tag ? (
-                    <span className={`inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 text-[12.5px] font-semibold shadow-[0_6px_16px_-8px_rgba(0,0,0,0.6)] ${tier.badge}`}>
-                      {r.code === "PLATINUM" ? <Building2 className="size-3.5" strokeWidth={2.5} aria-hidden /> : <TrendingUp className="size-3.5" strokeWidth={2.5} aria-hidden />}
-                      {r.tag}
-                    </span>
-                  ) : null}
-                </div>
-                <p className={`mt-1 text-[14.5px] ${tier.sub}`}>{r.fit}</p>
+            <li key={r.code} id={`plan-${r.code.toLowerCase()}`} data-tier={r.code.toLowerCase()} {...(tier.metal ? { "data-metal": "" } : {})} className={`relative flex min-w-0 scroll-mt-24 flex-col rounded-[20px] bg-white transition-shadow target:shadow-[0_0_0_3px_#e8c766,0_24px_60px_-20px_rgba(212,175,55,0.55)] ${tier.frame}`}>
+                            {/* Tag on the top-right corner, half over the card edge, so every card's rows line up (owner 2026-12-16) */}
+              {r.highlighted ? (
+                <span className={`absolute -top-3.5 right-5 z-10 inline-flex h-7 items-center rounded-full px-3 text-[12.5px] font-semibold shadow-[0_6px_16px_-8px_rgba(0,0,0,0.6)] ${tier.badge}`}>{labels.popular}</span>
+              ) : r.tag ? (
+                <span className={`absolute -top-3.5 right-5 z-10 inline-flex h-7 items-center gap-1 rounded-full px-3 text-[12.5px] font-semibold shadow-[0_6px_16px_-8px_rgba(0,0,0,0.6)] ${tier.badge}`}>
+                  {r.code === "PLATINUM" ? <Building2 className="size-3.5" strokeWidth={2.5} aria-hidden /> : <TrendingUp className="size-3.5" strokeWidth={2.5} aria-hidden />}
+                  {r.tag}
+                </span>
+              ) : null}
+<div className={`relative overflow-hidden rounded-t-[inherit] px-6 pb-6 pt-6 ${five ? "xl:px-5" : ""} ${tier.band} ${tier.metal ? "metal-sheen" : ""}`}>
+                <h3 className={`text-[1.55rem] font-semibold leading-tight tracking-[-0.02em] ${tier.title}`}>{r.name}</h3>
+                <p className={`mt-1 text-[14.5px] sm:min-h-[2lh] ${tier.sub}`}>{r.fit}</p>
                 {canSwitch && (
                   <div role="radiogroup" aria-label={`${labels.cycle}: ${r.name}`} className="mt-4 inline-flex rounded-full bg-black/25 p-0.5 ring-1 ring-white/15">
                     {(["month", "year"] as const).map((c) => {
@@ -234,12 +233,12 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
                     })}
                   </div>
                 )}
-                <p className="mt-6 flex flex-wrap items-baseline gap-x-2" aria-live="polite">
-                  {!yearOn && r.listMonthly !== null && <s className={`text-[1.05rem] tabular-nums ${tier.sub}`}>{money(locale, r.listMonthly)}</s>}
+                <p className={`mt-6 flex flex-wrap items-baseline gap-x-2 ${five ? "xl:flex-nowrap xl:gap-x-1.5" : ""}`} aria-live="polite">
+                  {!yearOn && r.listMonthly !== null && <s className={`text-[1.05rem] tabular-nums ${five ? "xl:text-[0.95rem]" : ""} ${tier.sub}`}>{money(locale, r.listMonthly)}</s>}
                   {/* Giá năm: gạch giá tháng gốc bên cạnh để thấy rẻ hơn */}
-                  {yearOn && !yearOnly && saving > 0 && <s className={`text-[1.05rem] tabular-nums ${tier.sub}`}>{money(locale, r.monthly)}</s>}
-                  <span className={`text-[2.6rem] font-semibold leading-none tracking-[-0.04em] tabular-nums ${five ? "xl:text-[2.15rem]" : ""} ${tier.price}`}>{money(locale, shown, yearOn ? 0 : 2)}</span>
-                  <span className={`text-[14px] ${tier.sub}`}>{yearOnly ? labels.perYear : labels.perMonth}</span>
+                  {yearOn && !yearOnly && saving > 0 && <s className={`text-[1.05rem] tabular-nums ${five ? "xl:text-[0.95rem]" : ""} ${tier.sub}`}>{money(locale, r.monthly)}</s>}
+                  <span className={`text-[2.6rem] font-semibold leading-none tracking-[-0.04em] tabular-nums ${five ? "xl:text-[1.8rem]" : ""} ${tier.price}`}>{money(locale, shown, yearOn ? 0 : 2)}</span>
+                  <span className={`text-[14px] ${five ? "xl:text-[13px]" : ""} ${tier.sub}`}>{yearOnly ? labels.perYear : labels.perMonth}</span>
                 </p>
                 <p className={`mt-2 min-h-[1.25rem] text-[13.5px] tabular-nums ${tier.sub}`}>
                   {yearOnly
@@ -251,25 +250,16 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
                       : labels.monthOnly}
                   {!yearOn && r.monthlyDiscountPct !== null && ` · −${r.monthlyDiscountPct}%`}
                 </p>
-                {saving > 0 &&
-                  (yearOn ? (
+                {/* Saving only on Năm; on Tháng no "switch to yearly" pill (owner 2026-12-16) */}
+                {saving > 0 && yearOn && (
                     <p className={`mt-3 inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-emerald-500 px-3 py-1 text-[13px] font-semibold ${five ? "xl:gap-1 xl:px-2.5 xl:text-[12px]" : ""} tabular-nums text-white shadow-[0_6px_16px_-8px_rgba(0,0,0,0.6)]`}>
                       <PiggyBank className="size-4 shrink-0" strokeWidth={2.25} aria-hidden />
                       {withTotal(labels.saveYear, money(locale, saving, 0))}
                     </p>
-                  ) : (
-                    <button
-                      type="button"
-                      onClick={() => setOwn((o) => ({ ...o, [r.code]: "year" }))}
-                      className="mt-3 inline-flex min-h-8 items-center gap-1.5 rounded-full border border-emerald-400/70 bg-emerald-500/15 px-3 text-[13px] font-semibold tabular-nums text-emerald-200 transition-colors hover:bg-emerald-500/25 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-                    >
-                      <PiggyBank className="size-4 shrink-0" strokeWidth={2.25} aria-hidden />
-                      {withTotal(labels.switchYear, money(locale, saving, 0))}
-                    </button>
-                  ))}
+                )}
               </div>
 
-              <div className="flex flex-1 flex-col px-6 pb-6 pt-5">
+              <div className={`flex flex-1 flex-col px-6 pb-6 pt-5 ${five ? "xl:px-5" : ""}`}>
                 <ul className="space-y-2.5 text-[15px] leading-snug text-ink/85">
                   {/* Dấu tích xanh = gói có, X đỏ = gói không có (owner 2026-12-04) */}
                   {[

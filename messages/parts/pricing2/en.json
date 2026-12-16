@@ -55,7 +55,14 @@
     "icos": "Up to {n} IČO per salon",
     "extraIco": "Need more IČO? Each extra IČO is only <b>{price} CZK/month</b>.",
     "tagPREMIUM": "Expanding",
-    "tagPLATINUM": "Salon chains"
+    "tagPLATINUM": "Salon chains",
+    "fitDESK": "Small salon with one IČO",
+    "perYear": "CZK/year",
+    "yearOnly": "Billed yearly only",
+    "saveYear": "Save {total} CZK/year",
+    "switchYear": "Pay yearly, save {total} CZK",
+    "monthShort": "Month",
+    "yearShort": "Year"
   },
   "renew": {
     "title": "How do I renew my SalonGo plan?",

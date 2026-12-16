@@ -1864,7 +1864,7 @@
       "q8": "Does EET cost extra?",
       "a8": "No. EET 2.0 is in every plan.",
       "q9": "A technician in my salon has their own IČO. Which plan?",
-      "a9": "No separate plan needed. The owner adds their IČO to the salon plan: Basic includes 2 IČO, Pro 5, Premium 10, Platinum 20; each extra IČO is 99 CZK/month.",
+      "a9": "No separate plan needed. The owner adds their IČO to the salon plan: Basic includes 2 IČO, Pro 6, Premium 10, Platinum 20; each extra IČO is 99 CZK/month.",
       "q10": "I'm employed by a salon. Do I need a plan?",
       "a10": "No. The owner adds you as staff in the salon's account."
     },
@@ -2301,7 +2301,7 @@
         },
         {
           "q": "Which plan does a technician with their own IČO need?",
-          "a": "No separate plan: the owner adds their IČO to the salon plan (Basic 2 IČO, Pro 5, Premium 10, Platinum 20; extra IČO 99 CZK/month). Salon employees are simply added to the salon's account."
+          "a": "No separate plan: the owner adds their IČO to the salon plan (Basic 2 IČO, Pro 6, Premium 10, Platinum 20; extra IČO 99 CZK/month). Salon employees are simply added to the salon's account."
         }
       ]
     },

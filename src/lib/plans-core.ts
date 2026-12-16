@@ -115,8 +115,8 @@ const studioPlan = (price: Omit<DeskPlan, "live" | "yearlyOnly">, yearlyOnly: bo
   yearlyOnly,
 });
 
-/** IČO tối đa theo gói khi app chưa gửi số (maxIcos): Basic 2, Pro 5, Premium 10, Platinum 20 (chủ chốt 04/12/2026). */
-const FALLBACK_ICOS: Record<PlanCode, number> = { DESK: 1, BASIC: 2, PRO: 5, PREMIUM: 10, PLATINUM: 20 };
+/** IČO tối đa theo gói khi app chưa gửi số (maxIcos): Basic 2, Pro 6, Premium 10, Platinum 20 (chủ chốt 04/12/2026). */
+const FALLBACK_ICOS: Record<PlanCode, number> = { DESK: 1, BASIC: 2, PRO: 6, PREMIUM: 10, PLATINUM: 20 };
 
 /** Email marketing / tháng theo gói khi app chưa gửi số (app cũ): như gói 2026-12. */
 const FALLBACK_MARKETING: Record<PlanCode, number> = { DESK: 0, BASIC: 0, PRO: 300, PREMIUM: 1500, PLATINUM: 10000 };

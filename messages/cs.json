@@ -1864,7 +1864,7 @@
       "q8": "Stojí EET něco navíc?",
       "a8": "Ne. EET 2.0 je v každém tarifu.",
       "q9": "Pracovnice v salonu má vlastní IČO. Jaký tarif?",
-      "a9": "Žádný zvláštní tarif. Majitel přidá její IČO do tarifu salonu: Basic obsahuje 2 IČO, Pro 5, Premium 10, Platinum 20; každé další IČO stojí 99 Kč/měsíc.",
+      "a9": "Žádný zvláštní tarif. Majitel přidá její IČO do tarifu salonu: Basic obsahuje 2 IČO, Pro 6, Premium 10, Platinum 20; každé další IČO stojí 99 Kč/měsíc.",
       "q10": "Jsem zaměstnanec salonu. Potřebuji tarif?",
       "a10": "Ne. Majitel vás přidá jako zaměstnance do účtu salonu."
     },
@@ -2301,7 +2301,7 @@
         },
         {
           "q": "Jaký tarif potřebuje pracovnice s vlastním IČO?",
-          "a": "Žádný zvláštní: majitel přidá její IČO do tarifu salonu (Basic 2 IČO, Pro 5, Premium 10, Platinum 20; další IČO 99 Kč/měsíc). Zaměstnance stačí přidat do účtu salonu."
+          "a": "Žádný zvláštní: majitel přidá její IČO do tarifu salonu (Basic 2 IČO, Pro 6, Premium 10, Platinum 20; další IČO 99 Kč/měsíc). Zaměstnance stačí přidat do účtu salonu."
         }
       ]
     },

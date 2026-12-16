@@ -208,9 +208,9 @@ test("gói 2026-12: PLATINUM được đọc, email marketing / tháng lấy t�
   assert.equal(fillPlanText("Platinum {staffPlatinum}/{branchesPlatinum}, {mailsPlatinum}", t), `Platinum 45/5, ${formatNumber(10000, "cs")}`);
 });
 
-test("IČO theo gói (04/12/2026): lấy maxIcos từ app, thiếu thì Basic 2 / Pro 5 / Premium 10 / Platinum 20", () => {
-  assert.deepEqual(FALLBACK_PLANS.plans.map((p) => p.icos), [1, 2, 5, 10, 20]);
-  const r = mapPlansResponse({ ...ok, plans: ok.plans.map((p) => (p.code === "PRO" ? { ...p, maxIcos: 6 } : p)) });
-  assert.equal(r.plans.find((p) => p.code === "PRO").icos, 6, "the app's number wins");
+test("IČO theo gói (Pro 6 từ 16/12/2026): lấy maxIcos từ app, thiếu thì Basic 2 / Pro 6 / Premium 10 / Platinum 20", () => {
+  assert.deepEqual(FALLBACK_PLANS.plans.map((p) => p.icos), [1, 2, 6, 10, 20]);
+  const r = mapPlansResponse({ ...ok, plans: ok.plans.map((p) => (p.code === "PRO" ? { ...p, maxIcos: 7 } : p)) });
+  assert.equal(r.plans.find((p) => p.code === "PRO").icos, 7, "the app's number wins");
   assert.equal(r.plans.find((p) => p.code === "BASIC").icos, 2);
 });

@@ -11,7 +11,7 @@ export type PlanRow = {
   fit: string;
   staff: string;
   branches: string;
-  /** "Tối đa N IČO cho tiệm" (Basic 2, Pro 5, Premium 10, Platinum 20). */
+  /** "Tối đa N IČO cho tiệm" (Basic 2, Pro 6, Premium 10, Platinum 20). */
   icos: string;
   /** Email marketing per month for the whole plan (from the app's plan row): Basic none, Pro 300, Premium 1 500, Platinum 10 000. */
   marketing: string;

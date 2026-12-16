@@ -5,7 +5,7 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { PageShell } from "@/components/PageShell";
 import { jsonLdString } from "@/lib/json-ld";
-import { siteConfig } from "@/lib/metadata";
+import { ogImageUrl, siteConfig } from "@/lib/metadata";
 import { pageUrl } from "@/lib/seo";
 import { blogIndexHreflangs, blogIndexUrl, formatDate, isBlogLocale, postUrl, postsFor, readingMinutes } from "@/lib/blog";
 
@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "blog" });
   const url = blogIndexUrl(locale);
   const title = `${t("metaTitle")} | ${siteConfig.name}`;
-  const image = { url: `${siteConfig.url}${siteConfig.ogImage}`, width: 1200, height: 630, alt: title };
+  const image = { url: ogImageUrl(locale), width: 1200, height: 630, alt: title };
   return {
     title: t("metaTitle"),
     description: t("metaDesc"),

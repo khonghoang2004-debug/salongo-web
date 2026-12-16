@@ -12,7 +12,7 @@ import { Products } from "@/components/landing/Products";
 import { EetBand } from "@/components/landing/EetBand";
 import { PriceBoard } from "@/components/landing/PriceBoard";
 import { FaqShort, FinalCta, LANDING_FAQ } from "@/components/landing/Closing";
-import { siteConfig } from "@/lib/metadata";
+import { ogImageUrl, siteConfig } from "@/lib/metadata";
 import { getPlans } from "@/lib/plans";
 import { kasaOffer, subscriptionOffers } from "@/lib/offers-ld";
 import { PLAN_NAMES } from "@/components/pricing2/SalonPlans";
@@ -34,7 +34,7 @@ export default async function Home({ params }: Props) {
   setRequestLocale(locale);
 
   const base = siteConfig.url;
-  const ogImageUrl = `${base}${siteConfig.ogImage}`;
+  const ogImage = ogImageUrl(locale);
   const pageUrl = `${base}/${locale}`;
   const tPage = await getTranslations({ locale, namespace: "pages" });
   const tVid = await getTranslations({ locale, namespace: "landing.videos" });
@@ -66,7 +66,7 @@ export default async function Home({ params }: Props) {
         inLanguage: locale,
         isPartOf: { "@id": `${pageUrl}/#website` },
         about: { "@id": `${base}/#software` },
-        primaryImageOfPage: { "@type": "ImageObject", url: ogImageUrl, width: 1200, height: 630 },
+        primaryImageOfPage: { "@type": "ImageObject", url: ogImage, width: 1200, height: 630 },
         publisher: { "@id": org },
       },
       {
@@ -78,7 +78,7 @@ export default async function Home({ params }: Props) {
         description:
           "SalonGo makes salon management software (booking, checkout, Czech EET 2.0, payroll) for nail, hair, lash and beauty salons in Europe, with Vietnamese and Czech support. Based in the Czech Republic.",
         logo: { "@type": "ImageObject", url: `${base}/icon-512.png`, width: 512, height: 512 },
-        image: ogImageUrl,
+        image: ogImage,
         email: CONTACT_EMAIL,
         telephone: CONTACT_PHONE,
         // IČO đủ để Google/AI nhận đúng thực thể; tên và địa chỉ người vận hành chỉ ở trang pháp lý
@@ -110,7 +110,7 @@ export default async function Home({ params }: Props) {
         applicationSubCategory: "Salon management software",
         operatingSystem: "Web, Windows, macOS, iOS, iPadOS",
         inLanguage: ["vi", "cs", "sk", "en", "de", "fr"],
-        image: ogImageUrl,
+        image: ogImage,
         description: tPage("homeDesc"),
         publisher: { "@id": org },
         audience: {

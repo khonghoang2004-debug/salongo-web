@@ -5,7 +5,7 @@ import { getMessages, setRequestLocale } from "next-intl/server";
 import { hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
-import { siteConfig } from "@/lib/metadata";
+import { ogImageUrl, siteConfig } from "@/lib/metadata";
 import { MotionRoot } from "@/components/motion/MotionRoot";
 
 import enMessages from "../../../messages/en.json";
@@ -98,7 +98,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: meta.description,
       images: [
         {
-          url: `${siteConfig.url}${siteConfig.ogImage}`,
+          url: ogImageUrl(locale),
           width: 1200,
           height: 630,
           alt: siteConfig.name,
@@ -109,7 +109,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       card: "summary_large_image",
       title: siteConfig.name,
       description: meta.description,
-      images: [`${siteConfig.url}${siteConfig.ogImage}`],
+      images: [ogImageUrl(locale)],
     },
     // Mã xác minh Search Console / Bing / Seznam: đặt biến môi trường trên Vercel (không cần sửa code).
     // Google đã xác minh bằng file public/googlef4498c62abaef25e.html — đừng xoá file đó.

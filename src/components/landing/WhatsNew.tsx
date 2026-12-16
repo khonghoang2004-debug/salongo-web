@@ -5,10 +5,11 @@ import { WhatsNewTabs, type NewItem } from "./WhatsNewTabs";
 
 /**
  * "Mới trong SalonGo" (owner 2026-12-16): thẻ tích điểm, voucher quà tặng, đánh giá Google, mỗi cái một tab có ý chính
- * và một hình thật từ app, đúng ngôn ngữ (public/media/<lc>/): thẻ tích điểm, email voucher, email mời đánh giá.
+ * và một hình thật từ app, đúng ngôn ngữ (public/media/<lc>/): trang thẻ tích điểm phía khách trên điện thoại, email voucher, email mời đánh giá.
+ * Đánh giá Google có thêm 3 bước (steps): khách làm xong, email tự gửi tối đó, 1 chạm sang Google.
  */
 const IMGS = {
-  loyalty: { src: "/media/loyalty-card.webp", w: 1002, h: 648, pro: false },
+  loyalty: { src: "/media/loyalty-app.webp", w: 780, h: 1688, pro: false },
   vouchers: { src: "/media/voucher-email.webp", w: 1160, h: 1920, pro: true },
   reviews: { src: "/media/review-email.webp", w: 1160, h: 1200, pro: true },
 } as const;
@@ -26,6 +27,7 @@ export async function WhatsNew() {
     w: IMGS[key].w,
     h: IMGS[key].h,
     pro: IMGS[key].pro ? t("pro") : undefined,
+    steps: t.has(`items.${key}.steps`) ? (t.raw(`items.${key}.steps`) as string[]) : undefined,
   }));
   return (
     <section className="x-section bg-white" aria-labelledby="new-title">

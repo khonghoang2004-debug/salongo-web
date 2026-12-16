@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { Check, Gift, Star, WalletCards } from "lucide-react";
 
-export type NewItem = { key: "loyalty" | "vouchers" | "reviews"; title: string; desc: string; points: string[]; alt: string; img: string; w: number; h: number; pro?: string };
+export type NewItem = { key: "loyalty" | "vouchers" | "reviews"; title: string; desc: string; points: string[]; alt: string; img: string; w: number; h: number; pro?: string; steps?: string[] };
 
 const ICONS = { loyalty: WalletCards, vouchers: Gift, reviews: Star } as const;
 
@@ -45,6 +45,16 @@ export function WhatsNewTabs({ items, badge }: { items: NewItem[]; badge: string
             {cur.pro && <span className="rounded-full px-2 py-0.5 text-[12px] font-medium text-muted ring-1 ring-line">{cur.pro}</span>}
           </div>
           <p className="mt-3 text-[1.0625rem] leading-relaxed text-ink/75">{cur.desc}</p>
+          {cur.steps && (
+            <ol className="mt-6 grid grid-cols-3 gap-2">
+              {cur.steps.map((s, i) => (
+                <li key={s} className="relative rounded-[14px] bg-porcelain px-3 py-3 text-[13.5px] font-medium leading-snug text-ink ring-1 ring-black/[0.05]">
+                  <span className="mb-1.5 flex size-6 items-center justify-center rounded-full bg-brand-700 text-[12px] font-semibold text-white">{i + 1}</span>
+                  {s}
+                </li>
+              ))}
+            </ol>
+          )}
           <ul className="mt-6 space-y-3.5">
             {cur.points.map((pt) => (
               <li key={pt} className="flex gap-3 text-[15.5px] leading-relaxed text-ink/80">
@@ -67,7 +77,7 @@ export function WhatsNewTabs({ items, badge }: { items: NewItem[]; badge: string
             loading="lazy"
             decoding="async"
             className={`block h-auto w-auto max-w-full object-contain ${
-              cur.key === "loyalty" ? "mix-blend-multiply lg:max-w-[520px]" : "max-h-[520px] rounded-[16px] shadow-[0_24px_60px_-30px_rgba(42,15,23,0.45)] ring-1 ring-black/[0.06] lg:max-h-[600px]"
+              cur.key === "loyalty" ? "max-h-[560px] rounded-[28px] shadow-[0_24px_60px_-30px_rgba(42,15,23,0.45)] ring-1 ring-black/[0.06] lg:max-h-[640px]" : "max-h-[520px] rounded-[16px] shadow-[0_24px_60px_-30px_rgba(42,15,23,0.45)] ring-1 ring-black/[0.06] lg:max-h-[600px]"
             }`}
           />
         </div>

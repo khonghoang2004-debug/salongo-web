@@ -168,10 +168,6 @@
         "title": "EET 2.0 inklusive",
         "desc": "In jedem Tarif, ohne zusätzliches Gerät."
       },
-      "data": {
-        "title": "Daten in der EU",
-        "desc": "Server in Frankfurt (Deutschland), DSGVO-konform."
-      },
       "devices": {
         "title": "Auf jedem Gerät",
         "desc": "iPhone, iPad, Mac, Windows und im Browser."
@@ -185,37 +181,44 @@
     "items": {
       "loyalty": {
         "title": "Treuekarte",
-        "desc": "Kunden kommen öfter wieder, wenn jeder Besuch zählt.",
+        "desc": "Die Karte ist direkt im Handy der Kundin: Sie kann sie weder verlieren noch zu Hause vergessen.",
         "points": [
-          "Stempel pro Besuch oder Punkte nach Umsatz.",
-          "Volle Karte, volle Belohnung: Rabatt in Kč, Rabatt in % oder eine Leistung gratis. Auf Wunsch Geburtstagsgeschenk und Mitgliedsstufen.",
-          "Wird beim Kassieren automatisch gutgeschrieben, ohne Extraschritt.",
-          "Kunden sehen ihre Karte auf dem Handy. Der Salon kann NFC-Karten nutzen: antippen und der Kunde ist da.",
-          "14 Kartenmuster in den Farben Ihres Salons."
+          "Kundinnen speichern die Karte in Apple Wallet, Google Wallet oder auf dem Startbildschirm. Ohne Papierkarte, ohne App-Installation.",
+          "Auf einen Blick: wie viele Stempel, wie viele bis zur Prämie und der nächste Termin.",
+          "Direkt von der Karte: Termin buchen, Salon anrufen, Route, dieselbe Leistung erneut buchen.",
+          "Stempel kommen automatisch beim Bezahlen. Volle Karte = Prämie: Rabatt in Kč, in % oder eine Gratisleistung.",
+          "14 Muster in der Farbe Ihres Salons. Mit NFC-Karte genügt ein Antippen."
         ],
-        "alt": "Die Treuekarte des Salons auf dem Handy der Kundin"
+        "alt": "Treuekarte geöffnet auf dem Handy einer Kundin"
       },
       "vouchers": {
         "title": "Geschenkgutscheine",
-        "desc": "Gutscheine als Geschenk zu Feiertagen und Geburtstagen verkaufen.",
+        "desc": "Gutscheine als Geschenk verkaufen und direkt an die E-Mail des Beschenkten senden, Gmail oder jedes Postfach, gleich an der Theke.",
         "points": [
-          "Gutschein über einen Betrag oder eine Leistung, mit oder ohne Ablaufdatum.",
-          "Gedruckter Gutschein oder ein schöner Gutschein per E-Mail mit fertigem Glückwunsch.",
-          "Beim Kassieren Gutschein wählen: wird schrittweise eingelöst, das Restguthaben sehen Sie sofort.",
-          "Auch alte Gutscheine von vor SalonGo erfassen."
+          "Der Gutschein kommt in Sekunden per E-Mail: Name des Schenkenden, Widmung, Wert, Gültigkeit und 6-stelliger Code.",
+          "E-Mail-Design und Sprache des Empfängers wählen. Vor dem Senden genau so ansehen, wie er sie sieht.",
+          "Gutschein über einen Betrag oder eine Leistung, standardmäßig 12 Monate gültig.",
+          "Beim Bezahlen Gutschein wählen: Er wird schrittweise eingelöst, das Restguthaben sehen Sie sofort.",
+          "Papiergutscheine gehen weiterhin, auch vor SalonGo verkaufte lassen sich erfassen."
         ],
         "alt": "Die Gutschein-E-Mail, die der Kunde bekommt"
       },
       "reviews": {
         "title": "Google-Bewertungen",
-        "desc": "Mehr gute Google-Bewertungen bringen neue Kunden.",
+        "desc": "Nach jedem Besuch schickt SalonGo automatisch eine Dankes-E-Mail mit der Bitte um eine Google-Bewertung. Niemand muss daran denken.",
         "points": [
-          "Am Abend nach dem Besuch schickt SalonGo ein Dankeschön mit der Bitte um eine Bewertung. Die Uhrzeit wählen Sie.",
-          "Der Button in der E-Mail öffnet direkt das Bewertungsfenster Ihres Salons auf Google.",
-          "Ohne Nerven: höchstens 3-mal pro Kunde, im Abstand von 30–90 Tagen. Wer schon bei Google war, wird nicht mehr gefragt.",
-          "Sie sehen, wie viele E-Mails rausgingen und wie viele Kunden zu Google geklickt haben."
+          "Nur nach Besuchen, die stattgefunden haben oder bezahlt wurden, frühestens eine Stunde nach dem Ende.",
+          "Am selben Abend, wenn Kundinnen zu Hause sind und Zeit haben. Sie wählen die Uhrzeit zwischen 17:00 und 20:00.",
+          "Ein Tipp: Der Button öffnet direkt das Google-Bewertungsfeld Ihres Salons, ohne Suchen.",
+          "Nie aufdringlich: höchstens 3-mal pro Person, im Abstand von 30, 60 oder 90 Tagen. Wer schon bei Google war, wird nicht mehr gefragt.",
+          "Einzelne Besuche oder Kundinnen auslassen und sehen, wie viele E-Mails rausgingen und wie viele zu Google geklickt haben."
         ],
-        "alt": "Die E-Mail mit der Bitte um eine Google-Bewertung"
+        "alt": "Die E-Mail mit der Bitte um eine Google-Bewertung",
+        "steps": [
+          "Besuch ist vorbei",
+          "Abends geht die E-Mail raus",
+          "1 Tipp zur Google-Bewertung"
+        ]
       }
     },
     "pro": "Ab Tarif Pro"

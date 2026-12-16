@@ -168,10 +168,6 @@
         "title": "EET 2.0 có sẵn",
         "desc": "Có trong mọi gói, không cần mua thêm máy."
       },
-      "data": {
-        "title": "Dữ liệu ở EU",
-        "desc": "Máy chủ ở Frankfurt (Đức), theo GDPR."
-      },
       "devices": {
         "title": "Dùng trên mọi máy",
         "desc": "iPhone, iPad, Mac, Windows và trình duyệt."
@@ -185,37 +181,44 @@
     "items": {
       "loyalty": {
         "title": "Thẻ tích điểm",
-        "desc": "Khách quay lại nhiều hơn khi mỗi lần đến đều được ghi nhận.",
+        "desc": "Thẻ nằm luôn trên điện thoại của khách: không lo khách làm mất, không lo khách quên mang theo.",
         "points": [
-          "Thẻ đóng dấu theo lần đến, hoặc điểm theo số tiền khách trả.",
-          "Đủ dấu được quà: giảm tiền, giảm % hoặc miễn phí một dịch vụ. Thêm quà sinh nhật và hạng thành viên nếu muốn.",
-          "Tự tích khi tính tiền, không thêm bước nào.",
-          "Khách xem thẻ trên điện thoại. Tiệm có thể dùng thẻ NFC: chạm là ra khách.",
-          "14 mẫu hoa văn, đổi màu theo tiệm."
+          "Khách lưu thẻ vào Apple Wallet, Google Wallet hoặc màn hình điện thoại. Không cần thẻ giấy, không cần cài app.",
+          "Mở thẻ là thấy ngay đã có mấy dấu, còn bao nhiêu nữa thì được quà và lịch hẹn sắp tới.",
+          "Ngay trên thẻ: đặt lịch, gọi tiệm, chỉ đường, đặt lại dịch vụ lần trước.",
+          "Tự tích khi tính tiền. Đủ dấu được quà: giảm tiền, giảm % hoặc miễn phí một dịch vụ.",
+          "14 mẫu hoa văn, đổi màu theo tiệm. Tiệm muốn có thẻ NFC thì chạm là ra khách."
         ],
-        "alt": "Thẻ tích điểm của tiệm trên điện thoại khách"
+        "alt": "Thẻ tích điểm mở trên điện thoại của khách"
       },
       "vouchers": {
         "title": "Voucher quà tặng",
-        "desc": "Bán voucher làm quà cho dịp lễ, sinh nhật, 8/3.",
+        "desc": "Bán voucher làm quà và gửi thẳng vào email người nhận ngay tại quầy, như Gmail hay bất kỳ hộp thư nào.",
         "points": [
-          "Voucher theo số tiền hoặc theo một dịch vụ, có hoặc không có hạn dùng.",
-          "Đưa phiếu giấy in sẵn, hoặc gửi email voucher đẹp kèm lời chúc có sẵn.",
+          "Gửi voucher qua email trong vài giây: tên người tặng, lời chúc, giá trị, hạn dùng và mã 6 số.",
+          "Chọn mẫu email và ngôn ngữ cho người nhận. Xem trước đúng như khách sẽ thấy rồi mới gửi.",
+          "Voucher theo số tiền hoặc theo một dịch vụ, mặc định dùng trong 12 tháng.",
           "Lúc tính tiền chọn Voucher: trừ dần, biết ngay phiếu còn bao nhiêu.",
-          "Nhập cả phiếu cũ đã bán trước khi dùng SalonGo."
+          "Vẫn in phiếu giấy được, và nhập cả phiếu cũ đã bán trước khi dùng SalonGo."
         ],
         "alt": "Email voucher quà tặng khách nhận được"
       },
       "reviews": {
         "title": "Đánh giá Google",
-        "desc": "Nhiều đánh giá tốt trên Google giúp khách mới tìm thấy tiệm.",
+        "desc": "Sau mỗi buổi làm, SalonGo tự động gửi email cảm ơn và mời khách đánh giá tiệm trên Google. Tiệm không phải nhắc ai.",
         "points": [
-          "Tối hôm đó, SalonGo tự gửi email cảm ơn và mời khách đánh giá. Tiệm chọn giờ gửi.",
-          "Nút trong email mở thẳng ô viết đánh giá Google của tiệm.",
-          "Không làm phiền khách: mỗi người tối đa 3 lần, cách nhau 30–90 ngày. Khách đã sang Google thì không hỏi nữa.",
-          "Xem số email đã gửi và số khách đã bấm sang Google."
+          "Chỉ gửi cho buổi khách đã làm xong hoặc đã thanh toán, ít nhất 1 tiếng sau khi xong.",
+          "Gửi vào buổi tối cùng ngày, lúc khách đã về nhà và có thời gian. Tiệm chọn giờ từ 17:00 đến 20:00.",
+          "Một chạm: nút trong email mở thẳng ô viết đánh giá Google của tiệm, khách không phải tự tìm.",
+          "Không làm phiền khách: mỗi người tối đa 3 lần, cách nhau 30, 60 hoặc 90 ngày. Khách đã sang Google thì không hỏi nữa.",
+          "Tiệm có thể bỏ qua một buổi hay một khách, và xem số email đã gửi cùng số khách đã bấm sang Google."
         ],
-        "alt": "Email mời đánh giá Google khách nhận được"
+        "alt": "Email mời đánh giá Google khách nhận được",
+        "steps": [
+          "Khách làm xong",
+          "Tối cùng ngày, email tự gửi",
+          "1 chạm viết đánh giá Google"
+        ]
       }
     },
     "pro": "Có từ gói Pro"

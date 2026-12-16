@@ -168,10 +168,6 @@
         "title": "EET 2.0 included",
         "desc": "In every plan, no extra device to buy."
       },
-      "data": {
-        "title": "Data in the EU",
-        "desc": "Servers in Frankfurt (Germany), GDPR compliant."
-      },
       "devices": {
         "title": "Works on every device",
         "desc": "iPhone, iPad, Mac, Windows and the browser."
@@ -185,37 +181,44 @@
     "items": {
       "loyalty": {
         "title": "Loyalty card",
-        "desc": "Clients come back more often when every visit counts.",
+        "desc": "The card lives on the client's phone: it can't be lost or left at home.",
         "points": [
-          "Stamps per visit, or points per amount spent.",
-          "A full card earns a reward: money off, a % discount or a free service. Add birthday gifts and member tiers if you like.",
-          "Stamps are added at checkout, no extra step.",
-          "Clients see their card on their phone. The salon can use NFC cards: tap and the client is up.",
-          "14 card patterns in your salon's colours."
+          "Clients save the card to Apple Wallet, Google Wallet or their home screen. No paper card, no app to install.",
+          "One look shows their stamps, how many until the reward, and their next appointment.",
+          "Right from the card: book, call the salon, get directions, rebook the last service.",
+          "Stamps are added at checkout. A full card earns a reward: money off, a % off or a free service.",
+          "14 patterns in your salon's colour. Prefer NFC cards? One tap opens the client."
         ],
-        "alt": "The salon's loyalty card on a client's phone"
+        "alt": "Loyalty card open on a client's phone"
       },
       "vouchers": {
         "title": "Gift vouchers",
-        "desc": "Sell vouchers as gifts for holidays and birthdays.",
+        "desc": "Sell vouchers as gifts and email them straight to the recipient, Gmail or any inbox, right at the desk.",
         "points": [
-          "A voucher for an amount or for one service, with or without an expiry date.",
-          "Hand over a printed voucher, or email a beautiful one with a ready-made greeting.",
-          "At checkout choose Voucher: it is used up step by step and you see what is left.",
-          "Add old vouchers sold before SalonGo too."
+          "The voucher arrives by email in seconds: sender's name, message, value, expiry and a 6-digit code.",
+          "Pick the email design and the recipient's language. Preview it exactly as they will see it before sending.",
+          "A voucher for an amount or for one service, valid 12 months by default.",
+          "At checkout choose Voucher: it is used in parts and you see the balance at once.",
+          "Paper vouchers still work, and vouchers sold before SalonGo can be added."
         ],
         "alt": "The gift voucher email a client receives"
       },
       "reviews": {
         "title": "Google reviews",
-        "desc": "More good reviews on Google bring new clients to your door.",
+        "desc": "After every visit SalonGo automatically emails a thank-you and asks the client to review your salon on Google. Nobody has to remember.",
         "points": [
-          "The evening after the visit, SalonGo emails a thank-you and asks for a review. You pick the time.",
-          "The button in the email opens your salon's Google review box directly.",
-          "No nagging: at most 3 times per client, 30–90 days apart. Once a client has gone to Google, we stop asking.",
-          "See how many emails went out and how many clients clicked through to Google."
+          "Only for visits that took place or were paid, at least one hour after they end.",
+          "Sent the same evening, when clients are home and have time. You choose the time, 17:00 to 20:00.",
+          "One tap: the button opens your salon's Google review box directly, no searching.",
+          "Never pushy: at most 3 times per person, 30, 60 or 90 days apart. Anyone who went on to Google is not asked again.",
+          "Skip a visit or a client, and see how many emails went out and how many clients clicked through to Google."
         ],
-        "alt": "The Google review invitation a client receives"
+        "alt": "The Google review invitation a client receives",
+        "steps": [
+          "Client's visit ends",
+          "Email goes out that evening",
+          "1 tap to a Google review"
+        ]
       }
     },
     "pro": "From the Pro plan"

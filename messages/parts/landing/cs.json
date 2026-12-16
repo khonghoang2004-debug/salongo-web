@@ -168,10 +168,6 @@
         "title": "EET 2.0 v ceně",
         "desc": "V každém tarifu, bez nákupu dalšího zařízení."
       },
-      "data": {
-        "title": "Data v EU",
-        "desc": "Servery ve Frankfurtu (Německo), podle GDPR."
-      },
       "devices": {
         "title": "Na všech zařízeních",
         "desc": "iPhone, iPad, Mac, Windows i v prohlížeči."
@@ -185,37 +181,44 @@
     "items": {
       "loyalty": {
         "title": "Věrnostní karta",
-        "desc": "Klienti se vracejí častěji, když se každá návštěva počítá.",
+        "desc": "Karta je přímo v telefonu zákaznice: nemůže ji ztratit ani zapomenout doma.",
         "points": [
-          "Razítka za návštěvu, nebo body podle útraty.",
-          "Za plnou kartu odměna: sleva v Kč, sleva v % nebo služba zdarma. Volitelně dárek k narozeninám a úrovně členství.",
-          "Body se připisují samy při placení, bez kroku navíc.",
-          "Klient vidí kartu v telefonu. Salon může použít NFC karty: přiložit a klient je načtený.",
-          "14 vzorů karty v barvách salonu."
+          "Zákaznice si kartu uloží do Apple Wallet, Google Wallet nebo na plochu telefonu. Bez papírové karty a bez instalace aplikace.",
+          "Po otevření hned vidí, kolik má razítek, kolik chybí do odměny a kdy má další termín.",
+          "Přímo z karty: rezervace, volání do salonu, navigace a objednání stejné služby znovu.",
+          "Razítka se připisují sama při placení. Plná karta = odměna: sleva v Kč, v % nebo služba zdarma.",
+          "14 vzorů a barva podle salonu. S NFC kartou stačí přiložit a zákaznice je hned otevřená."
         ],
-        "alt": "Věrnostní karta salonu v telefonu klienta"
+        "alt": "Věrnostní karta otevřená v telefonu zákaznice"
       },
       "vouchers": {
         "title": "Dárkové poukazy",
-        "desc": "Prodávejte poukazy jako dárek na svátky, narozeniny i MDŽ.",
+        "desc": "Prodejte poukaz jako dárek a pošlete ho rovnou na e-mail obdarovaného, třeba na Gmail, přímo od pultu.",
         "points": [
-          "Poukaz na částku nebo na konkrétní službu, s platností nebo bez.",
-          "Tištěný poukaz, nebo pěkný poukaz e-mailem s hotovým přáním.",
-          "Při placení zvolíte Poukaz: odečítá se postupně a hned vidíte zůstatek.",
-          "Zadáte i staré poukazy prodané před SalonGo."
+          "Poukaz odejde e-mailem během pár vteřin: jméno dárce, věnování, hodnota, platnost a 6místný kód.",
+          "Vyberete vzhled e-mailu i jazyk příjemce. Před odesláním ho vidíte přesně tak, jak ho uvidí zákaznice.",
+          "Poukaz na částku nebo na konkrétní službu, standardně s platností 12 měsíců.",
+          "Při placení zvolíte Poukaz: čerpá se postupně a zůstatek vidíte hned.",
+          "Papírový poukaz vytisknete i dál a zadáte i poukazy prodané před SalonGo."
         ],
         "alt": "Dárkový poukaz, který klient dostane e-mailem"
       },
       "reviews": {
         "title": "Recenze Google",
-        "desc": "Víc dobrých recenzí na Googlu přivede nové klienty.",
+        "desc": "Po každé návštěvě SalonGo automaticky pošle e-mail s poděkováním a prosbou o hodnocení na Googlu. Salon nemusí nikomu připomínat.",
         "points": [
-          "Večer po návštěvě pošle SalonGo poděkování a prosbu o recenzi. Čas odeslání si zvolíte.",
-          "Tlačítko v e-mailu otevře rovnou okno pro recenzi vašeho salonu na Googlu.",
-          "Bez obtěžování: nejvýš 3× na klienta, s odstupem 30–90 dní. Kdo už na Google přešel, toho se neptáme.",
-          "Vidíte, kolik e-mailů odešlo a kolik klientů kliklo na Google."
+          "Jen po návštěvě, která proběhla nebo byla zaplacena, nejdříve hodinu po jejím konci.",
+          "Večer téhož dne, kdy je zákaznice doma a má čas. Čas odeslání si salon zvolí mezi 17:00 a 20:00.",
+          "Jedno klepnutí: tlačítko v e-mailu otevře rovnou okno pro recenzi salonu na Googlu.",
+          "Bez obtěžování: každého nejvýš 3krát, s odstupem 30, 60 nebo 90 dní. Kdo už na Google přešel, toho se znovu neptáme.",
+          "Salon může vynechat návštěvu nebo zákaznici a vidí, kolik e-mailů odešlo a kolik lidí přešlo na Google."
         ],
-        "alt": "E-mail s prosbou o recenzi na Googlu"
+        "alt": "E-mail s prosbou o recenzi na Googlu",
+        "steps": [
+          "Zákaznice odchází",
+          "Večer odejde e-mail sám",
+          "1 klepnutí na recenzi Google"
+        ]
       }
     },
     "pro": "Od tarifu Pro"

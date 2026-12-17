@@ -35,6 +35,7 @@ import { siteConfig } from "@/lib/metadata";
 import { DOWNLOAD_LINKS, LOGIN_URL, SIGNUP_URL, appLink, renewLink } from "@/lib/app-links";
 import { BLOG_LOCALES } from "@/lib/blog-locales";
 import { DownloadMenu } from "./DownloadMenu";
+import { StoreBadges } from "./StoreBadges";
 
 const LocaleSwitcher = dynamic(() => import("../LocaleSwitcher").then((m) => m.LocaleSwitcher), {
   ssr: false,
@@ -304,11 +305,7 @@ export function SiteNav() {
                 </a>
               </div>
               <p className="mt-6 text-[12.5px] font-semibold uppercase tracking-[0.14em] text-muted">{t("nav.download")}</p>
-              <div className="mt-3 grid grid-cols-3 gap-2">
-                <a href={DOWNLOAD_LINKS.ios} target="_blank" rel="noopener noreferrer" className="inline-flex h-11 items-center justify-center gap-1.5 rounded-[10px] border border-line text-[14px] font-medium text-ink">
-                  <AppleIcon className="size-4" />
-                  iOS
-                </a>
+              <div className="mt-3 grid grid-cols-2 gap-2">
                 <a href={DOWNLOAD_LINKS.mac} className="inline-flex h-11 items-center justify-center gap-1.5 rounded-[10px] border border-line text-[14px] font-medium text-ink">
                   <AppleIcon className="size-4" />
                   {t("nav.mac")}
@@ -318,6 +315,7 @@ export function SiteNav() {
                   {t("nav.windows")}
                 </a>
               </div>
+              <StoreBadges locale={locale} size="sm" className="mt-2.5 !gap-2" />
             </div>
             <div className="x-wrap grid shrink-0 grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-2 border-t border-line bg-white pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
               <a href={appLink(LOGIN_URL, locale)} className="x-btn-light !min-h-12">{t("nav.login")}</a>

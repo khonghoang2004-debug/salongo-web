@@ -34,7 +34,9 @@
     "studio": "Web Studio",
     "resources": "Zdroje",
     "account": "Účet",
-    "gdpr": "V souladu s GDPR"
+    "gdpr": "V souladu s GDPR",
+    "getApp": "Stáhněte si aplikaci SalonGo",
+    "getAppNote": "iPhone, iPad i Android. Ke stažení zdarma."
   },
   "menu": {
     "groups": {
@@ -59,7 +61,7 @@
       },
       "download": {
         "title": "Stáhnout aplikaci",
-        "desc": "iPhone, iPad, Mac a Windows"
+        "desc": "iPhone, iPad, Android, Mac a Windows"
       }
     },
     "solutions": {

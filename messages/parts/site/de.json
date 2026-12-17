@@ -34,7 +34,9 @@
     "studio": "Web Studio",
     "resources": "Ressourcen",
     "account": "Konto",
-    "gdpr": "DSGVO-konform"
+    "gdpr": "DSGVO-konform",
+    "getApp": "SalonGo-App herunterladen",
+    "getAppNote": "iPhone, iPad und Android. Kostenloser Download."
   },
   "menu": {
     "groups": {
@@ -59,7 +61,7 @@
       },
       "download": {
         "title": "Herunterladen",
-        "desc": "iPhone, iPad, Mac und Windows"
+        "desc": "iPhone, iPad, Android, Mac und Windows"
       }
     },
     "solutions": {

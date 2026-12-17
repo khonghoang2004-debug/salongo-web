@@ -1,10 +1,10 @@
 {
   "meta": {
-    "title": "Tải app SalonGo cho Mac, Windows, iPhone và iPad",
-    "desc": "Tải SalonGo cho Mac, Windows, iPhone, iPad, và SalonGo Kasa (máy tính tiền trả một lần) cho Mac và Windows. Miễn phí tải về."
+    "title": "Tải app SalonGo cho Mac, Windows, iPhone, iPad và Android",
+    "desc": "Tải SalonGo cho Mac, Windows, iPhone, iPad, Android, và SalonGo Kasa (máy tính tiền trả một lần) cho Mac và Windows. Miễn phí tải về."
   },
   "title": "Tải app SalonGo,|cho mọi máy của tiệm.",
-  "lead": "SalonGo và Kasa cho iPhone, iPad, Mac và Windows. Tải miễn phí.",
+  "lead": "SalonGo và Kasa cho iPhone, iPad, Android, Mac và Windows. Tải miễn phí.",
   "salongo": {
     "name": "SalonGo",
     "tag": "Lịch hẹn, tính tiền, EET, thu chi, lương thợ. Một tài khoản dùng trên mọi thiết bị.",
@@ -27,5 +27,6 @@
   "winNote": ".exe · Windows 10, 11",
   "help": "Cài không được hay cần hỏi gì? Cứ nhắn SalonGo, chúng tôi trả lời bằng tiếng Việt hoặc tiếng Séc.",
   "contact": "Liên hệ",
-  "kasaMacNote": ".dmg · Mac Apple (M1–M4) và Intel"
+  "kasaMacNote": ".dmg · Mac Apple (M1–M4) và Intel",
+  "phone": "Điện thoại và máy tính bảng"
 }

@@ -108,7 +108,7 @@ export default async function Home({ params }: Props) {
         url: pageUrl,
         applicationCategory: "BusinessApplication",
         applicationSubCategory: "Salon management software",
-        operatingSystem: "Web, Windows, macOS, iOS, iPadOS",
+        operatingSystem: "Web, Windows, macOS, iOS, iPadOS, Android",
         inLanguage: ["vi", "cs", "sk", "en", "de", "fr"],
         image: ogImage,
         description: tPage("homeDesc"),

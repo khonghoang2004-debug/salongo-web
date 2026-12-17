@@ -1,10 +1,10 @@
 {
   "meta": {
-    "title": "Stáhnout SalonGo pro Mac, Windows, iPhone a iPad",
-    "desc": "Stáhněte si SalonGo pro Mac, Windows, iPhone a iPad a SalonGo Kasu (pokladna s jednorázovou platbou) pro Mac a Windows. Ke stažení zdarma."
+    "title": "Stáhnout SalonGo pro Mac, Windows, iPhone, iPad a Android",
+    "desc": "Stáhněte si SalonGo pro Mac, Windows, iPhone, iPad a Android a SalonGo Kasu (pokladna s jednorázovou platbou) pro Mac a Windows. Ke stažení zdarma."
   },
   "title": "Stáhněte SalonGo|do všech zařízení salonu.",
-  "lead": "SalonGo a Kasa pro iPhone, iPad, Mac i Windows. Ke stažení zdarma.",
+  "lead": "SalonGo a Kasa pro iPhone, iPad, Android, Mac i Windows. Ke stažení zdarma.",
   "salongo": {
     "name": "SalonGo",
     "tag": "Rezervace, pokladna, EET, příjmy a výdaje, mzdy. Jeden účet na všech zařízeních.",
@@ -27,5 +27,6 @@
   "winNote": ".exe · Windows 10, 11",
   "help": "Něco nejde nebo se chcete zeptat? Napište SalonGo, odpovíme česky nebo vietnamsky.",
   "contact": "Kontakt",
-  "kasaMacNote": ".dmg · Mac s čipem Apple (M1–M4) i Intel"
+  "kasaMacNote": ".dmg · Mac s čipem Apple (M1–M4) i Intel",
+  "phone": "Telefon a tablet"
 }

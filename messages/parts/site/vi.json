@@ -34,7 +34,9 @@
     "studio": "Web Studio",
     "resources": "Tài nguyên",
     "account": "Tài khoản",
-    "gdpr": "Tuân thủ GDPR"
+    "gdpr": "Tuân thủ GDPR",
+    "getApp": "Tải app SalonGo cho điện thoại",
+    "getAppNote": "iPhone, iPad và Android. Miễn phí tải về."
   },
   "menu": {
     "groups": {
@@ -59,7 +61,7 @@
       },
       "download": {
         "title": "Tải app",
-        "desc": "iPhone, iPad, Mac và Windows"
+        "desc": "iPhone, iPad, Android, Mac và Windows"
       }
     },
     "solutions": {
@@ -130,7 +132,7 @@
     "computer": "Máy tính",
     "phone": "Điện thoại",
     "salongo": "SalonGo",
-    "salongoDesc": "Quản lý salon: lịch hẹn, tính tiền, lương thợ",
+    "salongoDesc": "Hệ thống đặt lịch và quản lý salon",
     "kasa": "SalonGo Kasa",
     "kasaDesc": "Phần mềm tính tiền, mua một lần",
     "latest": "Luôn tải bản mới nhất."

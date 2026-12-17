@@ -10,6 +10,7 @@ import { LEGAL_DOCS, OPERATOR } from "@/lib/legal";
 import { getLegalPack } from "@/content/legal";
 import { Logo } from "./SiteNav";
 import { DownloadMenu } from "./DownloadMenu";
+import { StoreBadges } from "./StoreBadges";
 
 const link = "inline-flex min-h-10 items-center py-1.5 text-[15px] leading-snug text-white/70 transition-colors hover:text-white focus-visible:!outline-white";
 const head = "text-[12.5px] font-semibold uppercase tracking-[0.14em] text-white/45";
@@ -101,7 +102,16 @@ export async function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col gap-5 border-t border-white/10 pt-8 md:flex-row md:items-center md:justify-between">
+        {/* Tải app điện thoại: huy hiệu chuẩn App Store + Google Play cho khách nhận ra ngay (owner 2026-12-17) */}
+        <div className="mt-12 flex flex-col gap-4 border-t border-white/10 pt-8 md:flex-row md:items-center md:justify-between">
+          <div>
+            <h2 className="text-[1.05rem] font-semibold text-white">{t("footer.getApp")}</h2>
+            <p className="mt-1 text-[14px] text-white/60">{t("footer.getAppNote")}</p>
+          </div>
+          <StoreBadges locale={locale} />
+        </div>
+
+        <div className="mt-8 flex flex-col gap-5 border-t border-white/10 pt-8 md:flex-row md:items-center md:justify-between">
           <p className="inline-flex items-center gap-2 text-[14px] text-white/60">
             <ShieldCheck className="size-4 shrink-0 text-[#9BD3B4]" aria-hidden />
             {t("footer.gdpr")}

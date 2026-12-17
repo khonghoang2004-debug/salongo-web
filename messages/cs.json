@@ -1559,7 +1559,9 @@
       "studio": "Web Studio",
       "resources": "Zdroje",
       "account": "Účet",
-      "gdpr": "V souladu s GDPR"
+      "gdpr": "V souladu s GDPR",
+      "getApp": "Stáhněte si aplikaci SalonGo",
+      "getAppNote": "iPhone, iPad i Android. Ke stažení zdarma."
     },
     "menu": {
       "groups": {
@@ -1584,7 +1586,7 @@
         },
         "download": {
           "title": "Stáhnout aplikaci",
-          "desc": "iPhone, iPad, Mac a Windows"
+          "desc": "iPhone, iPad, Android, Mac a Windows"
         }
       },
       "solutions": {
@@ -1655,7 +1657,7 @@
       "computer": "Počítač",
       "phone": "Telefon",
       "salongo": "SalonGo",
-      "salongoDesc": "Řízení salonu: rezervace, pokladna, mzdy",
+      "salongoDesc": "Rezervační systém a správa salonu",
       "kasa": "SalonGo Kasa",
       "kasaDesc": "Pokladní program, jednorázový nákup",
       "latest": "Vždy nejnovější verze."
@@ -2698,11 +2700,11 @@
   },
   "downloads": {
     "meta": {
-      "title": "Stáhnout SalonGo pro Mac, Windows, iPhone a iPad",
-      "desc": "Stáhněte si SalonGo pro Mac, Windows, iPhone a iPad a SalonGo Kasu (pokladna s jednorázovou platbou) pro Mac a Windows. Ke stažení zdarma."
+      "title": "Stáhnout SalonGo pro Mac, Windows, iPhone, iPad a Android",
+      "desc": "Stáhněte si SalonGo pro Mac, Windows, iPhone, iPad a Android a SalonGo Kasu (pokladna s jednorázovou platbou) pro Mac a Windows. Ke stažení zdarma."
     },
     "title": "Stáhněte SalonGo|do všech zařízení salonu.",
-    "lead": "SalonGo a Kasa pro iPhone, iPad, Mac i Windows. Ke stažení zdarma.",
+    "lead": "SalonGo a Kasa pro iPhone, iPad, Android, Mac i Windows. Ke stažení zdarma.",
     "salongo": {
       "name": "SalonGo",
       "tag": "Rezervace, pokladna, EET, příjmy a výdaje, mzdy. Jeden účet na všech zařízeních.",
@@ -2725,7 +2727,8 @@
     "winNote": ".exe · Windows 10, 11",
     "help": "Něco nejde nebo se chcete zeptat? Napište SalonGo, odpovíme česky nebo vietnamsky.",
     "contact": "Kontakt",
-    "kasaMacNote": ".dmg · Mac s čipem Apple (M1–M4) i Intel"
+    "kasaMacNote": ".dmg · Mac s čipem Apple (M1–M4) i Intel",
+    "phone": "Telefon a tablet"
   },
   "blog": {
     "crumb": "Blog",

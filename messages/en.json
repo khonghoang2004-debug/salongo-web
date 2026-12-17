@@ -1559,7 +1559,9 @@
       "studio": "Web Studio",
       "resources": "Resources",
       "account": "Account",
-      "gdpr": "GDPR compliant"
+      "gdpr": "GDPR compliant",
+      "getApp": "Get the SalonGo app",
+      "getAppNote": "iPhone, iPad and Android. Free to download."
     },
     "menu": {
       "groups": {
@@ -1584,7 +1586,7 @@
         },
         "download": {
           "title": "Download",
-          "desc": "iPhone, iPad, Mac and Windows"
+          "desc": "iPhone, iPad, Android, Mac and Windows"
         }
       },
       "solutions": {
@@ -1655,7 +1657,7 @@
       "computer": "Computer",
       "phone": "Phone",
       "salongo": "SalonGo",
-      "salongoDesc": "Salon management: bookings, checkout, payroll",
+      "salongoDesc": "Booking system and salon management",
       "kasa": "SalonGo Kasa",
       "kasaDesc": "Checkout software, one-time purchase",
       "latest": "Always the latest version."
@@ -2698,11 +2700,11 @@
   },
   "downloads": {
     "meta": {
-      "title": "Download SalonGo for Mac, Windows, iPhone and iPad",
-      "desc": "Download SalonGo for Mac, Windows, iPhone and iPad, and SalonGo Kasa (one-time-purchase POS) for Mac and Windows. Free to download."
+      "title": "Download SalonGo for Mac, Windows, iPhone, iPad and Android",
+      "desc": "Download SalonGo for Mac, Windows, iPhone, iPad and Android, and SalonGo Kasa (one-time-purchase POS) for Mac and Windows. Free to download."
     },
     "title": "Download SalonGo|for every device in your salon.",
-    "lead": "SalonGo and Kasa for iPhone, iPad, Mac and Windows. Free to download.",
+    "lead": "SalonGo and Kasa for iPhone, iPad, Android, Mac and Windows. Free to download.",
     "salongo": {
       "name": "SalonGo",
       "tag": "Booking, checkout, EET, income and expenses, payroll. One account on every device.",
@@ -2725,7 +2727,8 @@
     "winNote": ".exe · Windows 10, 11",
     "help": "Stuck or have a question? Message SalonGo, we answer in Czech, Vietnamese or English.",
     "contact": "Contact",
-    "kasaMacNote": ".dmg · Apple silicon (M1–M4) and Intel Macs"
+    "kasaMacNote": ".dmg · Apple silicon (M1–M4) and Intel Macs",
+    "phone": "Phone and tablet"
   },
   "blog": {
     "crumb": "Blog",

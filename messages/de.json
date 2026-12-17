@@ -1559,7 +1559,9 @@
       "studio": "Web Studio",
       "resources": "Ressourcen",
       "account": "Konto",
-      "gdpr": "DSGVO-konform"
+      "gdpr": "DSGVO-konform",
+      "getApp": "SalonGo-App herunterladen",
+      "getAppNote": "iPhone, iPad und Android. Kostenloser Download."
     },
     "menu": {
       "groups": {
@@ -1584,7 +1586,7 @@
         },
         "download": {
           "title": "Herunterladen",
-          "desc": "iPhone, iPad, Mac und Windows"
+          "desc": "iPhone, iPad, Android, Mac und Windows"
         }
       },
       "solutions": {
@@ -1655,7 +1657,7 @@
       "computer": "Computer",
       "phone": "Handy",
       "salongo": "SalonGo",
-      "salongoDesc": "Salonverwaltung: Termine, Kasse, Lohn",
+      "salongoDesc": "Buchungssystem und Salonverwaltung",
       "kasa": "SalonGo Kasa",
       "kasaDesc": "Kassensoftware, einmaliger Kauf",
       "latest": "Immer die neueste Version."
@@ -2698,11 +2700,11 @@
   },
   "downloads": {
     "meta": {
-      "title": "SalonGo herunterladen für Mac, Windows, iPhone und iPad",
-      "desc": "SalonGo für Mac, Windows, iPhone und iPad und SalonGo Kasa (Kasse mit Einmalkauf) für Mac und Windows herunterladen. Kostenloser Download."
+      "title": "SalonGo herunterladen für Mac, Windows, iPhone, iPad und Android",
+      "desc": "SalonGo für Mac, Windows, iPhone, iPad und Android und SalonGo Kasa (Kasse mit Einmalkauf) für Mac und Windows herunterladen. Kostenloser Download."
     },
     "title": "SalonGo herunterladen,|für jedes Gerät im Studio.",
-    "lead": "SalonGo und Kasa für iPhone, iPad, Mac und Windows. Kostenloser Download.",
+    "lead": "SalonGo und Kasa für iPhone, iPad, Android, Mac und Windows. Kostenloser Download.",
     "salongo": {
       "name": "SalonGo",
       "tag": "Termine, Kasse, EET, Einnahmen und Ausgaben, Löhne. Ein Konto auf allen Geräten.",
@@ -2725,7 +2727,8 @@
     "winNote": ".exe · Windows 10, 11",
     "help": "Klappt etwas nicht oder haben Sie eine Frage? Schreiben Sie SalonGo, wir antworten auf Tschechisch, Vietnamesisch oder Englisch.",
     "contact": "Kontakt",
-    "kasaMacNote": ".dmg · Mac mit Apple-Chip (M1–M4) und Intel"
+    "kasaMacNote": ".dmg · Mac mit Apple-Chip (M1–M4) und Intel",
+    "phone": "Handy und Tablet"
   },
   "blog": {
     "crumb": "Blog",

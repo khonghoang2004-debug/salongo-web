@@ -4,7 +4,8 @@ import { ArrowRight, Download, Globe, KeyRound } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { PageShell } from "@/components/PageShell";
 import { AppleIcon, WindowsIcon } from "@/components/site/BrandIcons";
-import { APP_URL, DOWNLOAD_LINKS, IOS_APP_LIVE, appLink } from "@/lib/app-links";
+import { APP_URL, DOWNLOAD_LINKS, appLink } from "@/lib/app-links";
+import { StoreBadges } from "@/components/site/StoreBadges";
 import { KASA_DOWNLOAD, KASA_PRICE_CZK, kasaPrice } from "@/lib/kasa";
 import { getPlans } from "@/lib/plans";
 import { pageMetadata, pageUrl } from "@/lib/seo";
@@ -57,7 +58,6 @@ export default async function DownloadsPage({ params }: Props) {
   const salongo: Row[] = [
     { href: DOWNLOAD_LINKS.mac, icon: <AppleIcon className={ico} />, label: t("mac"), note: t("macNote") },
     { href: DOWNLOAD_LINKS.windows, icon: <WindowsIcon className="size-[18px] text-ink" />, label: t("win"), note: t("winNote") },
-    ...(IOS_APP_LIVE ? [{ href: DOWNLOAD_LINKS.ios, icon: <AppleIcon className={ico} />, label: t("ios"), note: t("iosNote"), external: true }] : []),
     { href: appLink(APP_URL, locale), icon: <Globe className={ico} strokeWidth={1.75} />, label: t("salongo.web"), note: t("salongo.webNote"), external: true },
   ];
   const kasa: Row[] = [
@@ -74,8 +74,8 @@ export default async function DownloadsPage({ params }: Props) {
         "@id": `${url}#salongo`,
         name: "SalonGo",
         applicationCategory: "BusinessApplication",
-        operatingSystem: "macOS, Windows, iOS, iPadOS, Web",
-        downloadUrl: [`${siteConfig.url}${DOWNLOAD_LINKS.mac}`, `${siteConfig.url}${DOWNLOAD_LINKS.windows}`, DOWNLOAD_LINKS.ios],
+        operatingSystem: "macOS, Windows, iOS, iPadOS, Android, Web",
+        downloadUrl: [`${siteConfig.url}${DOWNLOAD_LINKS.mac}`, `${siteConfig.url}${DOWNLOAD_LINKS.windows}`, DOWNLOAD_LINKS.ios, DOWNLOAD_LINKS.android],
         url: pageUrl(locale, ""),
         publisher,
         offers: { "@type": "Offer", price: 0, priceCurrency: "CZK", description: t("salongo.trial", { days: plans.trialDays }) },
@@ -126,6 +126,9 @@ export default async function DownloadsPage({ params }: Props) {
                 <DownloadRow key={r.href} r={r} />
               ))}
             </ul>
+            {/* Điện thoại: huy hiệu chuẩn App Store + Google Play (owner 2026-12-17) */}
+            <p className="mt-6 text-[13px] font-semibold uppercase tracking-[0.12em] text-muted">{t("phone")}</p>
+            <StoreBadges locale={locale} className="mt-3" />
           </article>
 
           <article className={card} aria-labelledby="dl-kasa">

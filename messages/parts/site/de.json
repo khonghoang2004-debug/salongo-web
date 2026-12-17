@@ -34,7 +34,9 @@
     "studio": "Web Studio",
     "resources": "Ressourcen",
     "account": "Konto",
-    "gdpr": "DSGVO-konform"
+    "gdpr": "DSGVO-konform",
+    "getApp": "SalonGo-App herunterladen",
+    "getAppNote": "iPhone, iPad und Android. Kostenloser Download."
   },
   "menu": {
     "groups": {
@@ -59,7 +61,7 @@
       },
       "download": {
         "title": "Herunterladen",
-        "desc": "iPhone, iPad, Mac und Windows"
+        "desc": "iPhone, iPad, Android, Mac und Windows"
       }
     },
     "solutions": {
@@ -130,7 +132,7 @@
     "computer": "Computer",
     "phone": "Handy",
     "salongo": "SalonGo",
-    "salongoDesc": "Salonverwaltung: Termine, Kasse, Lohn",
+    "salongoDesc": "Buchungssystem und Salonverwaltung",
     "kasa": "SalonGo Kasa",
     "kasaDesc": "Kassensoftware, einmaliger Kauf",
     "latest": "Immer die neueste Version."

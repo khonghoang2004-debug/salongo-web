@@ -30,11 +30,11 @@ import {
   Server,
   type LucideIcon,
 } from "lucide-react";
-import { AppleIcon, WindowsIcon } from "@/components/site/BrandIcons";
 import { siteConfig } from "@/lib/metadata";
 import { DOWNLOAD_LINKS, LOGIN_URL, SIGNUP_URL, appLink, renewLink } from "@/lib/app-links";
 import { BLOG_LOCALES } from "@/lib/blog-locales";
 import { DownloadMenu } from "./DownloadMenu";
+import { DesktopBadges, StoreBadges } from "./StoreBadges";
 
 const LocaleSwitcher = dynamic(() => import("../LocaleSwitcher").then((m) => m.LocaleSwitcher), {
   ssr: false,
@@ -297,27 +297,23 @@ export function SiteNav() {
                 <MobileGroup g={GROUPS[3]} />
               </ul>
 
-              <div className="mt-6 flex items-center gap-3">
-                <a href={renewLink(locale)} className="inline-flex h-11 items-center gap-2 rounded-[10px] border border-line px-4 text-[14px] font-medium text-ink">
-                  <CalendarSync className="size-4 text-brand-700" aria-hidden />
-                  {t("nav.renew")}
-                </a>
-              </div>
+              {/* Gia hạn gói: một hàng rộng cả menu, ô biểu tượng đỏ đô + mũi tên, cùng nhịp với các mục ở trên (owner 2026-12-17) */}
+              <a
+                href={renewLink(locale)}
+                className="group mt-6 flex min-h-[60px] items-center gap-3.5 rounded-2xl border border-line bg-white px-3.5 text-ink transition-colors hover:border-brand-700"
+              >
+                <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-brand-700 text-white" aria-hidden>
+                  <CalendarSync className="size-5" strokeWidth={1.75} />
+                </span>
+                <span className="flex-1 text-[17px] font-semibold">{t("nav.renew")}</span>
+                <ArrowRight className="size-5 text-ink/40 transition-colors group-hover:text-brand-700" strokeWidth={1.75} aria-hidden />
+              </a>
               <p className="mt-6 text-[12.5px] font-semibold uppercase tracking-[0.14em] text-muted">{t("nav.download")}</p>
-              <div className="mt-3 grid grid-cols-3 gap-2">
-                <a href={DOWNLOAD_LINKS.ios} target="_blank" rel="noopener noreferrer" className="inline-flex h-11 items-center justify-center gap-1.5 rounded-[10px] border border-line text-[14px] font-medium text-ink">
-                  <AppleIcon className="size-4" />
-                  iOS
-                </a>
-                <a href={DOWNLOAD_LINKS.mac} className="inline-flex h-11 items-center justify-center gap-1.5 rounded-[10px] border border-line text-[14px] font-medium text-ink">
-                  <AppleIcon className="size-4" />
-                  {t("nav.mac")}
-                </a>
-                <a href={DOWNLOAD_LINKS.windows} className="inline-flex h-11 items-center justify-center gap-1.5 rounded-[10px] border border-line text-[14px] font-medium text-ink">
-                  <WindowsIcon className="size-3.5" />
-                  {t("nav.windows")}
-                </a>
-              </div>
+              {/* Hai nhóm tách rõ: Máy tính (macOS, Windows) và Điện thoại (App Store, Google Play), 4 huy hiệu cùng cỡ, thẳng cột */}
+              <p className="mt-3 text-[13px] font-medium text-ink/70">{t("download.computer")}</p>
+              <DesktopBadges locale={locale} mac={DOWNLOAD_LINKS.mac} win={DOWNLOAD_LINKS.windows} className="mt-2" />
+              <p className="mt-4 text-[13px] font-medium text-ink/70">{t("download.phone")}</p>
+              <StoreBadges locale={locale} size="sm" grid className="mt-2" />
             </div>
             <div className="x-wrap grid shrink-0 grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-2 border-t border-line bg-white pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
               <a href={appLink(LOGIN_URL, locale)} className="x-btn-light !min-h-12">{t("nav.login")}</a>

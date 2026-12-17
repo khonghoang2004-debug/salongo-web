@@ -34,7 +34,9 @@
     "studio": "Web Studio",
     "resources": "Resources",
     "account": "Account",
-    "gdpr": "GDPR compliant"
+    "gdpr": "GDPR compliant",
+    "getApp": "Get the SalonGo app",
+    "getAppNote": "iPhone, iPad and Android. Free to download."
   },
   "menu": {
     "groups": {
@@ -59,7 +61,7 @@
       },
       "download": {
         "title": "Download",
-        "desc": "iPhone, iPad, Mac and Windows"
+        "desc": "iPhone, iPad, Android, Mac and Windows"
       }
     },
     "solutions": {
@@ -130,7 +132,7 @@
     "computer": "Computer",
     "phone": "Phone",
     "salongo": "SalonGo",
-    "salongoDesc": "Salon management: bookings, checkout, payroll",
+    "salongoDesc": "Booking system and salon management",
     "kasa": "SalonGo Kasa",
     "kasaDesc": "Checkout software, one-time purchase",
     "latest": "Always the latest version."

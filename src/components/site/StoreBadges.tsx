@@ -63,7 +63,7 @@ function Badge({ href, kind, top, size, full }: { href: string; kind: Kind; top:
       href={href}
       {...(store ? { target: "_blank", rel: "noopener noreferrer" } : { rel: "nofollow" })}
       aria-label={`${top} ${name}`}
-      className={`inline-flex shrink-0 items-center whitespace-nowrap border border-[#A6A6A6] bg-black text-white transition-opacity hover:opacity-85 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current ${s.box} ${full ? "w-full justify-start !pl-3.5" : ""}`}
+      className={`inline-flex shrink-0 items-center whitespace-nowrap border transition-opacity hover:opacity-85 ${store ? "border-[#A6A6A6] bg-black text-white" : "border-[#C9C9C9] bg-white text-black"} focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current ${s.box} ${full ? "w-full justify-start !pl-3.5" : ""}`}
       style={{ fontFamily: '-apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif' }}
     >
       {kind === "google" ? (
@@ -93,7 +93,7 @@ export function StoreBadges({ locale, size = "md", grid = false, className = "" 
   );
 }
 
-/** Hai huy hiệu macOS + Windows cùng kiểu với huy hiệu cửa hàng (logo Apple trắng, logo Windows xanh). */
+/** Hai huy hiệu macOS + Windows: cùng khuôn với huy hiệu cửa hàng nhưng nền trắng (owner 2026-12-17), logo Apple đen, Windows xanh. */
 export function DesktopBadges({ locale, mac, win, size = "sm", className = "" }: { locale: string; mac: string; win: string; size?: keyof typeof SIZE; className?: string }) {
   const top = (TOP[locale] ?? TOP.en).desktop;
   return (

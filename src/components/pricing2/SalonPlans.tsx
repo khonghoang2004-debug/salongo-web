@@ -35,6 +35,7 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
       yearly: p.yearly,
       yearlyOnly: p.yearlyOnly,
       yearlyDiscountPct: p.yearlyDiscountPct,
+      terms: p.terms,
       highlighted: p.highlighted,
       trialAria: t("trialAria", { plan: name }),
       renewAria: t("renewAria", { plan: name }),
@@ -71,6 +72,8 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
               popular: t("popular"),
               trial: t("trial"),
               renew: t("renew"),
+              termsTitle: t("termsTitle"),
+              termYears: t.raw("termYears") as string,
             }}
           />
         </div>

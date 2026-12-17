@@ -20,7 +20,7 @@ test("API hợp lệ: CZK từ cents, yearly dùng nguyên giá app, sắp xếp
   assert.equal(r.source, "api");
   assert.equal(r.trialDays, 120);
   assert.deepEqual(r.plans.map((p) => p.code), ["BASIC", "PRO", "PREMIUM"]);
-  assert.deepEqual(r.plans[0], { code: "BASIC", monthly: 199, listMonthly: null, monthlyDiscountPct: null, yearly: 2149.5, yearlyDiscountPct: 10, staff: 3, branches: 1, marketing: 0, icos: 2, highlighted: false, yearlyOnly: false });
+  assert.deepEqual(r.plans[0], { code: "BASIC", monthly: 199, listMonthly: null, monthlyDiscountPct: null, yearly: 2149.5, yearlyDiscountPct: 10, staff: 3, branches: 1, marketing: 0, icos: 2, highlighted: false, yearlyOnly: false, terms: [] });
   assert.equal(r.plans[1].yearly, null);
   assert.equal(r.plans[1].highlighted, true);
   assert.equal(r.plans[2].staff, null);
@@ -133,7 +133,7 @@ test("gói Studio (DESK, 15/12/2026): là gói đầu tiên trong bảng, chỉ 
   const studio = { code: "DESK", name: "Studio", isPopular: false, monthlyPriceCents: 8325, yearlyPriceCents: 99900, yearlyDiscountPct: null, maxStaff: 1, maxLocations: 1, yearlyOnly: true, kind: "desk" };
   const r = mapPlansResponse({ ...ok, plans: [...ok.plans, studio] });
   assert.deepEqual(r.plans.map((p) => p.code), ["DESK", "BASIC", "PRO", "PREMIUM"]);
-  assert.deepEqual(r.plans[0], { code: "DESK", monthly: 83.25, listMonthly: null, monthlyDiscountPct: null, yearly: 999, yearlyDiscountPct: null, staff: 1, branches: 1, marketing: 0, icos: 1, highlighted: false, yearlyOnly: true });
+  assert.deepEqual(r.plans[0], { code: "DESK", monthly: 83.25, listMonthly: null, monthlyDiscountPct: null, yearly: 999, yearlyDiscountPct: null, staff: 1, branches: 1, marketing: 0, icos: 1, highlighted: false, yearlyOnly: true, terms: [] });
   assert.equal(r.desk.live, true);
   assert.equal(planTokens(r, "vi").priceDesk, "999");
   // "giá từ … / tháng" chỉ tính gói có giá tháng
@@ -228,4 +228,24 @@ test("Admin → Gói: IČO từ maxIcoPerBranch, Studio lấy số thợ / chi n
   const { maxStaff, maxLocations, maxIcoPerBranch, ...bare } = desk;
   const s3 = mapPlansResponse({ ...ok, plans: [bare, ...ok.plans] }).plans.find((p) => p.code === "DESK");
   assert.deepEqual([s3.staff, s3.branches, s3.icos], [3, 1, 1], "defaults when the app sends no numbers");
+});
+
+test("trả trước 2 / 3 năm (17/12/2026): lấy tổng kỳ từ app, sắp theo số năm, mục sai bị bỏ", () => {
+  const api = structuredClone(ok);
+  api.plans[1].terms = [
+    { years: 3, priceCents: 573100, discountPct: 20 },
+    { years: 2, priceCents: 405900, discountPct: 15 },
+    { years: 1, priceCents: 214900, discountPct: 10 },
+    { years: 2, priceCents: 1, discountPct: 50 },
+    { years: 4, priceCents: -5, discountPct: 10 },
+    "x",
+  ];
+  const r = mapPlansResponse(api);
+  assert.deepEqual(r.plans.find((p) => p.code === "BASIC").terms, [
+    { years: 2, total: 4059, discountPct: 15 },
+    { years: 3, total: 5731, discountPct: 20 },
+  ]);
+  // App cũ không gửi terms, giá dự phòng không hứa kỳ nhiều năm.
+  assert.deepEqual(r.plans.find((p) => p.code === "PRO").terms, []);
+  assert.ok(FALLBACK_PLANS.plans.every((p) => p.terms.length === 0));
 });

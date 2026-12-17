@@ -27,6 +27,8 @@ export type PlanRow = {
   yearlyOnly?: boolean;
   /** −X% khi trả theo năm (từ app); null = không giảm */
   yearlyDiscountPct?: number | null;
+  /** Trả trước 2 / 3 năm (tổng cả kỳ, % giảm) từ app; [] = không có. */
+  terms?: Array<{ years: number; total: number; discountPct: number }>;
   highlighted: boolean;
   trialAria: string;
   renewAria: string;
@@ -57,6 +59,10 @@ export type PlanTableLabels = {
   popular: string;
   trial: string;
   renew: string;
+  /** "Trả trước nhiều năm" */
+  termsTitle: string;
+  /** "{n} năm" — {n} được thay ở client */
+  termYears: string;
 };
 
 /**
@@ -260,6 +266,23 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
               </div>
 
               <div className={`flex flex-1 flex-col px-6 pb-6 pt-5 ${five ? "xl:px-5" : ""}`}>
+                {/* Prepay 2 / 3 years (owner 2026-12-17): term total and discount, as the app charges it */}
+                {r.terms && r.terms.length > 0 && (
+                  <div className="mb-4 rounded-xl bg-[#f6f4ef] px-3.5 py-2.5">
+                    <p className="text-[12.5px] font-semibold uppercase tracking-[0.04em] text-ink/55">{labels.termsTitle}</p>
+                    <ul className="mt-1.5 space-y-1 text-[14px] tabular-nums text-ink/85">
+                      {r.terms.map((t) => (
+                        <li key={t.years} className="flex items-baseline justify-between gap-2">
+                          <span>{labels.termYears.replace("{n}", String(t.years))}</span>
+                          <span className="flex items-baseline gap-1.5 whitespace-nowrap">
+                            <strong className="font-semibold text-ink">{money(locale, t.total, 0)} Kč</strong>
+                            {t.discountPct > 0 && <span className="rounded-full bg-emerald-600 px-1.5 py-px text-[11.5px] font-semibold text-white">−{t.discountPct}%</span>}
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
                 <ul className="space-y-2.5 text-[15px] leading-snug text-ink/85">
                   {/* Dấu tích xanh = gói có, X đỏ = gói không có (owner 2026-12-04) */}
                   {[

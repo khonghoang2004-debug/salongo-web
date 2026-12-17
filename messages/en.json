@@ -1909,7 +1909,9 @@
       "saveYear": "Save {total} CZK/year",
       "switchYear": "Pay yearly, save {total} CZK",
       "monthShort": "Month",
-      "yearShort": "Year"
+      "yearShort": "Year",
+      "termsTitle": "Prepay several years",
+      "termYears": "{n} years"
     },
     "renew": {
       "title": "How do I renew my SalonGo plan?",

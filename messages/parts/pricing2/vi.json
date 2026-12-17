@@ -62,7 +62,9 @@
     "saveYear": "Tiết kiệm {total} Kč/năm",
     "switchYear": "Trả theo năm, tiết kiệm {total} Kč",
     "monthShort": "Tháng",
-    "yearShort": "Năm"
+    "yearShort": "Năm",
+    "termsTitle": "Trả trước nhiều năm",
+    "termYears": "{n} năm"
   },
   "renew": {
     "title": "Gia hạn gói SalonGo thế nào?",

@@ -29,7 +29,12 @@ export type SitePlan = {
   highlighted: boolean;
   /** true = gói chỉ bán theo năm (Studio): giá chính là `yearly`, không có kỳ tháng. */
   yearlyOnly: boolean;
+  /** Trả trước 2 / 3 năm (chủ chốt 17/12/2026), ngắn trước; [] = gói chỉ bán tháng / 1 năm. */
+  terms: SiteTerm[];
 };
+
+/** Một kỳ trả trước nhiều năm: tổng tiền cả kỳ (CZK) và % giảm, đúng số app tính (Admin → Gói). */
+export type SiteTerm = { years: number; total: number; discountPct: number };
 
 /** Giá mỗi IČO thêm ngoài số IČO có trong gói salon (CZK / tháng, chủ chốt 04/12/2026). */
 export const PLAN_EXTRA_ICO_CZK = 99;
@@ -45,6 +50,8 @@ export type DeskPlan = {
   monthlyDiscountPct: number | null;
   yearly: number | null;
   yearlyDiscountPct: number | null;
+  /** Trả trước 2 / 3 năm (Studio −5 % / −10 %, chủ chốt 17/12/2026); [] khi app chưa bán. */
+  terms: SiteTerm[];
   /**
    * true = app đang bán gói (API trả về mã DESK): web hiện nút đăng ký / mua.
    * false = app chưa bán (API không có DESK, hoặc đang dùng giá dự phòng): web hiện "Sắp ra mắt" và giá dự kiến,
@@ -82,6 +89,8 @@ export const FALLBACK_DESK: DeskPlan = {
   monthlyDiscountPct: null,
   yearly: 999,
   yearlyDiscountPct: null,
+  // Kỳ nhiều năm chỉ hiện khi app gửi (Admin → Gói đã bật): giá dự phòng không hứa kỳ chưa bán.
+  terms: [],
   live: false,
   yearlyOnly: true,
 };
@@ -101,6 +110,7 @@ const fb = (code: PlanCode, monthly: number, staff: number | null, branches: num
   icos: FALLBACK_ICOS[code],
   highlighted,
   yearlyOnly: false,
+  terms: [],
 });
 
 /** Giới hạn của Studio khi app chưa gửi số: 3 thợ, 1 chi nhánh, 1 IČO, không email marketing. */
@@ -175,7 +185,21 @@ function mapPrice(raw: Record<string, unknown>): Price | null {
         : Math.round((1 - monthlyCents / list) * 100),
     yearly: posInt(yearlyCents) ? yearlyCents / 100 : null,
     yearlyDiscountPct: typeof pct === "number" && pct > 0 && pct < 100 ? pct : null,
+    terms: mapTerms(raw.terms),
   };
+}
+
+/** `terms` của app (2+ năm). App cũ không gửi → []; mục sai bị bỏ qua, không làm hỏng cả gói. */
+function mapTerms(v: unknown): SiteTerm[] {
+  if (!Array.isArray(v)) return [];
+  const out: SiteTerm[] = [];
+  for (const t of v) {
+    if (!isObj(t) || !posInt(t.years) || t.years < 2 || t.years > 10 || !posInt(t.priceCents)) continue;
+    const d = t.discountPct;
+    if (out.some((x) => x.years === t.years)) continue;
+    out.push({ years: t.years, total: t.priceCents / 100, discountPct: typeof d === "number" && Number.isInteger(d) && d >= 0 && d < 100 ? d : 0 });
+  }
+  return out.sort((a, b) => a.years - b.years);
 }
 
 export function mapPlansResponse(json: unknown): SitePlans | null {

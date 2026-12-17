@@ -1909,7 +1909,9 @@
       "saveYear": "{total} CZK/Jahr gespart",
       "switchYear": "Jährlich zahlen, {total} CZK sparen",
       "monthShort": "Monat",
-      "yearShort": "Jahr"
+      "yearShort": "Jahr",
+      "termsTitle": "Mehrere Jahre im Voraus",
+      "termYears": "{n} Jahre"
     },
     "renew": {
       "title": "Wie verlängere ich meinen Tarif?",

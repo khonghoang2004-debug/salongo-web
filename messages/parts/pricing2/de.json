@@ -64,7 +64,9 @@
     "monthShort": "Monat",
     "yearShort": "Jahr",
     "termsTitle": "Mehrere Jahre im Voraus",
-    "termYears": "{n} Jahre"
+    "termYears": "{n} Jahre",
+    "termSave": "Sie sparen {total} Kč",
+    "termTotal": "gesamt {total} Kč"
   },
   "renew": {
     "title": "Wie verlängere ich meinen Tarif?",

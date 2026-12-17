@@ -28,7 +28,7 @@ export type PlanRow = {
   /** −X% khi trả theo năm (từ app); null = không giảm */
   yearlyDiscountPct?: number | null;
   /** Trả trước 2 / 3 năm (tổng cả kỳ, % giảm) từ app; [] = không có. */
-  terms?: Array<{ years: number; total: number; discountPct: number }>;
+  terms?: Array<{ years: number; total: number; discountPct: number; save: number }>;
   highlighted: boolean;
   trialAria: string;
   renewAria: string;
@@ -63,6 +63,10 @@ export type PlanTableLabels = {
   termsTitle: string;
   /** "{n} năm" — {n} được thay ở client */
   termYears: string;
+  /** "Tiết kiệm {total} Kč" */
+  termSave: string;
+  /** "Tổng {total} Kč" */
+  termTotal: string;
 };
 
 /**
@@ -270,14 +274,18 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
                 {r.terms && r.terms.length > 0 && (
                   <div className="mb-4 rounded-xl bg-[#f6f4ef] px-3.5 py-2.5">
                     <p className="text-[12.5px] font-semibold uppercase tracking-[0.04em] text-ink/55">{labels.termsTitle}</p>
-                    <ul className="mt-1.5 space-y-1 text-[14px] tabular-nums text-ink/85">
+                    {/* Savings first and large (owner 2026-12-17), the term total small below */}
+                    <ul className="mt-1.5 space-y-2 tabular-nums">
                       {r.terms.map((t) => (
-                        <li key={t.years} className="flex items-baseline justify-between gap-2">
-                          <span>{labels.termYears.replace("{n}", String(t.years))}</span>
-                          <span className="flex items-baseline gap-1.5 whitespace-nowrap">
-                            <strong className="font-semibold text-ink">{money(locale, t.total, 0)} Kč</strong>
-                            {t.discountPct > 0 && <span className="rounded-full bg-emerald-600 px-1.5 py-px text-[11.5px] font-semibold text-white">−{t.discountPct}%</span>}
-                          </span>
+                        <li key={t.years}>
+                          <div className="flex items-baseline justify-between gap-2">
+                            <span className="text-[14.5px] font-semibold text-ink">
+                              {labels.termYears.replace("{n}", String(t.years))}
+                              {t.discountPct > 0 && <span className="ml-1.5 rounded-full bg-emerald-600 px-1.5 py-px text-[11.5px] font-semibold text-white">−{t.discountPct}%</span>}
+                            </span>
+                            {t.save >= 1 && <strong className="whitespace-nowrap text-[15px] font-bold text-emerald-700">{withTotal(labels.termSave, money(locale, t.save, 0))}</strong>}
+                          </div>
+                          <p className="text-right text-[12.5px] text-ink/55">{withTotal(labels.termTotal, money(locale, t.total, 0))}</p>
                         </li>
                       ))}
                     </ul>

@@ -35,7 +35,11 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
       yearly: p.yearly,
       yearlyOnly: p.yearlyOnly,
       yearlyDiscountPct: p.yearlyDiscountPct,
-      terms: p.terms,
+      // Savings of a term: against paying monthly for as long (Studio: against buying 1 year each year).
+      terms: p.terms.map((x) => ({
+        ...x,
+        save: Math.round((p.yearlyOnly ? (p.yearly ?? 0) * x.years : p.monthly * 12 * x.years) - x.total),
+      })),
       highlighted: p.highlighted,
       trialAria: t("trialAria", { plan: name }),
       renewAria: t("renewAria", { plan: name }),
@@ -74,6 +78,8 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
               renew: t("renew"),
               termsTitle: t("termsTitle"),
               termYears: t.raw("termYears") as string,
+              termSave: t.raw("termSave") as string,
+              termTotal: t.raw("termTotal") as string,
             }}
           />
         </div>

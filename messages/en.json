@@ -1911,7 +1911,9 @@
       "monthShort": "Month",
       "yearShort": "Year",
       "termsTitle": "Prepay several years",
-      "termYears": "{n} years"
+      "termYears": "{n} years",
+      "termSave": "Save {total} Kč",
+      "termTotal": "total {total} Kč"
     },
     "renew": {
       "title": "How do I renew my SalonGo plan?",

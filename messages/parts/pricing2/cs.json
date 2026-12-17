@@ -61,8 +61,8 @@
     "yearOnly": "Platí se jen ročně",
     "saveYear": "Ušetříte {total} Kč/rok",
     "switchYear": "Ročně ušetříte {total} Kč",
-    "monthShort": "Měsíc",
-    "yearShort": "Rok",
+    "monthShort": "1 měsíc",
+    "yearShort": "1 rok",
     "termYears": "{n} roky",
     "termSave": "Ušetříte {total} Kč",
     "termBilled": "{total} Kč placeno na {n}"

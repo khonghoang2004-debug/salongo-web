@@ -61,8 +61,8 @@
     "yearOnly": "Billed yearly only",
     "saveYear": "Save {total} CZK/year",
     "switchYear": "Pay yearly, save {total} CZK",
-    "monthShort": "Month",
-    "yearShort": "Year",
+    "monthShort": "1 month",
+    "yearShort": "1 year",
     "termYears": "{n} years",
     "termSave": "Save {total} Kč",
     "termBilled": "{total} Kč billed for {n}"

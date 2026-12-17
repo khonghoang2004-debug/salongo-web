@@ -1908,8 +1908,8 @@
       "yearOnly": "Chỉ trả theo năm",
       "saveYear": "Tiết kiệm {total} Kč/năm",
       "switchYear": "Trả theo năm, tiết kiệm {total} Kč",
-      "monthShort": "Tháng",
-      "yearShort": "Năm",
+      "monthShort": "1 tháng",
+      "yearShort": "1 năm",
       "termYears": "{n} năm",
       "termSave": "Tiết kiệm {total} Kč",
       "termBilled": "{total} Kč trả cho {n}"

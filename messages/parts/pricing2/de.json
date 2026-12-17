@@ -61,8 +61,8 @@
     "yearOnly": "Nur jährliche Zahlung",
     "saveYear": "{total} CZK/Jahr gespart",
     "switchYear": "Jährlich zahlen, {total} CZK sparen",
-    "monthShort": "Monat",
-    "yearShort": "Jahr",
+    "monthShort": "1 Monat",
+    "yearShort": "1 Jahr",
     "termYears": "{n} Jahre",
     "termSave": "Sie sparen {total} Kč",
     "termBilled": "{total} Kč für {n}"

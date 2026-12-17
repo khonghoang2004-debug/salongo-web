@@ -3,9 +3,8 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { ChevronDown, Download } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
-import { AppleIcon, WindowsIcon } from "@/components/site/BrandIcons";
 import { DOWNLOAD_LINKS } from "@/lib/app-links";
-import { StoreBadges } from "./StoreBadges";
+import { DesktopBadges, StoreBadges } from "./StoreBadges";
 import { KASA_DOWNLOAD } from "@/lib/kasa";
 
 type Os = "mac" | "win";
@@ -110,25 +109,11 @@ export function DownloadMenu({ place, className = "" }: { place: "hero" | "foote
               </div>
               {/* Máy tính trên, điện thoại dưới (huy hiệu chuẩn App Store / Google Play, owner 2026-12-17) */}
               <p className="mt-3.5 text-[12.5px] font-medium text-muted">{t("download.computer")}</p>
-              <div className="mt-1.5 grid grid-cols-2 gap-2">
-                {a.links.map((l) => (
-                  <a
-                    key={l.os}
-                    href={l.href}
-                    aria-label={`${a.name}, ${l.label}`}
-                    onClick={() => setOpen(false)}
-                    rel="nofollow"
-                    className="inline-flex min-h-[40px] items-center justify-center gap-1.5 whitespace-nowrap rounded-[10px] border border-line px-1 text-[13px] font-medium transition-colors hover:border-ink/40"
-                  >
-                    {l.os === "win" ? <WindowsIcon className="size-3.5" /> : <AppleIcon className="size-4" />}
-                    {l.label}
-                  </a>
-                ))}
-              </div>
+              <DesktopBadges locale={locale} mac={a.links[0].href} win={a.links[1].href} className="mt-1.5" />
               {a.phone && (
                 <>
                   <p className="mt-3 text-[12.5px] font-medium text-muted">{t("download.phone")}</p>
-                  <StoreBadges locale={locale} size="sm" className="mt-1.5 !gap-2" />
+                  <StoreBadges locale={locale} size="sm" grid className="mt-1.5" />
                 </>
               )}
             </div>

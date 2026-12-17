@@ -1,7 +1,7 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { Check } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import { SIGNUP_URL, appLink, renewLink } from "@/lib/app-links";
+import { SIGNUP_URL, appLink, renewLink, type BillingCycle } from "@/lib/app-links";
 import { maxYearlyDiscount, PLAN_EXTRA_ICO_CZK, type SitePlans } from "@/lib/plans";
 import { PlanTable, type PlanRow } from "./PlanTable";
 import { money } from "./format";
@@ -43,7 +43,9 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
       highlighted: p.highlighted,
       trialAria: t("trialAria", { plan: name }),
       renewAria: t("renewAria", { plan: name }),
-      renewHref: { month: renewLink(locale, p.code, "month"), year: renewLink(locale, p.code, "year") },
+      renewHref: Object.fromEntries(
+        (["month", "year", ...p.terms.map((x) => `${x.years}y`)] as BillingCycle[]).map((c) => [c, renewLink(locale, p.code, c)])
+      ) as Partial<Record<BillingCycle, string>>,
     };
   });
 
@@ -76,10 +78,9 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
               popular: t("popular"),
               trial: t("trial"),
               renew: t("renew"),
-              termsTitle: t("termsTitle"),
               termYears: t.raw("termYears") as string,
               termSave: t.raw("termSave") as string,
-              termTotal: t.raw("termTotal") as string,
+              termBilled: t.raw("termBilled") as string,
             }}
           />
         </div>

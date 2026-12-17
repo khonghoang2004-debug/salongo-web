@@ -78,6 +78,8 @@ const SECURITY_HEADERS = [
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   poweredByHeader: false,
+  // Local testing from a phone on the same Wi-Fi (next dev only): DEV_ORIGINS=192.168.x.x,127.0.0.1
+  ...(process.env.DEV_ORIGINS ? { allowedDevOrigins: process.env.DEV_ORIGINS.split(",").map((h) => h.trim()).filter(Boolean) } : {}),
   async headers() {
     return [
       { source: "/:path*", headers: SECURITY_HEADERS },

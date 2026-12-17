@@ -8,7 +8,8 @@ export const APP_URL = "https://app.salongo.eu";
 export const SIGNUP_URL = `${APP_URL}/signup`;
 export const LOGIN_URL = `${APP_URL}/login`;
 
-export type BillingCycle = "month" | "year";
+/** "2y" / "3y" / "5y": prepaid multi-year term (app reads it on /renew, owner 2026-12-17). */
+export type BillingCycle = "month" | "year" | "2y" | "3y" | "5y";
 
 /**
  * "Gia hạn / Mua gói": trang /renew của app. Không dùng /dashboard/subscription: trên iPhone có app SalonGo,
@@ -19,12 +20,12 @@ export const RENEW_URL = `${APP_URL}/renew`;
 
 /**
  * Giá trị hợp lệ trong hợp đồng link với app (không đổi): lang ∈ 4 ngôn ngữ của web (giống src/i18n/routing.ts),
- * plan ∈ BASIC|PRO|PREMIUM|PLATINUM|DESK, cycle ∈ month|year. Giá trị khác không bao giờ được đưa vào URL:
+ * plan ∈ BASIC|PRO|PREMIUM|PLATINUM|DESK, cycle ∈ month|year|2y|3y|5y. Giá trị khác không bao giờ được đưa vào URL:
  * lang lạ → ngôn ngữ mặc định "vi", plan / cycle lạ → bỏ tham số (app mở màn chọn gói bình thường).
  */
 export const APP_LOCALES = ["vi", "en", "cs", "de"] as const;
 export const APP_PLANS = ["BASIC", "PRO", "PREMIUM", "PLATINUM", "DESK"] as const;
-export const BILLING_CYCLES = ["month", "year"] as const;
+export const BILLING_CYCLES = ["month", "year", "2y", "3y", "5y"] as const;
 
 const oneOf = <T extends string>(list: readonly T[], v: unknown): v is T => typeof v === "string" && (list as readonly string[]).includes(v);
 const appLang = (locale: string) => (oneOf(APP_LOCALES, locale) ? locale : APP_LOCALES[0]);

@@ -33,7 +33,7 @@ export type PlanRow = {
   trialAria: string;
   renewAria: string;
   /** Link Gia hạn cho từng kỳ (tạo sẵn ở server bằng renewLink) */
-  renewHref: Record<BillingCycle, string>;
+  renewHref: Partial<Record<BillingCycle, string>>;
 };
 
 export type PlanTableLabels = {
@@ -59,14 +59,12 @@ export type PlanTableLabels = {
   popular: string;
   trial: string;
   renew: string;
-  /** "Trả trước nhiều năm" */
-  termsTitle: string;
   /** "{n} năm" — {n} được thay ở client */
   termYears: string;
   /** "Tiết kiệm {total} Kč" */
   termSave: string;
-  /** "Tổng {total} Kč" */
-  termTotal: string;
+  /** "{total} Kč trả cho {n}" ({n} = termYears) */
+  termBilled: string;
 };
 
 /**
@@ -199,12 +197,21 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
           const tier = tierOf(r.code);
           const yearOnly = !!r.yearlyOnly && r.yearly !== null;
           const canSwitch = !yearOnly && r.yearly !== null;
-          const cardCycle = own[r.code] ?? cycle;
+          const terms = r.terms ?? [];
+          const picked = own[r.code] ?? cycle;
+          // A term card choice ("2y"/"3y") only when this plan sells that term; else the shared Tháng/Năm switch.
+          const term = terms.find((x) => `${x.years}y` === picked) ?? null;
+          const cardCycle = term ? "year" : picked;
           const yearOn = yearOnly || (cardCycle === "year" && r.yearly !== null);
+          // Card switch: Tháng / Năm / 2 năm / 3 năm (Studio: Năm / 2 năm / 3 năm). Only the picked one shows its price
+          // and saving (owner 2026-12-17: no list of every term).
+          const options: BillingCycle[] = [...(canSwitch ? (["month", "year"] as const) : yearOnly && terms.length > 0 ? (["year"] as const) : []), ...terms.map((x) => `${x.years}y` as BillingCycle)];
           // Số tiền tiết kiệm một năm so với trả tháng (làm tròn Kč); chỉ hiện khi thật sự rẻ hơn.
           const saving = canSwitch ? Math.round(r.monthly * 12 - r.yearly!) : 0;
-          const shown = yearOnly ? r.yearly! : yearOn ? r.yearly! / 12 : r.monthly;
-          const effectiveCycle: BillingCycle = yearOn ? "year" : "month";
+          const termSave = term ? term.save : 0;
+          const shown = term ? (yearOnly ? term.total / term.years : term.total / (12 * term.years)) : yearOnly ? r.yearly! : yearOn ? r.yearly! / 12 : r.monthly;
+          const effectiveCycle: BillingCycle = term ? (`${term.years}y` as BillingCycle) : yearOn ? "year" : "month";
+          const termLabel = (y: number) => labels.termYears.replace("{n}", String(y));
           return (
             <li key={r.code} id={`plan-${r.code.toLowerCase()}`} data-tier={r.code.toLowerCase()} {...(tier.metal ? { "data-metal": "" } : {})} className={`relative flex min-w-0 scroll-mt-24 flex-col rounded-[20px] bg-white transition-shadow target:shadow-[0_0_0_3px_#e8c766,0_24px_60px_-20px_rgba(212,175,55,0.55)] ${tier.frame}`}>
                             {/* Tag on the top-right corner, half over the card edge, so every card's rows line up (owner 2026-12-16) */}
@@ -219,10 +226,18 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
 <div className={`relative overflow-hidden rounded-t-[inherit] px-6 pb-6 pt-6 ${five ? "xl:px-5" : ""} ${tier.band} ${tier.metal ? "metal-sheen" : ""}`}>
                 <h3 className={`text-[1.55rem] font-semibold leading-tight tracking-[-0.02em] ${tier.title}`}>{r.name}</h3>
                 <p className={`mt-1 text-[14.5px] sm:min-h-[2lh] ${tier.sub}`}>{r.fit}</p>
-                {canSwitch && (
-                  <div role="radiogroup" aria-label={`${labels.cycle}: ${r.name}`} className="mt-4 inline-flex rounded-full bg-black/25 p-0.5 ring-1 ring-white/15">
-                    {(["month", "year"] as const).map((c) => {
-                      const on = (c === "year") === yearOn;
+                {options.length > 1 && (
+                  // Segments in one row, label over its −% (like the app's phone switch), so 4 choices never wrap.
+                  <div
+                    role="radiogroup"
+                    aria-label={`${labels.cycle}: ${r.name}`}
+                    className="mt-4 grid w-full rounded-2xl bg-black/25 p-0.5 ring-1 ring-white/15"
+                    style={{ gridTemplateColumns: `repeat(${options.length}, minmax(0, 1fr))` }}
+                  >
+                    {options.map((c) => {
+                      const on = c === effectiveCycle;
+                      const t = terms.find((x) => `${x.years}y` === c);
+                      const pct = t ? t.discountPct : c === "year" ? r.yearlyDiscountPct ?? 0 : 0;
                       return (
                         <button
                           key={c}
@@ -230,13 +245,13 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
                           role="radio"
                           aria-checked={on}
                           onClick={() => setOwn((o) => ({ ...o, [r.code]: c }))}
-                          className={`inline-flex min-h-9 items-center gap-1.5 rounded-full px-3.5 text-[13.5px] font-medium transition-colors motion-reduce:transition-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${
+                          className={`flex min-h-11 flex-col items-center justify-center rounded-[14px] px-1 leading-tight transition-colors motion-reduce:transition-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white ${
                             on ? "bg-white text-ink" : "text-white/80 hover:text-white"
                           }`}
                         >
-                          {c === "month" ? labels.monthShort : labels.yearShort}
-                          {c === "year" && r.yearlyDiscountPct ? (
-                            <span className="rounded-full bg-emerald-500 px-1.5 py-px text-[11.5px] font-semibold tabular-nums text-white">−{r.yearlyDiscountPct}%</span>
+                          <span className="whitespace-nowrap text-[13px] font-semibold">{c === "month" ? labels.monthShort : t ? termLabel(t.years) : labels.yearShort}</span>
+                          {pct > 0 ? (
+                            <span className={`text-[11.5px] font-bold tabular-nums ${on ? "text-emerald-600" : "text-emerald-400"}`}>−{pct}%</span>
                           ) : null}
                         </button>
                       );
@@ -246,12 +261,15 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
                 <p className={`mt-6 flex flex-wrap items-baseline gap-x-2 ${five ? "xl:flex-nowrap xl:gap-x-1.5" : ""}`} aria-live="polite">
                   {!yearOn && r.listMonthly !== null && <s className={`text-[1.05rem] tabular-nums ${five ? "xl:text-[0.95rem]" : ""} ${tier.sub}`}>{money(locale, r.listMonthly)}</s>}
                   {/* Giá năm: gạch giá tháng gốc bên cạnh để thấy rẻ hơn */}
-                  {yearOn && !yearOnly && saving > 0 && <s className={`text-[1.05rem] tabular-nums ${five ? "xl:text-[0.95rem]" : ""} ${tier.sub}`}>{money(locale, r.monthly)}</s>}
-                  <span className={`text-[2.6rem] font-semibold leading-none tracking-[-0.04em] tabular-nums ${five ? "xl:text-[1.8rem]" : ""} ${tier.price}`}>{money(locale, shown, yearOn ? 0 : 2)}</span>
+                  {term && yearOnly && termSave >= 1 && <s className={`text-[1.05rem] tabular-nums ${five ? "xl:text-[0.95rem]" : ""} ${tier.sub}`}>{money(locale, r.yearly!)}</s>}
+                  {yearOn && !yearOnly && (term ? termSave >= 1 : saving > 0) && <s className={`text-[1.05rem] tabular-nums ${five ? "xl:text-[0.95rem]" : ""} ${tier.sub}`}>{money(locale, r.monthly)}</s>}
+                  <span className={`text-[2.6rem] font-semibold leading-none tracking-[-0.04em] tabular-nums ${five ? "xl:text-[1.8rem]" : ""} ${tier.price}`}>{money(locale, shown, yearOn || term ? 0 : 2)}</span>
                   <span className={`text-[14px] ${five ? "xl:text-[13px]" : ""} ${tier.sub}`}>{yearOnly ? labels.perYear : labels.perMonth}</span>
                 </p>
                 <p className={`mt-2 min-h-[1.25rem] text-[13.5px] tabular-nums ${tier.sub}`}>
-                  {yearOnly
+                  {term
+                    ? withTotal(labels.termBilled, money(locale, term.total, 0)).replace("{n}", termLabel(term.years))
+                    : yearOnly
                     ? labels.yearOnly
                     : yearOn
                     ? withTotal(labels.billedYearly, money(locale, r.yearly!))
@@ -261,7 +279,13 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
                   {!yearOn && r.monthlyDiscountPct !== null && ` · −${r.monthlyDiscountPct}%`}
                 </p>
                 {/* Saving only on Năm; on Tháng no "switch to yearly" pill (owner 2026-12-16) */}
-                {saving > 0 && yearOn && (
+                {term && termSave >= 1 && (
+                    <p className={`mt-3 inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-emerald-500 px-3 py-1 text-[13px] font-semibold ${five ? "xl:gap-1 xl:px-2.5 xl:text-[12px]" : ""} tabular-nums text-white shadow-[0_6px_16px_-8px_rgba(0,0,0,0.6)]`}>
+                      <PiggyBank className="size-4 shrink-0" strokeWidth={2.25} aria-hidden />
+                      {withTotal(labels.termSave, money(locale, termSave, 0))}
+                    </p>
+                )}
+                {!term && saving > 0 && yearOn && (
                     <p className={`mt-3 inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-emerald-500 px-3 py-1 text-[13px] font-semibold ${five ? "xl:gap-1 xl:px-2.5 xl:text-[12px]" : ""} tabular-nums text-white shadow-[0_6px_16px_-8px_rgba(0,0,0,0.6)]`}>
                       <PiggyBank className="size-4 shrink-0" strokeWidth={2.25} aria-hidden />
                       {withTotal(labels.saveYear, money(locale, saving, 0))}
@@ -270,27 +294,6 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
               </div>
 
               <div className={`flex flex-1 flex-col px-6 pb-6 pt-5 ${five ? "xl:px-5" : ""}`}>
-                {/* Prepay 2 / 3 years (owner 2026-12-17): term total and discount, as the app charges it */}
-                {r.terms && r.terms.length > 0 && (
-                  <div className="mb-4 rounded-xl bg-[#f6f4ef] px-3.5 py-2.5">
-                    <p className="text-[12.5px] font-semibold uppercase tracking-[0.04em] text-ink/55">{labels.termsTitle}</p>
-                    {/* Savings first and large (owner 2026-12-17), the term total small below */}
-                    <ul className="mt-1.5 space-y-2 tabular-nums">
-                      {r.terms.map((t) => (
-                        <li key={t.years}>
-                          <div className="flex items-baseline justify-between gap-2">
-                            <span className="text-[14.5px] font-semibold text-ink">
-                              {labels.termYears.replace("{n}", String(t.years))}
-                              {t.discountPct > 0 && <span className="ml-1.5 rounded-full bg-emerald-600 px-1.5 py-px text-[11.5px] font-semibold text-white">−{t.discountPct}%</span>}
-                            </span>
-                            {t.save >= 1 && <strong className="whitespace-nowrap text-[15px] font-bold text-emerald-700">{withTotal(labels.termSave, money(locale, t.save, 0))}</strong>}
-                          </div>
-                          <p className="text-right text-[12.5px] text-ink/55">{withTotal(labels.termTotal, money(locale, t.total, 0))}</p>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
                 <ul className="space-y-2.5 text-[15px] leading-snug text-ink/85">
                   {/* Dấu tích xanh = gói có, X đỏ = gói không có (owner 2026-12-04) */}
                   {[
@@ -311,7 +314,7 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
                 </ul>
                 {/* Gia hạn là nút chính (khách đang dùng); Dùng thử nhỏ hơn bên dưới */}
                 <div className="mt-auto flex flex-col gap-2 pt-6">
-                  <a href={r.renewHref[effectiveCycle]} aria-label={r.renewAria} className={`${tier.cta} w-full`}>
+                  <a href={r.renewHref[effectiveCycle] ?? r.renewHref.year ?? r.renewHref.month} aria-label={r.renewAria} className={`${tier.cta} w-full`}>
                     {labels.renew}
                   </a>
                   <a href={signupHref} aria-label={r.trialAria} className="inline-flex min-h-10 items-center justify-center rounded-full border border-line px-4 text-[14px] font-medium text-ink/75 transition-colors hover:border-ink/30 hover:text-ink">

@@ -63,10 +63,9 @@
     "switchYear": "Ročně ušetříte {total} Kč",
     "monthShort": "Měsíc",
     "yearShort": "Rok",
-    "termsTitle": "Předplatit na více let",
     "termYears": "{n} roky",
     "termSave": "Ušetříte {total} Kč",
-    "termTotal": "celkem {total} Kč"
+    "termBilled": "{total} Kč placeno na {n}"
   },
   "renew": {
     "title": "Jak prodloužit tarif SalonGo?",

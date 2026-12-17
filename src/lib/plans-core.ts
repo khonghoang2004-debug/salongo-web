@@ -103,14 +103,21 @@ const fb = (code: PlanCode, monthly: number, staff: number | null, branches: num
   yearlyOnly: false,
 });
 
-/** Studio (DESK) từ giá của app: 3 thợ, 1 chi nhánh, 1 IČO, không email marketing. */
-const studioPlan = (price: Omit<DeskPlan, "live" | "yearlyOnly">, yearlyOnly: boolean): SitePlan => ({
+/** Giới hạn của Studio khi app chưa gửi số: 3 thợ, 1 chi nhánh, 1 IČO, không email marketing. */
+const STUDIO_DEFAULT_LIMITS = { staff: 3 as number | null, branches: 1 as number | null, icos: 1, marketing: 0 };
+
+/** Studio (DESK): giá và giới hạn lấy từ app (Admin → Gói); thiếu số thì dùng STUDIO_DEFAULT_LIMITS. */
+const studioPlan = (
+  price: Omit<DeskPlan, "live" | "yearlyOnly">,
+  yearlyOnly: boolean,
+  limits: { staff: number | null; branches: number | null; icos: number; marketing: number } = STUDIO_DEFAULT_LIMITS,
+): SitePlan => ({
   code: "DESK",
   ...price,
-  staff: 3,
-  branches: 1,
-  marketing: 0,
-  icos: 1,
+  staff: limits.staff,
+  branches: limits.branches,
+  marketing: limits.marketing,
+  icos: limits.icos,
   highlighted: false,
   yearlyOnly,
 });
@@ -137,6 +144,9 @@ export const FALLBACK_PLANS: SitePlans = {
 const isObj = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null;
 const posInt = (v: unknown): v is number => typeof v === "number" && Number.isInteger(v) && v > 0;
 const limit = (v: unknown): number | null | undefined => (v === null ? null : posInt(v) ? v : undefined);
+/** IČO mỗi chi nhánh: app gửi maxIcoPerBranch (bản cũ: maxIcos). */
+const icosOf = (raw: Record<string, unknown>): number | null =>
+  posInt(raw.maxIcoPerBranch) ? raw.maxIcoPerBranch : posInt(raw.maxIcos) ? raw.maxIcos : null;
 
 /**
  * Đọc JSON của /api/public/plans. Trả null khi sai hợp đồng (người gọi dùng FALLBACK_PLANS).
@@ -185,7 +195,17 @@ export function mapPlansResponse(json: unknown): SitePlans | null {
       // Gói Bàn sai dữ liệu không được làm hỏng cả bảng giá: bỏ qua, web hiện "Sắp ra mắt"
       if (price) {
         desk = { ...price, live: true, yearlyOnly: raw.yearlyOnly === true && price.yearly !== null };
-        plans.push(studioPlan(price, desk.yearlyOnly));
+        const st = limit(raw.maxStaff);
+        const br = limit(raw.maxLocations);
+        const mk = raw.marketingEmailsPerMonth;
+        plans.push(
+          studioPlan(price, desk.yearlyOnly, {
+            staff: st === undefined ? STUDIO_DEFAULT_LIMITS.staff : st,
+            branches: br === undefined ? STUDIO_DEFAULT_LIMITS.branches : br,
+            icos: icosOf(raw) ?? STUDIO_DEFAULT_LIMITS.icos,
+            marketing: typeof mk === "number" && Number.isInteger(mk) && mk >= 0 ? mk : STUDIO_DEFAULT_LIMITS.marketing,
+          }),
+        );
       }
       continue;
     }
@@ -195,7 +215,7 @@ export function mapPlansResponse(json: unknown): SitePlans | null {
     if (staff === undefined || branches === undefined) return null;
     const mk = raw.marketingEmailsPerMonth;
     const marketing = typeof mk === "number" && Number.isInteger(mk) && mk >= 0 ? mk : FALLBACK_MARKETING[code as PlanCode];
-    const icos = posInt(raw.maxIcos) ? raw.maxIcos : FALLBACK_ICOS[code as PlanCode];
+    const icos = icosOf(raw) ?? FALLBACK_ICOS[code as PlanCode];
     plans.push({ code: code as PlanCode, ...price, staff, branches, marketing, icos, highlighted: raw.isPopular === true, yearlyOnly: false });
   }
   if (!plans.some((x) => x.code !== "DESK")) return null;

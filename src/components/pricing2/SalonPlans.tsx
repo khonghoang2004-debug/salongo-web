@@ -19,7 +19,9 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
     return {
       code: p.code,
       name,
-      fit: t(`fit${p.code}`),
+      // Số chi nhánh / thợ trong câu "dành cho ai" lấy từ gói (Admin → Gói), không ghi cứng trong chữ.
+      // Không giới hạn (null) thì bỏ câu có số, để không hiện "tới 0".
+      fit: (p.code === "DESK" ? p.staff : p.code === "BASIC" ? 1 : p.branches) === null ? "" : t(`fit${p.code}`, { branches: p.branches ?? 0, staff: p.staff ?? 0 }),
       icos: t("icos", { n: p.icos }),
       staff: p.staff === null ? t("staffAll") : t("staff", { n: p.staff }),
       branches: p.branches === null ? t("branchesAll") : t("branches", { n: p.branches }),

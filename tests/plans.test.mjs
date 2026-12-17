@@ -133,7 +133,7 @@ test("gói Studio (DESK, 15/12/2026): là gói đầu tiên trong bảng, chỉ 
   const studio = { code: "DESK", name: "Studio", isPopular: false, monthlyPriceCents: 8325, yearlyPriceCents: 99900, yearlyDiscountPct: null, maxStaff: 1, maxLocations: 1, yearlyOnly: true, kind: "desk" };
   const r = mapPlansResponse({ ...ok, plans: [...ok.plans, studio] });
   assert.deepEqual(r.plans.map((p) => p.code), ["DESK", "BASIC", "PRO", "PREMIUM"]);
-  assert.deepEqual(r.plans[0], { code: "DESK", monthly: 83.25, listMonthly: null, monthlyDiscountPct: null, yearly: 999, yearlyDiscountPct: null, staff: 3, branches: 1, marketing: 0, icos: 1, highlighted: false, yearlyOnly: true });
+  assert.deepEqual(r.plans[0], { code: "DESK", monthly: 83.25, listMonthly: null, monthlyDiscountPct: null, yearly: 999, yearlyDiscountPct: null, staff: 1, branches: 1, marketing: 0, icos: 1, highlighted: false, yearlyOnly: true });
   assert.equal(r.desk.live, true);
   assert.equal(planTokens(r, "vi").priceDesk, "999");
   // "giá từ … / tháng" chỉ tính gói có giá tháng
@@ -213,4 +213,19 @@ test("IČO theo gói (Pro 6 từ 16/12/2026): lấy maxIcos từ app, thiếu th
   const r = mapPlansResponse({ ...ok, plans: ok.plans.map((p) => (p.code === "PRO" ? { ...p, maxIcos: 7 } : p)) });
   assert.equal(r.plans.find((p) => p.code === "PRO").icos, 7, "the app's number wins");
   assert.equal(r.plans.find((p) => p.code === "BASIC").icos, 2);
+});
+
+test("Admin → Gói: IČO từ maxIcoPerBranch, Studio lấy số thợ / chi nhánh / IČO từ app (17/12/2026)", () => {
+  const desk = { code: "DESK", name: "Studio", monthlyPriceCents: 8300, yearlyPriceCents: 99900, yearlyDiscountPct: 0, maxStaff: 2, maxLocations: 1, maxIcoPerBranch: 1, marketingEmailsPerMonth: 0, yearlyOnly: true };
+  const r = mapPlansResponse({ ...ok, plans: [desk, ...ok.plans.map((p) => (p.code === "PRO" ? { ...p, maxIcoPerBranch: 9 } : p))] });
+  assert.equal(r.plans.find((p) => p.code === "PRO").icos, 9);
+  const s = r.plans.find((p) => p.code === "DESK");
+  assert.equal(s.staff, 2);
+  assert.equal(s.branches, 1);
+  const r2 = mapPlansResponse({ ...ok, plans: [{ ...desk, maxStaff: 4, maxLocations: 2, maxIcoPerBranch: 3 }, ...ok.plans] });
+  const s2 = r2.plans.find((p) => p.code === "DESK");
+  assert.deepEqual([s2.staff, s2.branches, s2.icos], [4, 2, 3]);
+  const { maxStaff, maxLocations, maxIcoPerBranch, ...bare } = desk;
+  const s3 = mapPlansResponse({ ...ok, plans: [bare, ...ok.plans] }).plans.find((p) => p.code === "DESK");
+  assert.deepEqual([s3.staff, s3.branches, s3.icos], [3, 1, 1], "defaults when the app sends no numbers");
 });

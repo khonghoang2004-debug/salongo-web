@@ -66,8 +66,13 @@
     "termYears": "{n} năm",
     "termSave": "Tiết kiệm {total} Kč",
     "termBilled": "{total} Kč trả cho {n}",
-    "loyaltyYes": "Thẻ tích điểm",
-    "loyaltyNo": "Không có thẻ tích điểm"
+    "proFeatures": {
+      "loyalty": "Thẻ tích điểm",
+      "vouchers": "Bán voucher quà tặng",
+      "reviews": "Email mời đánh giá Google",
+      "receipt": "Gửi hoá đơn qua email",
+      "bookingPage": "Trang đặt lịch theo màu của tiệm"
+    }
   },
   "renew": {
     "title": "Gia hạn gói SalonGo thế nào?",

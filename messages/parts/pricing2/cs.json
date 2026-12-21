@@ -66,8 +66,13 @@
     "termYears": "{n} roky",
     "termSave": "Ušetříte {total} Kč",
     "termBilled": "{total} Kč placeno na {n}",
-    "loyaltyYes": "Věrnostní karty",
-    "loyaltyNo": "Bez věrnostních karet"
+    "proFeatures": {
+      "loyalty": "Věrnostní karty",
+      "vouchers": "Prodej dárkových poukazů",
+      "reviews": "E-maily s žádostí o hodnocení na Googlu",
+      "receipt": "Účtenky e-mailem",
+      "bookingPage": "Rezervační stránka v barvách salonu"
+    }
   },
   "renew": {
     "title": "Jak prodloužit tarif SalonGo?",

@@ -1499,7 +1499,8 @@
             "Vyberete vzhled e-mailu i jazyk příjemce. Před odesláním ho vidíte přesně tak, jak ho uvidí zákaznice.",
             "Poukaz na částku nebo na konkrétní službu, s platností i bez ní.",
             "Při placení zvolíte Poukaz: čerpá se postupně a zůstatek vidíte hned.",
-            "Papírový poukaz vytisknete i dál a zadáte i poukazy prodané před SalonGo."
+            "Papírový poukaz vytisknete i dál a zadáte i poukazy prodané před SalonGo.",
+            "Součástí tarifů Pro, Premium a Platinum."
           ],
           "alt": "Dárkový poukaz, který klient dostane e-mailem"
         },
@@ -1511,7 +1512,8 @@
             "Večer téhož dne, kdy je zákaznice doma a má čas. Čas odeslání si salon zvolí mezi 17:00 a 20:00.",
             "Jedno klepnutí: tlačítko v e-mailu otevře rovnou okno pro recenzi salonu na Googlu.",
             "Bez obtěžování: každého nejvýš 3krát, s odstupem 30, 60 nebo 90 dní. Kdo už na Google přešel, toho se znovu neptáme.",
-            "Salon může vynechat návštěvu nebo zákaznici a vidí, kolik e-mailů odešlo a kolik lidí přešlo na Google."
+            "Salon může vynechat návštěvu nebo zákaznici a vidí, kolik e-mailů odešlo a kolik lidí přešlo na Google.",
+            "Součástí tarifů Pro, Premium a Platinum."
           ],
           "alt": "E-mail s prosbou o recenzi na Googlu",
           "steps": [
@@ -1914,8 +1916,13 @@
       "termYears": "{n} roky",
       "termSave": "Ušetříte {total} Kč",
       "termBilled": "{total} Kč placeno na {n}",
-      "loyaltyYes": "Věrnostní karty",
-      "loyaltyNo": "Bez věrnostních karet"
+      "proFeatures": {
+        "loyalty": "Věrnostní karty",
+        "vouchers": "Prodej dárkových poukazů",
+        "reviews": "E-maily s žádostí o hodnocení na Googlu",
+        "receipt": "Účtenky e-mailem",
+        "bookingPage": "Rezervační stránka v barvách salonu"
+      }
     },
     "renew": {
       "title": "Jak prodloužit tarif SalonGo?",

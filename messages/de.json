@@ -1499,7 +1499,8 @@
             "E-Mail-Design und Sprache des Empfängers wählen. Vor dem Senden genau so ansehen, wie er sie sieht.",
             "Gutschein über einen Betrag oder eine Leistung, mit oder ohne Ablaufdatum.",
             "Beim Bezahlen Gutschein wählen: Er wird schrittweise eingelöst, das Restguthaben sehen Sie sofort.",
-            "Papiergutscheine gehen weiterhin, auch vor SalonGo verkaufte lassen sich erfassen."
+            "Papiergutscheine gehen weiterhin, auch vor SalonGo verkaufte lassen sich erfassen.",
+            "Enthalten in den Tarifen Pro, Premium und Platinum."
           ],
           "alt": "Die Gutschein-E-Mail, die der Kunde bekommt"
         },
@@ -1511,7 +1512,8 @@
             "Am selben Abend, wenn Kundinnen zu Hause sind und Zeit haben. Sie wählen die Uhrzeit zwischen 17:00 und 20:00.",
             "Ein Tipp: Der Button öffnet direkt das Google-Bewertungsfeld Ihres Salons, ohne Suchen.",
             "Nie aufdringlich: höchstens 3-mal pro Person, im Abstand von 30, 60 oder 90 Tagen. Wer schon bei Google war, wird nicht mehr gefragt.",
-            "Einzelne Besuche oder Kundinnen auslassen und sehen, wie viele E-Mails rausgingen und wie viele zu Google geklickt haben."
+            "Einzelne Besuche oder Kundinnen auslassen und sehen, wie viele E-Mails rausgingen und wie viele zu Google geklickt haben.",
+            "Enthalten in den Tarifen Pro, Premium und Platinum."
           ],
           "alt": "Die E-Mail mit der Bitte um eine Google-Bewertung",
           "steps": [
@@ -1914,8 +1916,13 @@
       "termYears": "{n} Jahre",
       "termSave": "Sie sparen {total} Kč",
       "termBilled": "{total} Kč für {n}",
-      "loyaltyYes": "Treuekarten",
-      "loyaltyNo": "Keine Treuekarten"
+      "proFeatures": {
+        "loyalty": "Treuekarten",
+        "vouchers": "Verkauf von Geschenkgutscheinen",
+        "reviews": "E-Mails mit Bitte um Google-Bewertung",
+        "receipt": "Belege per E-Mail",
+        "bookingPage": "Buchungsseite in den Farben des Salons"
+      }
     },
     "renew": {
       "title": "Wie verlängere ich meinen Tarif?",

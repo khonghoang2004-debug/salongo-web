@@ -9,8 +9,14 @@ import { money } from "./format";
 export const PLAN_NAMES = { DESK: "Studio", BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
 
 /** Các gói salon (giá, giới hạn, email marketing / tháng từ app qua getPlans) + một dòng "gói nào cũng có". */
-/** Gói có thẻ tích điểm (app: LOYALTY_MIN_PLAN = PRO; Basic và Studio/DESK bị khoá, chủ chốt 19/12/2026). */
-const LOYALTY_PLANS: readonly string[] = ["PRO", "PREMIUM", "PLATINUM"];
+/**
+ * Gói có các tính năng Pro. App khoá chúng cho Basic và Studio (DESK), mỗi cái một chỗ trong salongo-production:
+ * thẻ tích điểm src/server/membership/plan-gate.ts, voucher src/server/gift-vouchers/gift-voucher-core.ts,
+ * hoá đơn email src/lib/invoices/receipt-email-plan.ts, đánh giá + trang đặt lịch src/features/booking-page/plan.ts.
+ * App không gửi các quyền này qua /api/public/plans nên phải sửa tay ở đây khi app đổi.
+ */
+const PRO_FEATURE_PLANS: readonly string[] = ["PRO", "PREMIUM", "PLATINUM"];
+const PRO_FEATURES = ["loyalty", "vouchers", "reviews", "receipt", "bookingPage"] as const;
 
 export async function SalonPlans({ data }: { data: SitePlans }) {
   const t = await getTranslations("pricing2.plans");
@@ -19,7 +25,7 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
 
   const rows: PlanRow[] = data.plans.map((p) => {
     const name = PLAN_NAMES[p.code];
-    const hasLoyalty = LOYALTY_PLANS.includes(p.code);
+    const pro = PRO_FEATURE_PLANS.includes(p.code);
     return {
       code: p.code,
       name,
@@ -32,9 +38,7 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
       // Gói 2026-12: số email marketing / tháng của cả gói (mọi chi nhánh dùng chung), luôn là con số.
       marketing: p.marketing > 0 ? t("marketingPerMonth", { n: money(locale, p.marketing) }) : t("marketingNone"),
       hasMarketing: p.marketing > 0,
-      // Thẻ tích điểm: từ gói Pro trở lên, giống app (salongo-production src/server/membership/plan-gate.ts)
-      loyalty: t(hasLoyalty ? "loyaltyYes" : "loyaltyNo"),
-      hasLoyalty,
+      proFeatures: PRO_FEATURES.map((k) => ({ text: t(`proFeatures.${k}`), ok: pro })),
       tag: p.code === "PREMIUM" || p.code === "PLATINUM" ? t(`tag${p.code}`) : null,
       monthly: p.monthly,
       listMonthly: p.listMonthly,

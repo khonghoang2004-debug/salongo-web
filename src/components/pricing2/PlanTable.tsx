@@ -17,10 +17,8 @@ export type PlanRow = {
   marketing: string;
   /** false = gói không có email marketing (Basic): dòng đó hiện dấu X đỏ thay vì dấu tích xanh. */
   hasMarketing: boolean;
-  /** "Thẻ tích điểm" / "Không có thẻ tích điểm". */
-  loyalty: string;
-  /** Thẻ tích điểm chỉ có từ gói Pro (app: LOYALTY_MIN_PLAN, chủ chốt 19/12/2026); Basic và Studio hiện X đỏ. */
-  hasLoyalty: boolean;
+  /** Tính năng chỉ có từ gói Pro (thẻ tích điểm, voucher, đánh giá Google, hoá đơn email, trang đặt lịch): ok=false hiện X đỏ. */
+  proFeatures: { text: string; ok: boolean }[];
   /** Nhãn trên dải màu (Mở rộng / Chuỗi salon, owner 2026-12-04) (Premium, Platinum; owner 2026-12-04); null = không có. */
   tag: string | null;
   monthly: number;
@@ -305,7 +303,7 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
                     { text: r.staff, ok: true },
                     { text: r.branches, ok: true },
                     { text: r.marketing, ok: r.hasMarketing },
-                    { text: r.loyalty, ok: r.hasLoyalty },
+                    ...r.proFeatures,
                   ].map((line) => (
                     <li key={line.text} className={`flex gap-2.5 ${line.ok ? "" : "text-ink/55"}`}>
                       {line.ok ? (

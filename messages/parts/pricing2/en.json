@@ -66,8 +66,13 @@
     "termYears": "{n} years",
     "termSave": "Save {total} Kč",
     "termBilled": "{total} Kč billed for {n}",
-    "loyaltyYes": "Loyalty cards",
-    "loyaltyNo": "No loyalty cards"
+    "proFeatures": {
+      "loyalty": "Loyalty cards",
+      "vouchers": "Gift voucher sales",
+      "reviews": "Google review request e-mails",
+      "receipt": "Receipts by e-mail",
+      "bookingPage": "Booking page in your salon's colours"
+    }
   },
   "renew": {
     "title": "How do I renew my SalonGo plan?",

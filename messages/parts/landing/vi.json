@@ -200,7 +200,8 @@
           "Chọn mẫu email và ngôn ngữ cho người nhận. Xem trước đúng như khách sẽ thấy rồi mới gửi.",
           "Voucher theo số tiền hoặc theo một dịch vụ, có hoặc không có hạn dùng.",
           "Lúc tính tiền chọn Voucher: trừ dần, biết ngay phiếu còn bao nhiêu.",
-          "Vẫn in phiếu giấy được, và nhập cả phiếu cũ đã bán trước khi dùng SalonGo."
+          "Vẫn in phiếu giấy được, và nhập cả phiếu cũ đã bán trước khi dùng SalonGo.",
+          "Có trong gói Pro, Premium và Platinum."
         ],
         "alt": "Email voucher quà tặng khách nhận được"
       },
@@ -212,7 +213,8 @@
           "Gửi vào buổi tối cùng ngày, lúc khách đã về nhà và có thời gian. Tiệm chọn giờ từ 17:00 đến 20:00.",
           "Một chạm: nút trong email mở thẳng ô viết đánh giá Google của tiệm, khách không phải tự tìm.",
           "Không làm phiền khách: mỗi người tối đa 3 lần, cách nhau 30, 60 hoặc 90 ngày. Khách đã sang Google thì không hỏi nữa.",
-          "Tiệm có thể bỏ qua một buổi hay một khách, và xem số email đã gửi cùng số khách đã bấm sang Google."
+          "Tiệm có thể bỏ qua một buổi hay một khách, và xem số email đã gửi cùng số khách đã bấm sang Google.",
+          "Có trong gói Pro, Premium và Platinum."
         ],
         "alt": "Email mời đánh giá Google khách nhận được",
         "steps": [

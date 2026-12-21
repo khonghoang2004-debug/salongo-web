@@ -1499,7 +1499,8 @@
             "Pick the email design and the recipient's language. Preview it exactly as they will see it before sending.",
             "A voucher for an amount or for one service, with or without an expiry date.",
             "At checkout choose Voucher: it is used in parts and you see the balance at once.",
-            "Paper vouchers still work, and vouchers sold before SalonGo can be added."
+            "Paper vouchers still work, and vouchers sold before SalonGo can be added.",
+            "Included in the Pro, Premium and Platinum plans."
           ],
           "alt": "The gift voucher email a client receives"
         },
@@ -1511,7 +1512,8 @@
             "Sent the same evening, when clients are home and have time. You choose the time, 17:00 to 20:00.",
             "One tap: the button opens your salon's Google review box directly, no searching.",
             "Never pushy: at most 3 times per person, 30, 60 or 90 days apart. Anyone who went on to Google is not asked again.",
-            "Skip a visit or a client, and see how many emails went out and how many clients clicked through to Google."
+            "Skip a visit or a client, and see how many emails went out and how many clients clicked through to Google.",
+            "Included in the Pro, Premium and Platinum plans."
           ],
           "alt": "The Google review invitation a client receives",
           "steps": [
@@ -1914,8 +1916,13 @@
       "termYears": "{n} years",
       "termSave": "Save {total} Kč",
       "termBilled": "{total} Kč billed for {n}",
-      "loyaltyYes": "Loyalty cards",
-      "loyaltyNo": "No loyalty cards"
+      "proFeatures": {
+        "loyalty": "Loyalty cards",
+        "vouchers": "Gift voucher sales",
+        "reviews": "Google review request e-mails",
+        "receipt": "Receipts by e-mail",
+        "bookingPage": "Booking page in your salon's colours"
+      }
     },
     "renew": {
       "title": "How do I renew my SalonGo plan?",

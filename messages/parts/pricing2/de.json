@@ -66,8 +66,13 @@
     "termYears": "{n} Jahre",
     "termSave": "Sie sparen {total} Kč",
     "termBilled": "{total} Kč für {n}",
-    "loyaltyYes": "Treuekarten",
-    "loyaltyNo": "Keine Treuekarten"
+    "proFeatures": {
+      "loyalty": "Treuekarten",
+      "vouchers": "Verkauf von Geschenkgutscheinen",
+      "reviews": "E-Mails mit Bitte um Google-Bewertung",
+      "receipt": "Belege per E-Mail",
+      "bookingPage": "Buchungsseite in den Farben des Salons"
+    }
   },
   "renew": {
     "title": "Wie verlängere ich meinen Tarif?",

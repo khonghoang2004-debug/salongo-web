@@ -1486,7 +1486,8 @@
             "Mở thẻ là thấy ngay đã có mấy dấu, còn bao nhiêu nữa thì được quà và lịch hẹn sắp tới.",
             "Ngay trên thẻ: đặt lịch, gọi tiệm, chỉ đường, đặt lại dịch vụ lần trước.",
             "Tự tích khi tính tiền. Đủ dấu được quà: giảm tiền, giảm % hoặc miễn phí một dịch vụ.",
-            "14 mẫu hoa văn, đổi màu theo tiệm. Tiệm muốn có thẻ NFC thì chạm là ra khách."
+            "14 mẫu hoa văn, đổi màu theo tiệm. Tiệm muốn có thẻ NFC thì chạm là ra khách.",
+            "Có trong gói Pro, Premium và Platinum."
           ],
           "alt": "Thẻ tích điểm mở trên điện thoại của khách"
         },
@@ -1890,7 +1891,7 @@
         "EET 2.0",
         "Thu & Chi",
         "Tính lương",
-        "Khách hàng, tích điểm",
+        "Khách hàng",
         "Báo cáo, xuất file",
         "Không giới hạn khách và lịch hẹn"
       ],
@@ -1912,7 +1913,9 @@
       "yearShort": "1 năm",
       "termYears": "{n} năm",
       "termSave": "Tiết kiệm {total} Kč",
-      "termBilled": "{total} Kč trả cho {n}"
+      "termBilled": "{total} Kč trả cho {n}",
+      "loyaltyYes": "Thẻ tích điểm",
+      "loyaltyNo": "Không có thẻ tích điểm"
     },
     "renew": {
       "title": "Gia hạn gói SalonGo thế nào?",

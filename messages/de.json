@@ -1486,7 +1486,8 @@
             "Auf einen Blick: wie viele Stempel, wie viele bis zur Prämie und der nächste Termin.",
             "Direkt von der Karte: Termin buchen, Salon anrufen, Route, dieselbe Leistung erneut buchen.",
             "Stempel kommen automatisch beim Bezahlen. Volle Karte = Prämie: Rabatt in Kč, in % oder eine Gratisleistung.",
-            "14 Muster in der Farbe Ihres Salons. Mit NFC-Karte genügt ein Antippen."
+            "14 Muster in der Farbe Ihres Salons. Mit NFC-Karte genügt ein Antippen.",
+            "Enthalten in den Tarifen Pro, Premium und Platinum."
           ],
           "alt": "Treuekarte geöffnet auf dem Handy einer Kundin"
         },
@@ -1890,7 +1891,7 @@
         "EET 2.0",
         "Einnahmen und Ausgaben",
         "Lohnabrechnung",
-        "Kunden und Treuepunkte",
+        "Kunden",
         "Berichte und Exporte",
         "Unbegrenzt Kunden und Termine"
       ],
@@ -1912,7 +1913,9 @@
       "yearShort": "1 Jahr",
       "termYears": "{n} Jahre",
       "termSave": "Sie sparen {total} Kč",
-      "termBilled": "{total} Kč für {n}"
+      "termBilled": "{total} Kč für {n}",
+      "loyaltyYes": "Treuekarten",
+      "loyaltyNo": "Keine Treuekarten"
     },
     "renew": {
       "title": "Wie verlängere ich meinen Tarif?",

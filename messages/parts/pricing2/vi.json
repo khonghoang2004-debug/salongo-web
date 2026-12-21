@@ -43,7 +43,7 @@
       "EET 2.0",
       "Thu & Chi",
       "Tính lương",
-      "Khách hàng, tích điểm",
+      "Khách hàng",
       "Báo cáo, xuất file",
       "Không giới hạn khách và lịch hẹn"
     ],
@@ -65,7 +65,9 @@
     "yearShort": "1 năm",
     "termYears": "{n} năm",
     "termSave": "Tiết kiệm {total} Kč",
-    "termBilled": "{total} Kč trả cho {n}"
+    "termBilled": "{total} Kč trả cho {n}",
+    "loyaltyYes": "Thẻ tích điểm",
+    "loyaltyNo": "Không có thẻ tích điểm"
   },
   "renew": {
     "title": "Gia hạn gói SalonGo thế nào?",

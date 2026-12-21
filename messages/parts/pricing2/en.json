@@ -43,7 +43,7 @@
       "EET 2.0",
       "Income & expenses",
       "Payroll",
-      "Clients and loyalty points",
+      "Clients",
       "Reports and exports",
       "Unlimited clients and appointments"
     ],
@@ -65,7 +65,9 @@
     "yearShort": "1 year",
     "termYears": "{n} years",
     "termSave": "Save {total} Kč",
-    "termBilled": "{total} Kč billed for {n}"
+    "termBilled": "{total} Kč billed for {n}",
+    "loyaltyYes": "Loyalty cards",
+    "loyaltyNo": "No loyalty cards"
   },
   "renew": {
     "title": "How do I renew my SalonGo plan?",

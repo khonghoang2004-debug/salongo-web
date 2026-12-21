@@ -43,7 +43,7 @@
       "EET 2.0",
       "Einnahmen und Ausgaben",
       "Lohnabrechnung",
-      "Kunden und Treuepunkte",
+      "Kunden",
       "Berichte und Exporte",
       "Unbegrenzt Kunden und Termine"
     ],
@@ -65,7 +65,9 @@
     "yearShort": "1 Jahr",
     "termYears": "{n} Jahre",
     "termSave": "Sie sparen {total} Kč",
-    "termBilled": "{total} Kč für {n}"
+    "termBilled": "{total} Kč für {n}",
+    "loyaltyYes": "Treuekarten",
+    "loyaltyNo": "Keine Treuekarten"
   },
   "renew": {
     "title": "Wie verlängere ich meinen Tarif?",

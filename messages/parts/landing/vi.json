@@ -187,7 +187,8 @@
           "Mở thẻ là thấy ngay đã có mấy dấu, còn bao nhiêu nữa thì được quà và lịch hẹn sắp tới.",
           "Ngay trên thẻ: đặt lịch, gọi tiệm, chỉ đường, đặt lại dịch vụ lần trước.",
           "Tự tích khi tính tiền. Đủ dấu được quà: giảm tiền, giảm % hoặc miễn phí một dịch vụ.",
-          "14 mẫu hoa văn, đổi màu theo tiệm. Tiệm muốn có thẻ NFC thì chạm là ra khách."
+          "14 mẫu hoa văn, đổi màu theo tiệm. Tiệm muốn có thẻ NFC thì chạm là ra khách.",
+          "Có trong gói Pro, Premium và Platinum."
         ],
         "alt": "Thẻ tích điểm mở trên điện thoại của khách"
       },
@@ -211,7 +212,8 @@
           "Gửi vào buổi tối cùng ngày, lúc khách đã về nhà và có thời gian. Tiệm chọn giờ từ 17:00 đến 20:00.",
           "Một chạm: nút trong email mở thẳng ô viết đánh giá Google của tiệm, khách không phải tự tìm.",
           "Không làm phiền khách: mỗi người tối đa 3 lần, cách nhau 30, 60 hoặc 90 ngày. Khách đã sang Google thì không hỏi nữa.",
-          "Tiệm có thể bỏ qua một buổi hay một khách, và xem số email đã gửi cùng số khách đã bấm sang Google."
+          "Tiệm có thể bỏ qua một buổi hay một khách, và xem số email đã gửi cùng số khách đã bấm sang Google.",
+          "Có trong gói Pro, Premium và Platinum."
         ],
         "alt": "Email mời đánh giá Google khách nhận được",
         "steps": [

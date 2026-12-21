@@ -43,7 +43,9 @@
       "EET 2.0",
       "Thu & Chi",
       "Tính lương",
-      "Khách hàng, tích điểm",
+      "Khách hàng",
+      "Bán voucher quà tặng",
+      "Gửi hoá đơn qua email",
       "Báo cáo, xuất file",
       "Không giới hạn khách và lịch hẹn"
     ],
@@ -65,7 +67,12 @@
     "yearShort": "1 năm",
     "termYears": "{n} năm",
     "termSave": "Tiết kiệm {total} Kč",
-    "termBilled": "{total} Kč trả cho {n}"
+    "termBilled": "{total} Kč trả cho {n}",
+    "proFeatures": {
+      "loyalty": "Thẻ tích điểm",
+      "reviews": "Email mời đánh giá Google",
+      "bookingPage": "Trang đặt lịch theo màu của tiệm"
+    }
   },
   "renew": {
     "title": "Gia hạn gói SalonGo thế nào?",

@@ -1486,7 +1486,8 @@
             "One look shows their stamps, how many until the reward, and their next appointment.",
             "Right from the card: book, call the salon, get directions, rebook the last service.",
             "Stamps are added at checkout. A full card earns a reward: money off, a % off or a free service.",
-            "14 patterns in your salon's colour. Prefer NFC cards? One tap opens the client."
+            "14 patterns in your salon's colour. Prefer NFC cards? One tap opens the client.",
+            "Included in the Pro, Premium and Platinum plans."
           ],
           "alt": "Loyalty card open on a client's phone"
         },
@@ -1510,7 +1511,8 @@
             "Sent the same evening, when clients are home and have time. You choose the time, 17:00 to 20:00.",
             "One tap: the button opens your salon's Google review box directly, no searching.",
             "Never pushy: at most 3 times per person, 30, 60 or 90 days apart. Anyone who went on to Google is not asked again.",
-            "Skip a visit or a client, and see how many emails went out and how many clients clicked through to Google."
+            "Skip a visit or a client, and see how many emails went out and how many clients clicked through to Google.",
+            "Included in the Pro, Premium and Platinum plans."
           ],
           "alt": "The Google review invitation a client receives",
           "steps": [
@@ -1890,7 +1892,9 @@
         "EET 2.0",
         "Income & expenses",
         "Payroll",
-        "Clients and loyalty points",
+        "Clients",
+        "Gift voucher sales",
+        "Receipts by e-mail",
         "Reports and exports",
         "Unlimited clients and appointments"
       ],
@@ -1912,7 +1916,12 @@
       "yearShort": "1 year",
       "termYears": "{n} years",
       "termSave": "Save {total} Kč",
-      "termBilled": "{total} Kč billed for {n}"
+      "termBilled": "{total} Kč billed for {n}",
+      "proFeatures": {
+        "loyalty": "Loyalty cards",
+        "reviews": "Google review request e-mails",
+        "bookingPage": "Booking page in your salon's colours"
+      }
     },
     "renew": {
       "title": "How do I renew my SalonGo plan?",

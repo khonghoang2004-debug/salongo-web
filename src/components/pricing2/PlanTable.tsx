@@ -17,6 +17,8 @@ export type PlanRow = {
   marketing: string;
   /** false = gói không có email marketing (Basic): dòng đó hiện dấu X đỏ thay vì dấu tích xanh. */
   hasMarketing: boolean;
+  /** Tính năng chỉ có từ gói Pro (thẻ tích điểm, đánh giá Google, trang đặt lịch): ok=false hiện X đỏ. */
+  proFeatures: { text: string; ok: boolean }[];
   /** Nhãn trên dải màu (Mở rộng / Chuỗi salon, owner 2026-12-04) (Premium, Platinum; owner 2026-12-04); null = không có. */
   tag: string | null;
   monthly: number;
@@ -301,6 +303,7 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
                     { text: r.staff, ok: true },
                     { text: r.branches, ok: true },
                     { text: r.marketing, ok: r.hasMarketing },
+                    ...r.proFeatures,
                   ].map((line) => (
                     <li key={line.text} className={`flex gap-2.5 ${line.ok ? "" : "text-ink/55"}`}>
                       {line.ok ? (

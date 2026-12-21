@@ -43,7 +43,9 @@
       "EET 2.0",
       "Příjmy a výdaje",
       "Mzdy",
-      "Klienti a věrnostní body",
+      "Klienti",
+      "Prodej dárkových poukazů",
+      "Účtenky e-mailem",
       "Přehledy a exporty",
       "Neomezeně klientů a rezervací"
     ],
@@ -65,7 +67,12 @@
     "yearShort": "1 rok",
     "termYears": "{n} roky",
     "termSave": "Ušetříte {total} Kč",
-    "termBilled": "{total} Kč placeno na {n}"
+    "termBilled": "{total} Kč placeno na {n}",
+    "proFeatures": {
+      "loyalty": "Věrnostní karty",
+      "reviews": "E-maily s žádostí o hodnocení na Googlu",
+      "bookingPage": "Rezervační stránka v barvách salonu"
+    }
   },
   "renew": {
     "title": "Jak prodloužit tarif SalonGo?",

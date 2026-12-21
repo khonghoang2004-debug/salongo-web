@@ -1486,7 +1486,8 @@
             "Po otevření hned vidí, kolik má razítek, kolik chybí do odměny a kdy má další termín.",
             "Přímo z karty: rezervace, volání do salonu, navigace a objednání stejné služby znovu.",
             "Razítka se připisují sama při placení. Plná karta = odměna: sleva v Kč, v % nebo služba zdarma.",
-            "14 vzorů a barva podle salonu. S NFC kartou stačí přiložit a zákaznice je hned otevřená."
+            "14 vzorů a barva podle salonu. S NFC kartou stačí přiložit a zákaznice je hned otevřená.",
+            "Součástí tarifů Pro, Premium a Platinum."
           ],
           "alt": "Věrnostní karta otevřená v telefonu zákaznice"
         },
@@ -1510,7 +1511,8 @@
             "Večer téhož dne, kdy je zákaznice doma a má čas. Čas odeslání si salon zvolí mezi 17:00 a 20:00.",
             "Jedno klepnutí: tlačítko v e-mailu otevře rovnou okno pro recenzi salonu na Googlu.",
             "Bez obtěžování: každého nejvýš 3krát, s odstupem 30, 60 nebo 90 dní. Kdo už na Google přešel, toho se znovu neptáme.",
-            "Salon může vynechat návštěvu nebo zákaznici a vidí, kolik e-mailů odešlo a kolik lidí přešlo na Google."
+            "Salon může vynechat návštěvu nebo zákaznici a vidí, kolik e-mailů odešlo a kolik lidí přešlo na Google.",
+            "Součástí tarifů Pro, Premium a Platinum."
           ],
           "alt": "E-mail s prosbou o recenzi na Googlu",
           "steps": [
@@ -1890,7 +1892,9 @@
         "EET 2.0",
         "Příjmy a výdaje",
         "Mzdy",
-        "Klienti a věrnostní body",
+        "Klienti",
+        "Prodej dárkových poukazů",
+        "Účtenky e-mailem",
         "Přehledy a exporty",
         "Neomezeně klientů a rezervací"
       ],
@@ -1912,7 +1916,12 @@
       "yearShort": "1 rok",
       "termYears": "{n} roky",
       "termSave": "Ušetříte {total} Kč",
-      "termBilled": "{total} Kč placeno na {n}"
+      "termBilled": "{total} Kč placeno na {n}",
+      "proFeatures": {
+        "loyalty": "Věrnostní karty",
+        "reviews": "E-maily s žádostí o hodnocení na Googlu",
+        "bookingPage": "Rezervační stránka v barvách salonu"
+      }
     },
     "renew": {
       "title": "Jak prodloužit tarif SalonGo?",

@@ -187,7 +187,8 @@
           "Auf einen Blick: wie viele Stempel, wie viele bis zur Prämie und der nächste Termin.",
           "Direkt von der Karte: Termin buchen, Salon anrufen, Route, dieselbe Leistung erneut buchen.",
           "Stempel kommen automatisch beim Bezahlen. Volle Karte = Prämie: Rabatt in Kč, in % oder eine Gratisleistung.",
-          "14 Muster in der Farbe Ihres Salons. Mit NFC-Karte genügt ein Antippen."
+          "14 Muster in der Farbe Ihres Salons. Mit NFC-Karte genügt ein Antippen.",
+          "Enthalten in den Tarifen Pro, Premium und Platinum."
         ],
         "alt": "Treuekarte geöffnet auf dem Handy einer Kundin"
       },
@@ -211,7 +212,8 @@
           "Am selben Abend, wenn Kundinnen zu Hause sind und Zeit haben. Sie wählen die Uhrzeit zwischen 17:00 und 20:00.",
           "Ein Tipp: Der Button öffnet direkt das Google-Bewertungsfeld Ihres Salons, ohne Suchen.",
           "Nie aufdringlich: höchstens 3-mal pro Person, im Abstand von 30, 60 oder 90 Tagen. Wer schon bei Google war, wird nicht mehr gefragt.",
-          "Einzelne Besuche oder Kundinnen auslassen und sehen, wie viele E-Mails rausgingen und wie viele zu Google geklickt haben."
+          "Einzelne Besuche oder Kundinnen auslassen und sehen, wie viele E-Mails rausgingen und wie viele zu Google geklickt haben.",
+          "Enthalten in den Tarifen Pro, Premium und Platinum."
         ],
         "alt": "Die E-Mail mit der Bitte um eine Google-Bewertung",
         "steps": [

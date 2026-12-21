@@ -9,6 +9,16 @@ import { money } from "./format";
 export const PLAN_NAMES = { DESK: "Studio", BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
 
 /** Các gói salon (giá, giới hạn, email marketing / tháng từ app qua getPlans) + một dòng "gói nào cũng có". */
+/**
+ * Gói có các tính năng Pro. App khoá chúng cho Basic và Studio (DESK), mỗi cái một chỗ trong salongo-production:
+ * thẻ tích điểm src/server/membership/plan-gate.ts, đánh giá + trang đặt lịch src/features/booking-page/plan.ts.
+ * Bán voucher và gửi hoá đơn qua email mở cho mọi gói (chủ chốt 21/12/2026: tính năng giúp tiệm kiếm tiền),
+ * nên nằm trong "Gói nào cũng có".
+ * App không gửi các quyền này qua /api/public/plans nên phải sửa tay ở đây khi app đổi.
+ */
+const PRO_FEATURE_PLANS: readonly string[] = ["PRO", "PREMIUM", "PLATINUM"];
+const PRO_FEATURES = ["loyalty", "reviews", "bookingPage"] as const;
+
 export async function SalonPlans({ data }: { data: SitePlans }) {
   const t = await getTranslations("pricing2.plans");
   const locale = await getLocale();
@@ -16,6 +26,7 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
 
   const rows: PlanRow[] = data.plans.map((p) => {
     const name = PLAN_NAMES[p.code];
+    const pro = PRO_FEATURE_PLANS.includes(p.code);
     return {
       code: p.code,
       name,
@@ -28,6 +39,7 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
       // Gói 2026-12: số email marketing / tháng của cả gói (mọi chi nhánh dùng chung), luôn là con số.
       marketing: p.marketing > 0 ? t("marketingPerMonth", { n: money(locale, p.marketing) }) : t("marketingNone"),
       hasMarketing: p.marketing > 0,
+      proFeatures: PRO_FEATURES.map((k) => ({ text: t(`proFeatures.${k}`), ok: pro })),
       tag: p.code === "PREMIUM" || p.code === "PLATINUM" ? t(`tag${p.code}`) : null,
       monthly: p.monthly,
       listMonthly: p.listMonthly,

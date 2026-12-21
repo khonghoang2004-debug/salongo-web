@@ -11,12 +11,13 @@ export const PLAN_NAMES = { DESK: "Studio", BASIC: "Basic", PRO: "Pro", PREMIUM:
 /** Các gói salon (giá, giới hạn, email marketing / tháng từ app qua getPlans) + một dòng "gói nào cũng có". */
 /**
  * Gói có các tính năng Pro. App khoá chúng cho Basic và Studio (DESK), mỗi cái một chỗ trong salongo-production:
- * thẻ tích điểm src/server/membership/plan-gate.ts, voucher src/server/gift-vouchers/gift-voucher-core.ts,
- * hoá đơn email src/lib/invoices/receipt-email-plan.ts, đánh giá + trang đặt lịch src/features/booking-page/plan.ts.
+ * thẻ tích điểm src/server/membership/plan-gate.ts, đánh giá + trang đặt lịch src/features/booking-page/plan.ts.
+ * Bán voucher và gửi hoá đơn qua email mở cho mọi gói (chủ chốt 21/12/2026: tính năng giúp tiệm kiếm tiền),
+ * nên nằm trong "Gói nào cũng có".
  * App không gửi các quyền này qua /api/public/plans nên phải sửa tay ở đây khi app đổi.
  */
 const PRO_FEATURE_PLANS: readonly string[] = ["PRO", "PREMIUM", "PLATINUM"];
-const PRO_FEATURES = ["loyalty", "vouchers", "reviews", "receipt", "bookingPage"] as const;
+const PRO_FEATURES = ["loyalty", "reviews", "bookingPage"] as const;
 
 export async function SalonPlans({ data }: { data: SitePlans }) {
   const t = await getTranslations("pricing2.plans");

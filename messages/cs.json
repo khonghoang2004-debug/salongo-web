@@ -1499,8 +1499,7 @@
             "Vyberete vzhled e-mailu i jazyk příjemce. Před odesláním ho vidíte přesně tak, jak ho uvidí zákaznice.",
             "Poukaz na částku nebo na konkrétní službu, s platností i bez ní.",
             "Při placení zvolíte Poukaz: čerpá se postupně a zůstatek vidíte hned.",
-            "Papírový poukaz vytisknete i dál a zadáte i poukazy prodané před SalonGo.",
-            "Součástí tarifů Pro, Premium a Platinum."
+            "Papírový poukaz vytisknete i dál a zadáte i poukazy prodané před SalonGo."
           ],
           "alt": "Dárkový poukaz, který klient dostane e-mailem"
         },
@@ -1894,6 +1893,8 @@
         "Příjmy a výdaje",
         "Mzdy",
         "Klienti",
+        "Prodej dárkových poukazů",
+        "Účtenky e-mailem",
         "Přehledy a exporty",
         "Neomezeně klientů a rezervací"
       ],
@@ -1918,9 +1919,7 @@
       "termBilled": "{total} Kč placeno na {n}",
       "proFeatures": {
         "loyalty": "Věrnostní karty",
-        "vouchers": "Prodej dárkových poukazů",
         "reviews": "E-maily s žádostí o hodnocení na Googlu",
-        "receipt": "Účtenky e-mailem",
         "bookingPage": "Rezervační stránka v barvách salonu"
       }
     },

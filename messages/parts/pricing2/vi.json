@@ -44,6 +44,8 @@
       "Thu & Chi",
       "Tính lương",
       "Khách hàng",
+      "Bán voucher quà tặng",
+      "Gửi hoá đơn qua email",
       "Báo cáo, xuất file",
       "Không giới hạn khách và lịch hẹn"
     ],
@@ -68,9 +70,7 @@
     "termBilled": "{total} Kč trả cho {n}",
     "proFeatures": {
       "loyalty": "Thẻ tích điểm",
-      "vouchers": "Bán voucher quà tặng",
       "reviews": "Email mời đánh giá Google",
-      "receipt": "Gửi hoá đơn qua email",
       "bookingPage": "Trang đặt lịch theo màu của tiệm"
     }
   },

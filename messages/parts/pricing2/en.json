@@ -44,6 +44,8 @@
       "Income & expenses",
       "Payroll",
       "Clients",
+      "Gift voucher sales",
+      "Receipts by e-mail",
       "Reports and exports",
       "Unlimited clients and appointments"
     ],
@@ -68,9 +70,7 @@
     "termBilled": "{total} Kč billed for {n}",
     "proFeatures": {
       "loyalty": "Loyalty cards",
-      "vouchers": "Gift voucher sales",
       "reviews": "Google review request e-mails",
-      "receipt": "Receipts by e-mail",
       "bookingPage": "Booking page in your salon's colours"
     }
   },

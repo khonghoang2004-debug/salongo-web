@@ -200,8 +200,7 @@
           "Pick the email design and the recipient's language. Preview it exactly as they will see it before sending.",
           "A voucher for an amount or for one service, with or without an expiry date.",
           "At checkout choose Voucher: it is used in parts and you see the balance at once.",
-          "Paper vouchers still work, and vouchers sold before SalonGo can be added.",
-          "Included in the Pro, Premium and Platinum plans."
+          "Paper vouchers still work, and vouchers sold before SalonGo can be added."
         ],
         "alt": "The gift voucher email a client receives"
       },

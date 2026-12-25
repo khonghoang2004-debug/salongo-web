@@ -34,7 +34,7 @@
     "fitPRO": "Growing salon, up to {branches, plural, one {# location} other {# locations}}",
     "fitPREMIUM": "Larger salon, up to {branches, plural, one {# location} other {# locations}}",
     "trial": "Try free",
-    "trialAria": "Try free, {plan} plan",
+    "trialAria": "Open the demo account, {plan} plan",
     "renew": "Renew",
     "renewAria": "Renew the {plan} plan",
     "includedTitle": "Every plan includes",

@@ -77,6 +77,13 @@ export function eetDemoLink(locale: string): string {
   return u.toString();
 }
 
+/** "Dùng thử" on a full plan card: the main demo salon with one click (/login?demo=main, owner 25/12 "gói thường cũng phải vậy"). */
+export function mainDemoLink(locale: string): string {
+  const u = new URL(appLink(LOGIN_URL, locale));
+  u.searchParams.set("demo", "main");
+  return u.toString();
+}
+
 /**
  * "Tạo tài khoản Bàn": đăng ký với ?plan=DESK để app mở thẳng luồng gói Bàn (người thuê bàn có IČO riêng).
  * App chưa đọc plan thì vẫn ra màn đăng ký bình thường.

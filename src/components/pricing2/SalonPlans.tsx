@@ -1,7 +1,7 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { Check } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import { SIGNUP_URL, appLink, eetDemoLink, renewLink, type BillingCycle } from "@/lib/app-links";
+import { eetDemoLink, mainDemoLink, renewLink, type BillingCycle } from "@/lib/app-links";
 import { maxYearlyDiscount, PLAN_EXTRA_ICO_CZK, type SitePlan, type SitePlans } from "@/lib/plans";
 import { UNLIMITED_ICOS } from "@/lib/plans-core";
 import { PlanTable, type PlanRow, type PlanTableLabels } from "./PlanTable";
@@ -114,11 +114,10 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
     termSave: t.raw("termSave") as string,
     termBilled: t.raw("termBilled") as string,
   };
-  const signupHref = appLink(SIGNUP_URL, locale);
 
   const full = (
     <>
-      <PlanTable rows={fullRows} locale={locale} signupHref={signupHref} labels={labels} />
+      <PlanTable rows={fullRows} locale={locale} signupHref={mainDemoLink(locale)} labels={labels} />
       <p className="mt-6 text-[15.5px] text-white/85">
         {t.rich("extraIco", {
           price: n(PLAN_EXTRA_ICO_CZK),

@@ -91,6 +91,7 @@
     "eetExcluded": {
       "staffAccounts": "Own account for each staff member",
       "booking": "Calendar and online booking",
+      "onlinePayments": "Online payments (deposits, prepayment)",
       "customers": "Clients, loyalty cards, e-mails"
     },
     "staffAccounts": "Own account for each staff member",

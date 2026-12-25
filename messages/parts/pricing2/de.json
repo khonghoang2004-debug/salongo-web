@@ -91,6 +91,7 @@
     "eetExcluded": {
       "staffAccounts": "Eigenes Konto für jeden Mitarbeiter",
       "booking": "Kalender und Online-Buchung",
+      "onlinePayments": "Online-Zahlungen (Anzahlungen, Vorkasse)",
       "customers": "Kunden, Treuekarten, E-Mails"
     },
     "staffAccounts": "Eigenes Konto für jeden Mitarbeiter",

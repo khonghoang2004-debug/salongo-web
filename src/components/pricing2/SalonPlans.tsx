@@ -28,14 +28,8 @@ export const PLAN_NAMES = {
  *   chỉ bán theo năm. Danh sách tính năng này ghi tay ở đây, khớp với edition DESK trong app
  *   (salongo-production src/lib/access/edition.ts).
  */
-/**
- * SalonGo fee per online payment at booking, by plan (mirror of salon-go src/lib/online-payments/prepay-core.ts
- * FEE_BPS_BY_PLAN, owner 2026-12-25): card fees included, minimum 15 Kč. EET plans have no online booking.
- */
-const ONLINE_FEE_PCT: Record<string, number> = { BASIC: 8, PRO: 5, PREMIUM: 4.5, PLATINUM: 4 };
-const ONLINE_FEE_MIN_KC = 15;
 const EET_INCLUDED = ["pos", "eet", "revenue", "vouchers"] as const;
-const EET_EXCLUDED = ["staffAccounts", "booking", "customers"] as const;
+const EET_EXCLUDED = ["staffAccounts", "booking", "onlinePayments", "customers"] as const;
 
 export async function SalonPlans({ data }: { data: SitePlans }) {
   const t = await getTranslations("pricing2.plans");
@@ -64,8 +58,9 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
       { text: c.loyaltyEvents === null ? t("eventsAll") : t("events", { n: c.loyaltyEvents }), ok: c.loyaltyEvents !== 0 },
       { text: c.reviewEmailsPerMonth === null ? t("reviewMailsAll") : t("reviewMails", { n: n(c.reviewEmailsPerMonth) }), ok: c.reviewEmailsPerMonth !== 0 },
       { text: t("bookingDesign"), ok: p.bookingPageDesign },
-      ...(ONLINE_FEE_PCT[p.code] != null
-        ? [{ text: t("onlineFee", { pct: ONLINE_FEE_PCT[p.code].toLocaleString(locale), min: ONLINE_FEE_MIN_KC }), ok: true }]
+      // Phí thanh toán online theo gói (app gửi `onlinePaymentFee`): gói thấp phí cao hơn, lý do để nâng gói.
+      ...(p.onlineFee
+        ? [{ text: t("onlineFee", { pct: new Intl.NumberFormat(locale, { maximumFractionDigits: 1 }).format(p.onlineFee.percent), min: n(p.onlineFee.min) }), ok: true }]
         : []),
     ];
   };

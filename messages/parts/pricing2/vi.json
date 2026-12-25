@@ -91,6 +91,7 @@
     "eetExcluded": {
       "staffAccounts": "Tài khoản riêng cho từng thợ",
       "booking": "Lịch hẹn, đặt lịch online",
+      "onlinePayments": "Thanh toán online khi đặt lịch",
       "customers": "Khách hàng, thẻ tích điểm, email"
     },
     "staffAccounts": "Tài khoản riêng cho từng thợ",

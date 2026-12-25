@@ -48,6 +48,8 @@ export type SitePlan = {
   counts: PlanCounts;
   /** Trang đặt lịch theo giao diện riêng của tiệm (màu, mẫu, ảnh): từ Pro. */
   bookingPageDesign: boolean;
+  /** Phí SalonGo trên khoản khách trả online (cọc / trả trước): % và tối thiểu (Kč). null = gói EET (không có lịch online). */
+  onlineFee: { percent: number; min: number } | null;
 };
 
 /** Một kỳ trả trước nhiều năm: tổng tiền cả kỳ (CZK) và % giảm, đúng số app tính (Admin → Gói). */
@@ -103,6 +105,18 @@ const FALLBACK_COUNTS: Partial<Record<PlanCode, PlanCounts>> = {
   PRO: { loyaltyCards: 300, reviewEmailsPerMonth: 200, loyaltyEvents: 3 },
 };
 const DESIGN_CODES: readonly PlanCode[] = ["PRO", "PREMIUM", "PLATINUM"];
+/** Phí thanh toán online khi app chưa gửi (chủ chốt 25/12/2026, khớp salongo-production prepay-core FEE_BPS_BY_PLAN). */
+const FALLBACK_ONLINE_FEE: Partial<Record<PlanCode, number>> = { BASIC: 8, PRO: 4, PREMIUM: 3.5, PLATINUM: 3 };
+const FALLBACK_ONLINE_FEE_MIN = 12;
+function onlineFeeOf(raw: Record<string, unknown> | null, code: PlanCode): SitePlan["onlineFee"] {
+  const f = raw?.onlinePaymentFee as { percent?: unknown; minCents?: unknown } | null | undefined;
+  if (raw && "onlinePaymentFee" in raw && f === null) return null;
+  if (f && typeof f.percent === "number" && f.percent > 0 && f.percent < 100 && typeof f.minCents === "number" && f.minCents >= 0) {
+    return { percent: f.percent, min: Math.round(f.minCents / 100) };
+  }
+  const pct = FALLBACK_ONLINE_FEE[code];
+  return pct ? { percent: pct, min: FALLBACK_ONLINE_FEE_MIN } : null;
+}
 
 /** Mã gói Bàn trong app (SubscriptionPlan.code). */
 export const DESK_CODE = "DESK";
@@ -139,6 +153,7 @@ const fb = (code: PlanCode, monthly: number, staff: number | null, branches: num
   kind: "salon",
   counts: FALLBACK_COUNTS[code] ?? NO_COUNTS,
   bookingPageDesign: DESIGN_CODES.includes(code),
+  onlineFee: onlineFeeOf(null, code),
 });
 
 /** IČO của gói EET khi app chưa gửi số. 999+ = không giới hạn (EET Max). */
@@ -160,6 +175,7 @@ const studioPlan = (
   kind: "desk",
   counts: NO_COUNTS,
   bookingPageDesign: false,
+  onlineFee: null,
   ...price,
   staff: limits.staff,
   branches: limits.branches,
@@ -299,7 +315,7 @@ export function mapPlansResponse(json: unknown): SitePlans | null {
     const marketing = typeof mk === "number" && Number.isInteger(mk) && mk >= 0 ? mk : FALLBACK_MARKETING[code as PlanCode];
     const icos = icosOf(raw) ?? FALLBACK_ICOS[code as PlanCode];
     const design = typeof raw.bookingPageDesign === "boolean" ? raw.bookingPageDesign : DESIGN_CODES.includes(code as PlanCode);
-    plans.push({ code: code as PlanCode, ...price, staff, branches, marketing, icos, highlighted: raw.isPopular === true, yearlyOnly: false, kind: "salon", counts: countsOf(raw, code as PlanCode), bookingPageDesign: design });
+    plans.push({ code: code as PlanCode, ...price, staff, branches, marketing, icos, highlighted: raw.isPopular === true, yearlyOnly: false, kind: "salon", counts: countsOf(raw, code as PlanCode), bookingPageDesign: design, onlineFee: onlineFeeOf(raw, code as PlanCode) });
   }
   if (!plans.some((x) => x.kind === "salon")) return null;
   plans.sort((a, b) => CODES.indexOf(a.code) - CODES.indexOf(b.code));

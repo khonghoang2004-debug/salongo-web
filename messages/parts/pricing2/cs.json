@@ -101,6 +101,7 @@
     "reviewMails": "{n} e-mailů s žádostí o hodnocení měsíčně",
     "reviewMailsAll": "Neomezeně e-mailů s žádostí o hodnocení",
     "bookingDesign": "Rezervační stránka v barvách salonu",
+    "onlineFee": "Online platba při rezervaci: poplatek {pct} % (min. {min} Kč)",
     "eetNote": "Potřebujete kalendář, klienty nebo věrnostní karty? Zvolte tarif Všechny funkce, data při změně zůstanou."
   },
   "renew": {

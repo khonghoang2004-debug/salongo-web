@@ -1954,6 +1954,7 @@
       "reviewMails": "{n} Bewertungs-E-Mails im Monat",
       "reviewMailsAll": "Unbegrenzt Bewertungs-E-Mails",
       "bookingDesign": "Buchungsseite in den Farben des Salons",
+      "onlineFee": "Online-Zahlung bei Buchung: {pct} % Gebühr (mind. {min} Kč)",
       "eetNote": "Kalender, Kunden oder Treuekarten nötig? Wählen Sie einen Tarif mit allen Funktionen; Ihre Daten bleiben beim Wechsel erhalten."
     },
     "renew": {

@@ -1,7 +1,7 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { Check } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import { SIGNUP_URL, appLink, renewLink, type BillingCycle } from "@/lib/app-links";
+import { SIGNUP_URL, appLink, eetDemoLink, renewLink, type BillingCycle } from "@/lib/app-links";
 import { maxYearlyDiscount, PLAN_EXTRA_ICO_CZK, type SitePlan, type SitePlans } from "@/lib/plans";
 import { UNLIMITED_ICOS } from "@/lib/plans-core";
 import { PlanTable, type PlanRow, type PlanTableLabels } from "./PlanTable";
@@ -142,7 +142,7 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
   const eet = (
     <div id="eet" className="scroll-mt-24">
       <p className="text-[15.5px] text-white/85">{t("eetLead")}</p>
-      <PlanTable rows={eetRows} locale={locale} signupHref={signupHref} labels={labels} />
+      <PlanTable rows={eetRows} locale={locale} signupHref={eetDemoLink(locale)} labels={labels} />
       <p className="mt-6 text-[15px] text-white/70">{t("eetNote")}</p>
     </div>
   );

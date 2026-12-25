@@ -68,6 +68,16 @@ export function appLink(url: string, locale: string): string {
 }
 
 /**
+ * "Dùng thử" on an EET plan card: opens the shared EET demo salon (EET Mini, 3 IČO) with one click, no sign-up
+ * (salon-go /login?demo=eet, owner 25/12).
+ */
+export function eetDemoLink(locale: string): string {
+  const u = new URL(appLink(LOGIN_URL, locale));
+  u.searchParams.set("demo", "eet");
+  return u.toString();
+}
+
+/**
  * "Tạo tài khoản Bàn": đăng ký với ?plan=DESK để app mở thẳng luồng gói Bàn (người thuê bàn có IČO riêng).
  * App chưa đọc plan thì vẫn ra màn đăng ký bình thường.
  */

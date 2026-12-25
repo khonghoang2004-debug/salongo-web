@@ -24,7 +24,7 @@ export const RENEW_URL = `${APP_URL}/renew`;
  * lang lạ → ngôn ngữ mặc định "vi", plan / cycle lạ → bỏ tham số (app mở màn chọn gói bình thường).
  */
 export const APP_LOCALES = ["vi", "en", "cs", "de"] as const;
-export const APP_PLANS = ["BASIC", "PRO", "PREMIUM", "PLATINUM", "DESK"] as const;
+export const APP_PLANS = ["BASIC", "PRO", "PREMIUM", "PLATINUM", "DESK", "EET_MINI", "EET_TEAM", "EET_PLUS", "EET_MAX"] as const;
 export const BILLING_CYCLES = ["month", "year", "2y", "3y", "5y"] as const;
 
 const oneOf = <T extends string>(list: readonly T[], v: unknown): v is T => typeof v === "string" && (list as readonly string[]).includes(v);

@@ -9,16 +9,8 @@ export type PlanRow = {
   code: PlanCode;
   name: string;
   fit: string;
-  staff: string;
-  branches: string;
-  /** "Tối đa N IČO cho tiệm" (Basic 2, Pro 6, Premium 10, Platinum 20). */
-  icos: string;
-  /** Email marketing per month for the whole plan (from the app's plan row): Basic none, Pro 300, Premium 1 500, Platinum 10 000. */
-  marketing: string;
-  /** false = gói không có email marketing (Basic): dòng đó hiện dấu X đỏ thay vì dấu tích xanh. */
-  hasMarketing: boolean;
-  /** Tính năng chỉ có từ gói Pro (thẻ tích điểm, đánh giá Google, trang đặt lịch): ok=false hiện X đỏ. */
-  proFeatures: { text: string; ok: boolean }[];
+  /** Các dòng trong thân thẻ (tạo ở server): ok=false hiện X đỏ, strong = dòng chính in đậm (số IČO của gói EET). */
+  lines: { text: string; ok: boolean; strong?: boolean }[];
   /** Nhãn trên dải màu (Mở rộng / Chuỗi salon, owner 2026-12-04) (Premium, Platinum; owner 2026-12-04); null = không có. */
   tag: string | null;
   monthly: number;
@@ -128,7 +120,8 @@ const TIERS: Record<string, Tier> = {
     metal: true,
   },
 };
-const tierOf = (code: string) => TIERS[code] ?? TIERS.BASIC;
+// Mọi gói chỉ EET dùng màu xanh của EET Solo (DESK).
+const tierOf = (code: string) => TIERS[code] ?? (code.startsWith("EET_") ? TIERS.DESK : TIERS.BASIC);
 
 /** Vệt sáng lướt một lần khi thẻ kim loại hiện ra (không lặp; tắt khi máy bật giảm chuyển động, xem globals.css). */
 function useShineOnce<T extends HTMLElement>() {
@@ -165,7 +158,8 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
     setCycleAll(c);
     setOwn({});
   };
-  const anyYearly = rows.some((r) => r.yearly !== null);
+  // Bảng toàn gói chỉ bán theo năm (Chỉ EET) không cần nút Tháng / Năm.
+  const anyYearly = rows.some((r) => r.yearly !== null && !r.yearlyOnly);
   const listRef = useShineOnce<HTMLUListElement>();
   // 5 thẻ (Studio + 4 gói salon) trên một hàng ở màn rộng: giá nhỏ hơn một chút để không xuống dòng.
   const five = rows.length >= 5;
@@ -194,7 +188,7 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
         </div>
       )}
 
-      <ul ref={listRef} className={`mt-10 grid gap-x-4 gap-y-9 sm:grid-cols-2 ${rows.length >= 5 ? "lg:grid-cols-3 xl:grid-cols-5" : rows.length >= 4 ? "xl:grid-cols-4" : "lg:grid-cols-3"}`}>
+      <ul ref={listRef} className={`${anyYearly ? "mt-10" : "mt-4"} grid gap-x-4 gap-y-9 sm:grid-cols-2 ${rows.length >= 5 ? "lg:grid-cols-3 xl:grid-cols-5" : rows.length >= 4 ? "xl:grid-cols-4" : "lg:grid-cols-3"}`}>
         {rows.map((r) => {
           const tier = tierOf(r.code);
           const yearOnly = !!r.yearlyOnly && r.yearly !== null;
@@ -298,14 +292,8 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
               <div className={`flex flex-1 flex-col px-6 pb-6 pt-5 ${five ? "xl:px-5" : ""}`}>
                 <ul className="space-y-2.5 text-[15px] leading-snug text-ink/85">
                   {/* Dấu tích xanh = gói có, X đỏ = gói không có (owner 2026-12-04) */}
-                  {[
-                    { text: r.icos, ok: true },
-                    { text: r.staff, ok: true },
-                    { text: r.branches, ok: true },
-                    { text: r.marketing, ok: r.hasMarketing },
-                    ...r.proFeatures,
-                  ].map((line) => (
-                    <li key={line.text} className={`flex gap-2.5 ${line.ok ? "" : "text-ink/55"}`}>
+                  {r.lines.map((line) => (
+                    <li key={line.text} className={`flex gap-2.5 ${line.ok ? "" : "text-ink/55"} ${line.strong ? "font-semibold text-ink" : ""}`}>
                       {line.ok ? (
                         <Check className="mt-0.5 size-4 shrink-0 text-emerald-600" strokeWidth={2.75} aria-hidden />
                       ) : (

@@ -11,7 +11,7 @@ import { WhatsNewTabs, type NewItem } from "./WhatsNewTabs";
 const IMGS = {
   loyalty: { src: "/media/loyalty-app.webp", w: 780, h: 1688, pro: false },
   vouchers: { src: "/media/voucher-email.webp", w: 1160, h: 1920, pro: true },
-  reviews: { src: "/media/review-email.webp", w: 1160, h: 1200, pro: true },
+  reviews: { src: "/media/review-email.webp", w: 1160, h: 1200, pro: false },
 } as const;
 
 export async function WhatsNew() {

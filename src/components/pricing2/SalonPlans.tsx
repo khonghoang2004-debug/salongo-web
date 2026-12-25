@@ -2,44 +2,74 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { Check } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { SIGNUP_URL, appLink, renewLink, type BillingCycle } from "@/lib/app-links";
-import { maxYearlyDiscount, PLAN_EXTRA_ICO_CZK, type SitePlans } from "@/lib/plans";
-import { PlanTable, type PlanRow } from "./PlanTable";
+import { maxYearlyDiscount, PLAN_EXTRA_ICO_CZK, type SitePlan, type SitePlans } from "@/lib/plans";
+import { UNLIMITED_ICOS } from "@/lib/plans-core";
+import { PlanTable, type PlanRow, type PlanTableLabels } from "./PlanTable";
+import { PlanKindTabs } from "./PlanKindTabs";
 import { money } from "./format";
 
-export const PLAN_NAMES = { DESK: "Studio", BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
+export const PLAN_NAMES = {
+  DESK: "EET Solo",
+  EET_MINI: "EET Mini",
+  EET_TEAM: "EET Team",
+  EET_PLUS: "EET Plus",
+  EET_MAX: "EET Max",
+  BASIC: "Basic",
+  PRO: "Pro",
+  PREMIUM: "Premium",
+  PLATINUM: "Platinum",
+} as const;
 
-/** Các gói salon (giá, giới hạn, email marketing / tháng từ app qua getPlans) + một dòng "gói nào cũng có". */
 /**
- * Gói có các tính năng Pro. App khoá chúng cho Basic và Studio (DESK), mỗi cái một chỗ trong salongo-production:
- * thẻ tích điểm src/server/membership/plan-gate.ts, đánh giá + trang đặt lịch src/features/booking-page/plan.ts.
- * Bán voucher và gửi hoá đơn qua email mở cho mọi gói (chủ chốt 21/12/2026: tính năng giúp tiệm kiếm tiền),
- * nên nằm trong "Gói nào cũng có".
- * App không gửi các quyền này qua /api/public/plans nên phải sửa tay ở đây khi app đổi.
+ * Hai bảng giá (chủ chốt 25/12/2026):
+ * - "Đầy đủ tính năng" (BASIC…PLATINUM): mọi gói có đủ tính năng, khác nhau ở số lượng (thẻ tích điểm, email xin
+ *   đánh giá, sự kiện tích điểm, email marketing; app gửi qua `counts`). Trang đặt lịch theo giao diện riêng của tiệm
+ *   chỉ từ Pro (app gửi `bookingPageDesign`).
+ * - "Chỉ EET" (DESK = EET Solo, EET_MINI…EET_MAX): chỉ tính tiền, EET, doanh thu, voucher; 1 máy, không tài khoản thợ,
+ *   chỉ bán theo năm. Danh sách tính năng này ghi tay ở đây, khớp với edition DESK trong app
+ *   (salongo-production src/lib/access/edition.ts).
  */
-const PRO_FEATURE_PLANS: readonly string[] = ["PRO", "PREMIUM", "PLATINUM"];
-const PRO_FEATURES = ["loyalty", "reviews", "bookingPage"] as const;
+const EET_INCLUDED = ["pos", "eet", "revenue", "vouchers"] as const;
+const EET_EXCLUDED = ["booking", "customers"] as const;
 
 export async function SalonPlans({ data }: { data: SitePlans }) {
   const t = await getTranslations("pricing2.plans");
   const locale = await getLocale();
   const discount = maxYearlyDiscount(data);
+  const n = (v: number) => money(locale, v);
 
-  const rows: PlanRow[] = data.plans.map((p) => {
+  const linesFor = (p: SitePlan): PlanRow["lines"] => {
+    if (p.kind === "desk") {
+      return [
+        { text: p.icos >= UNLIMITED_ICOS ? t("eetIcosAll") : p.icos === 1 ? t("eetIcosOne") : t("eetIcos", { n: p.icos }), ok: true, strong: true },
+        { text: t("eetOneMachine"), ok: true },
+        ...EET_INCLUDED.map((k) => ({ text: t(`eetIncluded.${k}`), ok: true })),
+        ...EET_EXCLUDED.map((k) => ({ text: t(`eetExcluded.${k}`), ok: false })),
+      ];
+    }
+    const c = p.counts;
+    return [
+      { text: t("icos", { n: p.icos }), ok: true },
+      { text: p.staff === null ? t("staffAll") : t("staff", { n: p.staff }), ok: true },
+      { text: p.branches === null ? t("branchesAll") : t("branches", { n: p.branches }), ok: true },
+      { text: t("staffAccounts"), ok: true },
+      // Gói 2026-12: số email marketing / tháng của cả gói (mọi chi nhánh dùng chung), luôn là con số.
+      { text: p.marketing > 0 ? t("marketingPerMonth", { n: n(p.marketing) }) : t("marketingNone"), ok: p.marketing > 0 },
+      { text: c.loyaltyCards === null ? t("cardsAll") : t("cards", { n: c.loyaltyCards }), ok: c.loyaltyCards !== 0 },
+      { text: c.loyaltyEvents === null ? t("eventsAll") : t("events", { n: c.loyaltyEvents }), ok: c.loyaltyEvents !== 0 },
+      { text: c.reviewEmailsPerMonth === null ? t("reviewMailsAll") : t("reviewMails", { n: n(c.reviewEmailsPerMonth) }), ok: c.reviewEmailsPerMonth !== 0 },
+      { text: t("bookingDesign"), ok: p.bookingPageDesign },
+    ];
+  };
+
+  const toRow = (p: SitePlan): PlanRow => {
     const name = PLAN_NAMES[p.code];
-    const pro = PRO_FEATURE_PLANS.includes(p.code);
     return {
       code: p.code,
       name,
-      // Số chi nhánh / thợ trong câu "dành cho ai" lấy từ gói (Admin → Gói), không ghi cứng trong chữ.
-      // Không giới hạn (null) thì bỏ câu có số, để không hiện "tới 0".
-      fit: (p.code === "DESK" ? p.staff : p.code === "BASIC" ? 1 : p.branches) === null ? "" : t(`fit${p.code}`, { branches: p.branches ?? 0, staff: p.staff ?? 0 }),
-      icos: t("icos", { n: p.icos }),
-      staff: p.staff === null ? t("staffAll") : t("staff", { n: p.staff }),
-      branches: p.branches === null ? t("branchesAll") : t("branches", { n: p.branches }),
-      // Gói 2026-12: số email marketing / tháng của cả gói (mọi chi nhánh dùng chung), luôn là con số.
-      marketing: p.marketing > 0 ? t("marketingPerMonth", { n: money(locale, p.marketing) }) : t("marketingNone"),
-      hasMarketing: p.marketing > 0,
-      proFeatures: PRO_FEATURES.map((k) => ({ text: t(`proFeatures.${k}`), ok: pro })),
+      // Số chi nhánh trong câu "dành cho ai" lấy từ gói (Admin → Gói); không giới hạn (null) thì bỏ câu có số.
+      fit: p.kind === "desk" ? t("fitEet") : (p.code === "BASIC" ? 1 : p.branches) === null ? "" : t(`fit${p.code}`, { branches: p.branches ?? 0, staff: p.staff ?? 0 }),
+      lines: linesFor(p),
       tag: p.code === "PREMIUM" || p.code === "PLATINUM" ? t(`tag${p.code}`) : null,
       monthly: p.monthly,
       listMonthly: p.listMonthly,
@@ -47,7 +77,7 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
       yearly: p.yearly,
       yearlyOnly: p.yearlyOnly,
       yearlyDiscountPct: p.yearlyDiscountPct,
-      // Savings of a term: against paying monthly for as long (Studio: against buying 1 year each year).
+      // Savings of a term: against paying monthly for as long (yearly-only plans: against buying 1 year each year).
       terms: p.terms.map((x) => ({
         ...x,
         save: Math.round((p.yearlyOnly ? (p.yearly ?? 0) * x.years : p.monthly * 12 * x.years) - x.total),
@@ -59,7 +89,64 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
         (["month", "year", ...p.terms.map((x) => `${x.years}y`)] as BillingCycle[]).map((c) => [c, renewLink(locale, p.code, c)])
       ) as Partial<Record<BillingCycle, string>>,
     };
-  });
+  };
+
+  const fullRows = data.plans.filter((p) => p.kind === "salon").map(toRow);
+  const eetRows = data.plans.filter((p) => p.kind === "desk").map(toRow);
+  const labels: PlanTableLabels = {
+    cycle: t("cycle"),
+    month: t("month"),
+    year: t("year"),
+    yearBadge: discount ? `−${n(discount)}%` : "",
+    perMonth: t("perMonth"),
+    billedYearly: t.raw("billedYearly") as string,
+    orYearly: t.raw("orYearly") as string,
+    monthOnly: t("monthOnly"),
+    perYear: t("perYear"),
+    yearOnly: t("yearOnly"),
+    saveYear: t.raw("saveYear") as string,
+    switchYear: t.raw("switchYear") as string,
+    monthShort: t("monthShort"),
+    yearShort: t("yearShort"),
+    popular: t("popular"),
+    trial: t("trial"),
+    renew: t("renew"),
+    termYears: t.raw("termYears") as string,
+    termSave: t.raw("termSave") as string,
+    termBilled: t.raw("termBilled") as string,
+  };
+  const signupHref = appLink(SIGNUP_URL, locale);
+
+  const full = (
+    <>
+      <PlanTable rows={fullRows} locale={locale} signupHref={signupHref} labels={labels} />
+      <p className="mt-6 text-[15.5px] text-white/85">
+        {t.rich("extraIco", {
+          price: n(PLAN_EXTRA_ICO_CZK),
+          b: (chunks) => <strong className="font-semibold text-[#e8c766]">{chunks}</strong>,
+        })}
+      </p>
+      <div className="mt-10 grid gap-4 border-t border-white/10 pt-8 lg:grid-cols-12">
+        <h3 className="text-[15px] font-semibold text-white lg:col-span-3">{t("includedTitle")}</h3>
+        <ul className="flex flex-wrap gap-x-6 gap-y-2.5 lg:col-span-9">
+          {(t.raw("included") as string[]).map((f) => (
+            <li key={f} className="flex items-center gap-2 text-[15px] text-white/80">
+              <Check className="size-4 shrink-0 text-emerald-400" strokeWidth={2.75} aria-hidden />
+              {f}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </>
+  );
+
+  const eet = (
+    <div id="eet" className="scroll-mt-24">
+      <p className="text-[15.5px] text-white/85">{t("eetLead")}</p>
+      <PlanTable rows={eetRows} locale={locale} signupHref={signupHref} labels={labels} />
+      <p className="mt-6 text-[15px] text-white/70">{t("eetNote")}</p>
+    </div>
+  );
 
   return (
     <section id="salon" className="relative isolate scroll-mt-20 overflow-hidden bg-[#0B0B0C] pb-14 pt-6 text-white lg:pb-20" aria-labelledby="salon-title">
@@ -67,54 +154,12 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
       <div className="mx-auto w-full max-w-[1520px] px-4 sm:px-6 lg:px-8">
         {/* Tiêu đề phần chỉ cho trình đọc màn hình: trang mở ra là thẻ gói */}
         <h2 id="salon-title" className="sr-only">{t("title")}</h2>
-        <div>
-          <PlanTable
-            rows={rows}
-            locale={locale}
-            signupHref={appLink(SIGNUP_URL, locale)}
-            labels={{
-              cycle: t("cycle"),
-              month: t("month"),
-              year: t("year"),
-              yearBadge: discount ? `−${money(locale, discount)}%` : "",
-              perMonth: t("perMonth"),
-              billedYearly: t.raw("billedYearly") as string,
-              orYearly: t.raw("orYearly") as string,
-              monthOnly: t("monthOnly"),
-              perYear: t("perYear"),
-              yearOnly: t("yearOnly"),
-              saveYear: t.raw("saveYear") as string,
-              switchYear: t.raw("switchYear") as string,
-              monthShort: t("monthShort"),
-              yearShort: t("yearShort"),
-              popular: t("popular"),
-              trial: t("trial"),
-              renew: t("renew"),
-              termYears: t.raw("termYears") as string,
-              termSave: t.raw("termSave") as string,
-              termBilled: t.raw("termBilled") as string,
-            }}
-          />
-        </div>
+        {eetRows.length > 0 ? (
+          <PlanKindTabs labels={{ group: t("tabsLabel"), full: t("tabFull"), eet: t("tabEet") }} full={full} eet={eet} />
+        ) : (
+          full
+        )}
 
-        <p className="mt-6 text-[15.5px] text-white/85">
-          {t.rich("extraIco", {
-            price: money(locale, PLAN_EXTRA_ICO_CZK),
-            b: (chunks) => <strong className="font-semibold text-[#e8c766]">{chunks}</strong>,
-          })}
-        </p>
-
-        <div className="mt-10 grid gap-4 border-t border-white/10 pt-8 lg:grid-cols-12">
-          <h3 className="text-[15px] font-semibold text-white lg:col-span-3">{t("includedTitle")}</h3>
-          <ul className="flex flex-wrap gap-x-6 gap-y-2.5 lg:col-span-9">
-            {(t.raw("included") as string[]).map((f) => (
-              <li key={f} className="flex items-center gap-2 text-[15px] text-white/80">
-                <Check className="size-4 shrink-0 text-emerald-400" strokeWidth={2.75} aria-hidden />
-                {f}
-              </li>
-            ))}
-          </ul>
-        </div>
         <p className="mt-8 text-[14px] text-white/55">
           {t("note")}{" "}
           <Link href="/terms" className="underline decoration-white/30 underline-offset-4 hover:text-white">

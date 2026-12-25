@@ -5,7 +5,7 @@ import { renewLink } from "@/lib/app-links";
 import { getPlans, maxYearlyDiscount } from "@/lib/plans";
 import { KASA_PRICE_CZK, KASA_TIERS } from "@/lib/kasa";
 
-const NAMES = { DESK: "Studio", BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
+import { PLAN_NAMES as NAMES } from "@/components/pricing2/SalonPlans";
 
 /**
  * Bảng giá kiểu bảng giá dịch vụ treo ở tiệm: tên gói, giới hạn, đường chấm, giá. Giá lấy từ app (GET /api/public/plans),
@@ -31,8 +31,11 @@ export async function PriceBoard() {
 
   // Owner 2026-12-02: everything SalonGo sells on one board — the salon plans (each with its IČO; the separate
   // IČO riêng plan was dropped 2026-12-04), then Kasa (one-time, priced by 5 / 10 / 15 IČO). No website offer here.
+  // 25/12/2026: các gói Chỉ EET gộp thành một dòng "từ … Kč/năm" (bảng giá đầy đủ có tab riêng).
+  const eetPlans = p.plans.filter((pl) => pl.kind === "desk" && pl.yearly !== null);
+  const eetFrom = eetPlans.length ? Math.min(...eetPlans.map((pl) => pl.yearly!)) : null;
   const rows = [
-    ...p.plans.map((pl) => ({
+    ...p.plans.filter((pl) => pl.kind === "salon").map((pl) => ({
       key: pl.code,
       name: NAMES[pl.code],
       // Mỗi giới hạn một dòng riêng cho dễ đọc (owner 2026-12-01)
@@ -49,7 +52,11 @@ export async function PriceBoard() {
       list: pl.yearlyOnly ? null : pl.listMonthly,
       hot: pl.highlighted,
       unit: pl.yearlyOnly ? t("year") : t("month"),
+      from: false,
     })),
+    ...(eetFrom === null
+      ? []
+      : [{ key: "DESK", name: t("eet"), lines: [t("eetLine1"), t("eetLine2")], href: "/bang-gia#eet", price: eetFrom, list: null as number | null, hot: false, unit: t("year"), from: true }]),
     {
       key: "KASA",
       name: t("kasa"),
@@ -59,6 +66,7 @@ export async function PriceBoard() {
       list: null as number | null,
       hot: false,
       unit: t("kasaUnit"),
+      from: false,
     },
   ];
 
@@ -93,6 +101,7 @@ export async function PriceBoard() {
                   <span className="mx-1 hidden flex-1 translate-y-[-4px] border-b-2 border-dotted border-ink/15 sm:block" aria-hidden />
                   <span className="ml-auto whitespace-nowrap text-right sm:ml-0">
                     {r.list !== null && r.list > r.price && <s className="mr-2 text-[15px] tabular-nums text-muted">{num(r.list)}</s>}
+                    {r.from && <span className="mr-1.5 text-[15px] text-muted">{t("from")}</span>}
                     <span className="text-[1.6rem] font-semibold tabular-nums tracking-[-0.03em] text-ink">{num(r.price)}</span>
                     <span className="ml-1 text-[14px] text-muted">{r.unit}</span>
                   </span>

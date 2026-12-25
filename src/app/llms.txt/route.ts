@@ -82,10 +82,15 @@ const limits = (p: SitePlan) => {
   const staff = p.staff === null ? "unlimited staff" : `up to ${p.staff} staff per location`;
   const branches = p.branches === null ? "unlimited locations" : p.branches === 1 ? "1 location" : `up to ${p.branches} locations`;
   const mails = p.marketing > 0 ? `${p.marketing} marketing e-mails a month (shared by all locations)` : "no marketing e-mails";
-  return `up to ${p.icos} IČO per salon, ${staff}, ${branches} on one shared plan, ${mails}`;
+  const c = p.counts;
+  const cnt = (n: number | null, what: string) => (n === null ? `unlimited ${what}` : `${n} ${what}`);
+  return `all features; up to ${p.icos} IČO per salon, ${staff}, ${branches} on one shared plan, own login for each staff member, ${mails}, ${cnt(c.loyaltyCards, "loyalty cards")}, ${cnt(c.reviewEmailsPerMonth, "Google review e-mails a month")}, ${c.loyaltyEvents === 1 ? "1 loyalty event" : cnt(c.loyaltyEvents, "loyalty events")} at a time, ${p.bookingPageDesign ? "booking page in the salon's own design" : "standard booking page design"}`;
 };
+const eetLimits = (p: SitePlan) =>
+  `${p.icos >= UNLIMITED_ICOS ? "unlimited IČO" : `${p.icos} IČO`} on one device; checkout, receipts, Czech EET 2.0, revenue, gift vouchers only (no appointments, online booking, clients, loyalty or staff logins)`;
 
-const NAMES = { DESK: "Studio", BASIC: "Basic", PRO: "Pro", PREMIUM: "Premium", PLATINUM: "Platinum" } as const;
+import { PLAN_NAMES as NAMES } from "@/components/pricing2/SalonPlans";
+import { UNLIMITED_ICOS } from "@/lib/plans-core";
 
 
 export async function GET() {
@@ -93,7 +98,7 @@ export async function GET() {
   const lines = plans.plans.map((p) => {
     const list = p.listMonthly ? ` (regular price ${p.listMonthly}, now ${p.monthlyDiscountPct}% off)` : "";
     const yearly = p.yearly ? `; yearly ${p.yearly} CZK` : "";
-    if (p.yearlyOnly && p.yearly) return `- ${NAMES[p.code]}: ${p.yearly} CZK per year only (no monthly price), for a one-person salon: ${limits(p)}.`;
+    if (p.kind === "desk") return `- ${NAMES[p.code]} (EET only plan): ${p.yearly ?? p.monthly * 12} CZK per year only: ${eetLimits(p)}.`;
     return `- ${NAMES[p.code]} ${p.monthly}${list}${yearly}: ${limits(p)}.`;
   });
   const discount = Math.max(0, ...plans.plans.map((p) => p.yearlyDiscountPct ?? 0));

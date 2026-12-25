@@ -98,11 +98,11 @@
     "items": [
       {
         "q": "Hodí se SalonGo i pro malý salon?",
-        "a": "Ano. Basic je pro {staffBasic} zaměstnance a 1 pobočku, se všemi nástroji pro salon kromě e-mailového marketingu. Když tým vyroste, tarif kdykoli změníte."
+        "a": "Ano. Basic je pro {staffBasic} zaměstnance a 1 pobočku, se všemi nástroji pro salon včetně věrnostních karet a marketingových e-mailů ({mailsBasic} měsíčně). Když tým vyroste, tarif kdykoli změníte."
       },
       {
         "q": "Čím se tarify liší?",
-        "a": "Basic, Pro, Premium a Platinum mají stejné nástroje pro salon a liší se počtem personálu na pobočku, počtem poboček a marketingovými e-maily za měsíc: Basic žádné, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}. Všechny pobočky sdílejí jeden tarif."
+        "a": "Basic, Pro, Premium a Platinum mají stejné nástroje pro salon a liší se počtem personálu na pobočku, počtem poboček a marketingovými e-maily za měsíc: Basic {mailsBasic}, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}. Všechny pobočky sdílejí jeden tarif."
       },
       {
         "q": "V jakém jazyce se klienti objednávají?",

@@ -20,7 +20,7 @@ test("API hợp lệ: CZK từ cents, yearly dùng nguyên giá app, sắp xếp
   assert.equal(r.source, "api");
   assert.equal(r.trialDays, 120);
   assert.deepEqual(r.plans.map((p) => p.code), ["BASIC", "PRO", "PREMIUM"]);
-  assert.deepEqual(r.plans[0], { code: "BASIC", monthly: 199, listMonthly: null, monthlyDiscountPct: null, yearly: 2149.5, yearlyDiscountPct: 10, staff: 3, branches: 1, marketing: 0, icos: 2, highlighted: false, yearlyOnly: false, terms: [] });
+  assert.deepEqual(r.plans[0], { code: "BASIC", monthly: 199, listMonthly: null, monthlyDiscountPct: null, yearly: 2149.5, yearlyDiscountPct: 10, staff: 3, branches: 1, marketing: 50, icos: 2, highlighted: false, yearlyOnly: false, terms: [], kind: "salon", counts: { loyaltyCards: 70, reviewEmailsPerMonth: 50, loyaltyEvents: 1 }, bookingPageDesign: false });
   assert.equal(r.plans[1].yearly, null);
   assert.equal(r.plans[1].highlighted, true);
   assert.equal(r.plans[2].staff, null);
@@ -56,13 +56,17 @@ test("giá dự phòng = bảng giá hiện tại trên web", () => {
   assert.equal(FALLBACK_PLANS.trialDays, 14);
   assert.deepEqual(FALLBACK_PLANS.plans.map((p) => [p.code, p.monthly, p.yearly, p.staff, p.branches, p.highlighted]), [
     ["DESK", 83.25, 999, 3, 1, false],
+    ["EET_MINI", 165.83, 1990, 3, 1, false],
+    ["EET_TEAM", 249.17, 2990, 3, 1, false],
+    ["EET_PLUS", 415.83, 4990, 3, 1, false],
+    ["EET_MAX", 665.83, 7990, 3, 1, false],
     ["BASIC", 199, 2149, 3, 1, false],
     ["PRO", 599, 6469, 8, 2, true],
     ["PREMIUM", 999, 10789, 15, 3, false],
     ["PLATINUM", 1599, 17269, 45, 5, false],
   ]);
   // Plans 2026-12: e-mail marketing per month, always a number (never "unlimited").
-  assert.deepEqual(FALLBACK_PLANS.plans.map((p) => p.marketing), [0, 0, 300, 1500, 10000]);
+  assert.deepEqual(FALLBACK_PLANS.plans.map((p) => p.marketing), [0, 0, 0, 0, 0, 50, 300, 1500, 10000]);
 });
 
 test("mã gói trùng: giữ bản đầu tiên", () => {
@@ -133,7 +137,7 @@ test("gói Studio (DESK, 15/12/2026): là gói đầu tiên trong bảng, chỉ 
   const studio = { code: "DESK", name: "Studio", isPopular: false, monthlyPriceCents: 8325, yearlyPriceCents: 99900, yearlyDiscountPct: null, maxStaff: 1, maxLocations: 1, yearlyOnly: true, kind: "desk" };
   const r = mapPlansResponse({ ...ok, plans: [...ok.plans, studio] });
   assert.deepEqual(r.plans.map((p) => p.code), ["DESK", "BASIC", "PRO", "PREMIUM"]);
-  assert.deepEqual(r.plans[0], { code: "DESK", monthly: 83.25, listMonthly: null, monthlyDiscountPct: null, yearly: 999, yearlyDiscountPct: null, staff: 1, branches: 1, marketing: 0, icos: 1, highlighted: false, yearlyOnly: true, terms: [] });
+  assert.deepEqual(r.plans[0], { code: "DESK", monthly: 83.25, listMonthly: null, monthlyDiscountPct: null, yearly: 999, yearlyDiscountPct: null, staff: 1, branches: 1, marketing: 0, icos: 1, highlighted: false, yearlyOnly: true, terms: [], kind: "desk", counts: { loyaltyCards: null, reviewEmailsPerMonth: null, loyaltyEvents: null }, bookingPageDesign: false });
   assert.equal(r.desk.live, true);
   assert.equal(planTokens(r, "vi").priceDesk, "999");
   // "giá từ … / tháng" chỉ tính gói có giá tháng
@@ -209,7 +213,7 @@ test("gói 2026-12: PLATINUM được đọc, email marketing / tháng lấy t�
 });
 
 test("IČO theo gói (Pro 6 từ 16/12/2026): lấy maxIcos từ app, thiếu thì Basic 2 / Pro 6 / Premium 10 / Platinum 20", () => {
-  assert.deepEqual(FALLBACK_PLANS.plans.map((p) => p.icos), [1, 2, 6, 10, 20]);
+  assert.deepEqual(FALLBACK_PLANS.plans.map((p) => p.icos), [1, 3, 7, 15, 999, 2, 6, 10, 20]);
   const r = mapPlansResponse({ ...ok, plans: ok.plans.map((p) => (p.code === "PRO" ? { ...p, maxIcos: 7 } : p)) });
   assert.equal(r.plans.find((p) => p.code === "PRO").icos, 7, "the app's number wins");
   assert.equal(r.plans.find((p) => p.code === "BASIC").icos, 2);
@@ -248,4 +252,25 @@ test("trả trước 2 / 3 năm (17/12/2026): lấy tổng kỳ từ app, sắp 
   // App cũ không gửi terms, giá dự phòng không hứa kỳ nhiều năm.
   assert.deepEqual(r.plans.find((p) => p.code === "PRO").terms, []);
   assert.ok(FALLBACK_PLANS.plans.every((p) => p.terms.length === 0));
+});
+
+test("gói Chỉ EET + giới hạn số lượng (25/12/2026)", () => {
+  const eet = (code, cents, ico) => ({ code, name: code, monthlyPriceCents: Math.round(cents / 12), yearlyPriceCents: cents, yearlyDiscountPct: null, maxStaff: 3, maxLocations: 1, maxIcoPerBranch: ico, yearlyOnly: true, kind: "desk" });
+  const api = structuredClone(ok);
+  api.plans[0].counts = { loyaltyCards: 300, reviewEmailsPerMonth: 200, loyaltyEvents: 3 };
+  api.plans[0].bookingPageDesign = true;
+  api.plans[1].counts = { loyaltyCards: 70, reviewEmailsPerMonth: null, loyaltyEvents: "x" };
+  api.plans.push(eet("EET_MAX", 799000, 999), eet("DESK", 99900, 1), eet("EET_MINI", 199000, 3));
+  const r = mapPlansResponse(api);
+  assert.deepEqual(r.plans.map((p) => p.code), ["DESK", "EET_MINI", "EET_MAX", "BASIC", "PRO", "PREMIUM"]);
+  assert.deepEqual(r.plans.filter((p) => p.kind === "desk").map((p) => [p.yearly, p.icos, p.yearlyOnly]), [[999, 1, true], [1990, 3, true], [7990, 999, true]]);
+  const by = (c) => r.plans.find((p) => p.code === c);
+  assert.deepEqual(by("PREMIUM").counts, { loyaltyCards: 300, reviewEmailsPerMonth: 200, loyaltyEvents: 3 });
+  assert.equal(by("PREMIUM").bookingPageDesign, true);
+  // null = không giới hạn; giá trị sai → số mặc định của mã gói
+  assert.deepEqual(by("BASIC").counts, { loyaltyCards: 70, reviewEmailsPerMonth: null, loyaltyEvents: 1 });
+  assert.equal(by("BASIC").bookingPageDesign, false);
+  assert.equal(r.desk.yearly, 999, "desk (EET Solo) stays the DESK plan, not another EET plan");
+  assert.equal(priceRange(r).low, 199, "yearly-only EET plans stay out of the 'from … / month' price");
+  assert.equal(planTokens(r, "vi").mailsBasic, "50");
 });

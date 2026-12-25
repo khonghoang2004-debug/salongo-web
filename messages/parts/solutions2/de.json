@@ -98,11 +98,11 @@
     "items": [
       {
         "q": "Passt SalonGo auch für einen kleinen Salon?",
-        "a": "Ja. Basic ist für {staffBasic} Mitarbeiter und 1 Filiale, mit allen Salon-Werkzeugen außer E-Mail-Marketing. Wächst das Team, wechseln Sie jederzeit den Tarif."
+        "a": "Ja. Basic ist für {staffBasic} Mitarbeiter und 1 Filiale, mit allen Salon-Werkzeugen, auch Treuekarten und Marketing-E-Mails ({mailsBasic} im Monat). Wächst das Team, wechseln Sie jederzeit den Tarif."
       },
       {
         "q": "Worin unterscheiden sich die Tarife?",
-        "a": "Basic, Pro, Premium und Platinum haben dieselben Salon-Werkzeuge und unterscheiden sich nach Mitarbeitern pro Filiale, Anzahl der Filialen und Marketing-E-Mails im Monat: Basic keine, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}. Alle Filialen teilen einen Tarif."
+        "a": "Basic, Pro, Premium und Platinum haben dieselben Salon-Werkzeuge und unterscheiden sich nach Mitarbeitern pro Filiale, Anzahl der Filialen und Marketing-E-Mails im Monat: Basic {mailsBasic}, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}. Alle Filialen teilen einen Tarif."
       },
       {
         "q": "In welchen Sprachen buchen Kunden?",

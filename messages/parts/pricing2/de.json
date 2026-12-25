@@ -11,7 +11,9 @@
     "renewCta": "Tarif verlängern",
     "kasa": "Ich brauche nur eine Kasse",
     "kasaPrice": "ab {kasa} einmalig",
-    "icoLead": "SalonGo unterstützt jetzt mehrere IČO in einem Salon. Jeder Tarif enthält IČO, jede weitere IČO kostet nur 99 CZK im Monat."
+    "icoLead": "SalonGo unterstützt jetzt mehrere IČO in einem Salon. Jeder Tarif enthält IČO, jede weitere IČO kostet nur 99 CZK im Monat.",
+    "eet": "Ich brauche nur EET",
+    "eetPrice": "ab {priceDesk} CZK/Jahr"
   },
   "plans": {
     "title": "Was kostet eine Salonsoftware?",
@@ -44,6 +46,9 @@
       "Einnahmen und Ausgaben",
       "Lohnabrechnung",
       "Kunden",
+      "Treuekarten",
+      "Bewertungs-E-Mails",
+      "Marketing-E-Mails",
       "Verkauf von Geschenkgutscheinen",
       "Belege per E-Mail",
       "Berichte und Exporte",
@@ -68,11 +73,34 @@
     "termYears": "{n} Jahre",
     "termSave": "Sie sparen {total} Kč",
     "termBilled": "{total} Kč für {n}",
-    "proFeatures": {
-      "loyalty": "Treuekarten",
-      "reviews": "E-Mails mit Bitte um Google-Bewertung",
-      "bookingPage": "Buchungsseite in den Farben des Salons"
-    }
+    "tabsLabel": "Tarifart",
+    "tabFull": "Alle Funktionen",
+    "tabEet": "Nur EET",
+    "eetLead": "Für Salons, die nur Kasse und EET brauchen: ein Gerät, mehrere IČO, jährliche Zahlung.",
+    "fitEet": "Nur Kasse und EET",
+    "eetIcos": "{n} IČO",
+    "eetIcosOne": "1 IČO",
+    "eetIcosAll": "Unbegrenzt IČO",
+    "eetOneMachine": "Ein Gerät, keine Mitarbeiterkonten",
+    "eetIncluded": {
+      "pos": "Kasse und Belege",
+      "eet": "EET 2.0 senden",
+      "revenue": "Umsatz, Einnahmen und Ausgaben",
+      "vouchers": "Verkauf von Geschenkgutscheinen"
+    },
+    "eetExcluded": {
+      "booking": "Kalender und Online-Buchung",
+      "customers": "Kunden, Treuekarten, E-Mails"
+    },
+    "staffAccounts": "Eigenes Konto für jeden Mitarbeiter",
+    "cards": "{n} Treuekarten",
+    "cardsAll": "Unbegrenzt Treuekarten",
+    "events": "{n, plural, one {# Treueaktion} other {# Treueaktionen}} gleichzeitig",
+    "eventsAll": "Unbegrenzt Treueaktionen",
+    "reviewMails": "{n} Bewertungs-E-Mails im Monat",
+    "reviewMailsAll": "Unbegrenzt Bewertungs-E-Mails",
+    "bookingDesign": "Buchungsseite in den Farben des Salons",
+    "eetNote": "Kalender, Kunden oder Treuekarten nötig? Wählen Sie einen Tarif mit allen Funktionen; Ihre Daten bleiben beim Wechsel erhalten."
   },
   "renew": {
     "title": "Wie verlängere ich meinen Tarif?",
@@ -99,11 +127,11 @@
     "q5": "Kann ich den Tarif wechseln?",
     "a5": "Ja, auf der Seite Tarif verlängern. Ein Upgrade gilt sofort, ein Downgrade ab dem nächsten Zeitraum.",
     "q6": "Gibt es ein Limit für Kunden oder Termine?",
-    "a6": "Nein. Kunden, Termine und Rechnungen sind unbegrenzt. Der Tarif begrenzt Mitarbeiter pro Filiale, Filialen und Marketing-E-Mails im Monat (Basic keine, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}). Buchungs-E-Mails, Erinnerungen und automatische Geburtstagsgrüße zählen nicht.",
+    "a6": "Nein. Kunden, Termine und Rechnungen sind unbegrenzt. Der Tarif begrenzt Mitarbeiter pro Filiale, Filialen und Marketing-E-Mails im Monat (Basic {mailsBasic}, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}). Basic und Pro begrenzen außerdem Treuekarten und Bewertungs-E-Mails. Buchungs-E-Mails, Erinnerungen und automatische Geburtstagsgrüße zählen nicht.",
     "q7": "Kann ein Inhaber mehrere Filialen führen?",
     "a7": "Ja. Ein Inhaberkonto führt alle Filialen. Eine Filiale ist ein Salon, der mit „Salon hinzufügen“ angelegt wird, mit eigenen Kunden, Leistungen und Mitarbeitern, und teilt Ihren einen Tarif im Limit des Tarifs (Pro {branchesPro}, Premium {branchesPremium}, Platinum {branchesPlatinum} Filialen) ohne Aufpreis.",
     "q8": "Kostet EET extra?",
-    "a8": "Nein. EET 2.0 ist in jedem Tarif enthalten.",
+    "a8": "Nein. EET 2.0 ist in jedem Tarif enthalten. Salons, die nur Kasse und EET brauchen, wählen einen Nur-EET-Tarif mit jährlicher Zahlung ab {priceDesk} CZK im Jahr.",
     "q9": "Eine Mitarbeiterin hat eine eigene IČO. Welcher Tarif?",
     "a9": "Kein eigener Tarif nötig. Der Inhaber fügt ihre IČO dem Salon-Tarif hinzu: Basic enthält 2 IČO, Pro 6, Premium 10, Platinum 20; jede weitere IČO kostet 99 CZK/Monat.",
     "q10": "Ich bin im Salon angestellt. Brauche ich einen Tarif?",

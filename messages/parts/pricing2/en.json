@@ -11,7 +11,9 @@
     "renewCta": "Renew plan",
     "kasa": "I only need a till",
     "kasaPrice": "from {kasa} one-time",
-    "icoLead": "SalonGo now supports several IČO in one salon. Every plan includes IČO, and each extra IČO is only 99 CZK a month."
+    "icoLead": "SalonGo now supports several IČO in one salon. Every plan includes IČO, and each extra IČO is only 99 CZK a month.",
+    "eet": "I only need EET",
+    "eetPrice": "from {priceDesk} CZK/year"
   },
   "plans": {
     "title": "How much does salon software cost?",
@@ -44,6 +46,9 @@
       "Income & expenses",
       "Payroll",
       "Clients",
+      "Loyalty cards",
+      "Google review e-mails",
+      "Marketing e-mails",
       "Gift voucher sales",
       "Receipts by e-mail",
       "Reports and exports",
@@ -68,11 +73,34 @@
     "termYears": "{n} years",
     "termSave": "Save {total} Kč",
     "termBilled": "{total} Kč billed for {n}",
-    "proFeatures": {
-      "loyalty": "Loyalty cards",
-      "reviews": "Google review request e-mails",
-      "bookingPage": "Booking page in your salon's colours"
-    }
+    "tabsLabel": "Plan type",
+    "tabFull": "All features",
+    "tabEet": "EET only",
+    "eetLead": "For salons that only need checkout and EET: one device, several IČO, paid yearly.",
+    "fitEet": "Just checkout and EET",
+    "eetIcos": "{n} IČO",
+    "eetIcosOne": "1 IČO",
+    "eetIcosAll": "Unlimited IČO",
+    "eetOneMachine": "One device, no staff accounts",
+    "eetIncluded": {
+      "pos": "Checkout and receipts",
+      "eet": "EET 2.0 sending",
+      "revenue": "Revenue, income & expenses",
+      "vouchers": "Gift voucher sales"
+    },
+    "eetExcluded": {
+      "booking": "Calendar and online booking",
+      "customers": "Clients, loyalty cards, e-mails"
+    },
+    "staffAccounts": "Own account for each staff member",
+    "cards": "{n} loyalty cards",
+    "cardsAll": "Unlimited loyalty cards",
+    "events": "{n, plural, one {# loyalty event} other {# loyalty events}} at a time",
+    "eventsAll": "Unlimited loyalty events",
+    "reviewMails": "{n} Google review e-mails a month",
+    "reviewMailsAll": "Unlimited Google review e-mails",
+    "bookingDesign": "Booking page in your salon's colours",
+    "eetNote": "Need a calendar, clients or loyalty cards? Pick an All features plan; your data stays when you switch."
   },
   "renew": {
     "title": "How do I renew my SalonGo plan?",
@@ -99,11 +127,11 @@
     "q5": "Can I switch plans?",
     "a5": "Yes, on the Renew page. An upgrade starts right away, a downgrade starts with the next period.",
     "q6": "Is there a limit on clients or appointments?",
-    "a6": "No. Clients, appointments and invoices are unlimited. Plans limit staff per location, locations and marketing e-mails a month (none on Basic, {mailsPro} on Pro, {mailsPremium} on Premium, {mailsPlatinum} on Platinum). Booking e-mails, reminders and automatic birthday greetings do not count.",
+    "a6": "No. Clients, appointments and invoices are unlimited. Plans limit staff per location, locations and marketing e-mails a month ({mailsBasic} on Basic, {mailsPro} on Pro, {mailsPremium} on Premium, {mailsPlatinum} on Platinum). Basic and Pro also limit loyalty cards and review e-mails. Booking e-mails, reminders and automatic birthday greetings do not count.",
     "q7": "Can one owner run several locations?",
     "a7": "Yes. One owner account runs every location. A location is a salon added with “Add salon”, with its own clients, services and staff, and it shares your one plan within the plan’s limit (Pro {branchesPro}, Premium {branchesPremium}, Platinum {branchesPlatinum} locations) at no extra cost.",
     "q8": "Does EET cost extra?",
-    "a8": "No. EET 2.0 is in every plan.",
+    "a8": "No. EET 2.0 is in every plan. Salons that only need checkout and EET can pick an EET only plan, paid yearly, from {priceDesk} CZK a year.",
     "q9": "A technician in my salon has their own IČO. Which plan?",
     "a9": "No separate plan needed. The owner adds their IČO to the salon plan: Basic includes 2 IČO, Pro 6, Premium 10, Platinum 20; each extra IČO is 99 CZK/month.",
     "q10": "I'm employed by a salon. Do I need a plan?",

@@ -1404,7 +1404,11 @@
       "kasaUnit": "Kč einmalig",
       "kasaTier": "Bis {count} IČO, 1 Computer",
       "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
-      "icos": "Bis zu {n} IČO pro Salon"
+      "icos": "Bis zu {n} IČO pro Salon",
+      "eet": "Nur EET",
+      "eetLine1": "Kasse, EET, Umsatz, Gutscheine",
+      "eetLine2": "1 Gerät, von 1 IČO bis unbegrenzt",
+      "from": "ab"
     },
     "website": {
       "title": "Brauchen Sie eine Website für Ihren Salon?",
@@ -1487,7 +1491,7 @@
             "Direkt von der Karte: Termin buchen, Salon anrufen, Route, dieselbe Leistung erneut buchen.",
             "Stempel kommen automatisch beim Bezahlen. Volle Karte = Prämie: Rabatt in Kč, in % oder eine Gratisleistung.",
             "14 Muster in der Farbe Ihres Salons. Mit NFC-Karte genügt ein Antippen.",
-            "Enthalten in den Tarifen Pro, Premium und Platinum."
+            "Enthalten in allen Tarifen mit allen Funktionen, schon ab Basic."
           ],
           "alt": "Treuekarte geöffnet auf dem Handy einer Kundin"
         },
@@ -1512,7 +1516,7 @@
             "Ein Tipp: Der Button öffnet direkt das Google-Bewertungsfeld Ihres Salons, ohne Suchen.",
             "Nie aufdringlich: höchstens 3-mal pro Person, im Abstand von 30, 60 oder 90 Tagen. Wer schon bei Google war, wird nicht mehr gefragt.",
             "Einzelne Besuche oder Kundinnen auslassen und sehen, wie viele E-Mails rausgingen und wie viele zu Google geklickt haben.",
-            "Enthalten in den Tarifen Pro, Premium und Platinum."
+            "Enthalten in allen Tarifen mit allen Funktionen, schon ab Basic."
           ],
           "alt": "Die E-Mail mit der Bitte um eine Google-Bewertung",
           "steps": [
@@ -1759,7 +1763,7 @@
     "s3d": "Eine meldepflichtige Zahlung geht beim Kassieren sofort ans Finanzamt. Ohne Internet verkaufen Sie weiter, SalonGo meldet sie später nach, spätestens innerhalb von 48 Stunden. Der POK-Code muss nicht auf dem Beleg stehen; in SalonGo entscheiden Sie, ob er gedruckt wird.",
     "faqTitle": "Fragen zur EET 2.0",
     "q1": "Kostet EET bei SalonGo extra?",
-    "a1": "Nein. EET ist in jedem Tarif enthalten: Basic, Pro, Premium und Platinum.",
+    "a1": "Nein. EET ist in jedem Tarif enthalten: Basic, Pro, Premium, Platinum und den Nur-EET-Tarifen (ab {priceDesk} CZK im Jahr).",
     "q2": "Eine Mitarbeiterin im Salon hat eine eigene IČO. Wie meldet sie EET?",
     "a2": "Der Inhaber fügt ihre IČO dem Salon-Tarif hinzu (jeder Tarif enthält mehrere IČO). Belege und EET laufen auf ihre IČO.",
     "q3": "Was, wenn ich das Zertifikat nicht selbst bekomme?",
@@ -1860,7 +1864,9 @@
       "renewCta": "Tarif verlängern",
       "kasa": "Ich brauche nur eine Kasse",
       "kasaPrice": "ab {kasa} einmalig",
-      "icoLead": "SalonGo unterstützt jetzt mehrere IČO in einem Salon. Jeder Tarif enthält IČO, jede weitere IČO kostet nur 99 CZK im Monat."
+      "icoLead": "SalonGo unterstützt jetzt mehrere IČO in einem Salon. Jeder Tarif enthält IČO, jede weitere IČO kostet nur 99 CZK im Monat.",
+      "eet": "Ich brauche nur EET",
+      "eetPrice": "ab {priceDesk} CZK/Jahr"
     },
     "plans": {
       "title": "Was kostet eine Salonsoftware?",
@@ -1893,6 +1899,9 @@
         "Einnahmen und Ausgaben",
         "Lohnabrechnung",
         "Kunden",
+        "Treuekarten",
+        "Bewertungs-E-Mails",
+        "Marketing-E-Mails",
         "Verkauf von Geschenkgutscheinen",
         "Belege per E-Mail",
         "Berichte und Exporte",
@@ -1917,11 +1926,34 @@
       "termYears": "{n} Jahre",
       "termSave": "Sie sparen {total} Kč",
       "termBilled": "{total} Kč für {n}",
-      "proFeatures": {
-        "loyalty": "Treuekarten",
-        "reviews": "E-Mails mit Bitte um Google-Bewertung",
-        "bookingPage": "Buchungsseite in den Farben des Salons"
-      }
+      "tabsLabel": "Tarifart",
+      "tabFull": "Alle Funktionen",
+      "tabEet": "Nur EET",
+      "eetLead": "Für Salons, die nur Kasse und EET brauchen: ein Gerät, mehrere IČO, jährliche Zahlung.",
+      "fitEet": "Nur Kasse und EET",
+      "eetIcos": "{n} IČO",
+      "eetIcosOne": "1 IČO",
+      "eetIcosAll": "Unbegrenzt IČO",
+      "eetOneMachine": "Ein Gerät, keine Mitarbeiterkonten",
+      "eetIncluded": {
+        "pos": "Kasse und Belege",
+        "eet": "EET 2.0 senden",
+        "revenue": "Umsatz, Einnahmen und Ausgaben",
+        "vouchers": "Verkauf von Geschenkgutscheinen"
+      },
+      "eetExcluded": {
+        "booking": "Kalender und Online-Buchung",
+        "customers": "Kunden, Treuekarten, E-Mails"
+      },
+      "staffAccounts": "Eigenes Konto für jeden Mitarbeiter",
+      "cards": "{n} Treuekarten",
+      "cardsAll": "Unbegrenzt Treuekarten",
+      "events": "{n, plural, one {# Treueaktion} other {# Treueaktionen}} gleichzeitig",
+      "eventsAll": "Unbegrenzt Treueaktionen",
+      "reviewMails": "{n} Bewertungs-E-Mails im Monat",
+      "reviewMailsAll": "Unbegrenzt Bewertungs-E-Mails",
+      "bookingDesign": "Buchungsseite in den Farben des Salons",
+      "eetNote": "Kalender, Kunden oder Treuekarten nötig? Wählen Sie einen Tarif mit allen Funktionen; Ihre Daten bleiben beim Wechsel erhalten."
     },
     "renew": {
       "title": "Wie verlängere ich meinen Tarif?",
@@ -1948,11 +1980,11 @@
       "q5": "Kann ich den Tarif wechseln?",
       "a5": "Ja, auf der Seite Tarif verlängern. Ein Upgrade gilt sofort, ein Downgrade ab dem nächsten Zeitraum.",
       "q6": "Gibt es ein Limit für Kunden oder Termine?",
-      "a6": "Nein. Kunden, Termine und Rechnungen sind unbegrenzt. Der Tarif begrenzt Mitarbeiter pro Filiale, Filialen und Marketing-E-Mails im Monat (Basic keine, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}). Buchungs-E-Mails, Erinnerungen und automatische Geburtstagsgrüße zählen nicht.",
+      "a6": "Nein. Kunden, Termine und Rechnungen sind unbegrenzt. Der Tarif begrenzt Mitarbeiter pro Filiale, Filialen und Marketing-E-Mails im Monat (Basic {mailsBasic}, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}). Basic und Pro begrenzen außerdem Treuekarten und Bewertungs-E-Mails. Buchungs-E-Mails, Erinnerungen und automatische Geburtstagsgrüße zählen nicht.",
       "q7": "Kann ein Inhaber mehrere Filialen führen?",
       "a7": "Ja. Ein Inhaberkonto führt alle Filialen. Eine Filiale ist ein Salon, der mit „Salon hinzufügen“ angelegt wird, mit eigenen Kunden, Leistungen und Mitarbeitern, und teilt Ihren einen Tarif im Limit des Tarifs (Pro {branchesPro}, Premium {branchesPremium}, Platinum {branchesPlatinum} Filialen) ohne Aufpreis.",
       "q8": "Kostet EET extra?",
-      "a8": "Nein. EET 2.0 ist in jedem Tarif enthalten.",
+      "a8": "Nein. EET 2.0 ist in jedem Tarif enthalten. Salons, die nur Kasse und EET brauchen, wählen einen Nur-EET-Tarif mit jährlicher Zahlung ab {priceDesk} CZK im Jahr.",
       "q9": "Eine Mitarbeiterin hat eine eigene IČO. Welcher Tarif?",
       "a9": "Kein eigener Tarif nötig. Der Inhaber fügt ihre IČO dem Salon-Tarif hinzu: Basic enthält 2 IČO, Pro 6, Premium 10, Platinum 20; jede weitere IČO kostet 99 CZK/Monat.",
       "q10": "Ich bin im Salon angestellt. Brauche ich einen Tarif?",
@@ -2222,7 +2254,7 @@
         "id": "gia",
         "h": "Was kostet die Salonsoftware?",
         "body": [
-          "Die Tarife unterscheiden sich nach Mitarbeitern pro Filiale, Anzahl der Filialen und Marketing-E-Mails im Monat: Basic {priceBasic} CZK/Monat ({staffBasic} Mitarbeiter, 1 Filiale, keine Marketing-E-Mails), Pro {pricePro} CZK/Monat ({staffPro} pro Filiale, bis zu {branchesPro} Filialen, {mailsPro} E-Mails im Monat), Premium {pricePremium} CZK/Monat ({staffPremium} pro Filiale, bis zu {branchesPremium} Filialen, {mailsPremium} E-Mails im Monat) und Platinum {pricePlatinum} CZK/Monat ({staffPlatinum} pro Filiale, bis zu {branchesPlatinum} Filialen, {mailsPlatinum} E-Mails im Monat). Alle Filialen teilen einen Tarif.[[discount: Jährlich {discount} % günstiger.]] Neue Salons testen {days} Tage gratis, ohne Karte.",
+          "Die Tarife unterscheiden sich nach Mitarbeitern pro Filiale, Anzahl der Filialen und Marketing-E-Mails im Monat: Basic {priceBasic} CZK/Monat ({staffBasic} Mitarbeiter, 1 Filiale, {mailsBasic} E-Mails im Monat), Pro {pricePro} CZK/Monat ({staffPro} pro Filiale, bis zu {branchesPro} Filialen, {mailsPro} E-Mails im Monat), Premium {pricePremium} CZK/Monat ({staffPremium} pro Filiale, bis zu {branchesPremium} Filialen, {mailsPremium} E-Mails im Monat) und Platinum {pricePlatinum} CZK/Monat ({staffPlatinum} pro Filiale, bis zu {branchesPlatinum} Filialen, {mailsPlatinum} E-Mails im Monat). Alle Filialen teilen einen Tarif.[[discount: Jährlich {discount} % günstiger.]] Neue Salons testen {days} Tage gratis, ohne Karte.",
           "Mitarbeiterinnen mit eigener IČO werden dem Salon-Tarif hinzugefügt (jeder Tarif enthält mehrere IČO, weitere IČO 99 CZK/Monat). Tarife werden im Browser gekauft und verlängert; die iPhone-App verkauft keine Tarife."
         ],
         "link": {
@@ -2379,11 +2411,11 @@
       "items": [
         {
           "q": "Passt SalonGo auch für einen kleinen Salon?",
-          "a": "Ja. Basic ist für {staffBasic} Mitarbeiter und 1 Filiale, mit allen Salon-Werkzeugen außer E-Mail-Marketing. Wächst das Team, wechseln Sie jederzeit den Tarif."
+          "a": "Ja. Basic ist für {staffBasic} Mitarbeiter und 1 Filiale, mit allen Salon-Werkzeugen, auch Treuekarten und Marketing-E-Mails ({mailsBasic} im Monat). Wächst das Team, wechseln Sie jederzeit den Tarif."
         },
         {
           "q": "Worin unterscheiden sich die Tarife?",
-          "a": "Basic, Pro, Premium und Platinum haben dieselben Salon-Werkzeuge und unterscheiden sich nach Mitarbeitern pro Filiale, Anzahl der Filialen und Marketing-E-Mails im Monat: Basic keine, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}. Alle Filialen teilen einen Tarif."
+          "a": "Basic, Pro, Premium und Platinum haben dieselben Salon-Werkzeuge und unterscheiden sich nach Mitarbeitern pro Filiale, Anzahl der Filialen und Marketing-E-Mails im Monat: Basic {mailsBasic}, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}. Alle Filialen teilen einen Tarif."
         },
         {
           "q": "In welchen Sprachen buchen Kunden?",

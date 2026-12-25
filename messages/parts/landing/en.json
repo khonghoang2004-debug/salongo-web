@@ -105,7 +105,11 @@
     "kasaUnit": "Kč one-time",
     "kasaTier": "Up to {count} IČO, 1 computer",
     "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
-    "icos": "Up to {n} IČO per salon"
+    "icos": "Up to {n} IČO per salon",
+    "eet": "EET only",
+    "eetLine1": "Checkout, EET, revenue, vouchers",
+    "eetLine2": "1 device, from 1 IČO to unlimited",
+    "from": "from"
   },
   "website": {
     "title": "Need a website for your salon?",
@@ -188,7 +192,7 @@
           "Right from the card: book, call the salon, get directions, rebook the last service.",
           "Stamps are added at checkout. A full card earns a reward: money off, a % off or a free service.",
           "14 patterns in your salon's colour. Prefer NFC cards? One tap opens the client.",
-          "Included in the Pro, Premium and Platinum plans."
+          "Included in every All features plan, from Basic up."
         ],
         "alt": "Loyalty card open on a client's phone"
       },
@@ -213,7 +217,7 @@
           "One tap: the button opens your salon's Google review box directly, no searching.",
           "Never pushy: at most 3 times per person, 30, 60 or 90 days apart. Anyone who went on to Google is not asked again.",
           "Skip a visit or a client, and see how many emails went out and how many clients clicked through to Google.",
-          "Included in the Pro, Premium and Platinum plans."
+          "Included in every All features plan, from Basic up."
         ],
         "alt": "The Google review invitation a client receives",
         "steps": [

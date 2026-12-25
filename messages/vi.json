@@ -1404,7 +1404,11 @@
       "kasaUnit": "Kč một lần",
       "kasaTier": "Tối đa {count} IČO, 1 máy tính",
       "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
-      "icos": "Tiệm tối đa {n} IČO"
+      "icos": "Tiệm tối đa {n} IČO",
+      "eet": "Chỉ EET",
+      "eetLine1": "Tính tiền, EET, doanh thu, voucher",
+      "eetLine2": "1 máy, từ 1 IČO đến không giới hạn",
+      "from": "từ"
     },
     "website": {
       "title": "Cần website cho tiệm?",
@@ -1487,7 +1491,7 @@
             "Ngay trên thẻ: đặt lịch, gọi tiệm, chỉ đường, đặt lại dịch vụ lần trước.",
             "Tự tích khi tính tiền. Đủ dấu được quà: giảm tiền, giảm % hoặc miễn phí một dịch vụ.",
             "14 mẫu hoa văn, đổi màu theo tiệm. Tiệm muốn có thẻ NFC thì chạm là ra khách.",
-            "Có trong gói Pro, Premium và Platinum."
+            "Có trong mọi gói đầy đủ tính năng, từ Basic."
           ],
           "alt": "Thẻ tích điểm mở trên điện thoại của khách"
         },
@@ -1512,7 +1516,7 @@
             "Một chạm: nút trong email mở thẳng ô viết đánh giá Google của tiệm, khách không phải tự tìm.",
             "Không làm phiền khách: mỗi người tối đa 3 lần, cách nhau 30, 60 hoặc 90 ngày. Khách đã sang Google thì không hỏi nữa.",
             "Tiệm có thể bỏ qua một buổi hay một khách, và xem số email đã gửi cùng số khách đã bấm sang Google.",
-            "Có trong gói Pro, Premium và Platinum."
+            "Có trong mọi gói đầy đủ tính năng, từ Basic."
           ],
           "alt": "Email mời đánh giá Google khách nhận được",
           "steps": [
@@ -1759,7 +1763,7 @@
     "s3d": "Khoản thuộc diện EET được gửi lên sở thuế ngay khi tính tiền. Mất mạng vẫn bán bình thường, SalonGo gửi bù sau, chậm nhất trong 48 giờ. Mã POK không bắt buộc in trên hoá đơn; trong SalonGo bạn tự chọn in hay không.",
     "faqTitle": "Câu hỏi về EET 2.0",
     "q1": "SalonGo có tính thêm tiền cho EET không?",
-    "a1": "Không. EET có trong mọi gói: Basic, Pro, Premium và Platinum.",
+    "a1": "Không. EET có trong mọi gói: Basic, Pro, Premium, Platinum và các gói Chỉ EET (từ {priceDesk} Kč/năm).",
     "q2": "Thợ trong tiệm có IČO riêng thì gửi EET thế nào?",
     "a2": "Chủ tiệm thêm IČO của thợ vào gói salon (mỗi gói có sẵn nhiều IČO). Hoá đơn và EET đứng tên IČO của thợ.",
     "q3": "Tôi không tự lấy được chứng chỉ thì sao?",
@@ -1860,7 +1864,9 @@
       "renewCta": "Gia hạn gói",
       "kasa": "Tôi chỉ cần máy tính tiền",
       "kasaPrice": "từ {kasa} một lần",
-      "icoLead": "SalonGo giờ hỗ trợ nhiều IČO trong cùng một tiệm. Gói nào cũng có sẵn IČO, cần thêm thì mỗi IČO chỉ 99 Kč/tháng."
+      "icoLead": "SalonGo giờ hỗ trợ nhiều IČO trong cùng một tiệm. Gói nào cũng có sẵn IČO, cần thêm thì mỗi IČO chỉ 99 Kč/tháng.",
+      "eet": "Tôi chỉ cần gửi EET",
+      "eetPrice": "từ {priceDesk} Kč/năm"
     },
     "plans": {
       "title": "Phần mềm quản lý salon giá bao nhiêu?",
@@ -1893,6 +1899,9 @@
         "Thu & Chi",
         "Tính lương",
         "Khách hàng",
+        "Thẻ tích điểm",
+        "Email xin đánh giá Google",
+        "Email marketing",
         "Bán voucher quà tặng",
         "Gửi hoá đơn qua email",
         "Báo cáo, xuất file",
@@ -1917,11 +1926,34 @@
       "termYears": "{n} năm",
       "termSave": "Tiết kiệm {total} Kč",
       "termBilled": "{total} Kč trả cho {n}",
-      "proFeatures": {
-        "loyalty": "Thẻ tích điểm",
-        "reviews": "Email mời đánh giá Google",
-        "bookingPage": "Trang đặt lịch theo màu của tiệm"
-      }
+      "tabsLabel": "Loại gói",
+      "tabFull": "Đầy đủ tính năng",
+      "tabEet": "Chỉ EET",
+      "eetLead": "Cho tiệm chỉ cần tính tiền và gửi EET: một máy, nhiều IČO, trả theo năm.",
+      "fitEet": "Chỉ cần tính tiền và EET",
+      "eetIcos": "{n} IČO",
+      "eetIcosOne": "1 IČO",
+      "eetIcosAll": "Không giới hạn IČO",
+      "eetOneMachine": "Dùng trên 1 máy, không có tài khoản thợ",
+      "eetIncluded": {
+        "pos": "Tính tiền, hoá đơn",
+        "eet": "Gửi EET 2.0",
+        "revenue": "Doanh thu, Thu & Chi",
+        "vouchers": "Bán voucher quà tặng"
+      },
+      "eetExcluded": {
+        "booking": "Lịch hẹn, đặt lịch online",
+        "customers": "Khách hàng, thẻ tích điểm, email"
+      },
+      "staffAccounts": "Tài khoản riêng cho từng thợ",
+      "cards": "{n} thẻ tích điểm",
+      "cardsAll": "Thẻ tích điểm không giới hạn",
+      "events": "{n} sự kiện tích điểm cùng lúc",
+      "eventsAll": "Sự kiện tích điểm không giới hạn",
+      "reviewMails": "{n} email xin đánh giá Google/tháng",
+      "reviewMailsAll": "Email xin đánh giá Google không giới hạn",
+      "bookingDesign": "Trang đặt lịch theo màu của tiệm",
+      "eetNote": "Cần lịch hẹn, khách hàng hay thẻ tích điểm? Chọn gói Đầy đủ tính năng, dữ liệu giữ nguyên khi đổi gói."
     },
     "renew": {
       "title": "Gia hạn gói SalonGo thế nào?",
@@ -1948,11 +1980,11 @@
       "q5": "Đổi sang gói khác được không?",
       "a5": "Được, ở trang Gia hạn gói. Nâng lên gói cao hơn có hiệu lực ngay, hạ xuống gói thấp hơn áp dụng từ kỳ sau.",
       "q6": "Có giới hạn số khách hay lịch hẹn không?",
-      "a6": "Không. Khách, lịch hẹn và hoá đơn không giới hạn. Gói giới hạn số thợ mỗi chi nhánh, số chi nhánh và số email marketing mỗi tháng (Basic không có, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}). Email đặt lịch, nhắc lịch và chúc mừng sinh nhật tự động không tính.",
+      "a6": "Không. Khách, lịch hẹn và hoá đơn không giới hạn. Gói giới hạn số thợ mỗi chi nhánh, số chi nhánh và số email marketing mỗi tháng (Basic {mailsBasic}, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}). Basic và Pro còn giới hạn số thẻ tích điểm và email xin đánh giá. Email đặt lịch, nhắc lịch và chúc mừng sinh nhật tự động không tính.",
       "q7": "Một chủ quản lý được nhiều chi nhánh không?",
       "a7": "Được. Một tài khoản chủ quản lý mọi chi nhánh. Chi nhánh là salon thêm bằng “Thêm salon”, có khách, dịch vụ và nhân viên riêng, và dùng chung 1 gói của bạn trong giới hạn của gói (Pro {branchesPro}, Premium {branchesPremium}, Platinum {branchesPlatinum} chi nhánh), không trả thêm.",
       "q8": "EET có tính thêm tiền không?",
-      "a8": "Không. EET 2.0 có trong mọi gói.",
+      "a8": "Không. EET 2.0 có trong mọi gói. Tiệm chỉ cần tính tiền và EET thì chọn gói Chỉ EET, trả theo năm, từ {priceDesk} Kč/năm.",
       "q9": "Thợ trong tiệm có IČO riêng thì chọn gói nào?",
       "a9": "Không cần gói riêng. Chủ tiệm thêm IČO của thợ vào gói salon: Basic có 2 IČO, Pro 6, Premium 10, Platinum 20, cần thêm thì mỗi IČO 99 Kč/tháng.",
       "q10": "Tôi làm công cho salon. Tôi có cần mua gói không?",
@@ -2222,7 +2254,7 @@
         "id": "gia",
         "h": "Giá phần mềm quản lý salon",
         "body": [
-          "Các gói khác nhau ở số thợ mỗi chi nhánh, số chi nhánh và email marketing mỗi tháng: Basic {priceBasic} CZK/tháng ({staffBasic} thợ, 1 chi nhánh, không có email marketing), Pro {pricePro} CZK/tháng ({staffPro} thợ mỗi chi nhánh, tối đa {branchesPro} chi nhánh, {mailsPro} email/tháng), Premium {pricePremium} CZK/tháng ({staffPremium} thợ mỗi chi nhánh, tối đa {branchesPremium} chi nhánh, {mailsPremium} email/tháng) và Platinum {pricePlatinum} CZK/tháng ({staffPlatinum} thợ mỗi chi nhánh, tối đa {branchesPlatinum} chi nhánh, {mailsPlatinum} email/tháng). Mọi chi nhánh dùng chung 1 gói.[[discount: Trả theo năm giảm {discount}%.]] Salon mới được dùng thử miễn phí {days} ngày, không cần thẻ.",
+          "Các gói khác nhau ở số thợ mỗi chi nhánh, số chi nhánh và email marketing mỗi tháng: Basic {priceBasic} CZK/tháng ({staffBasic} thợ, 1 chi nhánh, {mailsBasic} email/tháng), Pro {pricePro} CZK/tháng ({staffPro} thợ mỗi chi nhánh, tối đa {branchesPro} chi nhánh, {mailsPro} email/tháng), Premium {pricePremium} CZK/tháng ({staffPremium} thợ mỗi chi nhánh, tối đa {branchesPremium} chi nhánh, {mailsPremium} email/tháng) và Platinum {pricePlatinum} CZK/tháng ({staffPlatinum} thợ mỗi chi nhánh, tối đa {branchesPlatinum} chi nhánh, {mailsPlatinum} email/tháng). Mọi chi nhánh dùng chung 1 gói.[[discount: Trả theo năm giảm {discount}%.]] Salon mới được dùng thử miễn phí {days} ngày, không cần thẻ.",
           "Thợ có IČO riêng được thêm vào gói salon của tiệm (mỗi gói có sẵn nhiều IČO, thêm IČO 99 Kč/tháng). Mua và gia hạn gói trên trình duyệt; app trên iPhone không bán gói."
         ],
         "link": {
@@ -2379,11 +2411,11 @@
       "items": [
         {
           "q": "Tiệm nhỏ có dùng được SalonGo không?",
-          "a": "Có. Gói Basic cho {staffBasic} thợ và 1 chi nhánh, đủ công cụ quản lý salon (trừ email marketing). Tiệm đông thợ hơn thì đổi gói bất cứ lúc nào."
+          "a": "Có. Gói Basic cho {staffBasic} thợ và 1 chi nhánh, đủ công cụ quản lý salon, kể cả thẻ tích điểm và email marketing ({mailsBasic}/tháng). Tiệm đông thợ hơn thì đổi gói bất cứ lúc nào."
         },
         {
           "q": "Các gói khác nhau ở điểm nào?",
-          "a": "Basic, Pro, Premium và Platinum có cùng công cụ quản lý salon, khác ở số thợ mỗi chi nhánh, số chi nhánh và email marketing mỗi tháng: Basic không có, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}. Mọi chi nhánh dùng chung 1 gói."
+          "a": "Basic, Pro, Premium và Platinum có cùng công cụ quản lý salon, khác ở số thợ mỗi chi nhánh, số chi nhánh và email marketing mỗi tháng: Basic {mailsBasic}, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}. Mọi chi nhánh dùng chung 1 gói."
         },
         {
           "q": "Khách đặt lịch bằng tiếng gì?",

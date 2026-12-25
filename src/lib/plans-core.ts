@@ -3,8 +3,19 @@
  * Nguồn: GET https://app.salongo.eu/api/public/plans?currency=CZK. Lỗi / chưa có endpoint → FALLBACK_PLANS.
  */
 
-/** DESK = gói Studio (chủ chốt 15/12/2026): tiệm nhỏ 1 IČO, tối đa 3 thợ, đủ tính năng, chỉ bán theo năm 999 Kč. */
-export type PlanCode = "DESK" | "BASIC" | "PRO" | "PREMIUM" | "PLATINUM";
+/**
+ * Gói "Chỉ EET" (chủ chốt 25/12/2026): DESK = EET Solo (1 IČO, 999 Kč/năm), EET_MINI 3 IČO, EET_TEAM 7, EET_PLUS 15,
+ * EET_MAX không giới hạn IČO. Chỉ bán theo năm, chỉ tính tiền + EET + doanh thu + voucher, 1 máy, không tài khoản thợ.
+ * Gói "Đầy đủ tính năng": BASIC, PRO, PREMIUM, PLATINUM.
+ */
+export type PlanCode = "DESK" | "EET_MINI" | "EET_TEAM" | "EET_PLUS" | "EET_MAX" | "BASIC" | "PRO" | "PREMIUM" | "PLATINUM";
+
+/** Mã các gói chỉ EET, nhỏ trước. */
+export const EET_CODES: readonly PlanCode[] = ["DESK", "EET_MINI", "EET_TEAM", "EET_PLUS", "EET_MAX"];
+export const isEetCode = (code: string): boolean => (EET_CODES as readonly string[]).includes(code);
+
+/** Giới hạn số lượng của gói đầy đủ (app limitsJson, chủ chốt 25/12/2026); null = không giới hạn. */
+export type PlanCounts = { loyaltyCards: number | null; reviewEmailsPerMonth: number | null; loyaltyEvents: number | null };
 
 export type SitePlan = {
   code: PlanCode;
@@ -31,6 +42,12 @@ export type SitePlan = {
   yearlyOnly: boolean;
   /** Trả trước 2 / 3 năm (chủ chốt 17/12/2026), ngắn trước; [] = gói chỉ bán tháng / 1 năm. */
   terms: SiteTerm[];
+  /** "desk" = gói chỉ EET; "salon" = gói đầy đủ tính năng. */
+  kind: "desk" | "salon";
+  /** Thẻ tích điểm / email xin đánh giá mỗi tháng / sự kiện tích điểm cùng lúc (gói đầy đủ). */
+  counts: PlanCounts;
+  /** Trang đặt lịch theo giao diện riêng của tiệm (màu, mẫu, ảnh): từ Pro. */
+  bookingPageDesign: boolean;
 };
 
 /** Một kỳ trả trước nhiều năm: tổng tiền cả kỳ (CZK) và % giảm, đúng số app tính (Admin → Gói). */
@@ -77,7 +94,15 @@ export type SitePlans = {
   source: "api" | "fallback";
 };
 
-const CODES: readonly PlanCode[] = ["DESK", "BASIC", "PRO", "PREMIUM", "PLATINUM"];
+const CODES: readonly PlanCode[] = [...EET_CODES, "BASIC", "PRO", "PREMIUM", "PLATINUM"];
+
+const NO_COUNTS: PlanCounts = { loyaltyCards: null, reviewEmailsPerMonth: null, loyaltyEvents: null };
+/** Giới hạn số lượng khi app chưa gửi `counts` (chủ chốt 25/12/2026): Basic 70/50/1, Pro 300/200/3, Premium + Platinum không giới hạn. */
+const FALLBACK_COUNTS: Partial<Record<PlanCode, PlanCounts>> = {
+  BASIC: { loyaltyCards: 70, reviewEmailsPerMonth: 50, loyaltyEvents: 1 },
+  PRO: { loyaltyCards: 300, reviewEmailsPerMonth: 200, loyaltyEvents: 3 },
+};
+const DESIGN_CODES: readonly PlanCode[] = ["PRO", "PREMIUM", "PLATINUM"];
 
 /** Mã gói Bàn trong app (SubscriptionPlan.code). */
 export const DESK_CODE = "DESK";
@@ -111,18 +136,30 @@ const fb = (code: PlanCode, monthly: number, staff: number | null, branches: num
   highlighted,
   yearlyOnly: false,
   terms: [],
+  kind: "salon",
+  counts: FALLBACK_COUNTS[code] ?? NO_COUNTS,
+  bookingPageDesign: DESIGN_CODES.includes(code),
 });
 
-/** Giới hạn của Studio khi app chưa gửi số: 3 thợ, 1 chi nhánh, 1 IČO, không email marketing. */
+/** IČO của gói EET khi app chưa gửi số. 999+ = không giới hạn (EET Max). */
+const EET_DEFAULT_ICOS: Partial<Record<PlanCode, number>> = { DESK: 1, EET_MINI: 3, EET_TEAM: 7, EET_PLUS: 15, EET_MAX: 999 };
+/** Từ số này trở lên web ghi "Không giới hạn IČO" (app lưu EET Max là 999). */
+export const UNLIMITED_ICOS = 999;
+
+/** Giới hạn của gói EET khi app chưa gửi số: 1 chi nhánh, không email marketing (thợ: không có tài khoản thợ). */
 const STUDIO_DEFAULT_LIMITS = { staff: 3 as number | null, branches: 1 as number | null, icos: 1, marketing: 0 };
 
-/** Studio (DESK): giá và giới hạn lấy từ app (Admin → Gói); thiếu số thì dùng STUDIO_DEFAULT_LIMITS. */
+/** Gói chỉ EET: giá và giới hạn lấy từ app (Admin → Gói); thiếu số thì dùng mặc định. */
 const studioPlan = (
   price: Omit<DeskPlan, "live" | "yearlyOnly">,
   yearlyOnly: boolean,
   limits: { staff: number | null; branches: number | null; icos: number; marketing: number } = STUDIO_DEFAULT_LIMITS,
+  code: PlanCode = "DESK",
 ): SitePlan => ({
-  code: "DESK",
+  code,
+  kind: "desk",
+  counts: NO_COUNTS,
+  bookingPageDesign: false,
   ...price,
   staff: limits.staff,
   branches: limits.branches,
@@ -133,16 +170,24 @@ const studioPlan = (
 });
 
 /** IČO tối đa theo gói khi app chưa gửi số (maxIcos): Basic 2, Pro 6, Premium 10, Platinum 20 (chủ chốt 04/12/2026). */
-const FALLBACK_ICOS: Record<PlanCode, number> = { DESK: 1, BASIC: 2, PRO: 6, PREMIUM: 10, PLATINUM: 20 };
+const FALLBACK_ICOS: Record<PlanCode, number> = { DESK: 1, EET_MINI: 3, EET_TEAM: 7, EET_PLUS: 15, EET_MAX: 999, BASIC: 2, PRO: 6, PREMIUM: 10, PLATINUM: 20 };
 
 /** Email marketing / tháng theo gói khi app chưa gửi số (app cũ): như gói 2026-12. */
-const FALLBACK_MARKETING: Record<PlanCode, number> = { DESK: 0, BASIC: 0, PRO: 300, PREMIUM: 1500, PLATINUM: 10000 };
+const FALLBACK_MARKETING: Record<PlanCode, number> = { DESK: 0, EET_MINI: 0, EET_TEAM: 0, EET_PLUS: 0, EET_MAX: 0, BASIC: 50, PRO: 300, PREMIUM: 1500, PLATINUM: 10000 };
+
+/** Gói EET dự phòng (chủ chốt 25/12/2026, chỉ bán theo năm). */
+const eetFallback = (code: PlanCode, yearly: number): SitePlan =>
+  studioPlan({ ...FALLBACK_DESK, monthly: Math.round((yearly / 12) * 100) / 100, yearly }, true, { ...STUDIO_DEFAULT_LIMITS, icos: EET_DEFAULT_ICOS[code] ?? 1 }, code);
 
 export const FALLBACK_PLANS: SitePlans = {
   trialDays: 14,
   plans: [
     studioPlan(FALLBACK_DESK, true),
-    fb("BASIC", 199, 3, 1, 0, false),
+    eetFallback("EET_MINI", 1990),
+    eetFallback("EET_TEAM", 2990),
+    eetFallback("EET_PLUS", 4990),
+    eetFallback("EET_MAX", 7990),
+    fb("BASIC", 199, 3, 1, 50, false),
     fb("PRO", 599, 8, 2, 300, true),
     fb("PREMIUM", 999, 15, 3, 1500, false),
     fb("PLATINUM", 1599, 45, 5, 10000, false),
@@ -157,6 +202,18 @@ const limit = (v: unknown): number | null | undefined => (v === null ? null : po
 /** IČO mỗi chi nhánh: app gửi maxIcoPerBranch (bản cũ: maxIcos). */
 const icosOf = (raw: Record<string, unknown>): number | null =>
   posInt(raw.maxIcoPerBranch) ? raw.maxIcoPerBranch : posInt(raw.maxIcos) ? raw.maxIcos : null;
+const countOf = (v: unknown): number | null | undefined => (v === null ? null : typeof v === "number" && Number.isInteger(v) && v >= 0 ? v : undefined);
+/** `counts` của app; app cũ không gửi → số mặc định theo mã gói. */
+function countsOf(raw: Record<string, unknown>, code: PlanCode): PlanCounts {
+  const fb = FALLBACK_COUNTS[code] ?? NO_COUNTS;
+  if (!isObj(raw.counts)) return fb;
+  const c = raw.counts;
+  const pick = (k: keyof PlanCounts) => {
+    const v = countOf(c[k]);
+    return v === undefined ? fb[k] : v;
+  };
+  return { loyaltyCards: pick("loyaltyCards"), reviewEmailsPerMonth: pick("reviewEmailsPerMonth"), loyaltyEvents: pick("loyaltyEvents") };
+}
 
 /**
  * Đọc JSON của /api/public/plans. Trả null khi sai hợp đồng (người gọi dùng FALLBACK_PLANS).
@@ -210,7 +267,7 @@ export function mapPlansResponse(json: unknown): SitePlans | null {
   for (const raw of json.plans) {
     if (!isObj(raw)) return null;
     const code = typeof raw.code === "string" ? raw.code.toUpperCase() : "";
-    const isDesk = code === DESK_CODE;
+    const isDesk = isEetCode(code);
     if (!isDesk && !CODES.includes(code as PlanCode)) continue; // gói lạ: website chưa có nhãn cho nó
     if (seen.has(code)) continue; // mã trùng: giữ bản đầu tiên
     seen.add(code);
@@ -218,17 +275,18 @@ export function mapPlansResponse(json: unknown): SitePlans | null {
     if (isDesk) {
       // Gói Bàn sai dữ liệu không được làm hỏng cả bảng giá: bỏ qua, web hiện "Sắp ra mắt"
       if (price) {
-        desk = { ...price, live: true, yearlyOnly: raw.yearlyOnly === true && price.yearly !== null };
+        const yearlyOnly = raw.yearlyOnly === true && price.yearly !== null;
+        if (code === DESK_CODE) desk = { ...price, live: true, yearlyOnly };
         const st = limit(raw.maxStaff);
         const br = limit(raw.maxLocations);
         const mk = raw.marketingEmailsPerMonth;
         plans.push(
-          studioPlan(price, desk.yearlyOnly, {
+          studioPlan(price, yearlyOnly, {
             staff: st === undefined ? STUDIO_DEFAULT_LIMITS.staff : st,
             branches: br === undefined ? STUDIO_DEFAULT_LIMITS.branches : br,
-            icos: icosOf(raw) ?? STUDIO_DEFAULT_LIMITS.icos,
+            icos: icosOf(raw) ?? EET_DEFAULT_ICOS[code as PlanCode] ?? 1,
             marketing: typeof mk === "number" && Number.isInteger(mk) && mk >= 0 ? mk : STUDIO_DEFAULT_LIMITS.marketing,
-          }),
+          }, code as PlanCode),
         );
       }
       continue;
@@ -240,9 +298,10 @@ export function mapPlansResponse(json: unknown): SitePlans | null {
     const mk = raw.marketingEmailsPerMonth;
     const marketing = typeof mk === "number" && Number.isInteger(mk) && mk >= 0 ? mk : FALLBACK_MARKETING[code as PlanCode];
     const icos = icosOf(raw) ?? FALLBACK_ICOS[code as PlanCode];
-    plans.push({ code: code as PlanCode, ...price, staff, branches, marketing, icos, highlighted: raw.isPopular === true, yearlyOnly: false });
+    const design = typeof raw.bookingPageDesign === "boolean" ? raw.bookingPageDesign : DESIGN_CODES.includes(code as PlanCode);
+    plans.push({ code: code as PlanCode, ...price, staff, branches, marketing, icos, highlighted: raw.isPopular === true, yearlyOnly: false, kind: "salon", counts: countsOf(raw, code as PlanCode), bookingPageDesign: design });
   }
-  if (!plans.some((x) => x.code !== "DESK")) return null;
+  if (!plans.some((x) => x.kind === "salon")) return null;
   plans.sort((a, b) => CODES.indexOf(a.code) - CODES.indexOf(b.code));
   return {
     trialDays: posInt(json.trialDays) ? json.trialDays : FALLBACK_PLANS.trialDays,
@@ -340,6 +399,7 @@ export function planTokens(p: SitePlans, locale: string): Record<string, string>
     branchesPro: lim(by("PRO").branches),
     branchesPremium: lim(by("PREMIUM").branches),
     branchesPlatinum: lim(by("PLATINUM").branches),
+    mailsBasic: num(by("BASIC").marketing),
     mailsPro: num(by("PRO").marketing),
     mailsPremium: num(by("PREMIUM").marketing),
     mailsPlatinum: num(by("PLATINUM").marketing),
@@ -386,7 +446,7 @@ export function limitsPhrase(plan: SitePlan, locale: string, num: (n: number) =>
 }
 
 const TOKEN =
-  /\{(days|from|discount|priceBasic|pricePro|pricePremium|pricePlatinum|staffBasic|staffPro|staffPremium|staffPlatinum|branchesBasic|branchesPro|branchesPremium|branchesPlatinum|mailsPro|mailsPremium|mailsPlatinum|premiumLimits|premiumLimitsCap|priceDesk|priceDeskMonthly)\}/g;
+  /\{(days|from|discount|priceBasic|pricePro|pricePremium|pricePlatinum|staffBasic|staffPro|staffPremium|staffPlatinum|branchesBasic|branchesPro|branchesPremium|branchesPlatinum|mailsBasic|mailsPro|mailsPremium|mailsPlatinum|premiumLimits|premiumLimitsCap|priceDesk|priceDeskMonthly)\}/g;
 const DISCOUNT_PART = /\[\[discount:([\s\S]*?)\]\]/g;
 
 export function fillPlanText(text: string, tokens: Record<string, string>): string {

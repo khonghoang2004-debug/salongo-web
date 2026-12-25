@@ -12,6 +12,8 @@ export async function PricingHero() {
   const locale = await getLocale();
   const jumps = [
     { href: "#salon", label: t("salon"), price: t("salonPrice") },
+    // Mở thẳng tab "Chỉ EET" của bảng giá (PlanKindTabs đọc #eet).
+    { href: "#eet", label: t("eet"), price: t("eetPrice") },
     { href: "#kasa", label: t("kasa"), price: t("kasaPrice", { kasa: kasaPrice(locale) }) },
   ];
   return (

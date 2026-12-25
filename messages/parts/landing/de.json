@@ -105,7 +105,11 @@
     "kasaUnit": "Kč einmalig",
     "kasaTier": "Bis {count} IČO, 1 Computer",
     "kasaMore": "10 IČO {p10} Kč · 15 IČO {p15} Kč",
-    "icos": "Bis zu {n} IČO pro Salon"
+    "icos": "Bis zu {n} IČO pro Salon",
+    "eet": "Nur EET",
+    "eetLine1": "Kasse, EET, Umsatz, Gutscheine",
+    "eetLine2": "1 Gerät, von 1 IČO bis unbegrenzt",
+    "from": "ab"
   },
   "website": {
     "title": "Brauchen Sie eine Website für Ihren Salon?",
@@ -188,7 +192,7 @@
           "Direkt von der Karte: Termin buchen, Salon anrufen, Route, dieselbe Leistung erneut buchen.",
           "Stempel kommen automatisch beim Bezahlen. Volle Karte = Prämie: Rabatt in Kč, in % oder eine Gratisleistung.",
           "14 Muster in der Farbe Ihres Salons. Mit NFC-Karte genügt ein Antippen.",
-          "Enthalten in den Tarifen Pro, Premium und Platinum."
+          "Enthalten in allen Tarifen mit allen Funktionen, schon ab Basic."
         ],
         "alt": "Treuekarte geöffnet auf dem Handy einer Kundin"
       },
@@ -213,7 +217,7 @@
           "Ein Tipp: Der Button öffnet direkt das Google-Bewertungsfeld Ihres Salons, ohne Suchen.",
           "Nie aufdringlich: höchstens 3-mal pro Person, im Abstand von 30, 60 oder 90 Tagen. Wer schon bei Google war, wird nicht mehr gefragt.",
           "Einzelne Besuche oder Kundinnen auslassen und sehen, wie viele E-Mails rausgingen und wie viele zu Google geklickt haben.",
-          "Enthalten in den Tarifen Pro, Premium und Platinum."
+          "Enthalten in allen Tarifen mit allen Funktionen, schon ab Basic."
         ],
         "alt": "Die E-Mail mit der Bitte um eine Google-Bewertung",
         "steps": [

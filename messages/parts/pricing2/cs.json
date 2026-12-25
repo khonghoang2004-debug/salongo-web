@@ -11,7 +11,9 @@
     "renewCta": "Prodloužit tarif",
     "kasa": "Stačí mi pokladna",
     "kasaPrice": "od {kasa} jednorázově",
-    "icoLead": "SalonGo nyní podporuje více IČO v jednom salonu. Každý tarif IČO obsahuje a každé další IČO stojí jen 99 Kč měsíčně."
+    "icoLead": "SalonGo nyní podporuje více IČO v jednom salonu. Každý tarif IČO obsahuje a každé další IČO stojí jen 99 Kč měsíčně.",
+    "eet": "Stačí mi EET",
+    "eetPrice": "od {priceDesk} Kč/rok"
   },
   "plans": {
     "title": "Kolik stojí rezervační systém pro salon?",
@@ -44,6 +46,9 @@
       "Příjmy a výdaje",
       "Mzdy",
       "Klienti",
+      "Věrnostní karty",
+      "E-maily s žádostí o hodnocení",
+      "Marketingové e-maily",
       "Prodej dárkových poukazů",
       "Účtenky e-mailem",
       "Přehledy a exporty",
@@ -68,11 +73,34 @@
     "termYears": "{n} roky",
     "termSave": "Ušetříte {total} Kč",
     "termBilled": "{total} Kč placeno na {n}",
-    "proFeatures": {
-      "loyalty": "Věrnostní karty",
-      "reviews": "E-maily s žádostí o hodnocení na Googlu",
-      "bookingPage": "Rezervační stránka v barvách salonu"
-    }
+    "tabsLabel": "Typ tarifu",
+    "tabFull": "Všechny funkce",
+    "tabEet": "Jen EET",
+    "eetLead": "Pro salony, kterým stačí pokladna a EET: jedno zařízení, více IČO, platba ročně.",
+    "fitEet": "Stačí pokladna a EET",
+    "eetIcos": "{n} IČO",
+    "eetIcosOne": "1 IČO",
+    "eetIcosAll": "Neomezeně IČO",
+    "eetOneMachine": "Na 1 zařízení, bez účtů zaměstnanců",
+    "eetIncluded": {
+      "pos": "Pokladna a účtenky",
+      "eet": "Odesílání EET 2.0",
+      "revenue": "Tržby, příjmy a výdaje",
+      "vouchers": "Prodej dárkových poukazů"
+    },
+    "eetExcluded": {
+      "booking": "Kalendář a online rezervace",
+      "customers": "Klienti, věrnostní karty, e-maily"
+    },
+    "staffAccounts": "Vlastní účet pro každého zaměstnance",
+    "cards": "{n, plural, one {# věrnostní karta} few {# věrnostní karty} other {# věrnostních karet}}",
+    "cardsAll": "Neomezeně věrnostních karet",
+    "events": "{n, plural, one {# věrnostní akce} few {# věrnostní akce} other {# věrnostních akcí}} najednou",
+    "eventsAll": "Neomezeně věrnostních akcí",
+    "reviewMails": "{n} e-mailů s žádostí o hodnocení měsíčně",
+    "reviewMailsAll": "Neomezeně e-mailů s žádostí o hodnocení",
+    "bookingDesign": "Rezervační stránka v barvách salonu",
+    "eetNote": "Potřebujete kalendář, klienty nebo věrnostní karty? Zvolte tarif Všechny funkce, data při změně zůstanou."
   },
   "renew": {
     "title": "Jak prodloužit tarif SalonGo?",
@@ -99,11 +127,11 @@
     "q5": "Můžu přejít na jiný tarif?",
     "a5": "Ano, na stránce Prodloužit tarif. Vyšší tarif platí hned, nižší od dalšího období.",
     "q6": "Je omezený počet klientů nebo rezervací?",
-    "a6": "Ne. Klienti, rezervace i účtenky jsou neomezené. Tarif omezuje zaměstnance na pobočku, pobočky a marketingové e-maily za měsíc (Basic žádné, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}). E-maily k rezervacím, připomínky a automatická přání k narozeninám se nepočítají.",
+    "a6": "Ne. Klienti, rezervace i účtenky jsou neomezené. Tarif omezuje zaměstnance na pobočku, pobočky a marketingové e-maily za měsíc (Basic {mailsBasic}, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}). Basic a Pro mají navíc limit věrnostních karet a e-mailů s žádostí o hodnocení. E-maily k rezervacím, připomínky a automatická přání k narozeninám se nepočítají.",
     "q7": "Může jeden majitel vést více poboček?",
     "a7": "Ano. Jeden účet majitele spravuje všechny pobočky. Pobočka je salon přidaný přes „Přidat salon“, s vlastními klienty, službami a zaměstnanci, a sdílí váš jeden tarif v jeho limitu (Pro {branchesPro}, Premium {branchesPremium}, Platinum {branchesPlatinum} poboček) bez příplatku.",
     "q8": "Stojí EET něco navíc?",
-    "a8": "Ne. EET 2.0 je v každém tarifu.",
+    "a8": "Ne. EET 2.0 je v každém tarifu. Salonům, kterým stačí pokladna a EET, je určen tarif Jen EET s roční platbou od {priceDesk} Kč/rok.",
     "q9": "Pracovnice v salonu má vlastní IČO. Jaký tarif?",
     "a9": "Žádný zvláštní tarif. Majitel přidá její IČO do tarifu salonu: Basic obsahuje 2 IČO, Pro 6, Premium 10, Platinum 20; každé další IČO stojí 99 Kč/měsíc.",
     "q10": "Jsem zaměstnanec salonu. Potřebuji tarif?",

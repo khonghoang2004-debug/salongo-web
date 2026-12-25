@@ -122,7 +122,7 @@
       "id": "gia",
       "h": "Kolik stojí rezervační systém pro salon",
       "body": [
-        "Tarify se liší počtem personálu na pobočku, počtem poboček a marketingovými e-maily za měsíc: Basic {priceBasic} Kč/měsíc ({staffBasic} zaměstnanci, 1 pobočka, bez marketingových e-mailů), Pro {pricePro} Kč/měsíc ({staffPro} na pobočku, až {branchesPro} pobočky, {mailsPro} e-mailů měsíčně), Premium {pricePremium} Kč/měsíc ({staffPremium} na pobočku, až {branchesPremium} pobočky, {mailsPremium} e-mailů měsíčně) a Platinum {pricePlatinum} Kč/měsíc ({staffPlatinum} na pobočku, až {branchesPlatinum} poboček, {mailsPlatinum} e-mailů měsíčně). Všechny pobočky sdílejí jeden tarif.[[discount: Při roční platbě sleva {discount} %.]] Nový salon má {days} dní zdarma, bez karty.",
+        "Tarify se liší počtem personálu na pobočku, počtem poboček a marketingovými e-maily za měsíc: Basic {priceBasic} Kč/měsíc ({staffBasic} zaměstnanci, 1 pobočka, {mailsBasic} e-mailů měsíčně), Pro {pricePro} Kč/měsíc ({staffPro} na pobočku, až {branchesPro} pobočky, {mailsPro} e-mailů měsíčně), Premium {pricePremium} Kč/měsíc ({staffPremium} na pobočku, až {branchesPremium} pobočky, {mailsPremium} e-mailů měsíčně) a Platinum {pricePlatinum} Kč/měsíc ({staffPlatinum} na pobočku, až {branchesPlatinum} poboček, {mailsPlatinum} e-mailů měsíčně). Všechny pobočky sdílejí jeden tarif.[[discount: Při roční platbě sleva {discount} %.]] Nový salon má {days} dní zdarma, bez karty.",
         "Pracovnice s vlastním IČO se přidávají do tarifu salonu (každý tarif obsahuje více IČO, další IČO 99 Kč/měsíc). Tarify se kupují a prodlužují v prohlížeči; aplikace pro iPhone tarify neprodává."
       ],
       "link": {

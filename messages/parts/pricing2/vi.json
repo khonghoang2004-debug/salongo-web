@@ -101,6 +101,7 @@
     "reviewMails": "{n} email xin đánh giá Google/tháng",
     "reviewMailsAll": "Email xin đánh giá Google không giới hạn",
     "bookingDesign": "Trang đặt lịch theo màu của tiệm",
+    "onlineFee": "Thanh toán online khi đặt lịch: phí {pct} % (tối thiểu {min} Kč)",
     "eetNote": "Cần lịch hẹn, khách hàng hay thẻ tích điểm? Chọn gói Đầy đủ tính năng, dữ liệu giữ nguyên khi đổi gói."
   },
   "renew": {

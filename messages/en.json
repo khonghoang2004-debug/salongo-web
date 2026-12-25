@@ -1954,6 +1954,7 @@
       "reviewMails": "{n} Google review e-mails a month",
       "reviewMailsAll": "Unlimited Google review e-mails",
       "bookingDesign": "Booking page in your salon's colours",
+      "onlineFee": "Online payment at booking: {pct} % fee (min. {min} Kč)",
       "eetNote": "Need a calendar, clients or loyalty cards? Pick an All features plan; your data stays when you switch."
     },
     "renew": {

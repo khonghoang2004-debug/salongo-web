@@ -149,7 +149,7 @@ function useShineOnce<T extends HTMLElement>() {
  * Các gói salon dạng thẻ, đặt trên nền tối của mục Bảng giá. Điện thoại: thẻ xếp dọc; máy tính bảng 2 cột; máy tính 4 cột.
  * Nút Theo tháng / Theo năm đổi giá hiển thị và đổi luôn kỳ hạn trên link Gia hạn.
  */
-export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[]; labels: PlanTableLabels; locale: string; signupHref: string }) {
+export function PlanTable({ rows, labels, locale, trialHref }: { rows: PlanRow[]; labels: PlanTableLabels; locale: string; trialHref: string }) {
   // Mặc định hiện giá năm để khách thấy ngay phần tiết kiệm (owner 2026-12-15: "muốn mua năm hơn").
   const [cycle, setCycleAll] = useState<BillingCycle>("year");
   // Mỗi thẻ có nút Tháng/Năm riêng; nút chung ở trên đặt lại tất cả thẻ.
@@ -308,7 +308,7 @@ export function PlanTable({ rows, labels, locale, signupHref }: { rows: PlanRow[
                   <a href={r.renewHref[effectiveCycle] ?? r.renewHref.year ?? r.renewHref.month} aria-label={r.renewAria} className={`${tier.cta} w-full`}>
                     {labels.renew}
                   </a>
-                  <a href={signupHref} aria-label={r.trialAria} className="inline-flex min-h-10 items-center justify-center rounded-full border border-line px-4 text-[14px] font-medium text-ink/75 transition-colors hover:border-ink/30 hover:text-ink">
+                  <a href={trialHref} aria-label={r.trialAria} className="inline-flex min-h-10 items-center justify-center rounded-full border border-line px-4 text-[14px] font-medium text-ink/75 transition-colors hover:border-ink/30 hover:text-ink">
                     {labels.trial}
                   </a>
                 </div>

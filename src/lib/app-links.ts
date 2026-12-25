@@ -68,6 +68,17 @@ export function appLink(url: string, locale: string): string {
 }
 
 /**
+ * "Dùng thử" on a price card opens the demo of that kind of plan (owner 2026-12-25): full plans → the full demo salon,
+ * EET plans → the EET-only demo salon (3 IČO). The app's /login?demo= signs the visitor in at once.
+ */
+export function demoLink(locale: string, kind: "full" | "eet"): string {
+  const u = new URL(LOGIN_URL);
+  u.searchParams.set("demo", kind);
+  u.searchParams.set("lang", appLang(locale));
+  return u.toString();
+}
+
+/**
  * "Tạo tài khoản Bàn": đăng ký với ?plan=DESK để app mở thẳng luồng gói Bàn (người thuê bàn có IČO riêng).
  * App chưa đọc plan thì vẫn ra màn đăng ký bình thường.
  */

@@ -1887,7 +1887,7 @@
       "fitPRO": "Wachsender Salon, bis zu {branches, plural, one {# Filiale} other {# Filialen}}",
       "fitPREMIUM": "Größerer Salon, bis zu {branches, plural, one {# Filiale} other {# Filialen}}",
       "trial": "Testen",
-      "trialAria": "Testen, Tarif {plan}, kostenlos",
+      "trialAria": "Demo-Konto öffnen, Tarif {plan}",
       "renew": "Verlängern",
       "renewAria": "Tarif {plan} verlängern",
       "includedTitle": "In jedem Tarif",

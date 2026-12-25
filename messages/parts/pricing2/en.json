@@ -81,7 +81,7 @@
     "eetIcos": "{n} IČO",
     "eetIcosOne": "1 IČO",
     "eetIcosAll": "Unlimited IČO",
-    "eetOneMachine": "One device, no staff accounts",
+    "eetOneMachine": "On 1 device",
     "eetIncluded": {
       "pos": "Checkout and receipts",
       "eet": "EET 2.0 sending",
@@ -89,6 +89,7 @@
       "vouchers": "Gift voucher sales"
     },
     "eetExcluded": {
+      "staffAccounts": "Own account for each staff member",
       "booking": "Calendar and online booking",
       "customers": "Clients, loyalty cards, e-mails"
     },

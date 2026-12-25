@@ -1934,7 +1934,7 @@
       "eetIcos": "{n} IČO",
       "eetIcosOne": "1 IČO",
       "eetIcosAll": "Không giới hạn IČO",
-      "eetOneMachine": "Dùng trên 1 máy, không có tài khoản thợ",
+      "eetOneMachine": "Dùng trên 1 máy",
       "eetIncluded": {
         "pos": "Tính tiền, hoá đơn",
         "eet": "Gửi EET 2.0",
@@ -1942,6 +1942,7 @@
         "vouchers": "Bán voucher quà tặng"
       },
       "eetExcluded": {
+        "staffAccounts": "Tài khoản riêng cho từng thợ",
         "booking": "Lịch hẹn, đặt lịch online",
         "customers": "Khách hàng, thẻ tích điểm, email"
       },

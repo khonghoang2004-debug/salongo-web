@@ -81,7 +81,7 @@
     "eetIcos": "{n} IČO",
     "eetIcosOne": "1 IČO",
     "eetIcosAll": "Neomezeně IČO",
-    "eetOneMachine": "Na 1 zařízení, bez účtů zaměstnanců",
+    "eetOneMachine": "Na 1 zařízení",
     "eetIncluded": {
       "pos": "Pokladna a účtenky",
       "eet": "Odesílání EET 2.0",
@@ -89,6 +89,7 @@
       "vouchers": "Prodej dárkových poukazů"
     },
     "eetExcluded": {
+      "staffAccounts": "Vlastní účet pro každého zaměstnance",
       "booking": "Kalendář a online rezervace",
       "customers": "Klienti, věrnostní karty, e-maily"
     },

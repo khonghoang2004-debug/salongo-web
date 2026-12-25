@@ -30,7 +30,7 @@ export const PLAN_NAMES = {
  *   (salongo-production src/lib/access/edition.ts).
  */
 const EET_INCLUDED = ["pos", "eet", "revenue", "vouchers"] as const;
-const EET_EXCLUDED = ["booking", "customers"] as const;
+const EET_EXCLUDED = ["staffAccounts", "booking", "customers"] as const;
 
 export async function SalonPlans({ data }: { data: SitePlans }) {
   const t = await getTranslations("pricing2.plans");

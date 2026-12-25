@@ -43,6 +43,12 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
   const discount = maxYearlyDiscount(data);
   const n = (v: number) => money(locale, v);
 
+  // Fee as the app sends it (GET /api/public/plans onlinePaymentFee); fallback table only when the app sent nothing.
+  const onlineFeeLine = (p: SitePlan): PlanRow["lines"] => {
+    const fee = p.onlineFee !== undefined ? p.onlineFee : ONLINE_FEE_PCT[p.code] != null ? { percent: ONLINE_FEE_PCT[p.code], minKc: ONLINE_FEE_MIN_KC } : null;
+    return fee ? [{ text: t("onlineFee", { pct: fee.percent.toLocaleString(locale), min: fee.minKc }), ok: true }] : [];
+  };
+
   const linesFor = (p: SitePlan): PlanRow["lines"] => {
     if (p.kind === "desk") {
       return [
@@ -64,9 +70,7 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
       { text: c.loyaltyEvents === null ? t("eventsAll") : t("events", { n: c.loyaltyEvents }), ok: c.loyaltyEvents !== 0 },
       { text: c.reviewEmailsPerMonth === null ? t("reviewMailsAll") : t("reviewMails", { n: n(c.reviewEmailsPerMonth) }), ok: c.reviewEmailsPerMonth !== 0 },
       { text: t("bookingDesign"), ok: p.bookingPageDesign },
-      ...(ONLINE_FEE_PCT[p.code] != null
-        ? [{ text: t("onlineFee", { pct: ONLINE_FEE_PCT[p.code].toLocaleString(locale), min: ONLINE_FEE_MIN_KC }), ok: true }]
-        : []),
+      ...onlineFeeLine(p),
     ];
   };
 

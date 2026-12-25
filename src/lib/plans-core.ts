@@ -48,6 +48,8 @@ export type SitePlan = {
   counts: PlanCounts;
   /** Trang đặt lịch theo giao diện riêng của tiệm (màu, mẫu, ảnh): từ Pro. */
   bookingPageDesign: boolean;
+  /** SalonGo fee per online payment at booking, from the app (Admin plans / prepay-core); undefined = app did not send it. */
+  onlineFee?: { percent: number; minKc: number } | null;
 };
 
 /** Một kỳ trả trước nhiều năm: tổng tiền cả kỳ (CZK) và % giảm, đúng số app tính (Admin → Gói). */
@@ -299,7 +301,12 @@ export function mapPlansResponse(json: unknown): SitePlans | null {
     const marketing = typeof mk === "number" && Number.isInteger(mk) && mk >= 0 ? mk : FALLBACK_MARKETING[code as PlanCode];
     const icos = icosOf(raw) ?? FALLBACK_ICOS[code as PlanCode];
     const design = typeof raw.bookingPageDesign === "boolean" ? raw.bookingPageDesign : DESIGN_CODES.includes(code as PlanCode);
-    plans.push({ code: code as PlanCode, ...price, staff, branches, marketing, icos, highlighted: raw.isPopular === true, yearlyOnly: false, kind: "salon", counts: countsOf(raw, code as PlanCode), bookingPageDesign: design });
+    const of = raw.onlinePaymentFee as { percent?: unknown; minCents?: unknown } | null | undefined;
+    const onlineFee =
+      of && typeof of.percent === "number" && of.percent > 0 && typeof of.minCents === "number" && of.minCents >= 0
+        ? { percent: of.percent, minKc: Math.round(of.minCents / 100) }
+        : of === null ? null : undefined;
+    plans.push({ code: code as PlanCode, ...price, staff, branches, marketing, icos, highlighted: raw.isPopular === true, yearlyOnly: false, kind: "salon", counts: countsOf(raw, code as PlanCode), bookingPageDesign: design, ...(onlineFee !== undefined ? { onlineFee } : {}) });
   }
   if (!plans.some((x) => x.kind === "salon")) return null;
   plans.sort((a, b) => CODES.indexOf(a.code) - CODES.indexOf(b.code));

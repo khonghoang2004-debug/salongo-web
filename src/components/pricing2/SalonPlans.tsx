@@ -5,7 +5,6 @@ import { SIGNUP_URL, appLink, renewLink, type BillingCycle } from "@/lib/app-lin
 import { maxYearlyDiscount, PLAN_EXTRA_ICO_CZK, type SitePlan, type SitePlans } from "@/lib/plans";
 import { UNLIMITED_ICOS } from "@/lib/plans-core";
 import { PlanTable, type PlanRow, type PlanTableLabels } from "./PlanTable";
-import { PlanKindTabs } from "./PlanKindTabs";
 import { money } from "./format";
 
 export const PLAN_NAMES = {
@@ -154,11 +153,15 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
       <div className="mx-auto w-full max-w-[1520px] px-4 sm:px-6 lg:px-8">
         {/* Tiêu đề phần chỉ cho trình đọc màn hình: trang mở ra là thẻ gói */}
         <h2 id="salon-title" className="sr-only">{t("title")}</h2>
+        {/* Owner 25/12/2026: both price lists on the page, EET only right under the full plans (no tab to click). */}
+        <h3 className="mb-5 text-[1.35rem] font-semibold tracking-[-0.02em] text-white">{t("tabFull")}</h3>
+        {full}
         {eetRows.length > 0 ? (
-          <PlanKindTabs labels={{ group: t("tabsLabel"), full: t("tabFull"), eet: t("tabEet") }} full={full} eet={eet} />
-        ) : (
-          full
-        )}
+          <div className="mt-14 border-t border-white/10 pt-10">
+            <h3 className="text-[1.35rem] font-semibold tracking-[-0.02em] text-white">{t("tabEet")}</h3>
+            <div className="mt-2">{eet}</div>
+          </div>
+        ) : null}
 
         <p className="mt-8 text-[14px] text-white/55">
           {t("note")}{" "}

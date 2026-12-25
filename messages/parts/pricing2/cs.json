@@ -34,7 +34,7 @@
     "fitPRO": "Rostoucí salon, až {branches, plural, one {# pobočka} few {# pobočky} other {# poboček}}",
     "fitPREMIUM": "Větší salon, až {branches, plural, one {# pobočka} few {# pobočky} other {# poboček}}",
     "trial": "Vyzkoušet",
-    "trialAria": "Vyzkoušet zdarma, tarif {plan}",
+    "trialAria": "Otevřít demo účet, tarif {plan}",
     "renew": "Prodloužit",
     "renewAria": "Prodloužit tarif {plan}",
     "includedTitle": "Každý tarif obsahuje",

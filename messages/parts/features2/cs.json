@@ -18,6 +18,19 @@
       "alt": "Potvrzení online rezervací a přidělení pracovníka v SalonGo na počítači",
       "altPhone": "Rezervační stránka salonu v telefonu klienta, výběr času"
     },
+    "prepay": {
+      "nav": "Online platby",
+      "title": "Zákazník zaplatí zálohu už při rezervaci",
+      "lead": "Zapněte online platby a zákazníci při rezervaci na stránce salonu zaplatí zálohu nebo celou cenu kartou, přes Apple Pay nebo Google Pay. Méně rezervací, na které nikdo nepřijde. Peníze chodí na bankovní účet salonu každé pondělí.",
+      "points": [
+        "Salon volí, kdo platí předem: noví zákazníci a ti, kdo už jednou nepřišli, nebo všichni",
+        "Pevná záloha, procento z ceny nebo celá cena; lze nastavit pro každou službu",
+        "Zrušení včas: peníze se vrátí automaticky. Pozdní zrušení nebo nedostavení: záloha zůstává salonu",
+        "Stylista na vlastní IČO dostává peníze na svůj vlastní účet"
+      ],
+      "alt": "Platba zálohy na rezervační stránce salonu (ilustrace)",
+      "feeLink": "Poplatky podle tarifu"
+    },
     "calendar": {
       "nav": "Kalendář",
       "title": "Kalendář rezervací podle personálu",

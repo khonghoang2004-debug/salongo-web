@@ -91,7 +91,9 @@
     "q16": "Unterstützt SalonGo die EET 2.0?",
     "a16": "Ja. Die EET 2.0 ist in Tschechien ab 1. Januar 2027 Pflicht. In SalonGo laden Sie Ihr Zertifikat aus DIS+ hoch und geben Passwort und Kennung der Verkaufsstelle ein; danach meldet die App jede Zahlung automatisch. EET ist in jedem Tarif enthalten.",
     "q17": "Ich miete einen Stuhl im Salon und habe eine eigene IČO. Was nutze ich?",
-    "a17": "Den Tarif Eigene IČO für {priceDesk} CZK im Jahr: nur Kasse, Belege, Umsatz und EET mit Ihrem eigenen Zertifikat. Der Salonbesitzer sieht Ihren Umsatz nicht."
+    "a17": "Den Tarif Eigene IČO für {priceDesk} CZK im Jahr: nur Kasse, Belege, Umsatz und EET mit Ihrem eigenen Zertifikat. Der Salonbesitzer sieht Ihren Umsatz nicht.",
+    "q18": "Können Kunden bei der Buchung online eine Anzahlung leisten?",
+    "a18": "Ja. Schalten Sie in der App Online-Zahlungen ein, eröffnen Sie direkt in der App ein Auszahlungskonto (Stripe) und legen Sie fest, wer vorab zahlt und wie viel. Kunden zahlen per Karte, Apple Pay oder Google Pay auf der Buchungsseite. Das Geld kommt jeden Montag aufs Bankkonto des Salons. Die Gebühr hängt vom Tarif ab, siehe Preise."
   },
   "about": {
     "title": "Über SalonGo",
@@ -1479,9 +1481,19 @@
     },
     "whatsNew": {
       "eyebrow": "Neu in SalonGo",
-      "title": "Stammkunden halten,|direkt in der App.",
+      "title": "Weniger No-Shows,|mehr Stammkunden.",
       "badge": "Neu",
       "items": {
+        "prepay": {
+          "title": "Online-Zahlungen",
+          "desc": "Kunden zahlen bei der Online-Buchung eine Anzahlung oder den ganzen Preis. Kommen sie nicht, bleibt die Anzahlung beim Salon.",
+          "points": [
+            "Bezahlt wird per Karte, Apple Pay oder Google Pay direkt auf der Buchungsseite, ohne App.",
+            "Der Salon bestimmt, wer zahlt und wie viel. Stammkunden müssen nicht vorab zahlen.",
+            "Das Geld kommt jeden Montag nach dem Termin aufs Bankkonto des Salons. Gebühr je Tarif, Kartengebühren inklusive."
+          ],
+          "alt": "Anzahlung auf der Buchungsseite (Illustration)"
+        },
         "loyalty": {
           "title": "Treuekarte",
           "desc": "Die Karte ist direkt im Handy der Kundin: Sie kann sie weder verlieren noch zu Hause vergessen.",
@@ -1991,7 +2003,9 @@
       "q9": "Eine Mitarbeiterin hat eine eigene IČO. Welcher Tarif?",
       "a9": "Kein eigener Tarif nötig. Der Inhaber fügt ihre IČO dem Salon-Tarif hinzu: Basic enthält 2 IČO, Pro 6, Premium 10, Platinum 20; jede weitere IČO kostet 99 CZK/Monat.",
       "q10": "Ich bin im Salon angestellt. Brauche ich einen Tarif?",
-      "a10": "Nein. Der Inhaber fügt Sie als Mitarbeiter im Konto des Salons hinzu."
+      "a10": "Nein. Der Inhaber fügt Sie als Mitarbeiter im Konto des Salons hinzu.",
+      "q11": "Was kosten Online-Zahlungen bei der Buchung?",
+      "a11": "Von jeder Online-Zahlung behält SalonGo einen Prozentsatz je nach Tarif des Salons; er steht oben bei jedem Tarif. Je höher der Tarif, desto niedriger die Gebühr. Kartengebühren sind enthalten, der Kunde zahlt nichts extra. Die Nur-EET-Tarife haben keine Online-Zahlungen."
     },
     "kasa": {
       "eyebrow": "SalonGo Kasa · Kassensoftware zum Einmalpreis",
@@ -2017,6 +2031,19 @@
         ],
         "alt": "Online-Buchungen bestätigen und Mitarbeiter zuteilen in SalonGo am Computer",
         "altPhone": "Buchungsseite des Salons auf dem Handy eines Kunden, Auswahl der Uhrzeit"
+      },
+      "prepay": {
+        "nav": "Online-Zahlungen",
+        "title": "Kunden zahlen bei der Buchung eine Anzahlung",
+        "lead": "Schalten Sie Online-Zahlungen ein: Wer auf der Buchungsseite Ihres Salons bucht, zahlt eine Anzahlung oder den ganzen Preis per Karte, Apple Pay oder Google Pay. Weniger Termine, zu denen niemand kommt. Das Geld kommt jeden Montag auf das Bankkonto des Salons.",
+        "points": [
+          "Sie wählen, wer vorab zahlt: neue Kunden und frühere No-Shows oder alle",
+          "Feste Anzahlung, Prozent vom Preis oder voller Preis; je Leistung einstellbar",
+          "Rechtzeitig storniert: automatische Erstattung. Zu spät storniert oder nicht erschienen: die Anzahlung bleibt beim Salon",
+          "Stylisten mit eigener IČO erhalten das Geld auf ihr eigenes Konto"
+        ],
+        "alt": "Anzahlung auf der Buchungsseite des Salons (Illustration)",
+        "feeLink": "Gebühren je Tarif"
       },
       "calendar": {
         "nav": "Terminkalender",

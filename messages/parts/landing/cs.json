@@ -180,9 +180,19 @@
   },
   "whatsNew": {
     "eyebrow": "Novinky v SalonGo",
-    "title": "Udržte si stálé klienty|přímo v aplikaci.",
+    "title": "Méně nedostavení,|víc stálých klientů.",
     "badge": "Nové",
     "items": {
+      "prepay": {
+        "title": "Online platby",
+        "desc": "Zákazník zaplatí zálohu nebo celou cenu už při online rezervaci. Když nepřijde, záloha zůstává salonu.",
+        "points": [
+          "Platí kartou, Apple Pay nebo Google Pay přímo na rezervační stránce, bez instalace aplikace.",
+          "Salon určuje, kdo platí a kolik. Stálí zákazníci nemusí platit předem.",
+          "Peníze chodí na účet salonu každé pondělí, po návštěvě. Poplatek podle tarifu, včetně poplatku za kartu."
+        ],
+        "alt": "Platba zálohy na rezervační stránce (ilustrace)"
+      },
       "loyalty": {
         "title": "Věrnostní karta",
         "desc": "Karta je přímo v telefonu zákaznice: nemůže ji ztratit ani zapomenout doma.",

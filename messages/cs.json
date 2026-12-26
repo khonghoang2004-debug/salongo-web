@@ -91,7 +91,9 @@
     "q16": "Podporuje SalonGo EET 2.0?",
     "a16": "Ano. EET 2.0 je v Česku povinná od 1. 1. 2027. V SalonGo nahrajete certifikát z DIS+, zadáte heslo a označení evidenční jednotky; každou platbu pak aplikace odešle sama. EET je v každém tarifu bez příplatku.",
     "q17": "Pronajímám si místo v salonu a mám vlastní IČO. Co mám použít?",
-    "a17": "Tarif Vlastní IČO za {priceDesk} Kč ročně: jen pokladna, účtenky, tržby a EET s vaším vlastním certifikátem. Majitel salonu vaše tržby nevidí."
+    "a17": "Tarif Vlastní IČO za {priceDesk} Kč ročně: jen pokladna, účtenky, tržby a EET s vaším vlastním certifikátem. Majitel salonu vaše tržby nevidí.",
+    "q18": "Mohou zákazníci zaplatit zálohu online při rezervaci?",
+    "a18": "Ano. V aplikaci zapněte Online platby, přímo v aplikaci si založte účet pro příjem plateb (Stripe) a nastavte, kdo platí předem a kolik. Zákazník platí kartou, Apple Pay nebo Google Pay na rezervační stránce. Peníze chodí na účet salonu každé pondělí. Poplatek podle tarifu najdete v ceníku."
   },
   "about": {
     "title": "O SalonGo",
@@ -1479,9 +1481,19 @@
     },
     "whatsNew": {
       "eyebrow": "Novinky v SalonGo",
-      "title": "Udržte si stálé klienty|přímo v aplikaci.",
+      "title": "Méně nedostavení,|víc stálých klientů.",
       "badge": "Nové",
       "items": {
+        "prepay": {
+          "title": "Online platby",
+          "desc": "Zákazník zaplatí zálohu nebo celou cenu už při online rezervaci. Když nepřijde, záloha zůstává salonu.",
+          "points": [
+            "Platí kartou, Apple Pay nebo Google Pay přímo na rezervační stránce, bez instalace aplikace.",
+            "Salon určuje, kdo platí a kolik. Stálí zákazníci nemusí platit předem.",
+            "Peníze chodí na účet salonu každé pondělí, po návštěvě. Poplatek podle tarifu, včetně poplatku za kartu."
+          ],
+          "alt": "Platba zálohy na rezervační stránce (ilustrace)"
+        },
         "loyalty": {
           "title": "Věrnostní karta",
           "desc": "Karta je přímo v telefonu zákaznice: nemůže ji ztratit ani zapomenout doma.",
@@ -1991,7 +2003,9 @@
       "q9": "Pracovnice v salonu má vlastní IČO. Jaký tarif?",
       "a9": "Žádný zvláštní tarif. Majitel přidá její IČO do tarifu salonu: Basic obsahuje 2 IČO, Pro 6, Premium 10, Platinum 20; každé další IČO stojí 99 Kč/měsíc.",
       "q10": "Jsem zaměstnanec salonu. Potřebuji tarif?",
-      "a10": "Ne. Majitel vás přidá jako zaměstnance do účtu salonu."
+      "a10": "Ne. Majitel vás přidá jako zaměstnance do účtu salonu.",
+      "q11": "Kolik stojí online platby při rezervaci?",
+      "a11": "Z každé online platby si SalonGo strhne procento podle tarifu salonu; najdete ho u každého tarifu výše. Čím vyšší tarif, tím nižší poplatek. Poplatek zahrnuje poplatky za kartu, zákazník nic navíc neplatí. Tarify Jen EET online platby nemají."
     },
     "kasa": {
       "eyebrow": "SalonGo Kasa · pokladna na jednorázovou platbu",
@@ -2017,6 +2031,19 @@
         ],
         "alt": "Potvrzení online rezervací a přidělení pracovníka v SalonGo na počítači",
         "altPhone": "Rezervační stránka salonu v telefonu klienta, výběr času"
+      },
+      "prepay": {
+        "nav": "Online platby",
+        "title": "Zákazník zaplatí zálohu už při rezervaci",
+        "lead": "Zapněte online platby a zákazníci při rezervaci na stránce salonu zaplatí zálohu nebo celou cenu kartou, přes Apple Pay nebo Google Pay. Méně rezervací, na které nikdo nepřijde. Peníze chodí na bankovní účet salonu každé pondělí.",
+        "points": [
+          "Salon volí, kdo platí předem: noví zákazníci a ti, kdo už jednou nepřišli, nebo všichni",
+          "Pevná záloha, procento z ceny nebo celá cena; lze nastavit pro každou službu",
+          "Zrušení včas: peníze se vrátí automaticky. Pozdní zrušení nebo nedostavení: záloha zůstává salonu",
+          "Stylista na vlastní IČO dostává peníze na svůj vlastní účet"
+        ],
+        "alt": "Platba zálohy na rezervační stránce salonu (ilustrace)",
+        "feeLink": "Poplatky podle tarifu"
       },
       "calendar": {
         "nav": "Kalendář",

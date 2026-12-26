@@ -18,6 +18,19 @@
       "alt": "Duyệt lịch đặt online và chọn thợ trong SalonGo trên máy tính",
       "altPhone": "Trang đặt lịch online của salon trên điện thoại của khách, bước chọn giờ"
     },
+    "prepay": {
+      "nav": "Thanh toán online",
+      "title": "Khách trả cọc ngay khi đặt lịch",
+      "lead": "Bật thanh toán online, khách đặt lịch trên trang của tiệm sẽ trả cọc hoặc trả hết bằng thẻ, Apple Pay hay Google Pay. Bớt cảnh khách đặt rồi không đến. Tiền về tài khoản ngân hàng của tiệm mỗi thứ Hai.",
+      "points": [
+        "Tiệm chọn ai phải trả trước: khách mới và khách từng bỏ hẹn, hoặc tất cả khách",
+        "Cọc số tiền cố định, theo % giá dịch vụ, hoặc trả toàn bộ; đặt riêng cho từng dịch vụ",
+        "Khách huỷ đúng hạn được hoàn tiền tự động; huỷ muộn hoặc không đến thì tiệm giữ cọc",
+        "Thợ có IČO riêng nhận tiền vào tài khoản của chính mình"
+      ],
+      "alt": "Bước trả cọc trên trang đặt lịch của tiệm (hình minh hoạ)",
+      "feeLink": "Xem phí theo từng gói"
+    },
     "calendar": {
       "nav": "Lịch hẹn",
       "title": "Lịch hẹn theo từng thợ",

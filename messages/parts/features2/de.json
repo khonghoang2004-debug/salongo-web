@@ -18,6 +18,19 @@
       "alt": "Online-Buchungen bestätigen und Mitarbeiter zuteilen in SalonGo am Computer",
       "altPhone": "Buchungsseite des Salons auf dem Handy eines Kunden, Auswahl der Uhrzeit"
     },
+    "prepay": {
+      "nav": "Online-Zahlungen",
+      "title": "Kunden zahlen bei der Buchung eine Anzahlung",
+      "lead": "Schalten Sie Online-Zahlungen ein: Wer auf der Buchungsseite Ihres Salons bucht, zahlt eine Anzahlung oder den ganzen Preis per Karte, Apple Pay oder Google Pay. Weniger Termine, zu denen niemand kommt. Das Geld kommt jeden Montag auf das Bankkonto des Salons.",
+      "points": [
+        "Sie wählen, wer vorab zahlt: neue Kunden und frühere No-Shows oder alle",
+        "Feste Anzahlung, Prozent vom Preis oder voller Preis; je Leistung einstellbar",
+        "Rechtzeitig storniert: automatische Erstattung. Zu spät storniert oder nicht erschienen: die Anzahlung bleibt beim Salon",
+        "Stylisten mit eigener IČO erhalten das Geld auf ihr eigenes Konto"
+      ],
+      "alt": "Anzahlung auf der Buchungsseite des Salons (Illustration)",
+      "feeLink": "Gebühren je Tarif"
+    },
     "calendar": {
       "nav": "Terminkalender",
       "title": "Terminkalender pro Mitarbeiterin",

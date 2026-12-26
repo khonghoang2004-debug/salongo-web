@@ -138,7 +138,9 @@
     "q9": "Pracovnice v salonu má vlastní IČO. Jaký tarif?",
     "a9": "Žádný zvláštní tarif. Majitel přidá její IČO do tarifu salonu: Basic obsahuje 2 IČO, Pro 6, Premium 10, Platinum 20; každé další IČO stojí 99 Kč/měsíc.",
     "q10": "Jsem zaměstnanec salonu. Potřebuji tarif?",
-    "a10": "Ne. Majitel vás přidá jako zaměstnance do účtu salonu."
+    "a10": "Ne. Majitel vás přidá jako zaměstnance do účtu salonu.",
+    "q11": "Kolik stojí online platby při rezervaci?",
+    "a11": "Z každé online platby si SalonGo strhne procento podle tarifu salonu; najdete ho u každého tarifu výše. Čím vyšší tarif, tím nižší poplatek. Poplatek zahrnuje poplatky za kartu, zákazník nic navíc neplatí. Tarify Jen EET online platby nemají."
   },
   "kasa": {
     "eyebrow": "SalonGo Kasa · pokladna na jednorázovou platbu",

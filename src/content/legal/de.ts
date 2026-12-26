@@ -1,4 +1,5 @@
 import type { LegalPack } from "./types";
+import { onlinePaymentsSalonSection, STRIPE_BOOKING_PAYMENTS_LINE } from "./online-payments";
 
 /** Rechtstexte SalonGo – deutsche Übersetzung (maßgeblich ist die tschechische Fassung). */
 export const de: LegalPack = {
@@ -77,6 +78,7 @@ export const de: LegalPack = {
             "Der bezahlte Zeitraum beginnt mit Zahlungseingang. Bei Überweisung gilt die Zahlung mit Gutschrift auf dem Konto von SalonGo als erfolgt.",
           ],
         },
+        onlinePaymentsSalonSection("de"),
         {
           heading: "7. Automatische Verlängerung und Preisänderungen",
           body: [
@@ -278,7 +280,7 @@ export const de: LegalPack = {
             "- Stripe Payments Europe, Ltd. (Irland) – Kartenzahlungen für SalonGo Kasa und Hosting direkt auf der Website (Stripe-Zahlungsformular); Kartendaten erhält nur Stripe,",
             "- Finanzministerium der Tschechischen Republik (ARES) – Abfrage der in einer Bestellung eingegebenen IČO (es wird nur die IČO übermittelt).",
             "Die Website hat keine eigene Datenbank. Bestelldaten zu Kasa und Hosting werden bei Stripe und im Lizenzsystem der SalonGo-App (Server in der EU) gespeichert.",
-            "SalonGo-App ({app}, Mobil- und Desktop-App): Es gilt die Datenschutzerklärung der App unter {app}/legal/privacy mit der aktuellen Liste der Auftragsverarbeiter (z. B. Vercel Inc. – Hosting, Stripe Payments Europe Ltd. – Kartenzahlungen für SalonGo-Tarife, Resend – E-Mail-Versand).",
+            "SalonGo-App ({app}, Mobil- und Desktop-App): Es gilt die Datenschutzerklärung der App unter {app}/legal/privacy mit der aktuellen Liste der Auftragsverarbeiter (z. B. Vercel Inc. – Hosting, Stripe Payments Europe Ltd. – Kartenzahlungen für SalonGo-Tarife und Online-Zahlungen der Salonkunden bei der Buchung, Resend – E-Mail-Versand).",
             "Außerdem Buchhalter, Steuerberater, Rechtsanwälte und Behörden, soweit gesetzlich vorgeschrieben.",
             "Wenn Sie uns über WhatsApp, Facebook oder Instagram kontaktieren, ist Meta nach eigenen Bedingungen eigenständiger Verantwortlicher.",
           ],
@@ -400,7 +402,7 @@ export const de: LegalPack = {
             "- Resend (Plus Five Five Inc.) – E-Mails an Kunden und Nutzer,",
             "- Google Ireland Ltd. / Firebase Cloud Messaging – Push-Mitteilungen,",
             "- Functional Software Inc. (Sentry) – Fehlerberichte,",
-            "- Stripe Payments Europe Ltd. – Zahlungen (falls der Salon Zahlungen über den Dienst nutzt).",
+            STRIPE_BOOKING_PAYMENTS_LINE.de,
             "- Upstash, Inc. – Redis für Ratenbegrenzung und kurzfristigen Cache (EU, Frankfurt),",
             "- Apple Inc. – Apple Push Notification service, Push-Benachrichtigungen an iPhone und iPad,",
             "- Cloudflare, Inc. – Bot-Schutz für das öffentliche Buchungsformular (Turnstile),",

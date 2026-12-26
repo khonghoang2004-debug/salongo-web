@@ -138,7 +138,9 @@
     "q9": "Thợ trong tiệm có IČO riêng thì chọn gói nào?",
     "a9": "Không cần gói riêng. Chủ tiệm thêm IČO của thợ vào gói salon: Basic có 2 IČO, Pro 6, Premium 10, Platinum 20, cần thêm thì mỗi IČO 99 Kč/tháng.",
     "q10": "Tôi làm công cho salon. Tôi có cần mua gói không?",
-    "a10": "Không. Chủ salon thêm bạn làm nhân viên trong app của salon."
+    "a10": "Không. Chủ salon thêm bạn làm nhân viên trong app của salon.",
+    "q11": "Thanh toán online khi đặt lịch tính phí thế nào?",
+    "a11": "Mỗi khoản khách trả online, SalonGo trừ một phần trăm theo gói của tiệm, ghi trên từng gói ở trên. Gói càng cao phí càng thấp. Phí đã gồm phí thẻ, khách không trả thêm. Gói Chỉ EET không có thanh toán online."
   },
   "kasa": {
     "eyebrow": "SalonGo Kasa · máy tính tiền trả một lần",

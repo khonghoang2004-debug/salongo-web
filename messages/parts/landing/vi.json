@@ -180,9 +180,19 @@
   },
   "whatsNew": {
     "eyebrow": "Mới trong SalonGo",
-    "title": "Giữ chân khách quen,|ngay trong app.",
+    "title": "Bớt khách bỏ hẹn,|giữ chân khách quen.",
     "badge": "Mới",
     "items": {
+      "prepay": {
+        "title": "Thanh toán online",
+        "desc": "Khách trả cọc hoặc trả hết ngay khi đặt lịch online. Đặt rồi không đến thì tiệm vẫn giữ tiền cọc.",
+        "points": [
+          "Khách trả bằng thẻ, Apple Pay hoặc Google Pay ngay trên trang đặt lịch, không cần cài app.",
+          "Tiệm chọn ai phải trả và trả bao nhiêu. Khách quen có thể không cần trả trước.",
+          "Tiền về ngân hàng của tiệm mỗi thứ Hai, sau khi khách đã làm xong. Phí theo gói, đã gồm phí thẻ."
+        ],
+        "alt": "Bước trả cọc trên trang đặt lịch (hình minh hoạ)"
+      },
       "loyalty": {
         "title": "Thẻ tích điểm",
         "desc": "Thẻ nằm luôn trên điện thoại của khách: không lo khách làm mất, không lo khách quên mang theo.",

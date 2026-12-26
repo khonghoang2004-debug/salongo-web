@@ -16,6 +16,7 @@ Website: https://www.salongo.eu (languages: /vi, /cs, /de, /en). App: https://ap
 
 ## Features
 - Online booking page for each salon (client picks service, staff and a free time; the salon confirms in the app).
+- Online payments at booking: clients pay a deposit or the full price on the salon's booking page by card, Apple Pay or Google Pay (Stripe). The salon chooses who pays upfront (new clients and past no-shows, or everyone) and how much (fixed, percentage or full price, per service). Cancelled in time = automatic refund; late cancellation or no-show = the salon keeps the deposit. Money is held on the salon's own Stripe account until the visit and paid out to its bank every Monday. SalonGo fee per payment by plan, card fees included (shown on each plan on the pricing page); not on EET-only plans.
 - Appointment calendar per staff member and as a list, on computer and phone; auto-assign (on by default) gives unassigned bookings to the free staff member with the least work that day; email confirmations and a reminder to clients 1 h before.
 - Checkout (POS): cash, card, bank transfer with a payment QR code (QR Platba / EPC), tips recorded on the invoice; receipts for 80 mm printers; invoices exported to PDF.
 - Czech EET 2.0 (mandatory from 1 January 2027): set up in 2 steps (upload the DIS+ certificate, enter its password and the sales unit ID); every payment is then reported automatically. Included in every plan at no extra cost.

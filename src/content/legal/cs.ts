@@ -1,4 +1,5 @@
 import type { LegalPack } from "./types";
+import { onlinePaymentsSalonSection, STRIPE_BOOKING_PAYMENTS_LINE } from "./online-payments";
 
 /**
  * Právní dokumenty SalonGo – česká verze. Česká verze je závazná; ostatní jazyky jsou překlady.
@@ -80,6 +81,7 @@ export const cs: LegalPack = {
             "Placené období začíná okamžikem připsání platby. Při převodu se platba považuje za uhrazenou připsáním na účet SalonGo.",
           ],
         },
+        onlinePaymentsSalonSection("cs"),
         {
           heading: "7. Automatické prodloužení a změna ceny",
           body: [
@@ -281,7 +283,7 @@ export const cs: LegalPack = {
             "- Stripe Payments Europe, Ltd. (Irsko) – platby kartou za SalonGo Kasa a hosting přímo na webu (platební formulář Stripe); údaje o kartě získává jen Stripe,",
             "- Ministerstvo financí ČR (ARES) – dohledání IČO zadaného v objednávce (předáváme jen IČO).",
             "Web nemá vlastní databázi. Údaje z objednávek Kasy a hostingu jsou uloženy u Stripe a v systému licencí aplikace SalonGo (servery v EU).",
-            "Aplikace SalonGo ({app}, mobilní a desktopová aplikace): platí zásady ochrany osobních údajů aplikace na {app}/legal/privacy včetně aktuálního seznamu zpracovatelů (např. Vercel Inc. – hosting, Stripe Payments Europe Ltd. – platby kartou za tarify SalonGo, Resend – odesílání e-mailů).",
+            "Aplikace SalonGo ({app}, mobilní a desktopová aplikace): platí zásady ochrany osobních údajů aplikace na {app}/legal/privacy včetně aktuálního seznamu zpracovatelů (např. Vercel Inc. – hosting, Stripe Payments Europe Ltd. – platby kartou za tarify SalonGo a online platby zákazníků salonu při rezervaci, Resend – odesílání e-mailů).",
             "Dále účetním a daňovým poradcům, právním zástupcům a orgánům veřejné moci, pokud to ukládá zákon.",
             "Pokud nás kontaktujete přes WhatsApp, Facebook nebo Instagram, je společnost Meta pro tyto služby samostatným správcem podle svých podmínek.",
           ],
@@ -405,7 +407,7 @@ export const cs: LegalPack = {
             "- Resend (Plus Five Five Inc.) – e-mailové zprávy klientům a uživatelům,",
             "- Google Ireland Ltd. / Firebase Cloud Messaging – push oznámení,",
             "- Functional Software Inc. (Sentry) – hlášení chyb,",
-            "- Stripe Payments Europe Ltd. – platby (pokud Salon platby přes Službu využívá).",
+            STRIPE_BOOKING_PAYMENTS_LINE.cs,
             "- Upstash, Inc. – Redis pro omezení pokusů a krátkodobou mezipaměť (EU, Frankfurt),",
             "- Apple Inc. – Apple Push Notification service, push oznámení na iPhone a iPad,",
             "- Cloudflare, Inc. – ochrana veřejného rezervačního formuláře proti botům (Turnstile),",

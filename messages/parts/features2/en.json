@@ -18,6 +18,19 @@
       "alt": "Confirming online bookings and assigning staff in SalonGo on a computer",
       "altPhone": "The salon's online booking page on a client's phone, choosing a time"
     },
+    "prepay": {
+      "nav": "Online payments",
+      "title": "Clients pay a deposit when they book",
+      "lead": "Turn on online payments and clients booking on your salon's page pay a deposit or the full price by card, Apple Pay or Google Pay. Fewer bookings where nobody shows up. Money reaches the salon's bank account every Monday.",
+      "points": [
+        "You choose who pays upfront: new clients and past no-shows, or everyone",
+        "A fixed deposit, a percentage of the price or the full price; set per service",
+        "Cancelled in time: refunded automatically. Late cancellation or no-show: the salon keeps the deposit",
+        "Stylists with their own IČO get paid into their own account"
+      ],
+      "alt": "Deposit step on the salon's booking page (illustration)",
+      "feeLink": "Fees by plan"
+    },
     "calendar": {
       "nav": "Calendar",
       "title": "Appointment calendar per staff member",

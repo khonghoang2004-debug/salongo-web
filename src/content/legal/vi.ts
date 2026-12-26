@@ -1,4 +1,5 @@
 import type { LegalPack } from "./types";
+import { onlinePaymentsSalonSection, STRIPE_BOOKING_PAYMENTS_LINE } from "./online-payments";
 
 /** Văn bản pháp lý SalonGo – bản tiếng Việt (bản dịch; bản tiếng Séc là bản có giá trị). */
 export const vi: LegalPack = {
@@ -77,6 +78,7 @@ export const vi: LegalPack = {
             "Kỳ trả phí bắt đầu khi tiền về. Với chuyển khoản, thanh toán được coi là hoàn tất khi tiền vào tài khoản SalonGo.",
           ],
         },
+        onlinePaymentsSalonSection("vi"),
         {
           heading: "7. Tự động gia hạn và thay đổi giá",
           body: [
@@ -278,7 +280,7 @@ export const vi: LegalPack = {
             "- Stripe Payments Europe, Ltd. (Ireland) – thanh toán thẻ cho SalonGo Kasa và hosting ngay trên website (form thanh toán của Stripe); chỉ Stripe nhận thông tin thẻ,",
             "- Bộ Tài chính Séc (ARES) – tra IČO nhập trong đơn đặt hàng (chỉ gửi IČO).",
             "Website không có cơ sở dữ liệu riêng. Dữ liệu đơn hàng Kasa và hosting được lưu tại Stripe và trong hệ thống giấy phép của app SalonGo (máy chủ tại EU).",
-            "App SalonGo ({app}, app điện thoại và máy tính): áp dụng chính sách bảo mật của app tại {app}/legal/privacy, gồm danh sách bên xử lý hiện hành (ví dụ Vercel Inc. – hosting, Stripe Payments Europe Ltd. – thanh toán thẻ cho các gói SalonGo, Resend – gửi email).",
+            "App SalonGo ({app}, app điện thoại và máy tính): áp dụng chính sách bảo mật của app tại {app}/legal/privacy, gồm danh sách bên xử lý hiện hành (ví dụ Vercel Inc. – hosting, Stripe Payments Europe Ltd. – thanh toán thẻ cho các gói SalonGo và thanh toán online của khách khi đặt lịch, Resend – gửi email).",
             "Ngoài ra là kế toán, tư vấn thuế, luật sư và cơ quan nhà nước khi luật yêu cầu.",
             "Khi bạn liên hệ qua WhatsApp, Facebook hoặc Instagram, công ty Meta là bên kiểm soát độc lập theo điều khoản riêng của họ.",
           ],
@@ -402,7 +404,7 @@ export const vi: LegalPack = {
             "- Resend (Plus Five Five Inc.) – email gửi khách và người dùng,",
             "- Google Ireland Ltd. / Firebase Cloud Messaging – thông báo push,",
             "- Functional Software Inc. (Sentry) – báo lỗi,",
-            "- Stripe Payments Europe Ltd. – thanh toán (nếu Salon dùng thanh toán qua Dịch vụ).",
+            STRIPE_BOOKING_PAYMENTS_LINE.vi,
             "- Upstash, Inc. – Redis để giới hạn số lần thử và bộ nhớ đệm ngắn hạn (EU, Frankfurt),",
             "- Apple Inc. – Apple Push Notification service, thông báo đẩy tới iPhone và iPad,",
             "- Cloudflare, Inc. – chống bot cho form đặt lịch công khai (Turnstile),",

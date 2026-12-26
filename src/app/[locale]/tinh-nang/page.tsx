@@ -9,6 +9,7 @@ import { FeaturesMore } from "@/components/features2/FeaturesMore";
 import { Closing } from "@/components/features2/Closing";
 import { PairShot, Phone, ResponsiveShot, TwoPhones, Window } from "@/components/features2/Frames";
 import { Receipt } from "@/components/landing/Receipt";
+import { PayCard } from "@/components/landing/PayCard";
 import { pageMetadata, pageUrl } from "@/lib/seo";
 import { jsonLdString } from "@/lib/json-ld";
 import { SHOTS } from "@/lib/media";
@@ -19,6 +20,7 @@ const PATH = "/tinh-nang";
 /** Thứ tự các phần; id là neo cũ mà trang khác trỏ tới (/tinh-nang#dat-lich-online …), thu-chi là neo mới. */
 const ROWS = [
   { key: "booking", id: "dat-lich-online" },
+  { key: "prepay", id: "thanh-toan-online" },
   { key: "calendar", id: "lich-hen", wide: true },
   { key: "checkout", id: "tinh-tien" },
   { key: "thuchi", id: "thu-chi" },
@@ -52,6 +54,18 @@ export default async function FeaturesPage({ params }: Props) {
 
   const media: Record<(typeof ROWS)[number]["key"], React.ReactNode> = {
     booking: <PairShot desktop={FEATURE_SHOTS.approve} phone={SHOTS.booking} alt={t("items.booking.alt")} phoneAlt={t("items.booking.altPhone")} />,
+    // Bước trả cọc của khách (vẽ bằng HTML, chữ như app): máy tính và điện thoại lớn có thêm trang đặt lịch phía sau.
+    prepay: (
+      <div>
+        <PayCard className="mx-auto md:hidden" />
+        <div className="relative mx-auto hidden min-h-[520px] max-w-[600px] md:block">
+          <Phone shot={SHOTS.booking} alt={t("items.booking.altPhone")} className="w-[52%] max-w-[260px]" />
+          <div className="absolute bottom-0 right-0 origin-bottom-right scale-[0.92] xl:scale-100">
+            <PayCard className="rotate-[1.5deg]" />
+          </div>
+        </div>
+      </div>
+    ),
     calendar: <ResponsiveShot shot={SHOTS.calendar} alt={t("items.calendar.alt")} />,
     checkout: (
       <div>
@@ -139,7 +153,12 @@ export default async function FeaturesPage({ params }: Props) {
           media={media[r.key]}
           wide={"wide" in r}
           extra={
-            r.key === "checkout" ? (
+            r.key === "prepay" ? (
+              <Link href="/bang-gia" className="x-link mt-6 min-h-11">
+                {t("items.prepay.feeLink")}
+                <ArrowRight className="size-4" aria-hidden />
+              </Link>
+            ) : r.key === "checkout" ? (
               <Link href="/eet-2-0" className="x-link mt-6 min-h-11">
                 {t("items.checkout.eetLink")}
                 <ArrowRight className="size-4" aria-hidden />

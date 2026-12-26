@@ -25,7 +25,12 @@ export const OPERATOR = {
 export const LEGAL_EFFECTIVE = "2026-12-15";
 
 /** Ngày hiệu lực riêng của từng văn bản khi chỉ văn bản đó đổi (không có thì dùng LEGAL_EFFECTIVE). */
-export const LEGAL_EFFECTIVE_BY_DOC: Partial<Record<"terms" | "privacy" | "cookies" | "dpa" | "websiteTerms" | "kasaTerms", string>> = {};
+export const LEGAL_EFFECTIVE_BY_DOC: Partial<Record<"terms" | "privacy" | "cookies" | "dpa" | "websiteTerms" | "kasaTerms", string>> = {
+  // Thanh toán online khi đặt lịch (điều 9a, Stripe trong danh sách bên xử lý), cùng ngày với app.
+  terms: "2026-12-25",
+  privacy: "2026-12-25",
+  dpa: "2026-12-25",
+};
 
 /** Các văn bản pháp lý: đường dẫn trên web (giống nhau ở 4 ngôn ngữ). */
 export const LEGAL_DOCS = [

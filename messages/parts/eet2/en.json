@@ -24,7 +24,7 @@
   "s3d": "A reportable payment is sent to the tax office the moment you take it. Offline you keep selling and SalonGo sends it later, within 48 hours at the latest. The POK code does not have to be on the receipt; in SalonGo you choose whether to print it.",
   "faqTitle": "EET 2.0 questions",
   "q1": "Does SalonGo charge extra for EET?",
-  "a1": "No. EET is included in every plan: Basic, Pro, Premium, Platinum and the EET only plans (from {priceDesk} CZK a year).",
+  "a1": "No. EET is included in every plan: Basic, Pro, Premium and Platinum.",
   "q2": "A technician in my salon has their own IČO. How do they report EET?",
   "a2": "The owner adds their IČO to the salon plan (every plan includes several IČO). Receipts and EET run under the technician's IČO.",
   "q3": "What if I can't get the certificate myself?",

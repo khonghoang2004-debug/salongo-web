@@ -134,7 +134,7 @@
     "q7": "Can one owner run several locations?",
     "a7": "Yes. One owner account runs every location. A location is a salon added with “Add salon”, with its own clients, services and staff, and it shares your one plan within the plan’s limit (Pro {branchesPro}, Premium {branchesPremium}, Platinum {branchesPlatinum} locations) at no extra cost.",
     "q8": "Does EET cost extra?",
-    "a8": "No. EET 2.0 is in every plan. Salons that only need checkout and EET can pick an EET only plan, paid yearly, from {priceDesk} CZK a year.",
+    "a8": "No. EET 2.0 is in every plan: Basic, Pro, Premium and Platinum.",
     "q9": "A technician in my salon has their own IČO. Which plan?",
     "a9": "No separate plan needed. The owner adds their IČO to the salon plan: Basic includes 2 IČO, Pro 6, Premium 10, Platinum 20; each extra IČO is 99 CZK/month.",
     "q10": "I'm employed by a salon. Do I need a plan?",

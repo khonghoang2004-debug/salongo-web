@@ -1,5 +1,6 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { kasaPrice } from "@/lib/kasa";
+import { SHOW_EET_PLANS } from "@/lib/plans-core";
 import { HeroFx } from "@/components/landing/HeroFx";
 import { splitTitle } from "@/components/landing/SectionHead";
 
@@ -12,8 +13,8 @@ export async function PricingHero() {
   const locale = await getLocale();
   const jumps = [
     { href: "#salon", label: t("salon"), price: t("salonPrice") },
-    // Mở thẳng tab "Chỉ EET" của bảng giá (PlanKindTabs đọc #eet).
-    { href: "#eet", label: t("eet"), price: t("eetPrice") },
+    // Nhảy tới bảng "Chỉ EET" (tạm ẩn khi SHOW_EET_PLANS = false).
+    ...(SHOW_EET_PLANS ? [{ href: "#eet", label: t("eet"), price: t("eetPrice") }] : []),
     { href: "#kasa", label: t("kasa"), price: t("kasaPrice", { kasa: kasaPrice(locale) }) },
   ];
   return (

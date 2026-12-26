@@ -24,7 +24,7 @@
   "s3d": "Khoản thuộc diện EET được gửi lên sở thuế ngay khi tính tiền. Mất mạng vẫn bán bình thường, SalonGo gửi bù sau, chậm nhất trong 48 giờ. Mã POK không bắt buộc in trên hoá đơn; trong SalonGo bạn tự chọn in hay không.",
   "faqTitle": "Câu hỏi về EET 2.0",
   "q1": "SalonGo có tính thêm tiền cho EET không?",
-  "a1": "Không. EET có trong mọi gói: Basic, Pro, Premium, Platinum và các gói Chỉ EET (từ {priceDesk} Kč/năm).",
+  "a1": "Không. EET có trong mọi gói: Basic, Pro, Premium và Platinum.",
   "q2": "Thợ trong tiệm có IČO riêng thì gửi EET thế nào?",
   "a2": "Chủ tiệm thêm IČO của thợ vào gói salon (mỗi gói có sẵn nhiều IČO). Hoá đơn và EET đứng tên IČO của thợ.",
   "q3": "Tôi không tự lấy được chứng chỉ thì sao?",

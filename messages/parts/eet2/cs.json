@@ -24,7 +24,7 @@
   "s3d": "Evidovaná platba se odešle finanční správě hned při zaplacení. Bez internetu se prodává dál a SalonGo ji odešle dodatečně, nejpozději do 48 hodin. Kód POK na účtence být nemusí; v SalonGo ho můžete tisknout nebo vypnout.",
   "faqTitle": "Otázky k EET 2.0",
   "q1": "Platí se v SalonGo za EET zvlášť?",
-  "a1": "Ne. EET je v každém tarifu: Basic, Pro, Premium, Platinum i v tarifech Jen EET (od {priceDesk} Kč/rok).",
+  "a1": "Ne. EET je v každém tarifu: Basic, Pro, Premium i Platinum.",
   "q2": "Kosmetička v mém salonu má vlastní IČO. Jak posílá EET?",
   "a2": "Majitel přidá její IČO do tarifu salonu (každý tarif obsahuje více IČO). Účtenky a EET jdou na její IČO.",
   "q3": "Co když si certifikát nezvládnu získat sám?",

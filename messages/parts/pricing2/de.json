@@ -134,7 +134,7 @@
     "q7": "Kann ein Inhaber mehrere Filialen führen?",
     "a7": "Ja. Ein Inhaberkonto führt alle Filialen. Eine Filiale ist ein Salon, der mit „Salon hinzufügen“ angelegt wird, mit eigenen Kunden, Leistungen und Mitarbeitern, und teilt Ihren einen Tarif im Limit des Tarifs (Pro {branchesPro}, Premium {branchesPremium}, Platinum {branchesPlatinum} Filialen) ohne Aufpreis.",
     "q8": "Kostet EET extra?",
-    "a8": "Nein. EET 2.0 ist in jedem Tarif enthalten: Basic, Pro, Premium und Platinum.",
+    "a8": "Nein. EET 2.0 ist in jedem Tarif enthalten. Salons, die nur Kasse und EET brauchen, wählen einen Nur-EET-Tarif mit jährlicher Zahlung ab {priceDesk} CZK im Jahr.",
     "q9": "Eine Mitarbeiterin hat eine eigene IČO. Welcher Tarif?",
     "a9": "Kein eigener Tarif nötig. Der Inhaber fügt ihre IČO dem Salon-Tarif hinzu: Basic enthält 2 IČO, Pro 6, Premium 10, Platinum 20; jede weitere IČO kostet 99 CZK/Monat.",
     "q10": "Ich bin im Salon angestellt. Brauche ich einen Tarif?",

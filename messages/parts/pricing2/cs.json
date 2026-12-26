@@ -134,7 +134,7 @@
     "q7": "Může jeden majitel vést více poboček?",
     "a7": "Ano. Jeden účet majitele spravuje všechny pobočky. Pobočka je salon přidaný přes „Přidat salon“, s vlastními klienty, službami a zaměstnanci, a sdílí váš jeden tarif v jeho limitu (Pro {branchesPro}, Premium {branchesPremium}, Platinum {branchesPlatinum} poboček) bez příplatku.",
     "q8": "Stojí EET něco navíc?",
-    "a8": "Ne. EET 2.0 je v každém tarifu: Basic, Pro, Premium i Platinum.",
+    "a8": "Ne. EET 2.0 je v každém tarifu. Salonům, kterým stačí pokladna a EET, je určen tarif Jen EET s roční platbou od {priceDesk} Kč/rok.",
     "q9": "Pracovnice v salonu má vlastní IČO. Jaký tarif?",
     "a9": "Žádný zvláštní tarif. Majitel přidá její IČO do tarifu salonu: Basic obsahuje 2 IČO, Pro 6, Premium 10, Platinum 20; každé další IČO stojí 99 Kč/měsíc.",
     "q10": "Jsem zaměstnanec salonu. Potřebuji tarif?",

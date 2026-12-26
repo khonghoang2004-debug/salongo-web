@@ -157,8 +157,7 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
         {/* Tiêu đề phần chỉ cho trình đọc màn hình: trang mở ra là thẻ gói */}
         <h2 id="salon-title" className="sr-only">{t("title")}</h2>
         {/* Owner 25/12/2026: both price lists on the page, EET only right under the full plans (no tab to click). */}
-        {/* Chỉ cần tiêu đề "Đầy đủ tính năng" khi còn bảng Chỉ EET bên dưới để phân biệt. */}
-        {eetRows.length > 0 ? <h3 className="mb-5 text-[1.35rem] font-semibold tracking-[-0.02em] text-white">{t("tabFull")}</h3> : null}
+        <h3 className="mb-5 text-[1.35rem] font-semibold tracking-[-0.02em] text-white">{t("tabFull")}</h3>
         {full}
         {eetRows.length > 0 ? (
           <div className="mt-14 border-t border-white/10 pt-10">

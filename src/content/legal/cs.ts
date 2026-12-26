@@ -49,7 +49,7 @@ export const cs: LegalPack = {
         {
           heading: "3. Uzavření smlouvy",
           body: [
-            "Smlouva vzniká dokončením registrace v aplikaci. Smlouva se uzavírá na dobu neurčitou; placené období se sjednává vždy na jeden měsíc nebo jeden rok.",
+            "Smlouva vzniká dokončením registrace v aplikaci. Smlouva se uzavírá na dobu neurčitou; placené období se sjednává na jeden měsíc nebo na jeden či více let (podle nabídky v aplikaci, např. 1, 2 nebo 3 roky).",
             "Smlouva se uzavírá v češtině. Překlady Podmínek do jiných jazyků slouží pro informaci; při rozporu má přednost česká verze.",
             "Podmínky ve znění účinném ke dni uzavření smlouvy jsou trvale dostupné na {site}/cs/terms a Zákazník si je může uložit nebo vytisknout.",
           ],
@@ -75,7 +75,7 @@ export const cs: LegalPack = {
           heading: "6. Ceny a platby",
           body: [
             "Ceny tarifů jsou uvedeny v ceníku na webu a v aplikaci. Rozhodující je cena zobrazená v aplikaci v okamžiku platby. Uvedené ceny jsou konečné.",
-            "Tarif se platí předem za zvolené období (měsíc nebo rok), kartou přes platební bránu Stripe nebo jiným způsobem, který aplikace Salonu nabídne (např. bankovním převodem).",
+            "Tarif se platí předem za zvolené období (měsíc, nebo jeden či více let; některé tarify se prodávají jen na rok), kartou přes platební bránu Stripe nebo jiným způsobem, který aplikace Salonu nabídne (např. bankovním převodem).",
             "Údaje o platební kartě zpracovává pouze Stripe; SalonGo je neukládá.",
             "Doklad o platbě je vystaven elektronicky a je dostupný v aplikaci nebo zaslán e-mailem.",
             "Placené období začíná okamžikem připsání platby. Při převodu se platba považuje za uhrazenou připsáním na účet SalonGo.",
@@ -150,7 +150,6 @@ export const cs: LegalPack = {
             "SalonGo ukládá certifikát a heslo šifrovaně (AES-256-GCM, šifrovací klíč je uložen odděleně od databáze), nikdy je nezobrazuje ani nevrací do aplikace a používá je jen k podpisu datových zpráv Salonu a k obnově certifikátu, pokud ji Salon zapne. Certifikát mohou nahrát, vyměnit a odebrat jen majitelé Salonu; každý takový krok se zapisuje do auditního záznamu. Po odebrání nebo výměně se klíčový materiál smaže.",
             "SalonGo odešle údaje o tržbě bezprostředně po platbě. Neodpoví-li správce daně v mezní době odezvy (nejméně 2 sekundy), prodej pokračuje a SalonGo údaje odešle znovu, aby byly zaslány nejpozději do 48 hodin od uskutečnění tržby (§ 20 zákona). Stejnou tržbu neodešle dvakrát. Stav odeslání a potvrzovací kód (POK) jsou vidět v aplikaci; na neodeslané tržby a končící certifikát aplikace upozorňuje.",
             "Tisk potvrzovacího kódu na účtence je volitelný; zákon jej ani tisk účtenky nevyžaduje. Vrácení a opravy se evidují jako záporná tržba (§ 8 zákona). Odeslané záznamy nelze ve Službě měnit ani mazat.",
-            "Testovací režim (Playground) slouží jen k ověření nastavení a nemá daňové účinky.",
             "SalonGo neodpovídá za nedostupnost systémů Finanční správy, za neplatný nebo zneplatněný certifikát ani za nesprávné údaje zadané Salonem. Pokud tržba z příčin na straně SalonGo nebyla odeslána včas, SalonGo to Salonu bez odkladu oznámí a poskytne součinnost při nápravě.",
           ],
         },

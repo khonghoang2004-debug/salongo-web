@@ -185,11 +185,11 @@
     "items": {
       "prepay": {
         "title": "Online-Zahlungen",
-        "desc": "Kunden zahlen bei der Online-Buchung eine Anzahlung oder den ganzen Preis. Kommen sie nicht, bleibt die Anzahlung beim Salon.",
+        "desc": "Kunden zahlen bei der Online-Buchung eine Anzahlung. Kommen sie nicht, bleibt sie beim Salon.",
         "points": [
-          "Bezahlt wird per Karte, Apple Pay oder Google Pay direkt auf der Buchungsseite, ohne App.",
-          "Der Salon bestimmt, wer zahlt und wie viel. Stammkunden müssen nicht vorab zahlen.",
-          "Das Geld kommt jeden Montag nach dem Termin aufs Bankkonto des Salons. Gebühr je Tarif, Kartengebühren inklusive."
+          "Karte, Apple Pay, Google Pay direkt auf der Buchungsseite",
+          "Der Salon bestimmt, wer zahlt und wie viel",
+          "Auszahlung jeden Montag, Kartengebühren inklusive"
         ],
         "alt": "Anzahlung auf der Buchungsseite (Illustration)"
       },

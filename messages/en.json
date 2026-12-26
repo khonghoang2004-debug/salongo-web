@@ -93,7 +93,7 @@
     "q17": "I rent a chair in a salon and have my own IČO. What should I use?",
     "a17": "The Own IČO plan, {priceDesk} CZK a year: only checkout, receipts, revenue and EET with your own certificate. The salon owner cannot see your revenue.",
     "q18": "Can clients pay a deposit online when booking?",
-    "a18": "Yes. Turn on Online payments in the app, open a payout account (Stripe) right in the app and set who pays upfront and how much. Clients pay by card, Apple Pay or Google Pay on the booking page. Money reaches the salon's bank every Monday. The fee depends on the plan, see Pricing."
+    "a18": "Yes. Turn on Online payments in the app, open a payout account right there and set who pays upfront and how much. Money reaches your bank every Monday. The fee depends on the plan, see Pricing."
   },
   "about": {
     "title": "About SalonGo",
@@ -1486,11 +1486,11 @@
       "items": {
         "prepay": {
           "title": "Online payments",
-          "desc": "Clients pay a deposit or the full price when they book online. If they don't show up, the salon keeps the deposit.",
+          "desc": "Clients pay a deposit when they book online. If they don't show up, the salon keeps it.",
           "points": [
-            "They pay by card, Apple Pay or Google Pay right on the booking page, no app needed.",
-            "The salon decides who pays and how much. Regular clients can skip paying upfront.",
-            "Money reaches the salon's bank every Monday, after the visit. Fee by plan, card fees included."
+            "Card, Apple Pay, Google Pay right on the booking page",
+            "The salon decides who pays and how much",
+            "Paid out every Monday, card fees included in the fee"
           ],
           "alt": "Deposit step on the booking page (illustration)"
         },
@@ -2005,7 +2005,7 @@
       "q10": "I'm employed by a salon. Do I need a plan?",
       "a10": "No. The owner adds you as staff in the salon's account.",
       "q11": "What do online payments at booking cost?",
-      "a11": "SalonGo takes a percentage of each online payment based on the salon's plan; it is shown on each plan above. The higher the plan, the lower the fee. Card fees are included and the client pays nothing extra. EET-only plans have no online payments."
+      "a11": "SalonGo takes a percentage of each payment based on the plan (shown on each plan above). Card fees are included, the client pays nothing extra. Not on EET-only plans."
     },
     "kasa": {
       "eyebrow": "SalonGo Kasa · one-time checkout software",
@@ -2034,13 +2034,12 @@
       },
       "prepay": {
         "nav": "Online payments",
-        "title": "Clients pay a deposit when they book",
-        "lead": "Turn on online payments and clients booking on your salon's page pay a deposit or the full price by card, Apple Pay or Google Pay. Fewer bookings where nobody shows up. Money reaches the salon's bank account every Monday.",
+        "title": "Online payments",
+        "lead": "Clients pay a deposit or the full price when they book online, by card, Apple Pay or Google Pay. Fewer bookings where nobody shows up.",
         "points": [
-          "You choose who pays upfront: new clients and past no-shows, or everyone",
-          "A fixed deposit, a percentage of the price or the full price; set per service",
-          "Cancelled in time: refunded automatically. Late cancellation or no-show: the salon keeps the deposit",
-          "Stylists with their own IČO get paid into their own account"
+          "You choose who pays upfront and how much",
+          "Cancelled in time: refunded automatically. No-show: the salon keeps the deposit",
+          "Money reaches the salon's bank every Monday"
         ],
         "alt": "Deposit step on the salon's booking page (illustration)",
         "feeLink": "Fees by plan"

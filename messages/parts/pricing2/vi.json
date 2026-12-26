@@ -140,7 +140,7 @@
     "q10": "Tôi làm công cho salon. Tôi có cần mua gói không?",
     "a10": "Không. Chủ salon thêm bạn làm nhân viên trong app của salon.",
     "q11": "Thanh toán online khi đặt lịch tính phí thế nào?",
-    "a11": "Mỗi khoản khách trả online, SalonGo trừ một phần trăm theo gói của tiệm, ghi trên từng gói ở trên. Gói càng cao phí càng thấp. Phí đã gồm phí thẻ, khách không trả thêm. Gói Chỉ EET không có thanh toán online."
+    "a11": "SalonGo trừ một phần trăm trên mỗi khoản, theo gói (ghi trên từng gói ở trên). Đã gồm phí thẻ, khách không trả thêm. Gói Chỉ EET không có."
   },
   "kasa": {
     "eyebrow": "SalonGo Kasa · máy tính tiền trả một lần",

@@ -20,13 +20,12 @@
     },
     "prepay": {
       "nav": "Online-Zahlungen",
-      "title": "Kunden zahlen bei der Buchung eine Anzahlung",
-      "lead": "Schalten Sie Online-Zahlungen ein: Wer auf der Buchungsseite Ihres Salons bucht, zahlt eine Anzahlung oder den ganzen Preis per Karte, Apple Pay oder Google Pay. Weniger Termine, zu denen niemand kommt. Das Geld kommt jeden Montag auf das Bankkonto des Salons.",
+      "title": "Online-Zahlungen",
+      "lead": "Kunden zahlen bei der Online-Buchung eine Anzahlung oder den ganzen Preis, per Karte, Apple Pay oder Google Pay. Weniger Termine, zu denen niemand kommt.",
       "points": [
-        "Sie wählen, wer vorab zahlt: neue Kunden und frühere No-Shows oder alle",
-        "Feste Anzahlung, Prozent vom Preis oder voller Preis; je Leistung einstellbar",
-        "Rechtzeitig storniert: automatische Erstattung. Zu spät storniert oder nicht erschienen: die Anzahlung bleibt beim Salon",
-        "Stylisten mit eigener IČO erhalten das Geld auf ihr eigenes Konto"
+        "Sie wählen, wer vorab zahlt und wie viel",
+        "Rechtzeitig storniert: automatische Erstattung. Nicht erschienen: die Anzahlung bleibt beim Salon",
+        "Auszahlung jeden Montag aufs Bankkonto"
       ],
       "alt": "Anzahlung auf der Buchungsseite des Salons (Illustration)",
       "feeLink": "Gebühren je Tarif"

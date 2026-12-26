@@ -93,7 +93,7 @@
     "q17": "Tôi thuê bàn trong salon, có IČO riêng thì sao?",
     "a17": "Dùng gói IČO riêng {priceDesk} Kč/năm: chỉ có tính tiền, hoá đơn, doanh thu và EET bằng chứng chỉ của chính bạn. Chủ salon không xem được doanh thu của bạn.",
     "q18": "Khách trả cọc online khi đặt lịch được không?",
-    "a18": "Được. Bật Thanh toán online trong app, mở tài khoản nhận tiền (Stripe) ngay trong app, rồi chọn ai phải trả trước và trả bao nhiêu. Khách trả bằng thẻ, Apple Pay hoặc Google Pay trên trang đặt lịch. Tiền về ngân hàng của tiệm mỗi thứ Hai. Phí theo gói, ghi trong Bảng giá."
+    "a18": "Được. Bật Thanh toán online trong app, mở tài khoản nhận tiền ngay trong app, chọn ai trả trước và trả bao nhiêu. Tiền về ngân hàng mỗi thứ Hai. Phí theo gói, xem Bảng giá."
   },
   "about": {
     "title": "Về SalonGo",
@@ -1486,11 +1486,11 @@
       "items": {
         "prepay": {
           "title": "Thanh toán online",
-          "desc": "Khách trả cọc hoặc trả hết ngay khi đặt lịch online. Đặt rồi không đến thì tiệm vẫn giữ tiền cọc.",
+          "desc": "Khách trả cọc ngay khi đặt lịch online. Không đến thì tiệm giữ cọc.",
           "points": [
-            "Khách trả bằng thẻ, Apple Pay hoặc Google Pay ngay trên trang đặt lịch, không cần cài app.",
-            "Tiệm chọn ai phải trả và trả bao nhiêu. Khách quen có thể không cần trả trước.",
-            "Tiền về ngân hàng của tiệm mỗi thứ Hai, sau khi khách đã làm xong. Phí theo gói, đã gồm phí thẻ."
+            "Thẻ, Apple Pay, Google Pay ngay trên trang đặt lịch",
+            "Tiệm chọn ai trả và trả bao nhiêu",
+            "Tiền về ngân hàng mỗi thứ Hai, phí đã gồm phí thẻ"
           ],
           "alt": "Bước trả cọc trên trang đặt lịch (hình minh hoạ)"
         },
@@ -2005,7 +2005,7 @@
       "q10": "Tôi làm công cho salon. Tôi có cần mua gói không?",
       "a10": "Không. Chủ salon thêm bạn làm nhân viên trong app của salon.",
       "q11": "Thanh toán online khi đặt lịch tính phí thế nào?",
-      "a11": "Mỗi khoản khách trả online, SalonGo trừ một phần trăm theo gói của tiệm, ghi trên từng gói ở trên. Gói càng cao phí càng thấp. Phí đã gồm phí thẻ, khách không trả thêm. Gói Chỉ EET không có thanh toán online."
+      "a11": "SalonGo trừ một phần trăm trên mỗi khoản, theo gói (ghi trên từng gói ở trên). Đã gồm phí thẻ, khách không trả thêm. Gói Chỉ EET không có."
     },
     "kasa": {
       "eyebrow": "SalonGo Kasa · máy tính tiền trả một lần",
@@ -2034,13 +2034,12 @@
       },
       "prepay": {
         "nav": "Thanh toán online",
-        "title": "Khách trả cọc ngay khi đặt lịch",
-        "lead": "Bật thanh toán online, khách đặt lịch trên trang của tiệm sẽ trả cọc hoặc trả hết bằng thẻ, Apple Pay hay Google Pay. Bớt cảnh khách đặt rồi không đến. Tiền về tài khoản ngân hàng của tiệm mỗi thứ Hai.",
+        "title": "Thanh toán online",
+        "lead": "Khách trả cọc hoặc trả hết ngay khi đặt lịch online, bằng thẻ, Apple Pay hoặc Google Pay. Bớt khách đặt rồi không đến.",
         "points": [
-          "Tiệm chọn ai phải trả trước: khách mới và khách từng bỏ hẹn, hoặc tất cả khách",
-          "Cọc số tiền cố định, theo % giá dịch vụ, hoặc trả toàn bộ; đặt riêng cho từng dịch vụ",
-          "Khách huỷ đúng hạn được hoàn tiền tự động; huỷ muộn hoặc không đến thì tiệm giữ cọc",
-          "Thợ có IČO riêng nhận tiền vào tài khoản của chính mình"
+          "Tiệm chọn ai phải trả trước và trả bao nhiêu",
+          "Huỷ đúng hạn: tự hoàn tiền. Không đến: tiệm giữ cọc",
+          "Tiền về ngân hàng của tiệm mỗi thứ Hai"
         ],
         "alt": "Bước trả cọc trên trang đặt lịch của tiệm (hình minh hoạ)",
         "feeLink": "Xem phí theo từng gói"

@@ -185,11 +185,11 @@
     "items": {
       "prepay": {
         "title": "Online payments",
-        "desc": "Clients pay a deposit or the full price when they book online. If they don't show up, the salon keeps the deposit.",
+        "desc": "Clients pay a deposit when they book online. If they don't show up, the salon keeps it.",
         "points": [
-          "They pay by card, Apple Pay or Google Pay right on the booking page, no app needed.",
-          "The salon decides who pays and how much. Regular clients can skip paying upfront.",
-          "Money reaches the salon's bank every Monday, after the visit. Fee by plan, card fees included."
+          "Card, Apple Pay, Google Pay right on the booking page",
+          "The salon decides who pays and how much",
+          "Paid out every Monday, card fees included in the fee"
         ],
         "alt": "Deposit step on the booking page (illustration)"
       },

@@ -20,13 +20,12 @@
     },
     "prepay": {
       "nav": "Thanh toán online",
-      "title": "Khách trả cọc ngay khi đặt lịch",
-      "lead": "Bật thanh toán online, khách đặt lịch trên trang của tiệm sẽ trả cọc hoặc trả hết bằng thẻ, Apple Pay hay Google Pay. Bớt cảnh khách đặt rồi không đến. Tiền về tài khoản ngân hàng của tiệm mỗi thứ Hai.",
+      "title": "Thanh toán online",
+      "lead": "Khách trả cọc hoặc trả hết ngay khi đặt lịch online, bằng thẻ, Apple Pay hoặc Google Pay. Bớt khách đặt rồi không đến.",
       "points": [
-        "Tiệm chọn ai phải trả trước: khách mới và khách từng bỏ hẹn, hoặc tất cả khách",
-        "Cọc số tiền cố định, theo % giá dịch vụ, hoặc trả toàn bộ; đặt riêng cho từng dịch vụ",
-        "Khách huỷ đúng hạn được hoàn tiền tự động; huỷ muộn hoặc không đến thì tiệm giữ cọc",
-        "Thợ có IČO riêng nhận tiền vào tài khoản của chính mình"
+        "Tiệm chọn ai phải trả trước và trả bao nhiêu",
+        "Huỷ đúng hạn: tự hoàn tiền. Không đến: tiệm giữ cọc",
+        "Tiền về ngân hàng của tiệm mỗi thứ Hai"
       ],
       "alt": "Bước trả cọc trên trang đặt lịch của tiệm (hình minh hoạ)",
       "feeLink": "Xem phí theo từng gói"

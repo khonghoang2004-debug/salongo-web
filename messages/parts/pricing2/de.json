@@ -140,7 +140,7 @@
     "q10": "Ich bin im Salon angestellt. Brauche ich einen Tarif?",
     "a10": "Nein. Der Inhaber fügt Sie als Mitarbeiter im Konto des Salons hinzu.",
     "q11": "Was kosten Online-Zahlungen bei der Buchung?",
-    "a11": "Von jeder Online-Zahlung behält SalonGo einen Prozentsatz je nach Tarif des Salons; er steht oben bei jedem Tarif. Je höher der Tarif, desto niedriger die Gebühr. Kartengebühren sind enthalten, der Kunde zahlt nichts extra. Die Nur-EET-Tarife haben keine Online-Zahlungen."
+    "a11": "SalonGo behält von jeder Zahlung einen Prozentsatz je nach Tarif (oben bei jedem Tarif). Kartengebühren sind enthalten, der Kunde zahlt nichts extra. Nicht in Nur-EET-Tarifen."
   },
   "kasa": {
     "eyebrow": "SalonGo Kasa · Kassensoftware zum Einmalpreis",

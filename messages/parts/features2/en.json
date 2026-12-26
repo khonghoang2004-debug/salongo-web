@@ -28,8 +28,11 @@
         "Cancelled in time: refunded automatically. No-show: the salon keeps the deposit",
         "Money reaches the salon's bank every Monday"
       ],
-      "alt": "Deposit step on the salon's booking page (illustration)",
-      "feeLink": "Fees by plan"
+      "alt": "Payment step on the booking page",
+      "feeLink": "Fees by plan",
+      "capPay": "Clients pay the moment they book",
+      "altMail": "Confirmation e-mail the client receives",
+      "capMail": "The confirmation shows what was paid"
     },
     "calendar": {
       "nav": "Calendar",

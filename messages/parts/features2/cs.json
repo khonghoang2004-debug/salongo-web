@@ -28,8 +28,11 @@
         "Zrušení včas: peníze zpět automaticky. Nedostavení: záloha zůstává salonu",
         "Peníze na účet salonu každé pondělí"
       ],
-      "alt": "Platba zálohy na rezervační stránce salonu (ilustrace)",
-      "feeLink": "Poplatky podle tarifu"
+      "alt": "Krok platby na rezervační stránce",
+      "feeLink": "Poplatky podle tarifu",
+      "capPay": "Klient zaplatí hned při rezervaci",
+      "altMail": "Potvrzovací e-mail pro klienta",
+      "capMail": "V potvrzení je vidět zaplacená částka"
     },
     "calendar": {
       "nav": "Kalendář",

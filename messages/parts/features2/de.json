@@ -28,8 +28,11 @@
         "Rechtzeitig storniert: automatische Erstattung. Nicht erschienen: die Anzahlung bleibt beim Salon",
         "Auszahlung jeden Montag aufs Bankkonto"
       ],
-      "alt": "Anzahlung auf der Buchungsseite des Salons (Illustration)",
-      "feeLink": "Gebühren je Tarif"
+      "alt": "Zahlungsschritt auf der Buchungsseite",
+      "feeLink": "Gebühren je Tarif",
+      "capPay": "Kunden zahlen direkt bei der Buchung",
+      "altMail": "Bestätigungs-E-Mail an die Kundin",
+      "capMail": "Die Bestätigung zeigt den bezahlten Betrag"
     },
     "calendar": {
       "nav": "Terminkalender",

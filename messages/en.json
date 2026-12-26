@@ -1492,7 +1492,7 @@
             "The salon decides who pays and how much",
             "Paid out every Monday, card fees included in the fee"
           ],
-          "alt": "Deposit step on the booking page (illustration)"
+          "alt": "E-mail to the client: booking confirmed, paid online"
         },
         "loyalty": {
           "title": "Loyalty card",
@@ -2042,8 +2042,11 @@
           "Cancelled in time: refunded automatically. No-show: the salon keeps the deposit",
           "Money reaches the salon's bank every Monday"
         ],
-        "alt": "Deposit step on the salon's booking page (illustration)",
-        "feeLink": "Fees by plan"
+        "alt": "Payment step on the booking page",
+        "feeLink": "Fees by plan",
+        "capPay": "Clients pay the moment they book",
+        "altMail": "Confirmation e-mail the client receives",
+        "capMail": "The confirmation shows what was paid"
       },
       "calendar": {
         "nav": "Calendar",

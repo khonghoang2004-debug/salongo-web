@@ -1,6 +1,5 @@
 import { getLocale, getTranslations } from "next-intl/server";
 import { localizeSrc } from "@/lib/media";
-import { PayCard } from "./PayCard";
 import { SectionHead } from "./SectionHead";
 import { WhatsNewTabs, type NewItem } from "./WhatsNewTabs";
 
@@ -10,8 +9,8 @@ import { WhatsNewTabs, type NewItem } from "./WhatsNewTabs";
  * Đánh giá Google có thêm 3 bước (steps): khách làm xong, email tự gửi tối đó, 1 chạm sang Google.
  */
 const IMGS = {
-  // Thanh toán online khi đặt lịch (owner 2026-12-27): chưa có ảnh chụp app, dùng hình vẽ PayCard.
-  prepay: { src: "", w: 0, h: 0, pro: false },
+  // Thanh toán online khi đặt lịch: email xác nhận thật gửi khách (render từ mẫu email của app, 27/12/2026).
+  prepay: { src: "/media/prepay-email.webp", w: 780, h: 1990, pro: false },
   loyalty: { src: "/media/loyalty-app.webp", w: 780, h: 1688, pro: false },
   vouchers: { src: "/media/voucher-email.webp", w: 1160, h: 1920, pro: true },
   reviews: { src: "/media/review-email.webp", w: 1160, h: 1200, pro: false },
@@ -27,7 +26,6 @@ export async function WhatsNew() {
     points: t.raw(`items.${key}.points`) as string[],
     alt: t(`items.${key}.alt`),
     img: IMGS[key].src ? localizeSrc(IMGS[key].src, locale) : undefined,
-    node: key === "prepay" ? <PayCard /> : undefined,
     w: IMGS[key].w,
     h: IMGS[key].h,
     pro: IMGS[key].pro ? t("pro") : undefined,

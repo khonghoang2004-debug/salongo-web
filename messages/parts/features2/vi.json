@@ -28,8 +28,11 @@
         "Huỷ đúng hạn: tự hoàn tiền. Không đến: tiệm giữ cọc",
         "Tiền về ngân hàng của tiệm mỗi thứ Hai"
       ],
-      "alt": "Bước trả cọc trên trang đặt lịch của tiệm (hình minh hoạ)",
-      "feeLink": "Xem phí theo từng gói"
+      "alt": "Bước trả tiền trên trang đặt lịch",
+      "feeLink": "Xem phí theo từng gói",
+      "capPay": "Khách trả ngay khi đặt lịch",
+      "altMail": "Email xác nhận khách nhận được",
+      "capMail": "Email xác nhận ghi rõ số tiền đã trả"
     },
     "calendar": {
       "nav": "Lịch hẹn",

@@ -9,7 +9,6 @@ import { FeaturesMore } from "@/components/features2/FeaturesMore";
 import { Closing } from "@/components/features2/Closing";
 import { PairShot, Phone, ResponsiveShot, TwoPhones, Window } from "@/components/features2/Frames";
 import { Receipt } from "@/components/landing/Receipt";
-import { PayCard } from "@/components/landing/PayCard";
 import { pageMetadata, pageUrl } from "@/lib/seo";
 import { jsonLdString } from "@/lib/json-ld";
 import { SHOTS } from "@/lib/media";
@@ -54,17 +53,14 @@ export default async function FeaturesPage({ params }: Props) {
 
   const media: Record<(typeof ROWS)[number]["key"], React.ReactNode> = {
     booking: <PairShot desktop={FEATURE_SHOTS.approve} phone={SHOTS.booking} alt={t("items.booking.alt")} phoneAlt={t("items.booking.altPhone")} />,
-    // Bước trả cọc của khách (vẽ bằng HTML, chữ như app): máy tính và điện thoại lớn có thêm trang đặt lịch phía sau.
+    // Ảnh thật từ app: bước trả tiền trên trang đặt lịch + email xác nhận khách nhận được.
     prepay: (
-      <div>
-        <PayCard className="mx-auto md:hidden" />
-        <div className="relative mx-auto hidden min-h-[520px] max-w-[600px] md:block">
-          <Phone shot={SHOTS.booking} alt={t("items.booking.altPhone")} className="w-[52%] max-w-[260px]" />
-          <div className="absolute bottom-0 right-0 origin-bottom-right scale-[0.92] xl:scale-100">
-            <PayCard className="rotate-[1.5deg]" />
-          </div>
-        </div>
-      </div>
+      <TwoPhones
+        items={[
+          { shot: SHOTS.prepayPay, alt: t("items.prepay.alt"), caption: t("items.prepay.capPay") },
+          { shot: SHOTS.prepayMail, alt: t("items.prepay.altMail"), caption: t("items.prepay.capMail") },
+        ]}
+      />
     ),
     calendar: <ResponsiveShot shot={SHOTS.calendar} alt={t("items.calendar.alt")} />,
     checkout: (

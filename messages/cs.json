@@ -1407,7 +1407,7 @@
       "icos": "Až {n} IČO v salonu",
       "eet": "Jen EET",
       "eetLine1": "Pokladna, EET, tržby, poukazy",
-      "eetLine2": "1 zařízení, od 1 IČO po neomezeně",
+      "eetLine2": "Od 1 IČO po neomezeně, více zařízení",
       "from": "od"
     },
     "website": {
@@ -1929,12 +1929,12 @@
       "tabsLabel": "Typ tarifu",
       "tabFull": "Všechny funkce",
       "tabEet": "Jen EET",
-      "eetLead": "Pro salony, kterým stačí pokladna a EET: jedno zařízení, více IČO, platba ročně.",
+      "eetLead": "Pro salony, kterým stačí pokladna a EET: více IČO, na všech zařízeních, platba ročně.",
       "fitEet": "Stačí pokladna a EET",
       "eetIcos": "{n} IČO",
       "eetIcosOne": "1 IČO",
       "eetIcosAll": "Neomezeně IČO",
-      "eetOneMachine": "Na 1 zařízení",
+      "eetOneMachine": "Přihlášení na více zařízeních",
       "eetIncluded": {
         "pos": "Pokladna a účtenky",
         "eet": "Odesílání EET 2.0",

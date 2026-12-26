@@ -1407,7 +1407,7 @@
       "icos": "Up to {n} IČO per salon",
       "eet": "EET only",
       "eetLine1": "Checkout, EET, revenue, vouchers",
-      "eetLine2": "1 device, from 1 IČO to unlimited",
+      "eetLine2": "From 1 IČO to unlimited, several devices",
       "from": "from"
     },
     "website": {
@@ -1929,12 +1929,12 @@
       "tabsLabel": "Plan type",
       "tabFull": "All features",
       "tabEet": "EET only",
-      "eetLead": "For salons that only need checkout and EET: one device, several IČO, paid yearly.",
+      "eetLead": "For salons that only need checkout and EET: several IČO, on every device, paid yearly.",
       "fitEet": "Just checkout and EET",
       "eetIcos": "{n} IČO",
       "eetIcosOne": "1 IČO",
       "eetIcosAll": "Unlimited IČO",
-      "eetOneMachine": "On 1 device",
+      "eetOneMachine": "Sign in on several devices",
       "eetIncluded": {
         "pos": "Checkout and receipts",
         "eet": "EET 2.0 sending",

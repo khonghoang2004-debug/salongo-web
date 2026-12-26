@@ -24,7 +24,7 @@ export const PLAN_NAMES = {
  * - "Đầy đủ tính năng" (BASIC…PLATINUM): mọi gói có đủ tính năng, khác nhau ở số lượng (thẻ tích điểm, email xin
  *   đánh giá, sự kiện tích điểm, email marketing; app gửi qua `counts`). Trang đặt lịch theo giao diện riêng của tiệm
  *   chỉ từ Pro (app gửi `bookingPageDesign`).
- * - "Chỉ EET" (DESK = EET Solo, EET_MINI…EET_MAX): chỉ tính tiền, EET, doanh thu, voucher; 1 máy, không tài khoản thợ,
+ * - "Chỉ EET" (DESK = EET Solo, EET_MINI…EET_MAX): chỉ tính tiền, EET, doanh thu, voucher; đăng nhập nhiều thiết bị, không tài khoản thợ,
  *   chỉ bán theo năm. Danh sách tính năng này ghi tay ở đây, khớp với edition DESK trong app
  *   (salongo-production src/lib/access/edition.ts).
  */

@@ -1407,7 +1407,7 @@
       "icos": "Bis zu {n} IČO pro Salon",
       "eet": "Nur EET",
       "eetLine1": "Kasse, EET, Umsatz, Gutscheine",
-      "eetLine2": "1 Gerät, von 1 IČO bis unbegrenzt",
+      "eetLine2": "Von 1 IČO bis unbegrenzt, mehrere Geräte",
       "from": "ab"
     },
     "website": {
@@ -1929,12 +1929,12 @@
       "tabsLabel": "Tarifart",
       "tabFull": "Alle Funktionen",
       "tabEet": "Nur EET",
-      "eetLead": "Für Salons, die nur Kasse und EET brauchen: ein Gerät, mehrere IČO, jährliche Zahlung.",
+      "eetLead": "Für Salons, die nur Kasse und EET brauchen: mehrere IČO, auf allen Geräten, jährliche Zahlung.",
       "fitEet": "Nur Kasse und EET",
       "eetIcos": "{n} IČO",
       "eetIcosOne": "1 IČO",
       "eetIcosAll": "Unbegrenzt IČO",
-      "eetOneMachine": "Auf 1 Gerät",
+      "eetOneMachine": "Anmeldung auf mehreren Geräten",
       "eetIncluded": {
         "pos": "Kasse und Belege",
         "eet": "EET 2.0 senden",

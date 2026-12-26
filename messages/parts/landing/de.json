@@ -108,7 +108,7 @@
     "icos": "Bis zu {n} IČO pro Salon",
     "eet": "Nur EET",
     "eetLine1": "Kasse, EET, Umsatz, Gutscheine",
-    "eetLine2": "1 Gerät, von 1 IČO bis unbegrenzt",
+    "eetLine2": "Von 1 IČO bis unbegrenzt, mehrere Geräte",
     "from": "ab"
   },
   "website": {

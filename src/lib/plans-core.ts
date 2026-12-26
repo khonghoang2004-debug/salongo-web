@@ -5,7 +5,7 @@
 
 /**
  * Gói "Chỉ EET" (chủ chốt 25/12/2026): DESK = EET Solo (1 IČO, 999 Kč/năm), EET_MINI 3 IČO, EET_TEAM 7, EET_PLUS 15,
- * EET_MAX không giới hạn IČO. Chỉ bán theo năm, chỉ tính tiền + EET + doanh thu + voucher, 1 máy, không tài khoản thợ.
+ * EET_MAX không giới hạn IČO. Chỉ bán theo năm, chỉ tính tiền + EET + doanh thu + voucher, nhiều thiết bị, không tài khoản thợ.
  * Gói "Đầy đủ tính năng": BASIC, PRO, PREMIUM, PLATINUM.
  */
 export type PlanCode = "DESK" | "EET_MINI" | "EET_TEAM" | "EET_PLUS" | "EET_MAX" | "BASIC" | "PRO" | "PREMIUM" | "PLATINUM";

@@ -1407,7 +1407,7 @@
       "icos": "Tiệm tối đa {n} IČO",
       "eet": "Chỉ EET",
       "eetLine1": "Tính tiền, EET, doanh thu, voucher",
-      "eetLine2": "1 máy, từ 1 IČO đến không giới hạn",
+      "eetLine2": "Từ 1 IČO đến không giới hạn, nhiều thiết bị",
       "from": "từ"
     },
     "website": {
@@ -1929,12 +1929,12 @@
       "tabsLabel": "Loại gói",
       "tabFull": "Đầy đủ tính năng",
       "tabEet": "Chỉ EET",
-      "eetLead": "Cho tiệm chỉ cần tính tiền và gửi EET: một máy, nhiều IČO, trả theo năm.",
+      "eetLead": "Cho tiệm chỉ cần tính tiền và gửi EET: nhiều IČO, dùng trên mọi thiết bị, trả theo năm.",
       "fitEet": "Chỉ cần tính tiền và EET",
       "eetIcos": "{n} IČO",
       "eetIcosOne": "1 IČO",
       "eetIcosAll": "Không giới hạn IČO",
-      "eetOneMachine": "Dùng trên 1 máy",
+      "eetOneMachine": "Đăng nhập trên nhiều thiết bị",
       "eetIncluded": {
         "pos": "Tính tiền, hoá đơn",
         "eet": "Gửi EET 2.0",

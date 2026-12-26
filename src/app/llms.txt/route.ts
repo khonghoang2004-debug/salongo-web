@@ -87,7 +87,7 @@ const limits = (p: SitePlan) => {
   return `all features; up to ${p.icos} IČO per salon, ${staff}, ${branches} on one shared plan, own login for each staff member, ${mails}, ${cnt(c.loyaltyCards, "loyalty cards")}, ${cnt(c.reviewEmailsPerMonth, "Google review e-mails a month")}, ${c.loyaltyEvents === 1 ? "1 loyalty event" : cnt(c.loyaltyEvents, "loyalty events")} at a time, ${p.bookingPageDesign ? "booking page in the salon's own design" : "standard booking page design"}`;
 };
 const eetLimits = (p: SitePlan) =>
-  `${p.icos >= UNLIMITED_ICOS ? "unlimited IČO" : `${p.icos} IČO`} on one device; checkout, receipts, Czech EET 2.0, revenue, gift vouchers only (no appointments, online booking, clients, loyalty or staff logins)`;
+  `${p.icos >= UNLIMITED_ICOS ? "unlimited IČO" : `${p.icos} IČO`} on any number of devices; checkout, receipts, Czech EET 2.0, revenue, gift vouchers only (no appointments, online booking, clients, loyalty or staff logins)`;
 
 import { PLAN_NAMES as NAMES } from "@/components/pricing2/SalonPlans";
 import { UNLIMITED_ICOS } from "@/lib/plans-core";

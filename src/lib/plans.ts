@@ -1,6 +1,6 @@
 import { PHASE_PRODUCTION_BUILD } from "next/constants";
 import { APP_URL } from "./app-links";
-import { loadPlans, visiblePlans, type PlansLoaderState, type SitePlans } from "./plans-core";
+import { loadPlans, type PlansLoaderState, type SitePlans } from "./plans-core";
 
 export { FALLBACK_PLANS, PLAN_EXTRA_ICO_CZK, FALLBACK_DESK, deskHeadline, formatNumber, priceRange, maxYearlyDiscount, type DeskPlan, type SitePlan, type SitePlans } from "./plans-core";
 
@@ -25,5 +25,5 @@ export function getPlans(): Promise<SitePlans> {
       }),
     state,
     process.env.NEXT_PHASE === PHASE_PRODUCTION_BUILD,
-  ).then(visiblePlans);
+  );
 }

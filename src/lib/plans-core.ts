@@ -14,17 +14,6 @@ export type PlanCode = "DESK" | "EET_MINI" | "EET_TEAM" | "EET_PLUS" | "EET_MAX"
 export const EET_CODES: readonly PlanCode[] = ["DESK", "EET_MINI", "EET_TEAM", "EET_PLUS", "EET_MAX"];
 export const isEetCode = (code: string): boolean => (EET_CODES as readonly string[]).includes(code);
 
-/**
- * Owner 26/12/2026: "Các gói eet hãy tạm thời ẩn đi đã". false = web không hiện, không chào bán các gói Chỉ EET
- * ở bất kỳ đâu (bảng giá, trang chủ, JSON-LD, llms.txt, FAQ). Đổi thành true để hiện lại.
- */
-export const SHOW_EET_PLANS = false;
-
-/** Bỏ các gói Chỉ EET khỏi danh sách khi SHOW_EET_PLANS = false (getPlans gọi hàm này cho cả web). */
-export function visiblePlans(p: SitePlans): SitePlans {
-  return SHOW_EET_PLANS ? p : { ...p, plans: p.plans.filter((pl) => pl.kind !== "desk") };
-}
-
 /** Giới hạn số lượng của gói đầy đủ (app limitsJson, chủ chốt 25/12/2026); null = không giới hạn. */
 export type PlanCounts = { loyaltyCards: number | null; reviewEmailsPerMonth: number | null; loyaltyEvents: number | null };
 

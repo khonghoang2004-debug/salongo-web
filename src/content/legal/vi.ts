@@ -45,7 +45,7 @@ export const vi: LegalPack = {
         {
           heading: "3. Ký kết hợp đồng",
           body: [
-            "Hợp đồng được ký kết khi hoàn tất đăng ký trong app. Hợp đồng không thời hạn; mỗi kỳ trả phí là một tháng hoặc một năm.",
+            "Hợp đồng được ký kết khi hoàn tất đăng ký trong app. Hợp đồng không thời hạn; mỗi kỳ trả phí là một tháng hoặc một hay nhiều năm (theo lựa chọn trong app, ví dụ 1, 2 hoặc 3 năm).",
             "Hợp đồng được lập bằng tiếng Séc. Bản dịch sang ngôn ngữ khác chỉ để tham khảo; khi có khác biệt, bản tiếng Séc có giá trị.",
             "Điều khoản có hiệu lực vào ngày ký kết luôn có tại {site}/cs/terms, Khách hàng có thể lưu hoặc in ra.",
           ],
@@ -71,7 +71,7 @@ export const vi: LegalPack = {
           heading: "6. Giá và thanh toán",
           body: [
             "Giá các gói có trong bảng giá trên website và trong app. Giá có giá trị là giá hiển thị trong app tại thời điểm thanh toán. Giá niêm yết là giá cuối cùng.",
-            "Phí gói trả trước cho kỳ đã chọn (tháng hoặc năm), bằng thẻ qua cổng Stripe hoặc cách khác mà app hiển thị cho Salon (ví dụ chuyển khoản).",
+            "Phí gói trả trước cho kỳ đã chọn (một tháng, hoặc một hay nhiều năm; một số gói chỉ bán theo năm), bằng thẻ qua cổng Stripe hoặc cách khác mà app hiển thị cho Salon (ví dụ chuyển khoản).",
             "Thông tin thẻ chỉ do Stripe xử lý; SalonGo không lưu.",
             "Chứng từ thanh toán được lập điện tử, xem trong app hoặc gửi qua email.",
             "Kỳ trả phí bắt đầu khi tiền về. Với chuyển khoản, thanh toán được coi là hoàn tất khi tiền vào tài khoản SalonGo.",
@@ -145,7 +145,6 @@ export const vi: LegalPack = {
             "SalonGo lưu chứng chỉ và mật khẩu dạng mã hoá (AES-256-GCM, khoá mã hoá để tách khỏi cơ sở dữ liệu), không bao giờ hiển thị hay trả về app, và chỉ dùng để ký thông điệp dữ liệu của Salon và gia hạn chứng chỉ nếu Salon bật. Chỉ chủ Salon được tải lên, thay và gỡ chứng chỉ; mỗi thao tác được ghi vào nhật ký kiểm toán. Khi gỡ hoặc thay, khoá được xoá.",
             "SalonGo gửi dữ liệu doanh thu ngay sau khi thu tiền. Nếu cơ quan thuế không trả lời trong thời gian chờ (ít nhất 2 giây), việc bán vẫn tiếp tục và SalonGo gửi lại để dữ liệu được gửi chậm nhất trong 48 giờ kể từ khi phát sinh doanh thu (Điều 20 của luật). Một khoản không bị gửi hai lần. Trạng thái gửi và mã xác nhận (POK) hiển thị trong app; app cảnh báo khoản chưa gửi được và chứng chỉ sắp hết hạn.",
             "In mã xác nhận lên hoá đơn là tuỳ chọn; luật không bắt buộc in mã cũng như in hoá đơn. Hoàn tiền và sửa sai được ghi thành doanh thu âm (Điều 8 của luật). Bản ghi đã gửi không thể sửa hay xoá trong Dịch vụ.",
-            "Chế độ thử (Playground) chỉ để kiểm tra cài đặt và không có hiệu lực về thuế.",
             "SalonGo không chịu trách nhiệm khi hệ thống của cơ quan thuế không hoạt động, khi chứng chỉ không hợp lệ hoặc bị thu hồi, hay khi Salon nhập sai thông tin. Nếu một khoản không được gửi kịp do lỗi phía SalonGo, SalonGo báo ngay cho Salon và hỗ trợ khắc phục.",
           ],
         },

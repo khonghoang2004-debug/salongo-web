@@ -45,7 +45,7 @@ export const de: LegalPack = {
         {
           heading: "3. Vertragsschluss",
           body: [
-            "Der Vertrag kommt mit Abschluss der Registrierung in der App zustande. Er wird auf unbestimmte Zeit geschlossen; jeder bezahlte Zeitraum umfasst einen Monat oder ein Jahr.",
+            "Der Vertrag kommt mit Abschluss der Registrierung in der App zustande. Er wird auf unbestimmte Zeit geschlossen; jeder bezahlte Zeitraum umfasst einen Monat oder ein oder mehrere Jahre (je nach Angebot in der App, z. B. 1, 2 oder 3 Jahre).",
             "Vertragssprache ist Tschechisch. Übersetzungen dienen der Information; bei Abweichungen ist die tschechische Fassung maßgeblich.",
             "Die bei Vertragsschluss geltenden Bedingungen sind unter {site}/cs/terms abrufbar und können gespeichert oder gedruckt werden.",
           ],
@@ -71,7 +71,7 @@ export const de: LegalPack = {
           heading: "6. Preise und Zahlung",
           body: [
             "Die Tarifpreise stehen auf der Website und in der App. Maßgeblich ist der in der App zum Zeitpunkt der Zahlung angezeigte Preis. Die angegebenen Preise sind Endpreise.",
-            "Tarife werden im Voraus für den gewählten Zeitraum (Monat oder Jahr) bezahlt, per Karte über Stripe oder auf andere in der App angebotene Weise (z. B. Überweisung).",
+            "Tarife werden im Voraus für den gewählten Zeitraum (ein Monat oder ein oder mehrere Jahre; manche Tarife gibt es nur jährlich) bezahlt, per Karte über Stripe oder auf andere in der App angebotene Weise (z. B. Überweisung).",
             "Kartendaten werden nur von Stripe verarbeitet; SalonGo speichert sie nicht.",
             "Zahlungsbelege werden elektronisch ausgestellt und in der App bereitgestellt oder per E-Mail gesendet.",
             "Der bezahlte Zeitraum beginnt mit Zahlungseingang. Bei Überweisung gilt die Zahlung mit Gutschrift auf dem Konto von SalonGo als erfolgt.",
@@ -145,7 +145,6 @@ export const de: LegalPack = {
             "SalonGo speichert Zertifikat und Passwort verschlüsselt (AES-256-GCM, der Schlüssel liegt getrennt von der Datenbank), zeigt sie nie an, gibt sie nie an die App zurück und nutzt sie nur zum Signieren der Datennachrichten des Salons und zur Erneuerung des Zertifikats, wenn der Salon sie einschaltet. Nur Inhaber des Salons können das Zertifikat hochladen, ersetzen und entfernen; jeder solche Schritt wird im Audit-Protokoll festgehalten. Beim Entfernen oder Ersetzen wird das Schlüsselmaterial gelöscht.",
             "SalonGo sendet die Umsatzdaten sofort nach der Zahlung. Antwortet die Steuerverwaltung nicht innerhalb der Antwortzeit (mindestens 2 Sekunden), geht der Verkauf weiter und SalonGo sendet die Daten erneut, sodass sie spätestens 48 Stunden nach dem Umsatz übermittelt sind (§ 20 des Gesetzes). Derselbe Umsatz wird nie doppelt gesendet. Sendestatus und Bestätigungscode (POK) sind in der App sichtbar; die App warnt vor nicht gesendeten Umsätzen und ablaufenden Zertifikaten.",
             "Der Druck des Bestätigungscodes auf dem Beleg ist optional; das Gesetz verlangt weder den Code noch einen gedruckten Beleg. Erstattungen und Korrekturen werden als negativer Umsatz gemeldet (§ 8 des Gesetzes). Gesendete Datensätze können im Dienst weder geändert noch gelöscht werden.",
-            "Der Testmodus (Playground) dient nur der Prüfung der Einrichtung und hat keine steuerliche Wirkung.",
             "SalonGo haftet nicht für Ausfälle der Systeme der Finanzverwaltung, für ein ungültiges oder widerrufenes Zertifikat oder für falsche Angaben des Salons. Wurde ein Umsatz aus Gründen auf Seiten von SalonGo nicht rechtzeitig gesendet, informiert SalonGo den Salon unverzüglich und hilft bei der Behebung.",
           ],
         },

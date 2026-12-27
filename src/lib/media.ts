@@ -19,6 +19,9 @@ export const SHOTS = {
   invoices: s("invoices"),
   desk: s("desk-pos"),
   overview: s("overview"),
+  // Thanh toán online (chụp thật 27/12/2026): bước trả tiền trên trang đặt lịch (bản tiếng Séc cho mọi ngôn ngữ) và email xác nhận gửi khách.
+  prepayPay: s("prepay-booking"),
+  prepayMail: s("prepay-email"),
 } as const;
 
 export type ShotId = keyof typeof SHOTS;

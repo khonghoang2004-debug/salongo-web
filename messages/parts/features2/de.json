@@ -13,10 +13,26 @@
       "points": [
         "Kunden buchen auf Tschechisch, Slowakisch, Deutsch, Englisch oder Französisch",
         "Neue Buchungen kommen aufs Handy; bestätigen und zuteilen in einem Fenster",
+        "Automatische Bestätigung, wenn der Stylist frei ist, auch wenn der Salon geschlossen hat",
         "Bestätigungs-E-Mail und Erinnerung 1 Stunde vorher"
       ],
       "alt": "Online-Buchungen bestätigen und Mitarbeiter zuteilen in SalonGo am Computer",
       "altPhone": "Buchungsseite des Salons auf dem Handy eines Kunden, Auswahl der Uhrzeit"
+    },
+    "prepay": {
+      "nav": "Online-Zahlungen",
+      "title": "Online-Zahlungen",
+      "lead": "Kunden zahlen bei der Online-Buchung eine Anzahlung oder den ganzen Preis, per Karte, Apple Pay oder Google Pay. Weniger Termine, zu denen niemand kommt.",
+      "points": [
+        "Sie wählen, wer vorab zahlt und wie viel",
+        "Rechtzeitig storniert: automatische Erstattung. Nicht erschienen: die Anzahlung bleibt beim Salon",
+        "Auszahlung jeden Montag aufs Bankkonto"
+      ],
+      "alt": "Zahlungsschritt auf der Buchungsseite",
+      "feeLink": "Gebühren je Tarif",
+      "capPay": "Kunden zahlen direkt bei der Buchung",
+      "altMail": "Bestätigungs-E-Mail an die Kundin",
+      "capMail": "Die Bestätigung zeigt den bezahlten Betrag"
     },
     "calendar": {
       "nav": "Terminkalender",

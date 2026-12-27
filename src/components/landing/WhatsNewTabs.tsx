@@ -1,20 +1,34 @@
 "use client";
 
 import { useState } from "react";
-import { Check, Gift, Star, WalletCards } from "lucide-react";
+import type { ReactNode } from "react";
+import { Check, CreditCard, Gift, Star, WalletCards } from "lucide-react";
 
-export type NewItem = { key: "loyalty" | "vouchers" | "reviews"; title: string; desc: string; points: string[]; alt: string; img: string; w: number; h: number; pro?: string; steps?: string[] };
+export type NewItem = {
+  key: "prepay" | "loyalty" | "vouchers" | "reviews";
+  title: string;
+  desc: string;
+  points: string[];
+  alt: string;
+  /** Ảnh thật từ app; không có thì dùng `node` (hình vẽ bằng HTML). */
+  img?: string;
+  w?: number;
+  h?: number;
+  node?: ReactNode;
+  pro?: string;
+  steps?: string[];
+};
 
-const ICONS = { loyalty: WalletCards, vouchers: Gift, reviews: Star } as const;
+const ICONS = { prepay: CreditCard, loyalty: WalletCards, vouchers: Gift, reviews: Star } as const;
 
-/** Ba tab tính năng mới: chữ (ý chính) bên trái, hình thật từ app bên phải. Hình hiện trọn, không cắt. */
+/** Các tab tính năng mới: chữ (ý chính) bên trái, hình thật từ app bên phải. Hình hiện trọn, không cắt. */
 export function WhatsNewTabs({ items, badge }: { items: NewItem[]; badge: string }) {
   const [active, setActive] = useState(items[0].key);
   const cur = items.find((i) => i.key === active)!;
   return (
     <div className="grid gap-8 lg:grid-cols-12 lg:gap-14 [&>*]:min-w-0">
       <div className="lg:col-span-6">
-        <div role="tablist" aria-label={badge} className="grid grid-cols-3 gap-2 rounded-[18px] bg-porcelain p-1.5 ring-1 ring-black/[0.05]">
+        <div role="tablist" aria-label={badge} className="grid grid-cols-2 gap-2 rounded-[18px] sm:grid-cols-4 bg-porcelain p-1.5 ring-1 ring-black/[0.05]">
           {items.map((it) => {
             const Icon = ICONS[it.key];
             const on = it.key === active;
@@ -68,18 +82,22 @@ export function WhatsNewTabs({ items, badge }: { items: NewItem[]; badge: string
 
       <div className="lg:col-span-6">
         <div className="flex h-full min-h-[320px] items-center justify-center rounded-[24px] bg-porcelain p-5 ring-1 ring-black/[0.05] sm:p-8 lg:min-h-[560px]">
-          <img
-            key={cur.key}
-            src={cur.img}
-            alt={cur.alt}
-            width={cur.w}
-            height={cur.h}
-            loading="lazy"
-            decoding="async"
-            className={`block h-auto w-auto max-w-full object-contain ${
-              cur.key === "loyalty" ? "max-h-[560px] rounded-[28px] shadow-[0_24px_60px_-30px_rgba(42,15,23,0.45)] ring-1 ring-black/[0.06] lg:max-h-[640px]" : "max-h-[520px] rounded-[16px] shadow-[0_24px_60px_-30px_rgba(42,15,23,0.45)] ring-1 ring-black/[0.06] lg:max-h-[600px]"
-            }`}
-          />
+          {cur.node ? (
+            <div key={cur.key}>{cur.node}</div>
+          ) : (
+            <img
+              key={cur.key}
+              src={cur.img}
+              alt={cur.alt}
+              width={cur.w}
+              height={cur.h}
+              loading="lazy"
+              decoding="async"
+              className={`block h-auto w-auto max-w-full object-contain ${
+                cur.key === "loyalty" ? "max-h-[560px] rounded-[28px] shadow-[0_24px_60px_-30px_rgba(42,15,23,0.45)] ring-1 ring-black/[0.06] lg:max-h-[640px]" : "max-h-[520px] rounded-[16px] shadow-[0_24px_60px_-30px_rgba(42,15,23,0.45)] ring-1 ring-black/[0.06] lg:max-h-[600px]"
+              }`}
+            />
+          )}
         </div>
       </div>
     </div>

@@ -91,7 +91,9 @@
     "q16": "Podporuje SalonGo EET 2.0?",
     "a16": "Ano. EET 2.0 je v Česku povinná od 1. 1. 2027. V SalonGo nahrajete certifikát z DIS+, zadáte heslo a označení evidenční jednotky; každou platbu pak aplikace odešle sama. EET je v každém tarifu bez příplatku.",
     "q17": "Pronajímám si místo v salonu a mám vlastní IČO. Co mám použít?",
-    "a17": "Tarif Vlastní IČO za {priceDesk} Kč ročně: jen pokladna, účtenky, tržby a EET s vaším vlastním certifikátem. Majitel salonu vaše tržby nevidí."
+    "a17": "Tarif Vlastní IČO za {priceDesk} Kč ročně: jen pokladna, účtenky, tržby a EET s vaším vlastním certifikátem. Majitel salonu vaše tržby nevidí.",
+    "q18": "Mohou zákazníci zaplatit zálohu online při rezervaci?",
+    "a18": "Ano. V aplikaci zapněte Online platby, založte si tam účet pro příjem plateb a nastavte, kdo platí předem a kolik. Peníze chodí na účet každé pondělí. Poplatek podle tarifu najdete v ceníku."
   },
   "about": {
     "title": "O SalonGo",
@@ -1479,9 +1481,19 @@
     },
     "whatsNew": {
       "eyebrow": "Novinky v SalonGo",
-      "title": "Udržte si stálé klienty|přímo v aplikaci.",
+      "title": "Méně nedostavení,|víc stálých klientů.",
       "badge": "Nové",
       "items": {
+        "prepay": {
+          "title": "Online platby",
+          "desc": "Zákazník zaplatí zálohu už při online rezervaci. Když nepřijde, záloha zůstává salonu.",
+          "points": [
+            "Karta, Apple Pay, Google Pay přímo na rezervační stránce",
+            "Salon určuje, kdo platí a kolik",
+            "Peníze na účet každé pondělí, poplatek včetně karty"
+          ],
+          "alt": "E-mail klientovi: rezervace potvrzena, zaplaceno online"
+        },
         "loyalty": {
           "title": "Věrnostní karta",
           "desc": "Karta je přímo v telefonu zákaznice: nemůže ji ztratit ani zapomenout doma.",
@@ -1991,7 +2003,9 @@
       "q9": "Pracovnice v salonu má vlastní IČO. Jaký tarif?",
       "a9": "Žádný zvláštní tarif. Majitel přidá její IČO do tarifu salonu: Basic obsahuje 2 IČO, Pro 6, Premium 10, Platinum 20; každé další IČO stojí 99 Kč/měsíc.",
       "q10": "Jsem zaměstnanec salonu. Potřebuji tarif?",
-      "a10": "Ne. Majitel vás přidá jako zaměstnance do účtu salonu."
+      "a10": "Ne. Majitel vás přidá jako zaměstnance do účtu salonu.",
+      "q11": "Kolik stojí online platby při rezervaci?",
+      "a11": "SalonGo si z každé platby strhne procento podle tarifu (uvedeno u každého tarifu výše). Poplatek za kartu je v něm, zákazník nic navíc neplatí. Tarify Jen EET je nemají."
     },
     "kasa": {
       "eyebrow": "SalonGo Kasa · pokladna na jednorázovou platbu",
@@ -2013,10 +2027,26 @@
         "points": [
           "Klienti se objednávají česky, slovensky, německy, anglicky nebo francouzsky",
           "Nová rezervace přijde do mobilu, potvrdíte a přidělíte v jednom okně",
+          "Automatické potvrzení, když má stylista volno, i když je salon zavřený",
           "Potvrzovací e-mail a připomínka hodinu předem"
         ],
         "alt": "Potvrzení online rezervací a přidělení pracovníka v SalonGo na počítači",
         "altPhone": "Rezervační stránka salonu v telefonu klienta, výběr času"
+      },
+      "prepay": {
+        "nav": "Online platby",
+        "title": "Online platby",
+        "lead": "Zákazník zaplatí zálohu nebo celou cenu už při online rezervaci, kartou, Apple Pay nebo Google Pay. Méně rezervací, na které nikdo nepřijde.",
+        "points": [
+          "Salon volí, kdo platí předem a kolik",
+          "Zrušení včas: peníze zpět automaticky. Nedostavení: záloha zůstává salonu",
+          "Peníze na účet salonu každé pondělí"
+        ],
+        "alt": "Krok platby na rezervační stránce",
+        "feeLink": "Poplatky podle tarifu",
+        "capPay": "Klient zaplatí hned při rezervaci",
+        "altMail": "Potvrzovací e-mail pro klienta",
+        "capMail": "V potvrzení je vidět zaplacená částka"
       },
       "calendar": {
         "nav": "Kalendář",

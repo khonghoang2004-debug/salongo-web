@@ -91,7 +91,9 @@
     "q16": "Does SalonGo support EET 2.0?",
     "a16": "Yes. EET 2.0 is mandatory in Czechia from 1 January 2027. In SalonGo you upload your certificate from DIS+, enter its password and the sales unit ID; after that every payment is reported automatically. EET is included in every plan.",
     "q17": "I rent a chair in a salon and have my own IČO. What should I use?",
-    "a17": "The Own IČO plan, {priceDesk} CZK a year: only checkout, receipts, revenue and EET with your own certificate. The salon owner cannot see your revenue."
+    "a17": "The Own IČO plan, {priceDesk} CZK a year: only checkout, receipts, revenue and EET with your own certificate. The salon owner cannot see your revenue.",
+    "q18": "Can clients pay a deposit online when booking?",
+    "a18": "Yes. Turn on Online payments in the app, open a payout account right there and set who pays upfront and how much. Money reaches your bank every Monday. The fee depends on the plan, see Pricing."
   },
   "about": {
     "title": "About SalonGo",
@@ -1479,9 +1481,19 @@
     },
     "whatsNew": {
       "eyebrow": "New in SalonGo",
-      "title": "Keep your regulars coming back,|right in the app.",
+      "title": "Fewer no-shows,|more regulars.",
       "badge": "New",
       "items": {
+        "prepay": {
+          "title": "Online payments",
+          "desc": "Clients pay a deposit when they book online. If they don't show up, the salon keeps it.",
+          "points": [
+            "Card, Apple Pay, Google Pay right on the booking page",
+            "The salon decides who pays and how much",
+            "Paid out every Monday, card fees included in the fee"
+          ],
+          "alt": "E-mail to the client: booking confirmed, paid online"
+        },
         "loyalty": {
           "title": "Loyalty card",
           "desc": "The card lives on the client's phone: it can't be lost or left at home.",
@@ -1991,7 +2003,9 @@
       "q9": "A technician in my salon has their own IČO. Which plan?",
       "a9": "No separate plan needed. The owner adds their IČO to the salon plan: Basic includes 2 IČO, Pro 6, Premium 10, Platinum 20; each extra IČO is 99 CZK/month.",
       "q10": "I'm employed by a salon. Do I need a plan?",
-      "a10": "No. The owner adds you as staff in the salon's account."
+      "a10": "No. The owner adds you as staff in the salon's account.",
+      "q11": "What do online payments at booking cost?",
+      "a11": "SalonGo takes a percentage of each payment based on the plan (shown on each plan above). Card fees are included, the client pays nothing extra. Not on EET-only plans."
     },
     "kasa": {
       "eyebrow": "SalonGo Kasa · one-time checkout software",
@@ -2013,10 +2027,26 @@
         "points": [
           "Clients book in Czech, Slovak, German, English or French",
           "New bookings arrive on your phone; confirm and assign staff in one box",
+          "Auto-confirm when the stylist is free, even while the salon is closed",
           "Confirmation email and a reminder 1 hour before"
         ],
         "alt": "Confirming online bookings and assigning staff in SalonGo on a computer",
         "altPhone": "The salon's online booking page on a client's phone, choosing a time"
+      },
+      "prepay": {
+        "nav": "Online payments",
+        "title": "Online payments",
+        "lead": "Clients pay a deposit or the full price when they book online, by card, Apple Pay or Google Pay. Fewer bookings where nobody shows up.",
+        "points": [
+          "You choose who pays upfront and how much",
+          "Cancelled in time: refunded automatically. No-show: the salon keeps the deposit",
+          "Money reaches the salon's bank every Monday"
+        ],
+        "alt": "Payment step on the booking page",
+        "feeLink": "Fees by plan",
+        "capPay": "Clients pay the moment they book",
+        "altMail": "Confirmation e-mail the client receives",
+        "capMail": "The confirmation shows what was paid"
       },
       "calendar": {
         "nav": "Calendar",

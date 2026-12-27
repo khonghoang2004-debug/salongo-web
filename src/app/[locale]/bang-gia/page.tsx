@@ -19,7 +19,7 @@ type Props = { params: Promise<{ locale: string }> };
 
 const PATH = "/bang-gia";
 /** Thứ tự câu hỏi ở mục FAQ (dùng cho cả phần hiển thị và JSON-LD FAQPage). */
-const FAQ = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10] as const;
+const FAQ = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] as const;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;

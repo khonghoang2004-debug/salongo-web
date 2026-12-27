@@ -19,6 +19,7 @@ const PATH = "/tinh-nang";
 /** Thứ tự các phần; id là neo cũ mà trang khác trỏ tới (/tinh-nang#dat-lich-online …), thu-chi là neo mới. */
 const ROWS = [
   { key: "booking", id: "dat-lich-online" },
+  { key: "prepay", id: "thanh-toan-online" },
   { key: "calendar", id: "lich-hen", wide: true },
   { key: "checkout", id: "tinh-tien" },
   { key: "thuchi", id: "thu-chi" },
@@ -52,6 +53,15 @@ export default async function FeaturesPage({ params }: Props) {
 
   const media: Record<(typeof ROWS)[number]["key"], React.ReactNode> = {
     booking: <PairShot desktop={FEATURE_SHOTS.approve} phone={SHOTS.booking} alt={t("items.booking.alt")} phoneAlt={t("items.booking.altPhone")} />,
+    // Ảnh thật từ app: bước trả tiền trên trang đặt lịch + email xác nhận khách nhận được.
+    prepay: (
+      <TwoPhones
+        items={[
+          { shot: SHOTS.prepayPay, alt: t("items.prepay.alt"), caption: t("items.prepay.capPay") },
+          { shot: SHOTS.prepayMail, alt: t("items.prepay.altMail"), caption: t("items.prepay.capMail") },
+        ]}
+      />
+    ),
     calendar: <ResponsiveShot shot={SHOTS.calendar} alt={t("items.calendar.alt")} />,
     checkout: (
       <div>
@@ -139,7 +149,12 @@ export default async function FeaturesPage({ params }: Props) {
           media={media[r.key]}
           wide={"wide" in r}
           extra={
-            r.key === "checkout" ? (
+            r.key === "prepay" ? (
+              <Link href="/bang-gia" className="x-link mt-6 min-h-11">
+                {t("items.prepay.feeLink")}
+                <ArrowRight className="size-4" aria-hidden />
+              </Link>
+            ) : r.key === "checkout" ? (
               <Link href="/eet-2-0" className="x-link mt-6 min-h-11">
                 {t("items.checkout.eetLink")}
                 <ArrowRight className="size-4" aria-hidden />

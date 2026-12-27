@@ -119,6 +119,7 @@ export default async function Home({ params }: Props) {
         },
         featureList: [
           "Online booking page for clients",
+          "Online deposits and prepayments when clients book (card, Apple Pay, Google Pay via Stripe)",
           "Appointment calendar per staff member",
           "Checkout (POS): cash, card, QR bank transfer, tips",
           "Czech EET 2.0 fiscal reporting",

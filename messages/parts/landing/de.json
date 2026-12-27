@@ -180,9 +180,19 @@
   },
   "whatsNew": {
     "eyebrow": "Neu in SalonGo",
-    "title": "Stammkunden halten,|direkt in der App.",
+    "title": "Weniger No-Shows,|mehr Stammkunden.",
     "badge": "Neu",
     "items": {
+      "prepay": {
+        "title": "Online-Zahlungen",
+        "desc": "Kunden zahlen bei der Online-Buchung eine Anzahlung. Kommen sie nicht, bleibt sie beim Salon.",
+        "points": [
+          "Karte, Apple Pay, Google Pay direkt auf der Buchungsseite",
+          "Der Salon bestimmt, wer zahlt und wie viel",
+          "Auszahlung jeden Montag, Kartengebühren inklusive"
+        ],
+        "alt": "E-Mail an die Kundin: Buchung bestätigt, online bezahlt"
+      },
       "loyalty": {
         "title": "Treuekarte",
         "desc": "Die Karte ist direkt im Handy der Kundin: Sie kann sie weder verlieren noch zu Hause vergessen.",

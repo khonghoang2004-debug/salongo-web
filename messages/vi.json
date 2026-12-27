@@ -91,7 +91,9 @@
     "q16": "SalonGo có hỗ trợ EET 2.0 không?",
     "a16": "Có. EET 2.0 bắt buộc ở Séc từ 1.1.2027. Trong SalonGo bạn chỉ cần tải chứng chỉ từ DIS+, nhập mật khẩu và mã chỗ bán; sau đó mỗi lần tính tiền app tự gửi lên sở thuế. EET có trong mọi gói, không tính thêm.",
     "q17": "Tôi thuê bàn trong salon, có IČO riêng thì sao?",
-    "a17": "Dùng gói IČO riêng {priceDesk} Kč/năm: chỉ có tính tiền, hoá đơn, doanh thu và EET bằng chứng chỉ của chính bạn. Chủ salon không xem được doanh thu của bạn."
+    "a17": "Dùng gói IČO riêng {priceDesk} Kč/năm: chỉ có tính tiền, hoá đơn, doanh thu và EET bằng chứng chỉ của chính bạn. Chủ salon không xem được doanh thu của bạn.",
+    "q18": "Khách trả cọc online khi đặt lịch được không?",
+    "a18": "Được. Bật Thanh toán online trong app, mở tài khoản nhận tiền ngay trong app, chọn ai trả trước và trả bao nhiêu. Tiền về ngân hàng mỗi thứ Hai. Phí theo gói, xem Bảng giá."
   },
   "about": {
     "title": "Về SalonGo",
@@ -1479,9 +1481,19 @@
     },
     "whatsNew": {
       "eyebrow": "Mới trong SalonGo",
-      "title": "Giữ chân khách quen,|ngay trong app.",
+      "title": "Bớt khách bỏ hẹn,|giữ chân khách quen.",
       "badge": "Mới",
       "items": {
+        "prepay": {
+          "title": "Thanh toán online",
+          "desc": "Khách trả cọc ngay khi đặt lịch online. Không đến thì tiệm giữ cọc.",
+          "points": [
+            "Thẻ, Apple Pay, Google Pay ngay trên trang đặt lịch",
+            "Tiệm chọn ai trả và trả bao nhiêu",
+            "Tiền về ngân hàng mỗi thứ Hai, phí đã gồm phí thẻ"
+          ],
+          "alt": "Email gửi khách: lịch đã xác nhận, đã thanh toán online"
+        },
         "loyalty": {
           "title": "Thẻ tích điểm",
           "desc": "Thẻ nằm luôn trên điện thoại của khách: không lo khách làm mất, không lo khách quên mang theo.",
@@ -1991,7 +2003,9 @@
       "q9": "Thợ trong tiệm có IČO riêng thì chọn gói nào?",
       "a9": "Không cần gói riêng. Chủ tiệm thêm IČO của thợ vào gói salon: Basic có 2 IČO, Pro 6, Premium 10, Platinum 20, cần thêm thì mỗi IČO 99 Kč/tháng.",
       "q10": "Tôi làm công cho salon. Tôi có cần mua gói không?",
-      "a10": "Không. Chủ salon thêm bạn làm nhân viên trong app của salon."
+      "a10": "Không. Chủ salon thêm bạn làm nhân viên trong app của salon.",
+      "q11": "Thanh toán online khi đặt lịch tính phí thế nào?",
+      "a11": "SalonGo trừ một phần trăm trên mỗi khoản, theo gói (ghi trên từng gói ở trên). Đã gồm phí thẻ, khách không trả thêm. Gói Chỉ EET không có."
     },
     "kasa": {
       "eyebrow": "SalonGo Kasa · máy tính tiền trả một lần",
@@ -2013,10 +2027,26 @@
         "points": [
           "Khách đặt bằng tiếng Séc, Slovakia, Đức, Anh hoặc Pháp",
           "Lịch mới báo về điện thoại, duyệt và chia thợ trong một hộp",
+          "Tự xác nhận lịch khi thợ còn trống, kể cả lúc tiệm đóng cửa",
           "Email xác nhận và email nhắc 1 giờ trước giờ hẹn"
         ],
         "alt": "Duyệt lịch đặt online và chọn thợ trong SalonGo trên máy tính",
         "altPhone": "Trang đặt lịch online của salon trên điện thoại của khách, bước chọn giờ"
+      },
+      "prepay": {
+        "nav": "Thanh toán online",
+        "title": "Thanh toán online",
+        "lead": "Khách trả cọc hoặc trả hết ngay khi đặt lịch online, bằng thẻ, Apple Pay hoặc Google Pay. Bớt khách đặt rồi không đến.",
+        "points": [
+          "Tiệm chọn ai phải trả trước và trả bao nhiêu",
+          "Huỷ đúng hạn: tự hoàn tiền. Không đến: tiệm giữ cọc",
+          "Tiền về ngân hàng của tiệm mỗi thứ Hai"
+        ],
+        "alt": "Bước trả tiền trên trang đặt lịch",
+        "feeLink": "Xem phí theo từng gói",
+        "capPay": "Khách trả ngay khi đặt lịch",
+        "altMail": "Email xác nhận khách nhận được",
+        "capMail": "Email xác nhận ghi rõ số tiền đã trả"
       },
       "calendar": {
         "nav": "Lịch hẹn",

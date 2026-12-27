@@ -5,7 +5,7 @@ import { PageHead } from "./PageHead";
 
 export const FAQ_GROUPS: { title: "group1Title" | "group2Title" | "group3Title" | "group4Title"; qs: string[] }[] = [
   { title: "group1Title", qs: ["1", "2", "3"] },
-  { title: "group2Title", qs: ["4", "5", "10", "11", "12"] },
+  { title: "group2Title", qs: ["4", "5", "10", "11", "12", "18"] },
   { title: "group3Title", qs: ["16", "17", "6", "7", "15", "13", "14"] },
   { title: "group4Title", qs: ["8", "9"] },
 ];

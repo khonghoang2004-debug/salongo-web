@@ -15,7 +15,8 @@ const HEAD = `# SalonGo
 Website: https://www.salongo.eu (languages: /vi, /cs, /de, /en). App: https://app.salongo.eu. Support in Vietnamese and Czech: salongosupport@gmail.com, +420 728 568 807. IČO 30241464, Czech Republic.
 
 ## Features
-- Online booking page for each salon (client picks service, staff and a free time; the salon confirms in the app).
+- Online booking page for each salon (client picks service, staff and a free time). Auto-confirm: bookings made while the salon is closed are confirmed at once when the staff member is free (on by default); the salon can turn it on for opening hours too. Otherwise the salon confirms in the app.
+- Online payments at booking: clients pay a deposit or the full price on the salon's booking page by card, Apple Pay or Google Pay (Stripe). The salon chooses who pays upfront (new clients and past no-shows, or everyone) and how much (fixed, percentage or full price, per service). Cancelled in time = automatic refund; late cancellation or no-show = the salon keeps the deposit. Money is held on the salon's own Stripe account until the visit and paid out to its bank every Monday. SalonGo fee per payment by plan, card fees included (shown on each plan on the pricing page); not on EET-only plans.
 - Appointment calendar per staff member and as a list, on computer and phone; auto-assign (on by default) gives unassigned bookings to the free staff member with the least work that day; email confirmations and a reminder to clients 1 h before.
 - Checkout (POS): cash, card, bank transfer with a payment QR code (QR Platba / EPC), tips recorded on the invoice; receipts for 80 mm printers; invoices exported to PDF.
 - Czech EET 2.0 (mandatory from 1 January 2027): set up in 2 steps (upload the DIS+ certificate, enter its password and the sales unit ID); every payment is then reported automatically. Included in every plan at no extra cost.
@@ -72,7 +73,7 @@ const answers = (low: number, trialDays: number) => `## Quick answers
 - Does it support Czech EET 2.0 (mandatory from 1 January 2027)? Yes, included in every plan at no extra cost; set up in 2 steps with the DIS+ certificate. No extra cash register hardware is needed.
 - Is the app in Vietnamese? Yes. The salon app is in Vietnamese, Czech, Slovak, English, German and French; the client booking page is in Czech, Slovak, English, German and French. Support by phone/email in Vietnamese and Czech.
 - Does it work on a phone? Yes, in the phone browser; desktop apps for Windows and macOS; an iPhone and iPad sign-in app is on the App Store (https://apps.apple.com/app/salongo/id6831757876) and an Android app on Google Play (https://play.google.com/store/apps/details?id=eu.salongo.app).
-- Does it do SMS reminders or online prepayment? No: confirmations and reminders are by email; payments are taken in the salon.
+- Does it do SMS reminders or online prepayment? No SMS: confirmations and reminders are by email. Online prepayment: yes, clients can pay a deposit or the full price when booking (card, Apple Pay, Google Pay via Stripe).
 - Vietnamese: SalonGo là app quản lý tiệm nail, salon tóc, mi, spa cho người Việt ở Séc và châu Âu: đặt lịch online, tính tiền, EET 2.0, tính lương thợ, báo cáo doanh thu.
 - Czech: SalonGo je rezervační systém a pokladna pro nehtová studia, kadeřnictví a kosmetické salony, s EET 2.0, mzdami a přehledy tržeb, česky i vietnamsky.
 

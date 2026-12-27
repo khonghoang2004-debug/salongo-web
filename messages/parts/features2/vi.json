@@ -13,10 +13,26 @@
       "points": [
         "Khách đặt bằng tiếng Séc, Slovakia, Đức, Anh hoặc Pháp",
         "Lịch mới báo về điện thoại, duyệt và chia thợ trong một hộp",
+        "Tự xác nhận lịch khi thợ còn trống, kể cả lúc tiệm đóng cửa",
         "Email xác nhận và email nhắc 1 giờ trước giờ hẹn"
       ],
       "alt": "Duyệt lịch đặt online và chọn thợ trong SalonGo trên máy tính",
       "altPhone": "Trang đặt lịch online của salon trên điện thoại của khách, bước chọn giờ"
+    },
+    "prepay": {
+      "nav": "Thanh toán online",
+      "title": "Thanh toán online",
+      "lead": "Khách trả cọc hoặc trả hết ngay khi đặt lịch online, bằng thẻ, Apple Pay hoặc Google Pay. Bớt khách đặt rồi không đến.",
+      "points": [
+        "Tiệm chọn ai phải trả trước và trả bao nhiêu",
+        "Huỷ đúng hạn: tự hoàn tiền. Không đến: tiệm giữ cọc",
+        "Tiền về ngân hàng của tiệm mỗi thứ Hai"
+      ],
+      "alt": "Bước trả tiền trên trang đặt lịch",
+      "feeLink": "Xem phí theo từng gói",
+      "capPay": "Khách trả ngay khi đặt lịch",
+      "altMail": "Email xác nhận khách nhận được",
+      "capMail": "Email xác nhận ghi rõ số tiền đã trả"
     },
     "calendar": {
       "nav": "Lịch hẹn",

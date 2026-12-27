@@ -180,9 +180,19 @@
   },
   "whatsNew": {
     "eyebrow": "New in SalonGo",
-    "title": "Keep your regulars coming back,|right in the app.",
+    "title": "Fewer no-shows,|more regulars.",
     "badge": "New",
     "items": {
+      "prepay": {
+        "title": "Online payments",
+        "desc": "Clients pay a deposit when they book online. If they don't show up, the salon keeps it.",
+        "points": [
+          "Card, Apple Pay, Google Pay right on the booking page",
+          "The salon decides who pays and how much",
+          "Paid out every Monday, card fees included in the fee"
+        ],
+        "alt": "E-mail to the client: booking confirmed, paid online"
+      },
       "loyalty": {
         "title": "Loyalty card",
         "desc": "The card lives on the client's phone: it can't be lost or left at home.",

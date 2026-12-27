@@ -13,10 +13,26 @@
       "points": [
         "Klienti se objednávají česky, slovensky, německy, anglicky nebo francouzsky",
         "Nová rezervace přijde do mobilu, potvrdíte a přidělíte v jednom okně",
+        "Automatické potvrzení, když má stylista volno, i když je salon zavřený",
         "Potvrzovací e-mail a připomínka hodinu předem"
       ],
       "alt": "Potvrzení online rezervací a přidělení pracovníka v SalonGo na počítači",
       "altPhone": "Rezervační stránka salonu v telefonu klienta, výběr času"
+    },
+    "prepay": {
+      "nav": "Online platby",
+      "title": "Online platby",
+      "lead": "Zákazník zaplatí zálohu nebo celou cenu už při online rezervaci, kartou, Apple Pay nebo Google Pay. Méně rezervací, na které nikdo nepřijde.",
+      "points": [
+        "Salon volí, kdo platí předem a kolik",
+        "Zrušení včas: peníze zpět automaticky. Nedostavení: záloha zůstává salonu",
+        "Peníze na účet salonu každé pondělí"
+      ],
+      "alt": "Krok platby na rezervační stránce",
+      "feeLink": "Poplatky podle tarifu",
+      "capPay": "Klient zaplatí hned při rezervaci",
+      "altMail": "Potvrzovací e-mail pro klienta",
+      "capMail": "V potvrzení je vidět zaplacená částka"
     },
     "calendar": {
       "nav": "Kalendář",

@@ -1,4 +1,5 @@
 import type { LegalPack } from "./types";
+import { onlinePaymentsSalonSection, STRIPE_BOOKING_PAYMENTS_LINE } from "./online-payments";
 
 /** SalonGo legal documents – English translation (the Czech version prevails). */
 export const en: LegalPack = {
@@ -77,6 +78,7 @@ export const en: LegalPack = {
             "The paid period starts when the payment is received. For bank transfers, payment is made when it is credited to SalonGo's account.",
           ],
         },
+        onlinePaymentsSalonSection("en"),
         {
           heading: "7. Automatic renewal and price changes",
           body: [
@@ -278,7 +280,7 @@ export const en: LegalPack = {
             "- Stripe Payments Europe, Ltd. (Ireland) – card payments for SalonGo Kasa and hosting directly on the website (Stripe payment form); only Stripe receives the card details,",
             "- Ministry of Finance of the Czech Republic (ARES) – lookup of the IČO entered in an order (only the IČO is sent).",
             "The website has no database of its own. Kasa and hosting order data is stored with Stripe and in the licence system of the SalonGo app (servers in the EU).",
-            "SalonGo app ({app}, mobile and desktop apps): the app's privacy policy at {app}/legal/privacy applies, including its current list of processors (e.g. Vercel Inc. – hosting, Stripe Payments Europe Ltd. – card payments for SalonGo plans, Resend – email delivery).",
+            "SalonGo app ({app}, mobile and desktop apps): the app's privacy policy at {app}/legal/privacy applies, including its current list of processors (e.g. Vercel Inc. – hosting, Stripe Payments Europe Ltd. – card payments for SalonGo plans and online payments by salon customers when booking, Resend – email delivery).",
             "Also accountants, tax advisers, lawyers and public authorities where required by law.",
             "If you contact us via WhatsApp, Facebook or Instagram, Meta is a separate controller under its own terms.",
           ],
@@ -400,7 +402,7 @@ export const en: LegalPack = {
             "- Resend (Plus Five Five Inc.) – emails to clients and users,",
             "- Google Ireland Ltd. / Firebase Cloud Messaging – push notifications,",
             "- Functional Software Inc. (Sentry) – error reporting,",
-            "- Stripe Payments Europe Ltd. – payments (if the Salon uses payments through the Service).",
+            STRIPE_BOOKING_PAYMENTS_LINE.en,
             "- Upstash, Inc. – Redis for rate limiting and short-term caching (EU, Frankfurt),",
             "- Apple Inc. – Apple Push Notification service, push notifications to iPhone and iPad,",
             "- Cloudflare, Inc. – bot protection for the public booking form (Turnstile),",

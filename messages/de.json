@@ -91,7 +91,9 @@
     "q16": "Unterstützt SalonGo die EET 2.0?",
     "a16": "Ja. Die EET 2.0 ist in Tschechien ab 1. Januar 2027 Pflicht. In SalonGo laden Sie Ihr Zertifikat aus DIS+ hoch und geben Passwort und Kennung der Verkaufsstelle ein; danach meldet die App jede Zahlung automatisch. EET ist in jedem Tarif enthalten.",
     "q17": "Ich miete einen Stuhl im Salon und habe eine eigene IČO. Was nutze ich?",
-    "a17": "Den Tarif Eigene IČO für {priceDesk} CZK im Jahr: nur Kasse, Belege, Umsatz und EET mit Ihrem eigenen Zertifikat. Der Salonbesitzer sieht Ihren Umsatz nicht."
+    "a17": "Den Tarif Eigene IČO für {priceDesk} CZK im Jahr: nur Kasse, Belege, Umsatz und EET mit Ihrem eigenen Zertifikat. Der Salonbesitzer sieht Ihren Umsatz nicht.",
+    "q18": "Können Kunden bei der Buchung online eine Anzahlung leisten?",
+    "a18": "Ja. Schalten Sie in der App Online-Zahlungen ein, eröffnen Sie dort ein Auszahlungskonto und legen Sie fest, wer vorab zahlt und wie viel. Auszahlung jeden Montag. Die Gebühr hängt vom Tarif ab, siehe Preise."
   },
   "about": {
     "title": "Über SalonGo",
@@ -1479,9 +1481,19 @@
     },
     "whatsNew": {
       "eyebrow": "Neu in SalonGo",
-      "title": "Stammkunden halten,|direkt in der App.",
+      "title": "Weniger No-Shows,|mehr Stammkunden.",
       "badge": "Neu",
       "items": {
+        "prepay": {
+          "title": "Online-Zahlungen",
+          "desc": "Kunden zahlen bei der Online-Buchung eine Anzahlung. Kommen sie nicht, bleibt sie beim Salon.",
+          "points": [
+            "Karte, Apple Pay, Google Pay direkt auf der Buchungsseite",
+            "Der Salon bestimmt, wer zahlt und wie viel",
+            "Auszahlung jeden Montag, Kartengebühren inklusive"
+          ],
+          "alt": "E-Mail an die Kundin: Buchung bestätigt, online bezahlt"
+        },
         "loyalty": {
           "title": "Treuekarte",
           "desc": "Die Karte ist direkt im Handy der Kundin: Sie kann sie weder verlieren noch zu Hause vergessen.",
@@ -1991,7 +2003,9 @@
       "q9": "Eine Mitarbeiterin hat eine eigene IČO. Welcher Tarif?",
       "a9": "Kein eigener Tarif nötig. Der Inhaber fügt ihre IČO dem Salon-Tarif hinzu: Basic enthält 2 IČO, Pro 6, Premium 10, Platinum 20; jede weitere IČO kostet 99 CZK/Monat.",
       "q10": "Ich bin im Salon angestellt. Brauche ich einen Tarif?",
-      "a10": "Nein. Der Inhaber fügt Sie als Mitarbeiter im Konto des Salons hinzu."
+      "a10": "Nein. Der Inhaber fügt Sie als Mitarbeiter im Konto des Salons hinzu.",
+      "q11": "Was kosten Online-Zahlungen bei der Buchung?",
+      "a11": "SalonGo behält von jeder Zahlung einen Prozentsatz je nach Tarif (oben bei jedem Tarif). Kartengebühren sind enthalten, der Kunde zahlt nichts extra. Nicht in Nur-EET-Tarifen."
     },
     "kasa": {
       "eyebrow": "SalonGo Kasa · Kassensoftware zum Einmalpreis",
@@ -2013,10 +2027,26 @@
         "points": [
           "Kunden buchen auf Tschechisch, Slowakisch, Deutsch, Englisch oder Französisch",
           "Neue Buchungen kommen aufs Handy; bestätigen und zuteilen in einem Fenster",
+          "Automatische Bestätigung, wenn der Stylist frei ist, auch wenn der Salon geschlossen hat",
           "Bestätigungs-E-Mail und Erinnerung 1 Stunde vorher"
         ],
         "alt": "Online-Buchungen bestätigen und Mitarbeiter zuteilen in SalonGo am Computer",
         "altPhone": "Buchungsseite des Salons auf dem Handy eines Kunden, Auswahl der Uhrzeit"
+      },
+      "prepay": {
+        "nav": "Online-Zahlungen",
+        "title": "Online-Zahlungen",
+        "lead": "Kunden zahlen bei der Online-Buchung eine Anzahlung oder den ganzen Preis, per Karte, Apple Pay oder Google Pay. Weniger Termine, zu denen niemand kommt.",
+        "points": [
+          "Sie wählen, wer vorab zahlt und wie viel",
+          "Rechtzeitig storniert: automatische Erstattung. Nicht erschienen: die Anzahlung bleibt beim Salon",
+          "Auszahlung jeden Montag aufs Bankkonto"
+        ],
+        "alt": "Zahlungsschritt auf der Buchungsseite",
+        "feeLink": "Gebühren je Tarif",
+        "capPay": "Kunden zahlen direkt bei der Buchung",
+        "altMail": "Bestätigungs-E-Mail an die Kundin",
+        "capMail": "Die Bestätigung zeigt den bezahlten Betrag"
       },
       "calendar": {
         "nav": "Terminkalender",

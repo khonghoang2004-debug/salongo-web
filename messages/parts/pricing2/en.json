@@ -138,7 +138,9 @@
     "q9": "A technician in my salon has their own IČO. Which plan?",
     "a9": "No separate plan needed. The owner adds their IČO to the salon plan: Basic includes 2 IČO, Pro 6, Premium 10, Platinum 20; each extra IČO is 99 CZK/month.",
     "q10": "I'm employed by a salon. Do I need a plan?",
-    "a10": "No. The owner adds you as staff in the salon's account."
+    "a10": "No. The owner adds you as staff in the salon's account.",
+    "q11": "What do online payments at booking cost?",
+    "a11": "SalonGo takes a percentage of each payment based on the plan (shown on each plan above). Card fees are included, the client pays nothing extra. Not on EET-only plans."
   },
   "kasa": {
     "eyebrow": "SalonGo Kasa · one-time checkout software",

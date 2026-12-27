@@ -46,7 +46,7 @@ export const en: LegalPack = {
         {
           heading: "3. Conclusion of the contract",
           body: [
-            "The contract is concluded when registration in the app is completed. It is concluded for an indefinite period; each paid period is one month or one year.",
+            "The contract is concluded when registration in the app is completed. It is concluded for an indefinite period; each paid period is one month or one or more years (as offered in the app, e.g. 1, 2 or 3 years).",
             "The contract is concluded in Czech. Translations are for information; the Czech version prevails in case of difference.",
             "The Terms in force on the date of conclusion remain available at {site}/cs/terms and can be saved or printed.",
           ],
@@ -72,7 +72,7 @@ export const en: LegalPack = {
           heading: "6. Prices and payment",
           body: [
             "Plan prices are listed on the website and in the app. The price shown in the app at the time of payment applies. Prices shown are final prices.",
-            "Plans are paid in advance for the chosen period (month or year), by card via Stripe or by another method the app offers the Salon (e.g. bank transfer).",
+            "Plans are paid in advance for the chosen period (a month, or one or more years; some plans are sold by the year only), by card via Stripe or by another method the app offers the Salon (e.g. bank transfer).",
             "Card details are processed only by Stripe; SalonGo does not store them.",
             "Payment receipts are issued electronically and are available in the app or sent by email.",
             "The paid period starts when the payment is received. For bank transfers, payment is made when it is credited to SalonGo's account.",
@@ -147,7 +147,6 @@ export const en: LegalPack = {
             "SalonGo stores the certificate and password encrypted (AES-256-GCM, with the encryption key kept separately from the database), never displays them or returns them to the app, and uses them only to sign the Salon's data messages and to renew the certificate if the Salon switches that on. Only the Salon's owners can upload, replace and remove the certificate; every such step is written to an audit log. On removal or replacement the key material is erased.",
             "SalonGo sends the sale data right after payment. If the tax administrator does not answer within the response time limit (at least 2 seconds), selling continues and SalonGo sends the data again so that it is delivered no later than 48 hours after the sale (Section 20 of the Act). The same sale is never sent twice. The sending status and the confirmation code (POK) are shown in the app, which warns about unsent sales and expiring certificates.",
             "Printing the confirmation code on the receipt is optional; the Act requires neither the code nor a printed receipt. Refunds and corrections are reported as negative sales (Section 8 of the Act). Records that have been sent cannot be changed or deleted in the Service.",
-            "Test mode (Playground) is only for checking the setup and has no tax effect.",
             "SalonGo is not liable for outages of the Financial Administration's systems, for an invalid or revoked certificate or for incorrect data entered by the Salon. If a sale was not sent in time for reasons on SalonGo's side, SalonGo tells the Salon without delay and helps put it right.",
           ],
         },

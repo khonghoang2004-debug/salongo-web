@@ -25,6 +25,16 @@ export const en: LegalPack = {
         "SalonGo Terms of Service: who the service is for, free trial, prices, payments, renewal, cancellation, liability and reporting illegal content.",
       sections: [
         {
+          heading: "Plain-language summary (the binding text is in the articles below)",
+          body: [
+            "By signing up for or using SalonGo you agree to these Terms. If you do not agree, please do not use the Service.",
+            "SalonGo is a software tool that helps you: bookings, checkout, receipts, EET, payroll, reports. It does not replace your accountant and gives no tax or legal advice.",
+            "You (the salon) are responsible for your business in the app: the data and prices you enter, EET reporting, taxes, accounting, contracts with your staff, client data and the e-mails you send them, and the vouchers you sell.",
+            "Example: if your EET certificate expires, you enter a wrong IČO or premises ID, or you pick the wrong payment type, the wrong reporting and any fine are your responsibility. Check the EET sending status in the app and ask your accountant when unsure.",
+            "SalonGo is responsible for errors it causes itself, within the limits of Article 15.",
+          ],
+        },
+        {
           heading: "1. General",
           body: [
             "These terms (the \"Terms\") govern the use of the SalonGo software: the web app {app}, the mobile and desktop apps and the website {site} (the \"Service\").",
@@ -49,6 +59,7 @@ export const en: LegalPack = {
             "The contract is concluded when registration in the app is completed. It is concluded for an indefinite period; each paid period is one month or one or more years (as offered in the app, e.g. 1, 2 or 3 years).",
             "The contract is concluded in Czech. Translations are for information; the Czech version prevails in case of difference.",
             "The Terms in force on the date of conclusion remain available at {site}/cs/terms and can be saved or printed.",
+            "By clicking sign up, the Customer confirms having read and accepted the Terms, the DPA and the Privacy Policy. SalonGo keeps the time of acceptance and the version of the documents.",
           ],
         },
         {
@@ -58,6 +69,8 @@ export const en: LegalPack = {
             "The Service is provided \"as is\" and \"as available\". SalonGo continuously develops the Service and may change, replace or remove features, provided this does not materially reduce the main functions the Customer pays for.",
             "Features marked beta or experimental may be changed or discontinued at any time.",
             "The Service is a software tool. Payroll, revenue and receipt calculations rely on data entered by the Salon; the Salon is responsible for checking them and for its own tax, accounting and employment obligations.",
+            "Information, guides, articles and tips in the app, on the website or from support (e.g. on EET, taxes, VAT, vouchers) are general and for information only; they are not tax, accounting or legal advice. For its own case the Salon consults its accountant or tax adviser.",
+            "The Salon checks the results in the app (receipts, revenue, payroll, EET status) before using them for taxes, accounting or paying staff.",
           ],
         },
         {
@@ -148,6 +161,7 @@ export const en: LegalPack = {
             "SalonGo sends the sale data right after payment. If the tax administrator does not answer within the response time limit (at least 2 seconds), selling continues and SalonGo sends the data again so that it is delivered no later than 48 hours after the sale (Section 20 of the Act). The same sale is never sent twice. The sending status and the confirmation code (POK) are shown in the app, which warns about unsent sales and expiring certificates.",
             "Printing the confirmation code on the receipt is optional; the Act requires neither the code nor a printed receipt. Refunds and corrections are reported as negative sales (Section 8 of the Act). Records that have been sent cannot be changed or deleted in the Service.",
             "SalonGo is not liable for outages of the Financial Administration's systems, for an invalid or revoked certificate or for incorrect data entered by the Salon. If a sale was not sent in time for reasons on SalonGo's side, SalonGo tells the Salon without delay and helps put it right.",
+            "The Salon follows the sending status and warnings in the app and acts on them in time (e.g. renews the certificate, corrects data). Fines, penalties and other costs imposed on the Salon by authorities because of wrong or missing data, or because the Salon did not act on a warning, are borne by the Salon. If the cause is an error of SalonGo, Article 15 applies.",
           ],
         },
         {

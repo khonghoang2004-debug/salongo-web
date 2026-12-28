@@ -25,6 +25,16 @@ export const de: LegalPack = {
         "AGB von SalonGo: für wen der Dienst ist, Testzeitraum, Preise, Zahlung, Verlängerung, Kündigung, Haftung und Meldung rechtswidriger Inhalte.",
       sections: [
         {
+          heading: "Kurz und verständlich (verbindlich sind die Artikel unten)",
+          body: [
+            "Mit der Registrierung oder Nutzung von SalonGo stimmen Sie diesen Bedingungen zu. Wenn Sie nicht zustimmen, nutzen Sie den Dienst bitte nicht.",
+            "SalonGo ist ein Software-Werkzeug, das Ihnen hilft: Termine, Kasse, Belege, EET, Lohn, Berichte. Es ersetzt nicht Ihre Buchhaltung und bietet keine Steuer- oder Rechtsberatung.",
+            "Sie (der Salon) sind für Ihr Geschäft in der App verantwortlich: für eingegebene Daten und Preise, die EET-Meldung, Steuern, Buchhaltung, Verträge mit Ihrem Personal, Kundendaten und E-Mails an Kunden sowie verkaufte Gutscheine.",
+            "Beispiel: Läuft Ihr EET-Zertifikat ab, geben Sie eine falsche IČO oder Betriebsstätten-ID ein oder wählen Sie die falsche Zahlungsart, sind die falsche Meldung und ein mögliches Bußgeld Ihre Verantwortung. Prüfen Sie den EET-Sendestatus in der App und fragen Sie im Zweifel Ihre Buchhaltung.",
+            "SalonGo haftet für Fehler, die es selbst verursacht, im Rahmen von Artikel 15.",
+          ],
+        },
+        {
           heading: "1. Allgemeines",
           body: [
             "Diese Bedingungen (die „Bedingungen“) regeln die Nutzung der Software SalonGo: Web-App {app}, Mobil- und Desktop-Apps und Website {site} (der „Dienst“).",
@@ -49,6 +59,7 @@ export const de: LegalPack = {
             "Der Vertrag kommt mit Abschluss der Registrierung in der App zustande. Er wird auf unbestimmte Zeit geschlossen; jeder bezahlte Zeitraum umfasst einen Monat oder ein oder mehrere Jahre (je nach Angebot in der App, z. B. 1, 2 oder 3 Jahre).",
             "Vertragssprache ist Tschechisch. Übersetzungen dienen der Information; bei Abweichungen ist die tschechische Fassung maßgeblich.",
             "Die bei Vertragsschluss geltenden Bedingungen sind unter {site}/cs/terms abrufbar und können gespeichert oder gedruckt werden.",
+            "Mit dem Klick auf Registrieren bestätigt der Kunde, die Bedingungen, den AVV (DPA) und die Datenschutzerklärung gelesen zu haben und ihnen zuzustimmen. SalonGo speichert den Zeitpunkt der Zustimmung und die Version der Dokumente.",
           ],
         },
         {
@@ -58,6 +69,8 @@ export const de: LegalPack = {
             "Der Dienst wird „wie besehen“ und nach Verfügbarkeit bereitgestellt. SalonGo entwickelt den Dienst laufend weiter und kann Funktionen ändern, ersetzen oder entfernen, sofern die wesentlichen bezahlten Funktionen nicht erheblich eingeschränkt werden.",
             "Als Beta oder experimentell gekennzeichnete Funktionen können jederzeit geändert oder eingestellt werden.",
             "Der Dienst ist ein Software-Werkzeug. Lohn-, Umsatz- und Belegberechnungen beruhen auf den Eingaben des Salons; der Salon prüft sie und ist für seine steuerlichen, buchhalterischen und arbeitsrechtlichen Pflichten selbst verantwortlich.",
+            "Informationen, Anleitungen, Artikel und Tipps in der App, auf der Website oder vom Support (z. B. zu EET, Steuern, Umsatzsteuer, Gutscheinen) sind allgemein und dienen nur der Information; sie sind keine Steuer-, Buchhaltungs- oder Rechtsberatung. Für seinen konkreten Fall wendet sich der Salon an seine Buchhaltung oder Steuerberatung.",
+            "Der Salon prüft die Ergebnisse in der App (Belege, Umsatz, Lohn, EET-Status), bevor er sie für Steuern, Buchhaltung oder Lohnzahlungen verwendet.",
           ],
         },
         {
@@ -148,6 +161,7 @@ export const de: LegalPack = {
             "SalonGo sendet die Umsatzdaten sofort nach der Zahlung. Antwortet die Steuerverwaltung nicht innerhalb der Antwortzeit (mindestens 2 Sekunden), geht der Verkauf weiter und SalonGo sendet die Daten erneut, sodass sie spätestens 48 Stunden nach dem Umsatz übermittelt sind (§ 20 des Gesetzes). Derselbe Umsatz wird nie doppelt gesendet. Sendestatus und Bestätigungscode (POK) sind in der App sichtbar; die App warnt vor nicht gesendeten Umsätzen und ablaufenden Zertifikaten.",
             "Der Druck des Bestätigungscodes auf dem Beleg ist optional; das Gesetz verlangt weder den Code noch einen gedruckten Beleg. Erstattungen und Korrekturen werden als negativer Umsatz gemeldet (§ 8 des Gesetzes). Gesendete Datensätze können im Dienst weder geändert noch gelöscht werden.",
             "SalonGo haftet nicht für Ausfälle der Systeme der Finanzverwaltung, für ein ungültiges oder widerrufenes Zertifikat oder für falsche Angaben des Salons. Wurde ein Umsatz aus Gründen auf Seiten von SalonGo nicht rechtzeitig gesendet, informiert SalonGo den Salon unverzüglich und hilft bei der Behebung.",
+            "Der Salon verfolgt den Sendestatus und die Warnungen in der App und reagiert rechtzeitig (z. B. Zertifikat erneuern, Daten korrigieren). Bußgelder, Zuschläge und sonstige Kosten, die Behörden dem Salon wegen falscher oder fehlender Daten oder weil er auf eine Warnung nicht reagiert hat, auferlegen, trägt der Salon. Liegt die Ursache in einem Fehler von SalonGo, gilt Artikel 15.",
           ],
         },
         {

@@ -29,7 +29,6 @@ export async function WebHostingSection() {
     const link = LINKS[plan][cycle];
     return link ? `${link}?locale=${locale}` : "#lien-he";
   };
-  const base = [t("inc.domain"), t("inc.hosting"), t("inc.ssl")];
   const lite = money(PRICES.lite.y!);
   const plans: HostingPlan[] = [
     {
@@ -42,9 +41,11 @@ export async function WebHostingSection() {
       yearlyUrl: href("lite", "y"),
       band: BANDS.lite,
       yearlyOnly: true,
+      tag: t("tagLite"),
       inc: [t("inc.hosting"), t("inc.ssl"), t("inc.ownDomain")],
+      exc: [t("inc.domain"), t("inc.domainCare"), t("inc.payMonthly")],
     },
-    { key: "basic", name: t("planBasic"), forWhom: t("forBasic"), monthly: money(PRICES.basic.m!), yearly: money(PRICES.basic.y!), monthlyUrl: href("basic", "m"), yearlyUrl: href("basic", "y"), band: BANDS.basic, inc: base },
+    { key: "basic", name: t("planBasic"), forWhom: t("forBasic"), monthly: money(PRICES.basic.m!), yearly: money(PRICES.basic.y!), monthlyUrl: href("basic", "m"), yearlyUrl: href("basic", "y"), band: BANDS.basic, inc: [t("inc.domain"), t("inc.domainCare"), t("inc.hosting"), t("inc.ssl"), t("inc.payBoth")] },
     {
       key: "pro",
       name: t("planPro"),

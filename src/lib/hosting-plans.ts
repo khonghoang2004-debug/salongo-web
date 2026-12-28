@@ -1,8 +1,8 @@
 /**
  * Web Studio hosting plans (owner prices 2026-11-22; "lite" 1 000 Kč / year, yearly only, owner 2026-12-28).
  * A plan × cycle with a Stripe Payment Link uses the price behind the link (Stripe stays the single source of the amount);
- * a plan without a link yet ("lite") is charged from HOSTING_PRICES in the embedded checkout, and its button opens the
- * contact form while the embedded checkout is off.
+ * a plan without a link is charged from HOSTING_PRICES in the embedded checkout, and its button opens the contact form
+ * while the embedded checkout is off.
  */
 export type HostingPlanKey = "lite" | "basic" | "pro";
 export type HostingCycle = "m" | "y";
@@ -14,7 +14,7 @@ export const HOSTING_PRICES: Record<HostingPlanKey, Partial<Record<HostingCycle,
 };
 
 export const HOSTING_LINKS: Record<HostingPlanKey, Partial<Record<HostingCycle, string>>> = {
-  lite: {},
+  lite: { y: "https://buy.stripe.com/7sY4gr23mfFJ1ey1cS8k806" },
   basic: { m: "https://buy.stripe.com/5kQ28j23m6594qKbRw8k803", y: "https://buy.stripe.com/00wcMX4bu8dh1eyg7M8k805" },
   pro: { m: "https://buy.stripe.com/bJefZ9eQ8eBFf5oaNs8k801", y: "https://buy.stripe.com/3cIdR123mdxB4qKg7M8k802" },
 };

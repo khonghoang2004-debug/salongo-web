@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Check, CreditCard, Sparkles } from "lucide-react";
+import { Check, CreditCard, PiggyBank, Sparkles, X } from "lucide-react";
 
 export type HostingPlan = {
   key: string;
@@ -17,6 +17,10 @@ export type HostingPlan = {
   yearlyOnly?: boolean;
   intro?: string;
   inc: string[];
+  /** Not included (red X, owner rule 2026-12-04): makes the difference between plans obvious. */
+  exc?: string[];
+  /** Small white badge in the band (e.g. "Rẻ nhất"); `featured` shows the "recommended" badge instead. */
+  tag?: string;
 };
 
 type Labels = { monthly: string; yearly: string; perMonth: string; perYear: string; yearGift: string; recommended: string; cta: string; yearOnly: string };
@@ -56,6 +60,11 @@ export function HostingPlans({ plans, labels }: { plans: HostingPlan[]; labels: 
                   <Sparkles className="size-3.5" aria-hidden />
                   {labels.recommended}
                 </span>
+              ) : p.tag ? (
+                <span className="absolute right-5 top-5 inline-flex items-center gap-1 rounded-full bg-white px-2.5 py-1 text-[12px] font-semibold text-slate-700">
+                  <PiggyBank className="size-3.5" aria-hidden />
+                  {p.tag}
+                </span>
               ) : null}
               <h3 className="relative pr-28 text-[1.35rem] font-semibold tracking-[-0.01em]">{p.name}</h3>
               <p className="relative mt-1 text-[14px] text-white/80">{p.forWhom}</p>
@@ -72,6 +81,14 @@ export function HostingPlans({ plans, labels }: { plans: HostingPlan[]; labels: 
                   <li key={k} className="flex items-start gap-2.5 text-[15px] leading-snug text-ink/85">
                     <span className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-emerald-600/10 text-emerald-700">
                       <Check className="size-3.5" strokeWidth={3} aria-hidden />
+                    </span>
+                    {k}
+                  </li>
+                ))}
+                {(p.exc ?? []).map((k) => (
+                  <li key={k} className="flex items-start gap-2.5 text-[15px] leading-snug text-ink/55">
+                    <span className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-red-600/10 text-red-600">
+                      <X className="size-3.5" strokeWidth={3} aria-hidden />
                     </span>
                     {k}
                   </li>

@@ -20,7 +20,7 @@ test("API hợp lệ: CZK từ cents, yearly dùng nguyên giá app, sắp xếp
   assert.equal(r.source, "api");
   assert.equal(r.trialDays, 120);
   assert.deepEqual(r.plans.map((p) => p.code), ["BASIC", "PRO", "PREMIUM"]);
-  assert.deepEqual(r.plans[0], { code: "BASIC", monthly: 199, listMonthly: null, monthlyDiscountPct: null, yearly: 2149.5, yearlyDiscountPct: 10, staff: 3, branches: 1, marketing: 50, icos: 2, highlighted: false, yearlyOnly: false, terms: [], kind: "salon", counts: { loyaltyCards: 70, reviewEmailsPerMonth: 50, loyaltyEvents: 1 }, bookingPageDesign: false, onlineFee: { percent: 8, min: 12 } });
+  assert.deepEqual(r.plans[0], { code: "BASIC", monthly: 199, listMonthly: null, monthlyDiscountPct: null, yearly: 2149.5, yearlyDiscountPct: 10, staff: 3, branches: 1, marketing: 50, icos: 2, highlighted: false, yearlyOnly: false, terms: [], kind: "salon", counts: { loyaltyCards: 70, reviewEmailsPerMonth: 50, loyaltyEvents: 1 }, bookingPageDesign: false, onlineFee: { percent: 8, min: 15 } });
   assert.equal(r.plans[1].yearly, null);
   assert.equal(r.plans[1].highlighted, true);
   assert.equal(r.plans[2].staff, null);
@@ -282,6 +282,12 @@ test("phí thanh toán online: lấy từ app (onlinePaymentFee), thiếu thì d
   const r = mapPlansResponse(api);
   const by = (c) => r.plans.find((p) => p.code === c);
   if (pro) assert.deepEqual(by("PRO").onlineFee, { percent: 4.5, min: 15 });
-  assert.deepEqual(by("BASIC").onlineFee, { percent: 8, min: 12 });
+  assert.deepEqual(by("BASIC").onlineFee, { percent: 8, min: 15 });
   for (const p of r.plans.filter((x) => x.kind === "desk")) assert.equal(p.onlineFee, null);
+});
+
+test("planTokens: {feeMin} = phí online tối thiểu của gói Basic", () => {
+  const tk = planTokens(FALLBACK_PLANS, "cs");
+  assert.equal(tk.feeMin, "15");
+  assert.equal(fillPlanText("min. {feeMin} Kč", tk), "min. 15 Kč");
 });

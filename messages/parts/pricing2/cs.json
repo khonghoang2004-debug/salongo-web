@@ -140,7 +140,7 @@
     "q10": "Jsem zaměstnanec salonu. Potřebuji tarif?",
     "a10": "Ne. Majitel vás přidá jako zaměstnance do účtu salonu.",
     "q11": "Kolik stojí online platby při rezervaci?",
-    "a11": "SalonGo si z každé platby strhne procento podle tarifu (uvedeno u každého tarifu výše). Poplatek za kartu je v něm, zákazník nic navíc neplatí. Tarify Jen EET je nemají."
+    "a11": "SalonGo si z každé platby strhne procento podle tarifu (uvedeno u každého tarifu výše), minimálně {feeMin} Kč za platbu. Poplatek za kartu je v něm, zákazník nic navíc neplatí. Peníze za proběhlé návštěvy posíláme do banky každé pondělí; kdy dorazí, závisí na Stripe a bance. Tarify Jen EET je nemají."
   },
   "kasa": {
     "eyebrow": "SalonGo Kasa · pokladna na jednorázovou platbu",

@@ -86,7 +86,7 @@
         },
         {
           "problem": "Every salon is a different size",
-          "answer": "Each location picks a plan by staff count and renews on its own"
+          "answer": "All locations share one plan, staff limits count per location"
         }
       ],
       "link": "See multiple locations",

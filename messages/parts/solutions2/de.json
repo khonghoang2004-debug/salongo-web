@@ -86,7 +86,7 @@
         },
         {
           "problem": "Jede Filiale ist anders groß",
-          "answer": "Jede Filiale wählt ihren Tarif nach Teamgröße und verlängert separat"
+          "answer": "Alle Filialen teilen einen Tarif, Mitarbeiterlimit gilt pro Filiale"
         }
       ],
       "link": "Zu mehreren Filialen",

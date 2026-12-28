@@ -87,13 +87,13 @@
     "q14": "Which languages does the app have?",
     "a14": "The salon app is in Vietnamese, Czech, Slovak, English, German and French. The client booking page is in Czech, Slovak, English, German and French.",
     "q15": "How do I send a marketing email to clients?",
-    "a15": "Go to Clients → Marketing, pick one of 10 occasion templates, edit the text, add an offer if you like, preview and send. It only reaches clients with an email who agreed to offers; one campaign per salon per day. Included in every plan.",
+    "a15": "Go to Clients → Marketing, pick one of 10 occasion templates, edit the text, add an offer if you like, preview and send. It only reaches clients with an email who agreed to offers; one campaign per salon per day. Emails per month depend on the plan, shared by all locations: Basic {mailsBasic}, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}. EET only plans have no marketing emails.",
     "q16": "Does SalonGo support EET 2.0?",
     "a16": "Yes. EET 2.0 is mandatory in Czechia from 1 January 2027. In SalonGo you upload your certificate from DIS+, enter its password and the sales unit ID; after that every payment is reported automatically. EET is included in every plan.",
     "q17": "I rent a chair in a salon and have my own IČO. What should I use?",
-    "a17": "The Own IČO plan, {priceDesk} CZK a year: only checkout, receipts, revenue and EET with your own certificate. The salon owner cannot see your revenue.",
+    "a17": "There are two ways. If the salon uses SalonGo, the owner adds your IČO to the salon plan (Basic includes 2 IČO, Pro 6, Premium 10, Platinum 20, each extra IČO 99 CZK/month) and receipts and EET go under your IČO. For an account of your own, pick EET Solo, {priceDesk} CZK a year: 1 IČO, only checkout, receipts, revenue and EET with your own certificate; the salon owner cannot see your revenue. For more IČO, see the other EET only plans on the pricing page.",
     "q18": "Can clients pay a deposit online when booking?",
-    "a18": "Yes. Turn on Online payments in the app, open a payout account right there and set who pays upfront and how much. Money reaches your bank every Monday. The fee depends on the plan, see Pricing."
+    "a18": "Yes. Turn on Online payments in the app, open a payout account right there and set who pays upfront and how much. The money stays in the salon's Stripe account until the visit has taken place. Every Monday SalonGo pays out to your bank what is released; when it arrives depends on Stripe and your bank. The fee depends on the plan, at least {feeMin} CZK per payment, card fees included (see Pricing). Not on EET only plans."
   },
   "about": {
     "title": "About SalonGo",
@@ -1295,7 +1295,7 @@
     "q4": "Which languages can clients book in?",
     "a4": "The salon's booking page is in Czech, Slovak, German, English and French. Owners and staff can use the app in Vietnamese too.",
     "q5": "I rent a chair in a salon and have my own IČO. What should I use?",
-    "a5": "The Own IČO plan, {priceDesk} CZK a year: only checkout, receipts, revenue and EET with your own certificate. The salon owner cannot see your revenue.",
+    "a5": "Two ways: the owner adds your IČO to the salon plan (Basic includes 2 IČO, Pro 6, Premium 10, Platinum 20), or you open your own account on EET Solo, {priceDesk} CZK a year: checkout, receipts, revenue and EET with your own certificate.",
     "q6": "Where is salon data stored?",
     "a6": "On servers in Frankfurt, Germany, inside the EU, in line with GDPR. If a plan expires, the data is kept."
   },
@@ -1490,7 +1490,7 @@
           "points": [
             "Card, Apple Pay, Google Pay right on the booking page",
             "The salon decides who pays and how much",
-            "Paid out every Monday, card fees included in the fee"
+            "Visits that took place paid out every Monday; fee min. {feeMin} CZK, card fees included"
           ],
           "alt": "E-mail to the client: booking confirmed, paid online"
         },
@@ -2005,7 +2005,7 @@
       "q10": "I'm employed by a salon. Do I need a plan?",
       "a10": "No. The owner adds you as staff in the salon's account.",
       "q11": "What do online payments at booking cost?",
-      "a11": "SalonGo takes a percentage of each payment based on the plan (shown on each plan above). Card fees are included, the client pays nothing extra. Not on EET-only plans."
+      "a11": "SalonGo takes a percentage of each payment based on the plan (shown on each plan above), at least {feeMin} CZK per payment. Card fees are included, the client pays nothing extra. Money for visits that have taken place is paid out every Monday; when it reaches the bank depends on Stripe and the bank. Not on EET-only plans."
     },
     "kasa": {
       "eyebrow": "SalonGo Kasa · one-time checkout software",
@@ -2036,11 +2036,11 @@
       "prepay": {
         "nav": "Online payments",
         "title": "Online payments",
-        "lead": "Clients pay a deposit or the full price when they book online, by card, Apple Pay or Google Pay. Fewer bookings where nobody shows up.",
+        "lead": "Clients pay a deposit or the full price when they book online, by card, Apple Pay or Google Pay. Fewer bookings where nobody shows up. Fee by plan, at least {feeMin} CZK per payment, card fees included.",
         "points": [
           "You choose who pays upfront and how much",
           "Cancelled in time: refunded automatically. No-show: the salon keeps the deposit",
-          "Money reaches the salon's bank every Monday"
+          "Every Monday, payout for visits that have taken place; arrival depends on Stripe and the bank"
         ],
         "alt": "Payment step on the booking page",
         "feeLink": "Fees by plan",
@@ -2134,8 +2134,8 @@
         "lead": "Add a location right in the app. Switch with one tap and see revenue and bookings for all locations on one page.",
         "points": [
           "Each location has its own calendar, staff, services and receipts",
-          "New locations get a {days}-day trial",
-          "Each location has its own plan and renewal"
+          "A new location shares the plan and trial period of the first one",
+          "All locations share one plan, up to the plan's location limit"
         ],
         "alt": "The All salons page in SalonGo: revenue and bookings per location"
       }
@@ -2432,7 +2432,7 @@
           },
           {
             "problem": "Every salon is a different size",
-            "answer": "Each location picks a plan by staff count and renews on its own"
+            "answer": "All locations share one plan, staff limits count per location"
           }
         ],
         "link": "See multiple locations",

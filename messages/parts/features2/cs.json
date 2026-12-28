@@ -22,11 +22,11 @@
     "prepay": {
       "nav": "Online platby",
       "title": "Online platby",
-      "lead": "Zákazník zaplatí zálohu nebo celou cenu už při online rezervaci, kartou, Apple Pay nebo Google Pay. Méně rezervací, na které nikdo nepřijde.",
+      "lead": "Zákazník zaplatí zálohu nebo celou cenu už při online rezervaci, kartou, Apple Pay nebo Google Pay. Méně rezervací, na které nikdo nepřijde. Poplatek podle tarifu, minimálně {feeMin} Kč za platbu, včetně karty.",
       "points": [
         "Salon volí, kdo platí předem a kolik",
         "Zrušení včas: peníze zpět automaticky. Nedostavení: záloha zůstává salonu",
-        "Peníze na účet salonu každé pondělí"
+        "Každé pondělí výplata za proběhlé návštěvy; připsání závisí na Stripe a bance"
       ],
       "alt": "Krok platby na rezervační stránce",
       "feeLink": "Poplatky podle tarifu",
@@ -120,8 +120,8 @@
       "lead": "Pobočku přidáte přímo v aplikaci. Přepnete jedním klepnutím a tržby i rezervace všech poboček vidíte na jedné stránce.",
       "points": [
         "Každá pobočka má vlastní kalendář, personál, služby a účtenky",
-        "Nová pobočka má {days} dní zdarma",
-        "Každá pobočka má vlastní tarif a prodloužení"
+        "Nová pobočka sdílí tarif i zkušební dobu s první pobočkou",
+        "Všechny pobočky sdílejí jeden tarif v rámci jeho limitu poboček"
       ],
       "alt": "Stránka Všechny salony v SalonGo: tržby a rezervace každé pobočky"
     }

@@ -28,6 +28,16 @@ export const cs: LegalPack = {
         "Obchodní podmínky služby SalonGo: pro koho je služba, zkušební doba, ceny, platby, prodloužení, zrušení, odpovědnost a nahlašování obsahu.",
       sections: [
         {
+          heading: "Shrnutí srozumitelně (závazné je znění článků níže)",
+          body: [
+            "Registrací nebo používáním SalonGo souhlasíte s těmito Podmínkami. Pokud nesouhlasíte, Službu nepoužívejte.",
+            "SalonGo je softwarový nástroj, který pomáhá: rezervace, pokladna, účtenky, EET, mzdy, přehledy. Nenahrazuje účetní, daňového ani právního poradce.",
+            "Za své podnikání v aplikaci odpovídáte vy (salon): za zadané údaje a ceny, evidenci tržeb (EET), daně, účetnictví, smlouvy s personálem, data a e-maily klientům i prodané poukazy.",
+            "Příklad: když vyprší certifikát EET, zadáte chybné IČO nebo označení provozovny nebo zvolíte nesprávný druh platby, odpovídáte za chybnou evidenci i případnou pokutu vy. Sledujte stav odeslání EET v aplikaci a v nejasných případech se poraďte s účetní.",
+            "SalonGo odpovídá za chyby, které samo způsobí, v rozsahu článku 15.",
+          ],
+        },
+        {
           heading: "1. Úvodní ustanovení",
           body: [
             "Tyto obchodní podmínky (dále „Podmínky“) upravují užívání softwaru SalonGo – webové aplikace {app}, mobilních a desktopových aplikací a webu {site} (dále „Služba“).",
@@ -52,6 +62,7 @@ export const cs: LegalPack = {
             "Smlouva vzniká dokončením registrace v aplikaci. Smlouva se uzavírá na dobu neurčitou; placené období se sjednává na jeden měsíc nebo na jeden či více let (podle nabídky v aplikaci, např. 1, 2 nebo 3 roky).",
             "Smlouva se uzavírá v češtině. Překlady Podmínek do jiných jazyků slouží pro informaci; při rozporu má přednost česká verze.",
             "Podmínky ve znění účinném ke dni uzavření smlouvy jsou trvale dostupné na {site}/cs/terms a Zákazník si je může uložit nebo vytisknout.",
+            "Kliknutím na registraci Zákazník potvrzuje, že si přečetl Podmínky, DPA a Zásady ochrany osobních údajů a souhlasí s nimi. SalonGo uchovává čas souhlasu a verzi dokumentů.",
           ],
         },
         {
@@ -61,6 +72,8 @@ export const cs: LegalPack = {
             "Služba se poskytuje ve stavu, v jakém je („as is“) a podle aktuální dostupnosti. SalonGo Službu průběžně vyvíjí a může funkce měnit, nahrazovat nebo rušit, pokud tím podstatně nezhorší hlavní funkce, za které Zákazník platí.",
             "Funkce označené jako beta nebo zkušební mohou být kdykoli změněny nebo ukončeny.",
             "Služba je softwarový nástroj. Výpočty mezd, tržeb a dokladů vycházejí z údajů zadaných Salonem; Salon odpovídá za jejich kontrolu a za splnění svých daňových, účetních a pracovněprávních povinností.",
+            "Informace, návody, články a tipy v aplikaci, na webu nebo od podpory (např. k EET, daním, DPH, poukazům) jsou obecné a informativní, nejsou daňovým, účetním ani právním poradenstvím. Ke svému konkrétnímu případu se Salon poradí s účetní nebo daňovým poradcem.",
+            "Salon výsledky v aplikaci (účtenky, tržby, mzdy, stav EET) zkontroluje, než je použije pro daně, účetnictví nebo výplaty.",
           ],
         },
         {
@@ -151,6 +164,7 @@ export const cs: LegalPack = {
             "SalonGo odešle údaje o tržbě bezprostředně po platbě. Neodpoví-li správce daně v mezní době odezvy (nejméně 2 sekundy), prodej pokračuje a SalonGo údaje odešle znovu, aby byly zaslány nejpozději do 48 hodin od uskutečnění tržby (§ 20 zákona). Stejnou tržbu neodešle dvakrát. Stav odeslání a potvrzovací kód (POK) jsou vidět v aplikaci; na neodeslané tržby a končící certifikát aplikace upozorňuje.",
             "Tisk potvrzovacího kódu na účtence je volitelný; zákon jej ani tisk účtenky nevyžaduje. Vrácení a opravy se evidují jako záporná tržba (§ 8 zákona). Odeslané záznamy nelze ve Službě měnit ani mazat.",
             "SalonGo neodpovídá za nedostupnost systémů Finanční správy, za neplatný nebo zneplatněný certifikát ani za nesprávné údaje zadané Salonem. Pokud tržba z příčin na straně SalonGo nebyla odeslána včas, SalonGo to Salonu bez odkladu oznámí a poskytne součinnost při nápravě.",
+            "Salon sleduje stav odeslání a upozornění v aplikaci a včas na ně reaguje (např. obnoví certifikát, opraví údaje). Pokuty, penále a jiné náklady, které Salonu uloží úřady kvůli nesprávným či neúplným údajům nebo proto, že Salon na upozornění nereagoval, nese Salon. Je-li příčinou chyba SalonGo, platí článek 15.",
           ],
         },
         {

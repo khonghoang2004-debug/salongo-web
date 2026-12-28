@@ -25,6 +25,16 @@ export const vi: LegalPack = {
         "Điều khoản dịch vụ SalonGo: dịch vụ dành cho ai, thời gian dùng thử, giá, thanh toán, gia hạn, huỷ, trách nhiệm và báo cáo nội dung vi phạm.",
       sections: [
         {
+          heading: "Tóm tắt dễ hiểu (nội dung chính thức là các điều bên dưới)",
+          body: [
+            "Khi đăng ký hoặc sử dụng SalonGo, bạn đồng ý với Điều khoản này. Nếu không đồng ý, xin đừng sử dụng Dịch vụ.",
+            "SalonGo là công cụ phần mềm hỗ trợ: lịch hẹn, tính tiền, hoá đơn, EET, tính lương, báo cáo. SalonGo không thay bạn làm kế toán, không tư vấn thuế hay pháp lý.",
+            "Bạn (chủ salon) chịu trách nhiệm cho việc kinh doanh của mình trong app: số liệu và giá bạn nhập, việc khai và gửi EET, thuế, kế toán, hợp đồng với thợ, dữ liệu và email gửi cho khách, voucher bạn bán.",
+            "Ví dụ: chứng chỉ EET hết hạn, nhập sai IČO hoặc mã chỗ bán, hay chọn sai loại thanh toán thì việc khai sai và tiền phạt (nếu có) là trách nhiệm của bạn. Hãy xem trạng thái gửi EET trong app và hỏi kế toán khi chưa chắc.",
+            "SalonGo chịu trách nhiệm cho lỗi do chính SalonGo gây ra, trong giới hạn ở Điều 15.",
+          ],
+        },
+        {
           heading: "1. Quy định chung",
           body: [
             "Điều khoản này (gọi là \"Điều khoản\") áp dụng cho việc sử dụng phần mềm SalonGo: ứng dụng web {app}, ứng dụng điện thoại, ứng dụng máy tính và website {site} (gọi chung là \"Dịch vụ\").",
@@ -49,6 +59,7 @@ export const vi: LegalPack = {
             "Hợp đồng được ký kết khi hoàn tất đăng ký trong app. Hợp đồng không thời hạn; mỗi kỳ trả phí là một tháng hoặc một hay nhiều năm (theo lựa chọn trong app, ví dụ 1, 2 hoặc 3 năm).",
             "Hợp đồng được lập bằng tiếng Séc. Bản dịch sang ngôn ngữ khác chỉ để tham khảo; khi có khác biệt, bản tiếng Séc có giá trị.",
             "Điều khoản có hiệu lực vào ngày ký kết luôn có tại {site}/cs/terms, Khách hàng có thể lưu hoặc in ra.",
+            "Khi bấm đăng ký, Khách hàng xác nhận đã đọc và đồng ý với Điều khoản, DPA và Chính sách bảo mật. SalonGo lưu lại thời điểm và phiên bản văn bản được đồng ý.",
           ],
         },
         {
@@ -58,6 +69,8 @@ export const vi: LegalPack = {
             "Dịch vụ được cung cấp theo hiện trạng (\"as is\") và theo khả năng sẵn có. SalonGo liên tục phát triển Dịch vụ và có thể thay đổi, thay thế hoặc bỏ tính năng, miễn là không làm giảm đáng kể các chức năng chính mà Khách hàng trả tiền.",
             "Tính năng ghi beta hoặc thử nghiệm có thể thay đổi hoặc ngừng bất cứ lúc nào.",
             "Dịch vụ là công cụ phần mềm. Kết quả tính lương, doanh thu, hoá đơn dựa trên số liệu Salon nhập; Salon tự kiểm tra và tự chịu trách nhiệm về nghĩa vụ thuế, kế toán và lao động của mình.",
+            "Thông tin, hướng dẫn, bài viết và gợi ý trong app, trên website hay từ bộ phận hỗ trợ (ví dụ về EET, thuế, DPH, voucher) chỉ để tham khảo chung, không phải tư vấn thuế, kế toán hay pháp lý. Với trường hợp cụ thể của mình, Salon hỏi kế toán hoặc cố vấn thuế.",
+            "Salon kiểm tra kết quả trong app (hoá đơn, doanh thu, bảng lương, trạng thái EET) trước khi dùng cho thuế, kế toán hay trả lương.",
           ],
         },
         {
@@ -148,6 +161,7 @@ export const vi: LegalPack = {
             "SalonGo gửi dữ liệu doanh thu ngay sau khi thu tiền. Nếu cơ quan thuế không trả lời trong thời gian chờ (ít nhất 2 giây), việc bán vẫn tiếp tục và SalonGo gửi lại để dữ liệu được gửi chậm nhất trong 48 giờ kể từ khi phát sinh doanh thu (Điều 20 của luật). Một khoản không bị gửi hai lần. Trạng thái gửi và mã xác nhận (POK) hiển thị trong app; app cảnh báo khoản chưa gửi được và chứng chỉ sắp hết hạn.",
             "In mã xác nhận lên hoá đơn là tuỳ chọn; luật không bắt buộc in mã cũng như in hoá đơn. Hoàn tiền và sửa sai được ghi thành doanh thu âm (Điều 8 của luật). Bản ghi đã gửi không thể sửa hay xoá trong Dịch vụ.",
             "SalonGo không chịu trách nhiệm khi hệ thống của cơ quan thuế không hoạt động, khi chứng chỉ không hợp lệ hoặc bị thu hồi, hay khi Salon nhập sai thông tin. Nếu một khoản không được gửi kịp do lỗi phía SalonGo, SalonGo báo ngay cho Salon và hỗ trợ khắc phục.",
+            "Salon theo dõi trạng thái gửi và các cảnh báo trong app và xử lý kịp thời (ví dụ gia hạn chứng chỉ, sửa thông tin). Tiền phạt, tiền lãi và chi phí khác mà cơ quan nhà nước áp cho Salon vì thông tin sai hoặc thiếu, hoặc vì Salon không xử lý cảnh báo, do Salon chịu. Nếu nguyên nhân là lỗi của SalonGo, áp dụng Điều 15.",
           ],
         },
         {

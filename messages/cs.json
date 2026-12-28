@@ -2477,8 +2477,11 @@
     "perMonth": "/ měsíc",
     "perYear": "/ rok",
     "yearGift": "2 měsíce zdarma",
+    "yearOnly": "Pouze roční platba",
+    "planLite": "Hosting na rok",
     "planBasic": "Hosting",
     "planPro": "Hosting + úpravy obsahu",
+    "forLite": "Nejlehčí tarif, platíte jednou ročně",
     "forBasic": "Váš web je stále online, o techniku se nestaráte",
     "forPro": "Chcete změnit ceny, fotky nebo služby? Stačí napsat",
     "recommended": "Doporučujeme",
@@ -2489,7 +2492,8 @@
       "ssl": "Zámek https (SSL) pro jistotu zákazníků",
       "backup": "Automatické zálohy",
       "edits": "Úpravy textů, fotek, cen a služeb, kdykoli potřebujete",
-      "sameDay": "Vyřízeno ještě ten den"
+      "sameDay": "Vyřízeno ještě ten den",
+      "ownDomain": "Na vaší stávající doméně (doména není v ceně)"
     },
     "cta": "Zaplatit",
     "manage": "Správa platby",

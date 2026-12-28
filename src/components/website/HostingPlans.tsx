@@ -13,11 +13,13 @@ export type HostingPlan = {
   yearlyUrl: string;
   band: string;
   featured?: boolean;
+  /** Sold per year only: shows the yearly price and link whatever the Month / Year switch says. */
+  yearlyOnly?: boolean;
   intro?: string;
   inc: string[];
 };
 
-type Labels = { monthly: string; yearly: string; perMonth: string; perYear: string; yearGift: string; recommended: string; cta: string };
+type Labels = { monthly: string; yearly: string; perMonth: string; perYear: string; yearGift: string; recommended: string; cta: string; yearOnly: string };
 
 /** Hosting plan cards with a Month / Year switch (each button opens the matching Stripe Payment Link). */
 export function HostingPlans({ plans, labels }: { plans: HostingPlan[]; labels: Labels }) {
@@ -39,8 +41,10 @@ export function HostingPlans({ plans, labels }: { plans: HostingPlan[]; labels: 
         ))}
       </div>
 
-      <div className="mt-6 grid gap-5 md:grid-cols-2 lg:max-w-[58rem]">
-        {plans.map((p) => (
+      <div className="mt-6 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        {plans.map((p) => {
+          const y = year || p.yearlyOnly;
+          return (
           <article
             key={p.key}
             className={`relative flex flex-col overflow-hidden rounded-[22px] bg-white ring-1 shadow-[0_18px_40px_-28px_rgba(17,12,14,0.45)] ${p.featured ? "ring-[#b0284f]/40" : "ring-black/[0.07]"}`}
@@ -56,10 +60,10 @@ export function HostingPlans({ plans, labels }: { plans: HostingPlan[]; labels: 
               <h3 className="relative pr-28 text-[1.35rem] font-semibold tracking-[-0.01em]">{p.name}</h3>
               <p className="relative mt-1 text-[14px] text-white/80">{p.forWhom}</p>
               <p className="relative mt-4 flex flex-wrap items-baseline gap-x-2">
-                <span className="text-[2.1rem] font-extrabold leading-none tracking-[-0.02em]">{year ? p.yearly : p.monthly}</span>
-                <span className="text-[14px] text-white/80">{year ? labels.perYear : labels.perMonth}</span>
+                <span className="text-[2.1rem] font-extrabold leading-none tracking-[-0.02em]">{y ? p.yearly : p.monthly}</span>
+                <span className="text-[14px] text-white/80">{y ? labels.perYear : labels.perMonth}</span>
               </p>
-              <p className="relative mt-1.5 h-5 text-[13px] font-semibold text-white/90">{year ? labels.yearGift : ""}</p>
+              <p className="relative mt-1.5 h-5 text-[13px] font-semibold text-white/90">{p.yearlyOnly ? labels.yearOnly : year ? labels.yearGift : ""}</p>
             </div>
             <div className="flex flex-1 flex-col px-6 pb-6 pt-5">
               {p.intro ? <p className="mb-2.5 text-[13.5px] font-semibold text-muted">{p.intro}</p> : null}
@@ -74,7 +78,7 @@ export function HostingPlans({ plans, labels }: { plans: HostingPlan[]; labels: 
                 ))}
               </ul>
               <a
-                href={year ? p.yearlyUrl : p.monthlyUrl}
+                href={y ? p.yearlyUrl : p.monthlyUrl}
                 className="mt-auto inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full px-6 text-[15px] font-semibold text-white transition hover:brightness-110"
                 style={{ background: p.band }}
               >
@@ -83,7 +87,8 @@ export function HostingPlans({ plans, labels }: { plans: HostingPlan[]; labels: 
               </a>
             </div>
           </article>
-        ))}
+          );
+        })}
       </div>
     </>
   );

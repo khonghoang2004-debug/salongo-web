@@ -2477,8 +2477,11 @@
     "perMonth": "/ Monat",
     "perYear": "/ Jahr",
     "yearGift": "2 Monate gratis",
+    "yearOnly": "Nur jährliche Zahlung",
+    "planLite": "Hosting Jahr",
     "planBasic": "Hosting",
     "planPro": "Hosting + Inhaltsänderungen",
+    "forLite": "Der schlankste Tarif, einmal im Jahr bezahlt",
     "forBasic": "Ihre Website bleibt online, ohne Technikstress",
     "forPro": "Neue Preise, Fotos oder Leistungen? Eine Nachricht genügt",
     "recommended": "Empfohlen",
@@ -2489,7 +2492,8 @@
       "ssl": "https-Schloss (SSL) für Kundenvertrauen",
       "backup": "Automatische Backups",
       "edits": "Änderungen an Texten, Fotos, Preisen und Leistungen, wann immer Sie möchten",
-      "sameDay": "Am selben Tag erledigt"
+      "sameDay": "Am selben Tag erledigt",
+      "ownDomain": "Auf Ihrer bestehenden Domain (Domain nicht enthalten)"
     },
     "cta": "Jetzt bezahlen",
     "manage": "Zahlung verwalten",

@@ -556,8 +556,8 @@ export const vi: LegalPack = {
         {
           heading: "11. Hosting và quản lý website",
           body: [
-            "Hosting đặt tại {site}/website là thuê bao theo gói Hosting hoặc Hosting + chỉnh sửa nội dung, theo tháng hoặc năm, với giá ghi tại gói lúc đặt.",
-            "Gói Hosting gồm tên miền .cz cho salon, vận hành website và chứng chỉ HTTPS. Gói Hosting + chỉnh sửa nội dung có thêm việc sửa chữ, ảnh, giá và dịch vụ khi bạn yêu cầu, thường xong trong ngày làm việc. Chỉnh sửa không gồm trang mới, thiết kế mới hay chức năng mới.",
+            "Hosting đặt tại {site}/website là thuê bao theo gói Hosting năm, Hosting hoặc Hosting + chỉnh sửa nội dung, theo tháng hoặc năm (gói Hosting năm chỉ trả theo năm), với giá ghi tại gói lúc đặt.",
+            "Gói Hosting năm gồm vận hành website và chứng chỉ HTTPS trên tên miền bên đặt hàng đã có, không gồm tên miền. Gói Hosting gồm tên miền .cz cho salon, vận hành website và chứng chỉ HTTPS. Gói Hosting + chỉnh sửa nội dung có thêm việc sửa chữ, ảnh, giá và dịch vụ khi bạn yêu cầu, thường xong trong ngày làm việc. Chỉnh sửa không gồm trang mới, thiết kế mới hay chức năng mới.",
             "Thanh toán trước bằng thẻ qua Stripe. Gói tự động gia hạn cùng kỳ và trừ tiền thẻ cho tới khi bên đặt hàng huỷ gia hạn. Có thể huỷ bất cứ lúc nào trong mục Quản lý thanh toán hoặc qua email {email}; website chạy tới hết kỳ đã trả. Kỳ đã trả không được hoàn tiền, trừ khi hosting không hoạt động quá 7 ngày liên tục do lỗi phía SalonGo.",
             "Nếu thanh toán không thành công, Stripe sẽ thử lại và báo cho bên đặt hàng. Sau 14 ngày không thanh toán, SalonGo có thể tạm dừng website; thanh toán xong website chạy lại.",
             "SalonGo báo thay đổi giá qua email ít nhất 30 ngày trước; giá mới áp dụng từ kỳ tiếp theo và bên đặt hàng có thể huỷ gia hạn trước đó.",

@@ -2477,8 +2477,11 @@
     "perMonth": "/ month",
     "perYear": "/ year",
     "yearGift": "2 months free",
+    "yearOnly": "Billed yearly only",
+    "planLite": "Hosting Yearly",
     "planBasic": "Hosting",
     "planPro": "Hosting + content edits",
+    "forLite": "The lightest plan, paid once a year",
     "forBasic": "Your site stays online, no tech to worry about",
     "forPro": "Need new prices, photos or services? Just send a message",
     "recommended": "Recommended",
@@ -2489,7 +2492,8 @@
       "ssl": "https padlock (SSL) your clients trust",
       "backup": "Automatic backups",
       "edits": "Edits to text, photos, prices and services whenever you need",
-      "sameDay": "Done the same day"
+      "sameDay": "Done the same day",
+      "ownDomain": "Uses a domain you already own (domain not included)"
     },
     "cta": "Pay now",
     "manage": "Manage payment",

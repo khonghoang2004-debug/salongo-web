@@ -4,7 +4,7 @@ import { ArrowLeft, Lock } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { PageShell } from "@/components/PageShell";
 import { HostingCheckout } from "@/components/website/HostingCheckout";
-import { HOSTING_LINKS, HOSTING_PRICES, isHostingCycle, isHostingPlan } from "@/lib/hosting-plans";
+import { HOSTING_LINKS, HOSTING_PRICES, hostingCycleFor, hostingCycles, isHostingCycle, isHostingPlan } from "@/lib/hosting-plans";
 import { formatKc } from "@/lib/website-offer";
 
 type Props = { params: Promise<{ locale: string }>; searchParams: Promise<{ plan?: string; cycle?: string }> };
@@ -22,10 +22,14 @@ export default async function HostingPayPage({ params, searchParams }: Props) {
   setRequestLocale(locale);
   const t = await getTranslations("webHosting");
   const plan = isHostingPlan(sp.plan) ? sp.plan : "pro";
-  const cycle = isHostingCycle(sp.cycle) ? sp.cycle : "m";
-  const fallbackUrl = `${HOSTING_LINKS[plan][cycle]}?locale=${locale}`;
-  const name = plan === "pro" ? t("planPro") : t("planBasic");
-  const price = locale === "en" || locale === "de" ? `${HOSTING_PRICES[plan][cycle].toLocaleString("cs-CZ")} CZK` : formatKc(HOSTING_PRICES[plan][cycle]);
+  const cycle = hostingCycleFor(plan, isHostingCycle(sp.cycle) ? sp.cycle : "m");
+  const cycles = hostingCycles(plan);
+  const link = HOSTING_LINKS[plan][cycle];
+  // No Payment Link for this plan yet → if the in-page checkout fails, send the customer to the contact form.
+  const fallbackUrl = link ? `${link}?locale=${locale}` : `/${locale}/website#lien-he`;
+  const name = plan === "pro" ? t("planPro") : plan === "lite" ? t("planLite") : t("planBasic");
+  const amount = HOSTING_PRICES[plan][cycle]!;
+  const price = locale === "en" || locale === "de" ? `${amount.toLocaleString("cs-CZ")} CZK` : formatKc(amount);
   return (
     <PageShell>
       <section className="bg-white py-8 sm:py-12">
@@ -38,8 +42,9 @@ export default async function HostingPayPage({ params, searchParams }: Props) {
           <p className="mt-1 text-[15px] text-muted">
             {price} {cycle === "y" ? t("perYear") : t("perMonth")}
           </p>
+          {cycles.length > 1 ? (
           <div className="mt-4 inline-flex rounded-full bg-porcelain p-1 ring-1 ring-black/[0.06]">
-            {(["m", "y"] as const).map((c) => (
+            {cycles.map((c) => (
               <Link
                 key={c}
                 href={`/website/thanh-toan?plan=${plan}&cycle=${c}`}
@@ -52,6 +57,7 @@ export default async function HostingPayPage({ params, searchParams }: Props) {
               </Link>
             ))}
           </div>
+          ) : null}
           <p className="mt-3 flex items-center gap-1.5 text-[13.5px] text-muted">
             <Lock className="size-3.5" aria-hidden />
             {t("secure")}

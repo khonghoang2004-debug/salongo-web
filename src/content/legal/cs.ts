@@ -559,8 +559,8 @@ export const cs: LegalPack = {
         {
           heading: "11. Hosting a správa webu",
           body: [
-            "Hosting objednaný na {site}/website se sjednává jako předplatné v tarifu Hosting nebo Hosting + úpravy obsahu, měsíčně nebo ročně, za cenu uvedenou u tarifu v okamžiku objednávky.",
-            "Tarif Hosting zahrnuje doménu .cz pro salon, provoz webu a certifikát HTTPS. Tarif Hosting + úpravy obsahu navíc zahrnuje úpravy textů, fotek, cen a služeb na požádání, vyřízené zpravidla týž pracovní den. Úpravy nezahrnují nové stránky, nový design ani nové funkce.",
+            "Hosting objednaný na {site}/website se sjednává jako předplatné v tarifu Hosting na rok, Hosting nebo Hosting + úpravy obsahu, měsíčně nebo ročně (Hosting na rok pouze ročně), za cenu uvedenou u tarifu v okamžiku objednávky.",
+            "Tarif Hosting na rok zahrnuje provoz webu a certifikát HTTPS na doméně, kterou objednatel již má; doména není součástí. Tarif Hosting zahrnuje doménu .cz pro salon, provoz webu a certifikát HTTPS. Tarif Hosting + úpravy obsahu navíc zahrnuje úpravy textů, fotek, cen a služeb na požádání, vyřízené zpravidla týž pracovní den. Úpravy nezahrnují nové stránky, nový design ani nové funkce.",
             "Platí se předem kartou přes Stripe. Tarif se automaticky obnovuje o stejné období a platba se strhne z karty, dokud objednatel obnovení nezruší. Zrušit lze kdykoli ve Správě platby nebo e-mailem na {email}; web běží do konce zaplaceného období. Zaplacené období se nevrací, ledaže hosting nebyl z příčin na straně SalonGo dostupný déle než 7 po sobě jdoucích dní.",
             "Neprojde-li platba, Stripe ji zopakuje a objednatele upozorní. Po 14 dnech bez platby může SalonGo web pozastavit; po zaplacení jej znovu zprovozní.",
             "Změnu ceny SalonGo oznámí e-mailem nejméně 30 dní předem; nová cena platí od nejbližšího dalšího období a objednatel může obnovení předtím zrušit.",

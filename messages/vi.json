@@ -2477,8 +2477,11 @@
     "perMonth": "/ tháng",
     "perYear": "/ năm",
     "yearGift": "tặng 2 tháng",
+    "yearOnly": "Chỉ trả theo năm",
+    "planLite": "Hosting năm",
     "planBasic": "Hosting",
     "planPro": "Hosting + sửa nội dung",
+    "forLite": "Gói gọn nhẹ nhất, trả một lần mỗi năm",
     "forBasic": "Web của bạn luôn online, không phải lo kỹ thuật",
     "forPro": "Muốn đổi giá, ảnh hay dịch vụ? Nhắn một tin là xong",
     "recommended": "Nên chọn",
@@ -2489,7 +2492,8 @@
       "ssl": "Ổ khoá https (SSL), khách yên tâm",
       "backup": "Sao lưu tự động",
       "edits": "Sửa chữ, ảnh, giá, dịch vụ bất cứ khi nào bạn cần",
-      "sameDay": "Xử lý xong ngay trong ngày"
+      "sameDay": "Xử lý xong ngay trong ngày",
+      "ownDomain": "Dùng tên miền bạn đã có (chưa gồm tên miền)"
     },
     "cta": "Thanh toán",
     "manage": "Quản lý thanh toán",

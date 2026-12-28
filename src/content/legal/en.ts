@@ -554,8 +554,8 @@ export const en: LegalPack = {
         {
           heading: "11. Hosting and site management",
           body: [
-            "Hosting ordered at {site}/website is a subscription to the Hosting or Hosting + content edits plan, monthly or yearly, at the price shown for the plan at the time of order.",
-            "The Hosting plan includes a .cz domain for the salon, running the website and an HTTPS certificate. The Hosting + content edits plan also includes changes to texts, photos, prices and services on request, usually done the same working day. Edits do not include new pages, a new design or new features.",
+            "Hosting ordered at {site}/website is a subscription to the Hosting Yearly, Hosting or Hosting + content edits plan, monthly or yearly (Hosting Yearly is billed yearly only), at the price shown for the plan at the time of order.",
+            "The Hosting Yearly plan includes running the website and an HTTPS certificate on a domain the client already owns; no domain is included. The Hosting plan includes a .cz domain for the salon, running the website and an HTTPS certificate. The Hosting + content edits plan also includes changes to texts, photos, prices and services on request, usually done the same working day. Edits do not include new pages, a new design or new features.",
             "Payment is made in advance by card through Stripe. The plan renews automatically for the same period and the card is charged until the client cancels renewal. It can be cancelled at any time in Payment management or by e-mail to {email}; the site runs until the end of the paid period. The paid period is not refunded unless hosting was unavailable for more than 7 consecutive days for reasons on SalonGo's side.",
             "If a payment fails, Stripe retries it and notifies the client. After 14 days without payment SalonGo may suspend the site; it goes back online once paid.",
             "SalonGo announces a price change by e-mail at least 30 days in advance; the new price applies from the next period and the client may cancel renewal before then.",

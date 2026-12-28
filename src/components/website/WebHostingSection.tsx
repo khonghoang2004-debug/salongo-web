@@ -11,6 +11,7 @@ import { HOSTING_LINKS as LINKS, HOSTING_PRICES as PRICES, embeddedCheckoutReady
 /** Stripe Customer Portal (billing.stripe.com/p/login/…); empty until the owner sends it. */
 const PORTAL_URL = "";
 const BANDS = {
+  lite: "linear-gradient(135deg,#334155 0%,#64748b 55%,#94a3b8 100%)",
   basic: "linear-gradient(135deg,#1f2937 0%,#4b5563 50%,#9ca3af 100%)",
   pro: "linear-gradient(135deg,#3d0414 0%,#800020 55%,#b0284f 100%)",
 };
@@ -22,16 +23,34 @@ export async function WebHostingSection() {
   const faq = t.raw("faq") as { q: string; a: string }[];
   // In-page checkout once the Stripe keys are on Vercel; until then the Payment Links (new tab not needed).
   const inPage = embeddedCheckoutReady();
-  const href = (plan: HostingPlanKey, cycle: HostingCycle) => (inPage ? `/${locale}/website/thanh-toan?plan=${plan}&cycle=${cycle}` : `${LINKS[plan][cycle]}?locale=${locale}`);
+  // A plan without a Payment Link (yearly "lite") opens the contact form while the in-page checkout is off.
+  const href = (plan: HostingPlanKey, cycle: HostingCycle) => {
+    if (inPage) return `/${locale}/website/thanh-toan?plan=${plan}&cycle=${cycle}`;
+    const link = LINKS[plan][cycle];
+    return link ? `${link}?locale=${locale}` : "#lien-he";
+  };
   const base = [t("inc.domain"), t("inc.hosting"), t("inc.ssl")];
+  const lite = money(PRICES.lite.y!);
   const plans: HostingPlan[] = [
-    { key: "basic", name: t("planBasic"), forWhom: t("forBasic"), monthly: money(PRICES.basic.m), yearly: money(PRICES.basic.y), monthlyUrl: href("basic", "m"), yearlyUrl: href("basic", "y"), band: BANDS.basic, inc: base },
+    {
+      key: "lite",
+      name: t("planLite"),
+      forWhom: t("forLite"),
+      monthly: lite,
+      yearly: lite,
+      monthlyUrl: href("lite", "y"),
+      yearlyUrl: href("lite", "y"),
+      band: BANDS.lite,
+      yearlyOnly: true,
+      inc: [t("inc.hosting"), t("inc.ssl"), t("inc.ownDomain")],
+    },
+    { key: "basic", name: t("planBasic"), forWhom: t("forBasic"), monthly: money(PRICES.basic.m!), yearly: money(PRICES.basic.y!), monthlyUrl: href("basic", "m"), yearlyUrl: href("basic", "y"), band: BANDS.basic, inc: base },
     {
       key: "pro",
       name: t("planPro"),
       forWhom: t("forPro"),
-      monthly: money(PRICES.pro.m),
-      yearly: money(PRICES.pro.y),
+      monthly: money(PRICES.pro.m!),
+      yearly: money(PRICES.pro.y!),
       monthlyUrl: href("pro", "m"),
       yearlyUrl: href("pro", "y"),
       band: BANDS.pro,
@@ -42,7 +61,7 @@ export async function WebHostingSection() {
   ];
   const labels = {
     monthly: t("monthly"), yearly: t("yearly"), perMonth: t("perMonth"), perYear: t("perYear"), yearGift: t("yearGift"),
-    recommended: t("recommended"), cta: t("cta"),
+    recommended: t("recommended"), cta: t("cta"), yearOnly: t("yearOnly"),
   };
   return (
     <section id="hosting" className="x-section scroll-mt-20 bg-white" aria-labelledby="hosting-title">
@@ -52,7 +71,7 @@ export async function WebHostingSection() {
 
         <HostingPlans plans={plans} labels={labels} />
 
-        <div className="mt-6 flex flex-col gap-2 text-[14px] text-muted lg:max-w-[58rem]">
+        <div className="mt-6 flex flex-col gap-2 text-[14px] text-muted">
           <span className="flex flex-wrap items-center gap-x-2 gap-y-1">
             <Lock className="size-4 text-ink/60" aria-hidden />
             {t("secure")}{" "}

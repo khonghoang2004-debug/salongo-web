@@ -27,7 +27,8 @@ export const LEGAL_EFFECTIVE = "2026-12-15";
 /** Ngày hiệu lực riêng của từng văn bản khi chỉ văn bản đó đổi (không có thì dùng LEGAL_EFFECTIVE). */
 export const LEGAL_EFFECTIVE_BY_DOC: Partial<Record<"terms" | "privacy" | "cookies" | "dpa" | "websiteTerms" | "kasaTerms", string>> = {
   // Thanh toán online khi đặt lịch (điều 9a, Stripe trong danh sách bên xử lý), cùng ngày với app.
-  terms: "2026-12-25",
+  // 2027-01-28: tóm tắt dễ hiểu + "SalonGo là công cụ, tiệm chịu trách nhiệm EET/thuế" (chủ 2026-12-28; báo trước 30 ngày, đồng ý trong app).
+  terms: "2027-01-28",
   privacy: "2026-12-25",
   dpa: "2026-12-25",
 };

@@ -99,9 +99,10 @@ export type SitePlans = {
 const CODES: readonly PlanCode[] = [...EET_CODES, "BASIC", "PRO", "PREMIUM", "PLATINUM"];
 
 const NO_COUNTS: PlanCounts = { loyaltyCards: null, reviewEmailsPerMonth: null, loyaltyEvents: null };
-/** Giới hạn số lượng khi app chưa gửi `counts` (chủ chốt 28/12/2026): Basic 300 thẻ tích điểm; sự kiện + email xin đánh giá không giới hạn; Pro trở lên không giới hạn. */
+/** Giới hạn số lượng khi app chưa gửi `counts` (chủ chốt 28/12/2026): Basic 300, Pro 2 000 thẻ tích điểm; sự kiện + email xin đánh giá không giới hạn; Premium + Platinum không giới hạn. */
 const FALLBACK_COUNTS: Partial<Record<PlanCode, PlanCounts>> = {
   BASIC: { loyaltyCards: 300, reviewEmailsPerMonth: null, loyaltyEvents: null },
+  PRO: { loyaltyCards: 2000, reviewEmailsPerMonth: null, loyaltyEvents: null },
 };
 const DESIGN_CODES: readonly PlanCode[] = ["PRO", "PREMIUM", "PLATINUM"];
 /** Phí thanh toán online khi app chưa gửi (chủ chốt 25/12/2026, khớp salongo-production prepay-core FEE_BPS_BY_PLAN). */

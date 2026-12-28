@@ -189,7 +189,7 @@
         "points": [
           "Karta, Apple Pay, Google Pay přímo na rezervační stránce",
           "Salon určuje, kdo platí a kolik",
-          "Peníze na účet každé pondělí, poplatek včetně karty"
+          "Výplata za proběhlé návštěvy každé pondělí; poplatek min. {feeMin} Kč včetně karty"
         ],
         "alt": "E-mail klientovi: rezervace potvrzena, zaplaceno online"
       },

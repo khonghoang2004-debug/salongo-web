@@ -86,7 +86,7 @@
         },
         {
           "problem": "Každá pobočka je jinak velká",
-          "answer": "Každá pobočka má tarif podle počtu personálu a vlastní prodloužení"
+          "answer": "Všechny pobočky sdílejí jeden tarif, personál se počítá na pobočku"
         }
       ],
       "link": "Více poboček",

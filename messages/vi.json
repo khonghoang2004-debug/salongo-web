@@ -87,13 +87,13 @@
     "q14": "App có những ngôn ngữ nào?",
     "a14": "App của salon có tiếng Việt, Séc, Slovakia, Anh, Đức và Pháp. Trang đặt lịch của khách có tiếng Séc, Slovakia, Anh, Đức và Pháp.",
     "q15": "Gửi email marketing cho khách như thế nào?",
-    "a15": "Vào Khách hàng → Marketing, chọn một trong 10 mẫu theo dịp, sửa nội dung, thêm ưu đãi nếu muốn, xem trước rồi gửi. Email chỉ tới khách có email và đã đồng ý nhận ưu đãi; mỗi salon gửi 1 chiến dịch mỗi ngày. Có trong mọi gói.",
+    "a15": "Vào Khách hàng → Marketing, chọn một trong 10 mẫu theo dịp, sửa nội dung, thêm ưu đãi nếu muốn, xem trước rồi gửi. Email chỉ tới khách có email và đã đồng ý nhận ưu đãi; mỗi salon gửi 1 chiến dịch mỗi ngày. Số email mỗi tháng theo gói, tính chung cho mọi chi nhánh: Basic {mailsBasic}, Pro {mailsPro}, Premium {mailsPremium}, Platinum {mailsPlatinum}. Gói Chỉ EET không có email marketing.",
     "q16": "SalonGo có hỗ trợ EET 2.0 không?",
     "a16": "Có. EET 2.0 bắt buộc ở Séc từ 1.1.2027. Trong SalonGo bạn chỉ cần tải chứng chỉ từ DIS+, nhập mật khẩu và mã chỗ bán; sau đó mỗi lần tính tiền app tự gửi lên sở thuế. EET có trong mọi gói, không tính thêm.",
     "q17": "Tôi thuê bàn trong salon, có IČO riêng thì sao?",
-    "a17": "Dùng gói IČO riêng {priceDesk} Kč/năm: chỉ có tính tiền, hoá đơn, doanh thu và EET bằng chứng chỉ của chính bạn. Chủ salon không xem được doanh thu của bạn.",
+    "a17": "Có hai cách. Tiệm đã dùng SalonGo: chủ tiệm thêm IČO của bạn vào gói của tiệm (Basic có 2 IČO, Pro 6, Premium 10, Platinum 20, thêm IČO 99 Kč/tháng), hoá đơn và EET đứng tên IČO của bạn. Muốn tài khoản riêng: chọn EET Solo {priceDesk} Kč/năm, 1 IČO, chỉ có tính tiền, hoá đơn, doanh thu và EET bằng chứng chỉ của chính bạn, chủ salon không xem được doanh thu. Cần nhiều IČO hơn thì xem các gói Chỉ EET khác ở Bảng giá.",
     "q18": "Khách trả cọc online khi đặt lịch được không?",
-    "a18": "Được. Bật Thanh toán online trong app, mở tài khoản nhận tiền ngay trong app, chọn ai trả trước và trả bao nhiêu. Tiền về ngân hàng mỗi thứ Hai. Phí theo gói, xem Bảng giá."
+    "a18": "Được. Bật Thanh toán online trong app, mở tài khoản nhận tiền ngay trong app, chọn ai trả trước và trả bao nhiêu. Tiền nằm trong tài khoản Stripe của tiệm đến khi lịch hẹn đã diễn ra. Mỗi thứ Hai, SalonGo chuyển về ngân hàng phần tiền đã đủ điều kiện; ngày tiền vào tài khoản còn tùy Stripe và ngân hàng. Phí theo gói, tối thiểu {feeMin} Kč mỗi khoản, đã gồm phí thẻ (xem Bảng giá). Gói Chỉ EET không có."
   },
   "about": {
     "title": "Về SalonGo",
@@ -1295,7 +1295,7 @@
     "q4": "Khách đặt lịch bằng tiếng gì?",
     "a4": "Trang đặt lịch của salon có tiếng Séc, Slovakia, Đức, Anh và Pháp. Chủ tiệm và thợ dùng app bằng tiếng Việt.",
     "q5": "Tôi thuê bàn trong salon, có IČO riêng thì sao?",
-    "a5": "Dùng gói IČO riêng {priceDesk} Kč/năm: chỉ có tính tiền, hoá đơn, doanh thu và EET bằng chứng chỉ của chính bạn. Chủ salon không xem được doanh thu của bạn.",
+    "a5": "Hai cách: chủ tiệm thêm IČO của bạn vào gói của tiệm (Basic có 2 IČO, Pro 6, Premium 10, Platinum 20), hoặc bạn mở tài khoản riêng với EET Solo {priceDesk} Kč/năm: tính tiền, hoá đơn, doanh thu và EET bằng chứng chỉ của chính bạn.",
     "q6": "Dữ liệu của salon lưu ở đâu?",
     "a6": "Trên máy chủ ở Frankfurt (Đức), trong Liên minh châu Âu, theo GDPR. Hết hạn gói, dữ liệu vẫn được giữ nguyên."
   },
@@ -1490,7 +1490,7 @@
           "points": [
             "Thẻ, Apple Pay, Google Pay ngay trên trang đặt lịch",
             "Tiệm chọn ai trả và trả bao nhiêu",
-            "Tiền về ngân hàng mỗi thứ Hai, phí đã gồm phí thẻ"
+            "Tiền của lịch đã diễn ra chuyển mỗi thứ Hai; phí tối thiểu {feeMin} Kč, đã gồm phí thẻ"
           ],
           "alt": "Email gửi khách: lịch đã xác nhận, đã thanh toán online"
         },
@@ -2005,7 +2005,7 @@
       "q10": "Tôi làm công cho salon. Tôi có cần mua gói không?",
       "a10": "Không. Chủ salon thêm bạn làm nhân viên trong app của salon.",
       "q11": "Thanh toán online khi đặt lịch tính phí thế nào?",
-      "a11": "SalonGo trừ một phần trăm trên mỗi khoản, theo gói (ghi trên từng gói ở trên). Đã gồm phí thẻ, khách không trả thêm. Gói Chỉ EET không có."
+      "a11": "SalonGo trừ một phần trăm trên mỗi khoản, theo gói (ghi trên từng gói ở trên), tối thiểu {feeMin} Kč mỗi khoản. Đã gồm phí thẻ, khách không trả thêm. Tiền của lịch đã diễn ra được chuyển về ngân hàng mỗi thứ Hai; ngày tiền về còn tùy Stripe và ngân hàng. Gói Chỉ EET không có."
     },
     "kasa": {
       "eyebrow": "SalonGo Kasa · máy tính tiền trả một lần",
@@ -2036,11 +2036,11 @@
       "prepay": {
         "nav": "Thanh toán online",
         "title": "Thanh toán online",
-        "lead": "Khách trả cọc hoặc trả hết ngay khi đặt lịch online, bằng thẻ, Apple Pay hoặc Google Pay. Bớt khách đặt rồi không đến.",
+        "lead": "Khách trả cọc hoặc trả hết ngay khi đặt lịch online, bằng thẻ, Apple Pay hoặc Google Pay. Bớt khách đặt rồi không đến. Phí theo gói, tối thiểu {feeMin} Kč mỗi khoản, đã gồm phí thẻ.",
         "points": [
           "Tiệm chọn ai phải trả trước và trả bao nhiêu",
           "Huỷ đúng hạn: tự hoàn tiền. Không đến: tiệm giữ cọc",
-          "Tiền về ngân hàng của tiệm mỗi thứ Hai"
+          "Thứ Hai hằng tuần chuyển tiền của lịch đã diễn ra; ngày tiền về tùy Stripe và ngân hàng"
         ],
         "alt": "Bước trả tiền trên trang đặt lịch",
         "feeLink": "Xem phí theo từng gói",
@@ -2134,8 +2134,8 @@
         "lead": "Mở thêm chi nhánh ngay trong app. Đổi chi nhánh bằng một chạm, xem doanh thu và lịch hẹn của tất cả trên một trang.",
         "points": [
           "Mỗi chi nhánh có lịch, thợ, dịch vụ và hoá đơn riêng",
-          "Chi nhánh mới được dùng thử {days} ngày",
-          "Mỗi chi nhánh chọn gói và gia hạn riêng"
+          "Chi nhánh mới dùng chung gói và hạn dùng thử với chi nhánh đầu tiên",
+          "Mọi chi nhánh dùng chung 1 gói, trong giới hạn chi nhánh của gói"
         ],
         "alt": "Trang Tất cả salon trong SalonGo: doanh thu và lịch hẹn của từng chi nhánh"
       }
@@ -2432,7 +2432,7 @@
           },
           {
             "problem": "Mỗi tiệm một quy mô",
-            "answer": "Mỗi chi nhánh chọn gói theo số thợ và gia hạn riêng"
+            "answer": "Mọi chi nhánh dùng chung 1 gói, số thợ tính theo từng chi nhánh"
           }
         ],
         "link": "Xem đa chi nhánh",

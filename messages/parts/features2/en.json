@@ -22,11 +22,11 @@
     "prepay": {
       "nav": "Online payments",
       "title": "Online payments",
-      "lead": "Clients pay a deposit or the full price when they book online, by card, Apple Pay or Google Pay. Fewer bookings where nobody shows up.",
+      "lead": "Clients pay a deposit or the full price when they book online, by card, Apple Pay or Google Pay. Fewer bookings where nobody shows up. Fee by plan, at least {feeMin} CZK per payment, card fees included.",
       "points": [
         "You choose who pays upfront and how much",
         "Cancelled in time: refunded automatically. No-show: the salon keeps the deposit",
-        "Money reaches the salon's bank every Monday"
+        "Every Monday, payout for visits that have taken place; arrival depends on Stripe and the bank"
       ],
       "alt": "Payment step on the booking page",
       "feeLink": "Fees by plan",
@@ -120,8 +120,8 @@
       "lead": "Add a location right in the app. Switch with one tap and see revenue and bookings for all locations on one page.",
       "points": [
         "Each location has its own calendar, staff, services and receipts",
-        "New locations get a {days}-day trial",
-        "Each location has its own plan and renewal"
+        "A new location shares the plan and trial period of the first one",
+        "All locations share one plan, up to the plan's location limit"
       ],
       "alt": "The All salons page in SalonGo: revenue and bookings per location"
     }

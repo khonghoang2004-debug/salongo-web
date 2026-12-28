@@ -140,7 +140,7 @@
     "q10": "I'm employed by a salon. Do I need a plan?",
     "a10": "No. The owner adds you as staff in the salon's account.",
     "q11": "What do online payments at booking cost?",
-    "a11": "SalonGo takes a percentage of each payment based on the plan (shown on each plan above). Card fees are included, the client pays nothing extra. Not on EET-only plans."
+    "a11": "SalonGo takes a percentage of each payment based on the plan (shown on each plan above), at least {feeMin} CZK per payment. Card fees are included, the client pays nothing extra. Money for visits that have taken place is paid out every Monday; when it reaches the bank depends on Stripe and the bank. Not on EET-only plans."
   },
   "kasa": {
     "eyebrow": "SalonGo Kasa · one-time checkout software",

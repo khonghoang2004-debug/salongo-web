@@ -106,8 +106,8 @@ const FALLBACK_COUNTS: Partial<Record<PlanCode, PlanCounts>> = {
 };
 const DESIGN_CODES: readonly PlanCode[] = ["PRO", "PREMIUM", "PLATINUM"];
 /** Phí thanh toán online khi app chưa gửi (chủ chốt 25/12/2026, khớp salongo-production prepay-core FEE_BPS_BY_PLAN). */
-const FALLBACK_ONLINE_FEE: Partial<Record<PlanCode, number>> = { BASIC: 8, PRO: 4, PREMIUM: 3.5, PLATINUM: 3 };
-const FALLBACK_ONLINE_FEE_MIN = 12;
+const FALLBACK_ONLINE_FEE: Partial<Record<PlanCode, number>> = { BASIC: 8, PRO: 5, PREMIUM: 4.5, PLATINUM: 4 };
+const FALLBACK_ONLINE_FEE_MIN = 15;
 function onlineFeeOf(raw: Record<string, unknown> | null, code: PlanCode): SitePlan["onlineFee"] {
   const f = raw?.onlinePaymentFee as { percent?: unknown; minCents?: unknown } | null | undefined;
   if (raw && "onlinePaymentFee" in raw && f === null) return null;
@@ -382,7 +382,7 @@ export async function loadPlans(fetcher: PlansFetcher, state: PlansLoaderState, 
 // Số liệu trong văn bản (messages/*.json): {days}, {from}, {discount}, {priceBasic|Pro|Premium|Platinum},
 // {staffBasic|Pro|Premium|Platinum}, {branchesBasic|Pro|Premium|Platinum}, {mailsPro|Premium|Platinum} (email marketing
 // / tháng), {priceDesk} (gói IČO riêng: giá năm nếu chỉ bán theo năm), {priceDeskMonthly} (giá đó chia 12), {premiumLimits} / {premiumLimitsCap} (giới hạn
-// gói Premium thành chữ). Đoạn "[[discount:…]]" chỉ hiện khi có giảm giá theo năm.
+// gói Premium thành chữ), {feeMin} (phí thanh toán online tối thiểu mỗi khoản, Kč). Đoạn "[[discount:…]]" chỉ hiện khi có giảm giá theo năm.
 
 const NUMBER_LOCALE: Record<string, string> = { vi: "vi-VN", cs: "cs-CZ", en: "en-GB", de: "de-DE" };
 
@@ -424,6 +424,8 @@ export function planTokens(p: SitePlans, locale: string): Record<string, string>
     priceDesk: num(deskHeadline(p.desk)),
     /** IČO riêng per month (yearly price / 12 when sold yearly only), for "from 75 Kč/month" wording. */
     priceDeskMonthly: num(p.desk.yearlyOnly && p.desk.yearly !== null ? Math.round(p.desk.yearly / 12) : p.desk.monthly),
+    /** Online payment fee minimum per payment (same for every full plan; Basic's row). */
+    feeMin: num(by("BASIC").onlineFee?.min ?? FALLBACK_ONLINE_FEE_MIN),
   };
 }
 
@@ -462,7 +464,7 @@ export function limitsPhrase(plan: SitePlan, locale: string, num: (n: number) =>
 }
 
 const TOKEN =
-  /\{(days|from|discount|priceBasic|pricePro|pricePremium|pricePlatinum|staffBasic|staffPro|staffPremium|staffPlatinum|branchesBasic|branchesPro|branchesPremium|branchesPlatinum|mailsBasic|mailsPro|mailsPremium|mailsPlatinum|premiumLimits|premiumLimitsCap|priceDesk|priceDeskMonthly)\}/g;
+  /\{(days|from|discount|priceBasic|pricePro|pricePremium|pricePlatinum|staffBasic|staffPro|staffPremium|staffPlatinum|branchesBasic|branchesPro|branchesPremium|branchesPlatinum|mailsBasic|mailsPro|mailsPremium|mailsPlatinum|premiumLimits|premiumLimitsCap|priceDesk|priceDeskMonthly|feeMin)\}/g;
 const DISCOUNT_PART = /\[\[discount:([\s\S]*?)\]\]/g;
 
 export function fillPlanText(text: string, tokens: Record<string, string>): string {

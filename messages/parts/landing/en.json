@@ -189,7 +189,7 @@
         "points": [
           "Card, Apple Pay, Google Pay right on the booking page",
           "The salon decides who pays and how much",
-          "Paid out every Monday, card fees included in the fee"
+          "Visits that took place paid out every Monday; fee min. {feeMin} CZK, card fees included"
         ],
         "alt": "E-mail to the client: booking confirmed, paid online"
       },

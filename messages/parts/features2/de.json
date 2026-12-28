@@ -22,11 +22,11 @@
     "prepay": {
       "nav": "Online-Zahlungen",
       "title": "Online-Zahlungen",
-      "lead": "Kunden zahlen bei der Online-Buchung eine Anzahlung oder den ganzen Preis, per Karte, Apple Pay oder Google Pay. Weniger Termine, zu denen niemand kommt.",
+      "lead": "Kunden zahlen bei der Online-Buchung eine Anzahlung oder den ganzen Preis, per Karte, Apple Pay oder Google Pay. Weniger Termine, zu denen niemand kommt. Gebühr je nach Tarif, mindestens {feeMin} CZK pro Zahlung, Kartengebühren inklusive.",
       "points": [
         "Sie wählen, wer vorab zahlt und wie viel",
         "Rechtzeitig storniert: automatische Erstattung. Nicht erschienen: die Anzahlung bleibt beim Salon",
-        "Auszahlung jeden Montag aufs Bankkonto"
+        "Jeden Montag Auszahlung für stattgefundene Termine; Eingang hängt von Stripe und Bank ab"
       ],
       "alt": "Zahlungsschritt auf der Buchungsseite",
       "feeLink": "Gebühren je Tarif",
@@ -120,8 +120,8 @@
       "lead": "Neue Filiale direkt in der App anlegen. Mit einem Tippen wechseln und Umsatz und Termine aller Filialen auf einer Seite sehen.",
       "points": [
         "Jede Filiale mit eigenem Kalender, Team, Leistungen und Belegen",
-        "Neue Filialen testen {days} Tage gratis",
-        "Jede Filiale mit eigenem Tarif und eigener Verlängerung"
+        "Neue Filialen teilen Tarif und Testzeitraum mit der ersten Filiale",
+        "Alle Filialen teilen einen Tarif, bis zum Filial-Limit des Tarifs"
       ],
       "alt": "Seite Alle Salons in SalonGo: Umsatz und Termine je Filiale"
     }

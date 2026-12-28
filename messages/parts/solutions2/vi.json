@@ -86,7 +86,7 @@
         },
         {
           "problem": "Mỗi tiệm một quy mô",
-          "answer": "Mỗi chi nhánh chọn gói theo số thợ và gia hạn riêng"
+          "answer": "Mọi chi nhánh dùng chung 1 gói, số thợ tính theo từng chi nhánh"
         }
       ],
       "link": "Xem đa chi nhánh",

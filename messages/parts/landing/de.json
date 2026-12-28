@@ -189,7 +189,7 @@
         "points": [
           "Karte, Apple Pay, Google Pay direkt auf der Buchungsseite",
           "Der Salon bestimmt, wer zahlt und wie viel",
-          "Auszahlung jeden Montag, Kartengebühren inklusive"
+          "Auszahlung stattgefundener Termine jeden Montag; Gebühr mind. {feeMin} CZK inkl. Karte"
         ],
         "alt": "E-Mail an die Kundin: Buchung bestätigt, online bezahlt"
       },

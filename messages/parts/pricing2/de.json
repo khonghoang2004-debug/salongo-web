@@ -57,7 +57,7 @@
     "note": "Keine versteckten Gebühren.[[discount: Jährlich {discount} % günstiger.]] Beim Bezahlen nutzt die App immer den aktuellen Preis.",
     "terms": "Nutzungsbedingungen",
     "fitPLATINUM": "Salonketten, bis zu {branches, plural, one {# Filiale} other {# Filialen}}",
-    "marketingPerMonth": "{n} Marketing-E-Mails im Monat",
+    "marketingPerMonth": "{n} Marketing-E-Mails im Monat (gemeinsam für alle Filialen)",
     "marketingNone": "Keine Marketing-E-Mails",
     "icos": "Bis zu {n} IČO pro Salon",
     "extraIco": "Mehr IČO nötig? Jede weitere IČO nur <b>{price} CZK/Monat</b>.",

@@ -1922,7 +1922,7 @@
       "note": "Không phí ẩn.[[discount: Trả theo năm giảm {discount}%.]] Khi thanh toán, app tính theo giá hiện hành.",
       "terms": "Điều khoản sử dụng",
       "fitPLATINUM": "Chuỗi salon, tới {branches} chi nhánh",
-      "marketingPerMonth": "{n} email marketing/tháng",
+      "marketingPerMonth": "{n} email marketing/tháng (chung cho tất cả chi nhánh)",
       "marketingNone": "Không có email marketing",
       "icos": "Tiệm tối đa {n} IČO",
       "extraIco": "Cần thêm IČO? Mỗi IČO thêm chỉ <b>{price} Kč/tháng</b>.",

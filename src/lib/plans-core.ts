@@ -99,10 +99,9 @@ export type SitePlans = {
 const CODES: readonly PlanCode[] = [...EET_CODES, "BASIC", "PRO", "PREMIUM", "PLATINUM"];
 
 const NO_COUNTS: PlanCounts = { loyaltyCards: null, reviewEmailsPerMonth: null, loyaltyEvents: null };
-/** Giới hạn số lượng khi app chưa gửi `counts` (chủ chốt 25/12/2026): Basic 70/50/1, Pro 300/200/3, Premium + Platinum không giới hạn. */
+/** Giới hạn số lượng khi app chưa gửi `counts` (chủ chốt 28/12/2026): Basic 300 thẻ tích điểm; sự kiện + email xin đánh giá không giới hạn; Pro trở lên không giới hạn. */
 const FALLBACK_COUNTS: Partial<Record<PlanCode, PlanCounts>> = {
-  BASIC: { loyaltyCards: 70, reviewEmailsPerMonth: 50, loyaltyEvents: 1 },
-  PRO: { loyaltyCards: 300, reviewEmailsPerMonth: 200, loyaltyEvents: 3 },
+  BASIC: { loyaltyCards: 300, reviewEmailsPerMonth: null, loyaltyEvents: null },
 };
 const DESIGN_CODES: readonly PlanCode[] = ["PRO", "PREMIUM", "PLATINUM"];
 /** Phí thanh toán online khi app chưa gửi (chủ chốt 25/12/2026, khớp salongo-production prepay-core FEE_BPS_BY_PLAN). */
@@ -189,7 +188,7 @@ const studioPlan = (
 const FALLBACK_ICOS: Record<PlanCode, number> = { DESK: 1, EET_MINI: 3, EET_TEAM: 7, EET_PLUS: 15, EET_MAX: 999, BASIC: 2, PRO: 6, PREMIUM: 10, PLATINUM: 20 };
 
 /** Email marketing / tháng theo gói khi app chưa gửi số (app cũ): như gói 2026-12. */
-const FALLBACK_MARKETING: Record<PlanCode, number> = { DESK: 0, EET_MINI: 0, EET_TEAM: 0, EET_PLUS: 0, EET_MAX: 0, BASIC: 50, PRO: 300, PREMIUM: 1500, PLATINUM: 10000 };
+const FALLBACK_MARKETING: Record<PlanCode, number> = { DESK: 0, EET_MINI: 0, EET_TEAM: 0, EET_PLUS: 0, EET_MAX: 0, BASIC: 300, PRO: 1500, PREMIUM: 5000, PLATINUM: 10000 };
 
 /** Gói EET dự phòng (chủ chốt 25/12/2026, chỉ bán theo năm). */
 const eetFallback = (code: PlanCode, yearly: number): SitePlan =>
@@ -203,9 +202,9 @@ export const FALLBACK_PLANS: SitePlans = {
     eetFallback("EET_TEAM", 2990),
     eetFallback("EET_PLUS", 4990),
     eetFallback("EET_MAX", 7990),
-    fb("BASIC", 199, 3, 1, 50, false),
-    fb("PRO", 599, 8, 2, 300, true),
-    fb("PREMIUM", 999, 15, 3, 1500, false),
+    fb("BASIC", 199, 3, 1, 300, false),
+    fb("PRO", 599, 8, 2, 1500, true),
+    fb("PREMIUM", 999, 20, 3, 5000, false),
     fb("PLATINUM", 1599, 45, 5, 10000, false),
   ],
   desk: FALLBACK_DESK,

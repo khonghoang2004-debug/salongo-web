@@ -20,7 +20,7 @@ test("API hợp lệ: CZK từ cents, yearly dùng nguyên giá app, sắp xếp
   assert.equal(r.source, "api");
   assert.equal(r.trialDays, 120);
   assert.deepEqual(r.plans.map((p) => p.code), ["BASIC", "PRO", "PREMIUM"]);
-  assert.deepEqual(r.plans[0], { code: "BASIC", monthly: 199, listMonthly: null, monthlyDiscountPct: null, yearly: 2149.5, yearlyDiscountPct: 10, staff: 3, branches: 1, marketing: 50, icos: 2, highlighted: false, yearlyOnly: false, terms: [], kind: "salon", counts: { loyaltyCards: 70, reviewEmailsPerMonth: 50, loyaltyEvents: 1 }, bookingPageDesign: false, onlineFee: { percent: 8, min: 15 } });
+  assert.deepEqual(r.plans[0], { code: "BASIC", monthly: 199, listMonthly: null, monthlyDiscountPct: null, yearly: 2149.5, yearlyDiscountPct: 10, staff: 3, branches: 1, marketing: 300, icos: 2, highlighted: false, yearlyOnly: false, terms: [], kind: "salon", counts: { loyaltyCards: 300, reviewEmailsPerMonth: null, loyaltyEvents: null }, bookingPageDesign: false, onlineFee: { percent: 8, min: 15 } });
   assert.equal(r.plans[1].yearly, null);
   assert.equal(r.plans[1].highlighted, true);
   assert.equal(r.plans[2].staff, null);
@@ -62,11 +62,11 @@ test("giá dự phòng = bảng giá hiện tại trên web", () => {
     ["EET_MAX", 665.83, 7990, 3, 1, false],
     ["BASIC", 199, 2149, 3, 1, false],
     ["PRO", 599, 6469, 8, 2, true],
-    ["PREMIUM", 999, 10789, 15, 3, false],
+    ["PREMIUM", 999, 10789, 20, 3, false],
     ["PLATINUM", 1599, 17269, 45, 5, false],
   ]);
   // Plans 2026-12: e-mail marketing per month, always a number (never "unlimited").
-  assert.deepEqual(FALLBACK_PLANS.plans.map((p) => p.marketing), [0, 0, 0, 0, 0, 50, 300, 1500, 10000]);
+  assert.deepEqual(FALLBACK_PLANS.plans.map((p) => p.marketing), [0, 0, 0, 0, 0, 300, 1500, 5000, 10000]);
 });
 
 test("mã gói trùng: giữ bản đầu tiên", () => {
@@ -119,7 +119,7 @@ test("giảm giá theo tháng: giá gốc + % khi app gửi monthlyListPriceCent
 
 test("giới hạn Premium thành chữ theo số liệu app (không ghi 'không giới hạn' khi app đặt giới hạn)", () => {
   const fallback = planTokens(FALLBACK_PLANS, "vi");
-  assert.equal(fallback.premiumLimitsCap, "Tối đa 15 thợ mỗi chi nhánh và 3 chi nhánh");
+  assert.equal(fallback.premiumLimitsCap, "Tối đa 20 thợ mỗi chi nhánh và 3 chi nhánh");
   assert.equal(fallback.mailsPlatinum, formatNumber(10000, "vi"));
   assert.equal(fallback.staffPlatinum, "45");
   const limited = mapPlansResponse({
@@ -205,7 +205,7 @@ test("gói 2026-12: PLATINUM được đọc, email marketing / tháng lấy t�
   const r = mapPlansResponse({ ...ok, plans: [plat, ...ok.plans.map((p) => (p.code === "PRO" ? { ...p, marketingEmailsPerMonth: 250 } : p))] });
   assert.deepEqual(r.plans.map((p) => p.code), ["BASIC", "PRO", "PREMIUM", "PLATINUM"]);
   assert.equal(r.plans.find((p) => p.code === "PRO").marketing, 250, "the app's number wins");
-  assert.equal(r.plans.find((p) => p.code === "PREMIUM").marketing, 1500, "an older app without the field → plan default");
+  assert.equal(r.plans.find((p) => p.code === "PREMIUM").marketing, 5000, "an older app without the field → plan default");
   assert.equal(r.plans.find((p) => p.code === "PLATINUM").marketing, 10000);
   const t = planTokens(r, "cs");
   assert.equal(t.pricePlatinum, formatNumber(1599, "cs"));
@@ -268,11 +268,11 @@ test("gói Chỉ EET + giới hạn số lượng (25/12/2026)", () => {
   assert.deepEqual(by("PREMIUM").counts, { loyaltyCards: 300, reviewEmailsPerMonth: 200, loyaltyEvents: 3 });
   assert.equal(by("PREMIUM").bookingPageDesign, true);
   // null = không giới hạn; giá trị sai → số mặc định của mã gói
-  assert.deepEqual(by("BASIC").counts, { loyaltyCards: 70, reviewEmailsPerMonth: null, loyaltyEvents: 1 });
+  assert.deepEqual(by("BASIC").counts, { loyaltyCards: 70, reviewEmailsPerMonth: null, loyaltyEvents: null });
   assert.equal(by("BASIC").bookingPageDesign, false);
   assert.equal(r.desk.yearly, 999, "desk (EET Solo) stays the DESK plan, not another EET plan");
   assert.equal(priceRange(r).low, 199, "yearly-only EET plans stay out of the 'from … / month' price");
-  assert.equal(planTokens(r, "vi").mailsBasic, "50");
+  assert.equal(planTokens(r, "vi").mailsBasic, "300");
 });
 
 test("phí thanh toán online: lấy từ app (onlinePaymentFee), thiếu thì dùng bảng mặc định, gói EET không có", () => {

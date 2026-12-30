@@ -81,6 +81,7 @@
     "eetIcos": "{n} IČO",
     "eetIcosOne": "1 IČO",
     "eetIcosAll": "Unlimited IČO",
+    "eetStaff": "Up to {n} staff",
     "eetOneMachine": "Sign in on several devices",
     "eetIncluded": {
       "pos": "Checkout and receipts",

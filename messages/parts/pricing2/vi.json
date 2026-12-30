@@ -81,6 +81,7 @@
     "eetIcos": "{n} IČO",
     "eetIcosOne": "1 IČO",
     "eetIcosAll": "Không giới hạn IČO",
+    "eetStaff": "Tối đa {n} thợ",
     "eetOneMachine": "Đăng nhập trên nhiều thiết bị",
     "eetIncluded": {
       "pos": "Tính tiền, hoá đơn",

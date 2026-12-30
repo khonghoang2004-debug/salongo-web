@@ -41,6 +41,7 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
     if (p.kind === "desk") {
       return [
         { text: p.icos >= UNLIMITED_ICOS ? t("eetIcosAll") : p.icos === 1 ? t("eetIcosOne") : t("eetIcos", { n: p.icos }), ok: true, strong: true },
+        { text: p.staff === null ? t("staffAll") : t("eetStaff", { n: p.staff }), ok: true },
         { text: t("eetOneMachine"), ok: true },
         ...EET_INCLUDED.map((k) => ({ text: t(`eetIncluded.${k}`), ok: true })),
         ...EET_EXCLUDED.map((k) => ({ text: t(`eetExcluded.${k}`), ok: false })),

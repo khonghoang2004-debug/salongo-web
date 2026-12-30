@@ -55,11 +55,11 @@ test("giá dự phòng = bảng giá hiện tại trên web", () => {
   assert.equal(FALLBACK_PLANS.source, "fallback");
   assert.equal(FALLBACK_PLANS.trialDays, 14);
   assert.deepEqual(FALLBACK_PLANS.plans.map((p) => [p.code, p.monthly, p.yearly, p.staff, p.branches, p.highlighted]), [
-    ["DESK", 83.25, 999, 3, 1, false],
-    ["EET_MINI", 165.83, 1990, 3, 1, false],
-    ["EET_TEAM", 249.17, 2990, 3, 1, false],
-    ["EET_PLUS", 415.83, 4990, 3, 1, false],
-    ["EET_MAX", 665.83, 7990, 3, 1, false],
+    ["DESK", 83.25, 999, 20, 1, false],
+    ["EET_MINI", 165.83, 1990, 20, 1, false],
+    ["EET_TEAM", 249.17, 2990, 20, 1, false],
+    ["EET_PLUS", 415.83, 4990, 30, 1, false],
+    ["EET_MAX", 665.83, 7990, null, 1, false],
     ["BASIC", 199, 2149, 3, 1, false],
     ["PRO", 599, 6469, 8, 2, true],
     ["PREMIUM", 999, 10789, 20, 3, false],
@@ -231,7 +231,7 @@ test("Admin → Gói: IČO từ maxIcoPerBranch, Studio lấy số thợ / chi n
   assert.deepEqual([s2.staff, s2.branches, s2.icos], [4, 2, 3]);
   const { maxStaff, maxLocations, maxIcoPerBranch, ...bare } = desk;
   const s3 = mapPlansResponse({ ...ok, plans: [bare, ...ok.plans] }).plans.find((p) => p.code === "DESK");
-  assert.deepEqual([s3.staff, s3.branches, s3.icos], [3, 1, 1], "defaults when the app sends no numbers");
+  assert.deepEqual([s3.staff, s3.branches, s3.icos], [20, 1, 1], "defaults when the app sends no numbers");
 });
 
 test("trả trước 2 / 3 năm (17/12/2026): lấy tổng kỳ từ app, sắp theo số năm, mục sai bị bỏ", () => {

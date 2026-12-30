@@ -1946,6 +1946,7 @@
       "eetIcos": "{n} IČO",
       "eetIcosOne": "1 IČO",
       "eetIcosAll": "Neomezeně IČO",
+      "eetStaff": "Až {n} zaměstnanců",
       "eetOneMachine": "Přihlášení na více zařízeních",
       "eetIncluded": {
         "pos": "Pokladna a účtenky",

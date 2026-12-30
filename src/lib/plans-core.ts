@@ -160,9 +160,12 @@ const fb = (code: PlanCode, monthly: number, staff: number | null, branches: num
 const EET_DEFAULT_ICOS: Partial<Record<PlanCode, number>> = { DESK: 1, EET_MINI: 3, EET_TEAM: 7, EET_PLUS: 15, EET_MAX: 999 };
 /** Từ số này trở lên web ghi "Không giới hạn IČO" (app lưu EET Max là 999). */
 export const UNLIMITED_ICOS = 999;
+/** Số thợ tối đa của gói EET (cả gói, chủ chốt 30/12/2026): Solo/Mini/Team 20, Plus 30, Max không giới hạn. */
+const EET_DEFAULT_STAFF: Partial<Record<PlanCode, number | null>> = { DESK: 20, EET_MINI: 20, EET_TEAM: 20, EET_PLUS: 30, EET_MAX: null };
+const eetStaffOf = (code: PlanCode): number | null => (code in EET_DEFAULT_STAFF ? EET_DEFAULT_STAFF[code]! : 20);
 
 /** Giới hạn của gói EET khi app chưa gửi số: 1 chi nhánh, không email marketing (thợ: không có tài khoản thợ). */
-const STUDIO_DEFAULT_LIMITS = { staff: 3 as number | null, branches: 1 as number | null, icos: 1, marketing: 0 };
+const STUDIO_DEFAULT_LIMITS = { staff: 20 as number | null, branches: 1 as number | null, icos: 1, marketing: 0 };
 
 /** Gói chỉ EET: giá và giới hạn lấy từ app (Admin → Gói); thiếu số thì dùng mặc định. */
 const studioPlan = (
@@ -193,7 +196,7 @@ const FALLBACK_MARKETING: Record<PlanCode, number> = { DESK: 0, EET_MINI: 0, EET
 
 /** Gói EET dự phòng (chủ chốt 25/12/2026, chỉ bán theo năm). */
 const eetFallback = (code: PlanCode, yearly: number): SitePlan =>
-  studioPlan({ ...FALLBACK_DESK, monthly: Math.round((yearly / 12) * 100) / 100, yearly }, true, { ...STUDIO_DEFAULT_LIMITS, icos: EET_DEFAULT_ICOS[code] ?? 1 }, code);
+  studioPlan({ ...FALLBACK_DESK, monthly: Math.round((yearly / 12) * 100) / 100, yearly }, true, { ...STUDIO_DEFAULT_LIMITS, staff: eetStaffOf(code), icos: EET_DEFAULT_ICOS[code] ?? 1 }, code);
 
 export const FALLBACK_PLANS: SitePlans = {
   trialDays: 14,
@@ -298,7 +301,7 @@ export function mapPlansResponse(json: unknown): SitePlans | null {
         const mk = raw.marketingEmailsPerMonth;
         plans.push(
           studioPlan(price, yearlyOnly, {
-            staff: st === undefined ? STUDIO_DEFAULT_LIMITS.staff : st,
+            staff: st === undefined ? eetStaffOf(code as PlanCode) : st,
             branches: br === undefined ? STUDIO_DEFAULT_LIMITS.branches : br,
             icos: icosOf(raw) ?? EET_DEFAULT_ICOS[code as PlanCode] ?? 1,
             marketing: typeof mk === "number" && Number.isInteger(mk) && mk >= 0 ? mk : STUDIO_DEFAULT_LIMITS.marketing,

@@ -27,6 +27,7 @@
     "monthOnly": "Monthly only",
     "popular": "Most popular",
     "staff": "{n} staff per location",
+    "appointmentsAll": "Unlimited appointments",
     "staffAll": "Unlimited staff",
     "branches": "Up to {n, plural, =1 {1 location} other {# locations}}",
     "branchesAll": "Unlimited locations",

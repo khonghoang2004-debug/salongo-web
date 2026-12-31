@@ -27,6 +27,7 @@
     "monthOnly": "Jen měsíčně",
     "popular": "Nejoblíbenější",
     "staff": "{n, plural, one {# zaměstnanec} few {# zaměstnanci} other {# zaměstnanců}} na pobočku",
+    "appointmentsAll": "Neomezený počet rezervací",
     "staffAll": "Neomezeně zaměstnanců",
     "branches": "Max. {n, plural, one {# pobočka} few {# pobočky} other {# poboček}}",
     "branchesAll": "Neomezeně poboček",

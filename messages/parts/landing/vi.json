@@ -92,6 +92,7 @@
     "month": "Kč/tháng",
     "year": "Kč/năm",
     "staff": "{n} thợ mỗi chi nhánh",
+    "appointmentsAll": "Không giới hạn lịch hẹn",
     "staffAll": "Không giới hạn thợ",
     "branches": "Tối đa {n} chi nhánh",
     "branchesAll": "Không giới hạn chi nhánh",

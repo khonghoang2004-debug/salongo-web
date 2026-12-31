@@ -92,6 +92,7 @@
     "month": "Kč/Monat",
     "year": "Kč/Jahr",
     "staff": "{n} Mitarbeiter pro Filiale",
+    "appointmentsAll": "Unbegrenzt Termine",
     "staffAll": "Unbegrenzt Mitarbeiter",
     "branches": "Bis zu {n, plural, =1 {1 Filiale} other {# Filialen}}",
     "branchesAll": "Unbegrenzt Filialen",

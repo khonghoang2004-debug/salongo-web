@@ -51,6 +51,8 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
     }
     const c = p.counts;
     return [
+      // Chủ chốt 31/12/2026: khách hỏi nhiều nên ghi đầu tiên. Không gói nào đếm lịch hẹn.
+      { text: t("appointmentsAll"), ok: true, strong: true },
       { text: t("icos", { n: p.icos }), ok: true },
       { text: p.staff === null ? t("staffAll") : t("staff", { n: p.staff }), ok: true },
       { text: p.branches === null ? t("branchesAll") : t("branches", { n: p.branches }), ok: true },

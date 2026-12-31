@@ -44,7 +44,7 @@ export async function SalonPlans({ data }: { data: SitePlans }) {
         { text: p.staff === null ? t("staffAll") : t("eetStaff", { n: p.staff }), ok: true },
         { text: t("eetOneMachine"), ok: true },
         // Chủ chốt 31/12/2026: gói EET không giới hạn chi nhánh, mỗi chi nhánh trả 1 lần giá gói.
-        { text: t("eetBranches"), ok: true },
+        { text: t("eetBranches", { price: n(p.yearly ?? 0) }), ok: true },
         ...EET_INCLUDED.map((k) => ({ text: t(`eetIncluded.${k}`), ok: true })),
         ...EET_EXCLUDED.map((k) => ({ text: t(`eetExcluded.${k}`), ok: false })),
       ];

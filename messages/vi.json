@@ -1947,7 +1947,7 @@
       "eetIcosOne": "1 IČO",
       "eetIcosAll": "Không giới hạn IČO",
       "eetStaff": "Tối đa {n} thợ",
-      "eetBranches": "Không giới hạn chi nhánh, mỗi chi nhánh tính 1 lần giá gói",
+      "eetBranches": "Không giới hạn chi nhánh: thêm chi nhánh nào trả thêm 1 lần giá gói (3 chi nhánh = 3 × {price} Kč)",
       "eetOneMachine": "Đăng nhập trên nhiều thiết bị",
       "eetIncluded": {
         "pos": "Tính tiền, hoá đơn",

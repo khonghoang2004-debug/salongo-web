@@ -1947,7 +1947,7 @@
       "eetIcosOne": "1 IČO",
       "eetIcosAll": "Neomezeně IČO",
       "eetStaff": "Až {n} zaměstnanců",
-      "eetBranches": "Neomezeně poboček, každá pobočka platí cenu tarifu",
+      "eetBranches": "Neomezeně poboček: každá další pobočka platí cenu tarifu ještě jednou (3 pobočky = 3 × {price} Kč)",
       "eetOneMachine": "Přihlášení na více zařízeních",
       "eetIncluded": {
         "pos": "Pokladna a účtenky",

@@ -1947,6 +1947,7 @@
       "eetIcosOne": "1 IČO",
       "eetIcosAll": "Unlimited IČO",
       "eetStaff": "Up to {n} staff",
+      "eetBranches": "Unlimited locations, each location pays the plan price",
       "eetOneMachine": "Sign in on several devices",
       "eetIncluded": {
         "pos": "Checkout and receipts",

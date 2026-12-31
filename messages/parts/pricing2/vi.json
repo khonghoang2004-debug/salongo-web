@@ -82,6 +82,7 @@
     "eetIcosOne": "1 IČO",
     "eetIcosAll": "Không giới hạn IČO",
     "eetStaff": "Tối đa {n} thợ",
+    "eetBranches": "Không giới hạn chi nhánh, mỗi chi nhánh tính 1 lần giá gói",
     "eetOneMachine": "Đăng nhập trên nhiều thiết bị",
     "eetIncluded": {
       "pos": "Tính tiền, hoá đơn",

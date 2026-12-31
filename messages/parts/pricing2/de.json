@@ -82,6 +82,7 @@
     "eetIcosOne": "1 IČO",
     "eetIcosAll": "Unbegrenzt IČO",
     "eetStaff": "Bis zu {n} Mitarbeiter",
+    "eetBranches": "Unbegrenzt Filialen, jede Filiale zahlt den Tarifpreis",
     "eetOneMachine": "Anmeldung auf mehreren Geräten",
     "eetIncluded": {
       "pos": "Kasse und Belege",

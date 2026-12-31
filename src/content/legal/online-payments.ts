@@ -1,7 +1,7 @@
 /**
  * Thanh toán online (khách của tiệm trả cọc / trả trước khi đặt lịch online): điều 9a của Obchodní podmínky và dòng
  * Stripe trong Zásady ochrany osobních údajů / DPA. Chép từ app (salongo-production, src/content/legal/online-payments-salon.ts,
- * bản điều khoản 2026-12-25c) để web và app nói giống nhau. Phí lấy từ src/lib/online-payments-fees.ts (khớp prepay-core của app):
+ * bản điều khoản 2026-12-31) để web và app nói giống nhau. Phí lấy từ src/lib/online-payments-fees.ts (khớp prepay-core của app):
  * khi app đổi phí hoặc đổi văn bản, sửa cả hai nơi.
  */
 import type { LegalSection } from "./types";
@@ -10,7 +10,7 @@ import { FEE_BPS_BY_PLAN, FEE_KEPT_ON_REFUND_MINOR, MIN_FEE_MINOR, STRIPE_CARD_C
 type LegalLocale = "cs" | "vi" | "en" | "de";
 
 /** Bản điều 9a trong app (ONLINE_PAYMENTS_TERMS_VERSION). */
-export const ONLINE_PAYMENTS_TERMS_VERSION = "2026-12-25c";
+export const ONLINE_PAYMENTS_TERMS_VERSION = "2026-12-31";
 
 const STRIPE_CAA = "https://stripe.com/legal/connect-account";
 const STRIPE_SSA = "https://stripe.com/legal/ssa";

@@ -106,7 +106,7 @@ const FALLBACK_COUNTS: Partial<Record<PlanCode, PlanCounts>> = {
 };
 const DESIGN_CODES: readonly PlanCode[] = ["PRO", "PREMIUM", "PLATINUM"];
 /** Phí thanh toán online khi app chưa gửi (chủ chốt 25/12/2026, khớp salongo-production prepay-core FEE_BPS_BY_PLAN). */
-const FALLBACK_ONLINE_FEE: Partial<Record<PlanCode, number>> = { BASIC: 8, PRO: 5, PREMIUM: 4.5, PLATINUM: 4 };
+const FALLBACK_ONLINE_FEE: Partial<Record<PlanCode, number>> = { BASIC: 9, PRO: 6, PREMIUM: 5.5, PLATINUM: 5 };
 const FALLBACK_ONLINE_FEE_MIN = 15;
 function onlineFeeOf(raw: Record<string, unknown> | null, code: PlanCode): SitePlan["onlineFee"] {
   const f = raw?.onlinePaymentFee as { percent?: unknown; minCents?: unknown } | null | undefined;
